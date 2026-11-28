@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  <strong>Türkiye'nin en büyük açık prompt kütüphanesi</strong><br>
+  <strong>Türkçe açıklamalı açık prompt kütüphanesi</strong><br>
   <sub>ChatGPT, Gemini, Claude, Midjourney, Sora ve diğerleriyle çalışır</sub>
 </p>
 
@@ -150,5 +150,5 @@ kataloğundan (MIT) geliyor. Lisans metinleri
 
 <p align="center">
   <a href="https://hayalai.app"><b>hayalai.app</b></a><br>
-  <sub>17.086 prompt · her biri gerçek örnek çıktısıyla · Türkçe</sub>
+  <sub>17.086 prompt · her birinin Türkçe açıklamasıyla · MIT</sub>
 </p>
