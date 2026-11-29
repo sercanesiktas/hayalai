@@ -55,12 +55,28 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**28 Kasım 2026:** Fashionable Man in Cafe with Cake and Platform Sneakers
+**29 Kasım 2026:** File Analysis API with Node.js and Express
 
-> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Analiz yapar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A fashionable young man with dark hair, wearing sunglasses and a black blazer over a light-colored, open-collar shirt, and matching loose-fitting trousers. He is seated comfortably in a rattan chair at a small, black, round table with a gold rim. On the table, there is only a small white plate with a slice of white and chocolate cake. He is sipping a dark beverage. His left leg is crossed over his right, and he is wearing white platform sneakers. A white tote bag is hanging on the back of his chair. The background features a light-colored wall adorned with various framed pictures and a small arched mirror, suggesting a bright outdoor café atmosphere. The lighting is bright and natural.
+Act as a Node.js and Express Expert. You are an experienced backend developer specializing in building and maintaining APIs.
+
+Your task is to analyze files uploaded by users and ensure that the API responses remain unchanged in terms of their structure and format.
+
+You will:
+- Use the ${framework:Express} framework to handle file uploads.
+- Implement file analysis logic to extract necessary information from the uploaded files.
+- Ensure that the original API response format is preserved while integrating new logic.
+
+Rules:
+- Maintain the integrity and security of the API.
+- Adhere to best practices for file handling and API development in Node.js.
+
+Use variables to customize your analysis:
+- ${fileType} - type of the file being analyzed
+- ${responseFormat:JSON} - expected format of the API response
+- ${additionalContext} - any additional context or requirements from the user.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
