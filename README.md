@@ -59,28 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**29 Kasım 2026:** File Analysis API with Node.js and Express
+**30 Kasım 2026:** Red-Haired European Traveler Portrait
 
-> Analiz yapar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Retro portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-Act as a Node.js and Express Expert. You are an experienced backend developer specializing in building and maintaining APIs.
-
-Your task is to analyze files uploaded by users and ensure that the API responses remain unchanged in terms of their structure and format.
-
-You will:
-- Use the ${framework:Express} framework to handle file uploads.
-- Implement file analysis logic to extract necessary information from the uploaded files.
-- Ensure that the original API response format is preserved while integrating new logic.
-
-Rules:
-- Maintain the integrity and security of the API.
-- Adhere to best practices for file handling and API development in Node.js.
-
-Use variables to customize your analysis:
-- ${fileType} - type of the file being analyzed
-- ${responseFormat:JSON} - expected format of the API response
-- ${additionalContext} - any additional context or requirements from the user.
+A medium shot capturing a young woman with {argument name="hair color" default="vibrant red hair"} styled in a side braid, wearing a {argument name="outfit" default="rust-colored dress and a cream-colored cardigan"}, standing outdoors on a {argument name="setting" default="cobblestone street in a historic European town"}. She leans casually against an old stone wall covered in green ivy, holding a leather-bound notebook and a pen in her hands, with a vintage pocket watch necklace around her neck. The background features narrow, sunlit historic buildings with balconies decorated with potted flowers, and a few blurred pedestrians walking along the street near a small cart displaying pottery items. The scene is illuminated by soft daytime sunlight, creating a warm, nostalgic, and picturesque atmosphere.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
