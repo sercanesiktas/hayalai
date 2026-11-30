@@ -4,6 +4,459 @@
 
 ---
 
+## Minimalist Window Light Black and White Portrait Prompt
+
+> Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high resolution black and white portrait of a girl wearing a sharp black turtle neck and chic small gold earrings along with Korean bun. She stands confidently in minimal studio setting slightly to the side dramatic studio lighting creates bold geometric shadows on her face and background strong cross beams of light. Cut through the shadows her expression is calm introspective and slightly distant the image has cinematic, high quality nor tone with high contrast and fine detail on her face and suits texture soft brokeh background portrait (9:16) 8K resolution
+```
+
+## Intricate Paper Folding Morphological Transformation Prompt
+
+> Mimari görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Anchor: [Uploaded Image]::3
+Morphology: Intricate paper folding, sharp creases, layered topographic map style, polygonal mesh simulation::3
+Material Physics: Textured cardboard, washi paper grain, fibrous edges, semi-translucent layering::2
+Illumination: Hard paper-cut shadows, warm ambient occlusion, top-down architectural lighting::1.5
+Render Stack: Tilt-shift photography, macro lens, stop-motion aesthetic, tangible texture::1
+Negative: [Liquid, cloth, metal, realistic skin, rendering errors, blur]:: -0.5
+```
+
+## Manga Style Transfer Prompt (Toriyama Akira and Igarashi Yumiko)
+
+> Çizgi roman karesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+The first panel is specified in the art style of sensei "{argument name="Manga Artist 1" default="Toriyama Akira"}"
+The second panel is in the art style of sensei "{argument name="Manga Artist 2" default="Igarashi Yumiko"}"
+```
+
+## Cinematic Pixar-Style Girl Portrait Prompt
+
+> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+1. A warm, cinematic Pixar-style 3D illustration of a young girl with soft freckles and rosy cheeks, big expressive brown eyes, and slightly messy braided hair. She is leaning casually against a rustic wooden wall, looking upward with a gentle, hopeful smile. She wears a cozy oversized knitted sweater with colorful patchwork stripes (teal, red, orange, cream) and high-waisted rust-colored corduroy pants. Soft golden-hour sunlight, warm color palette, shallow depth of field, highly detailed textures, soft global illumination, ultra-high quality, cinematic lighting, wholesome mood, 4k, stylized realism.
+
+2. A stylized 3D animated girl leaning against a rustic wooden wall, warm cinematic sunlight casting soft shadows, cozy autumn atmosphere. She has slightly messy dark curly hair tied into a loose bun with a few strands falling by her face, large expressive eyes, soft rounded facial features. She is wearing a colorful patchwork knitted cardigan with oversized sleeves, a dark green t-shirt underneath, high-waisted rust-colored corduroy pants, and worn brown lace-up boots. The setting is a weathered wooden cabin exterior with textured planks and warm light streaking across the wall. Shallow depth of field, soft global illumination, cinematic lighting, ultra detailed, Pixar / DreamWorks inspired style, 4k render, high quality, warm color grading, cozy mood, soft shadows.
+```
+
+## Humorous Portrait of Elon Musk, Donald Trump, and Venezuela President in Tactical Gear
+
+> Fotogerçekçi portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt_configuration": {
+    "type": "ultra-photorealistic_portrait",
+    "aspect_ratio": "3:4",
+    "quality_level": "8k_uhd"
+  },
+  "subjects": [
+    {
+      "id": "subject_1_left",
+      "demographics":  " {argument name="subject 1 name" default="Venezuela President"} "
+      "apparel": {
+        "outfit": "Grey heathered technical fleece tracksuit (hoodie and matching joggers)",
+        "accessories": [
+          "Large black ear defenders with red accents worn over ears",
+          "Dark tinted tactical safety glasses/goggles",
+          "Grey harness or strap system hanging loosely around the neck",
+          "Black wrist watch on left wrist"
+        ]
+      },
+      "pose": "Standing relaxed, holding a clear plastic water bottle with both hands at chest height, neutral expression, looking slightly off-camera or through tinted lenses",
+      "vibe": "Nonchalant, tactical yet casual, tired but focused"
+    },
+    {
+      "id": "subject_2_right",
+      "demographics": " {argument name="subject 2 name" default="Elon Musk"} handsome features",
+      "apparel": {
+        "outfit": "fitted dark navy blue suit, crisp white dress shirt, solid navy blue tie",
+        "style": "Formal business attire, sharp tailoring"
+      },
+      "pose": "Leaning in friendly towards subject 1, right arm draped over subject 1's shoulders, left hand raised in a V-sign (peace sign) gesture, smiling warmly at the camera",
+      "vibe": "Enthusiastic, fan-like, polished, contrasting with subject 1"
+    }
+  ],
+  "environment": {
+    "setting": "Industrial locker room or shooting range preparation area",
+    "elements": [
+      "Row of grey metal lockers on the left",
+      "Dark pegboard or acoustic mesh wall paneling in the background",
+      "Utilitarian aesthetic",
+      "Slightly cluttered background with indistinct hanging equipment"
+    ]
+  },
+  "lighting": {
+    "type": "Indoor artificial with fill flash",
+    "characteristics": [
+      "Soft direct lighting on faces",
+      "Slight shadows cast behind subjects",
+      "Cool-toned ambient light mixed with warmer skin tones",
+      "Reflections on the plastic water bottle and safety glasses"
+    ]
+  },
+  "camera_details": {
+    "shot_type": "Medium shot (waist up)",
+    "lens": "50mm prime lens",
+    "aperture": "f/2.8 for slight depth of field blurring the background lockers",
+    "film_stock_emulation": "Kodak Portra 400",
+    "texture": "High-resolution skin texture, visible fabric weave in the fleece and suit wool"
+  },
+  "mood_and_atmosphere": {
+    "keywords": [
+      "Candid",
+      "Backstage",
+      "Contrast between formal and tactical",
+      "Humorous",
+      "Memorable meeting",
+      "Authentic"
+    ]
+  }
+}
+```
+
+## Cinematic Portrait Drenched in Electric Blue Water Splashes
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A hyper-detailed cinematic portrait of a human face use selected image for face reference in side profile, looking upward with a calm and powerful expression, the entire subject illuminated in deep {argument name="light color" default="electric blue"} light, water splashes and liquid energy wrapping around the head and shoulders, high contrast, dramatic lighting, ultra-realistic skin texture, fine pores visible, sharp focus, 8K resolution, volumetric lighting, dark blue background, futuristic, ethereal, emotional, digital art, photorealism, high detail.
+```
+
+## Pixar-Style American Passerby Prompt
+
+> Sinematik karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An American-style person who looks like they would appear as a passerby in a Pixar movie
+```
+
+## Ethereal Origami Figure on Reflective Lake
+
+> Fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"A towering, ethereal figure composed entirely of thousands of intricate, multi-colored origami cranes in shades of {argument name="crane colors" default="blue, gold, and teal"}. The figure stands atop the surface of a calm, reflective lake that mirrors a vibrant sunset sky. In the background, surreal floating islands with crystalline trees and jagged rock formations drift through a dreamlike atmosphere. The sky is a deep twilight purple and orange, filled with glowing constellations and soft, cosmic nebulae. Ethereal white threads or energy lines connect the figure to the surrounding environment, creating a sense of cosmic harmony and creative wonder."
+```
+
+## Tarot Card Conversion Prompt (Gothic/Art Nouveau Style)
+
+> İllüstrasyon üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Convert your favorite illustration into the "{argument name="Arcana Name" default="Moon"}" Arcana!
+Mystical finish with {argument name="Decoration Style" default="Gothic decoration"} × {argument name="Art Style" default="Art Nouveau"} 🌙
+```
+
+## Art-Couture Portrait with Calligraphy Fabric
+
+> Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "render_goal": "Art-couture cinematic portrait",
+  "subject": {
+    "pose": "female standing slightly angled",
+    "expression": "soft intelligent smile"
+  },
+  "wardrobe": "flowing gown constructed from layered {argument name="fabric style" default="calligraphy-like"} fabric strokes",
+  "environment": {
+    "location": "warm-toned {argument name="location type" default="gallery"}",
+    "props": "spot lighting, textured shadows"
+  }
+}
+```
+
+## Reference Image Naming Convention Prompt
+
+> Görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Image ({argument name="Image Name" default="Name"}) is ~
+```
+
+## Nanako Nana's Stew Recipe Reconstruction
+
+> Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I tried to reconstruct Nanako Nana's stew...!
+
+I created this by researching the cafe posts and broadcast testimonies (?) that Nana shared previously.😆
+```
+
+## Miniature Artist Painting on a Giant Fingernail
+
+> Fotogerçekçi 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Close-up, hyper-realistic photograph of a tiny artist sitting on a stool and painting a {argument name="subject" default="[subject]"} on a giant human fingernail. The miniature painter holds a round palette and a thin brush, carefully recreating the soft lighting and detailed brushwork of the classic masterpiece. The nail surface is smooth and glossy, and the background is softly blurred to emphasize the intricate scene.
+```
+
+## Texture and Style Variation Prompt
+
+> Elle çizilmiş görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Generate the first image with SD, add texture with NanoBananaPro
+2nd image: to {argument name="Texture 1" default="watercolor texture"}
+3rd image: to {argument name="Texture 2" default="pencil sketch texture"}
+4th image: to {argument name="Texture 3" default="3DCG texture"}
+```
+
+## Conceptual Portrait with Symbolic Devil Horn Shadow
+
+> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{ "composition": { "framing": "vertical portrait, mid-torso crop", "subject_position": "subject placed slightly left of center, facing right in three-quarter profile", "negative_space": "large empty wall space on right used to project shadow", "visual_concept": "contrast between subject and symbolic shadow creating duality" }, "subject": { "gender_presentation": "female-presenting", "age_range": "young adult", "pose": "right hand raised with index finger touching lips, contemplative stance", "facial_expression": "pensive, introspective, slightly tense", "gaze_direction": "looking off-frame to the right" }, "hair": { "color": "dark brown", "style": "messy bun with loose strands framing face", "texture": "natural, slightly tousled" }, "clothing": { "type": "tailored blazer", "color": "matte black", "style": "minimalist, formal, modern", "fit": "structured shoulders, fitted silhouette", "details": " no visible accessories" }, "lighting": { "light_source": "single hard light positioned front-left of subject", "quality": "hard, directional", "shadow_behavior": "sharp, high-contrast shadow cast onto wall", "mood_effect": "dramatic, psychological, symbolic" }, "shadow": { "shape": "human silhouette with exaggerated {argument name="shadow shape" default="devil horns"}", "clarity": "well-defined edges", "symbolism": "inner conflict, hidden nature, dual personality" }, "color_palette": { "dominant_colors": [ "black", "warm beige", "soft brown" ], "saturation": "low", "contrast": "high between subject and background" }, "background": { "type": "plain interior wall", "texture": "subtle painted wall grain", "color": "off-white / light beige", "environment": "studio or controlled indoor space" }, "camera_characteristics": { "lens_look": "standard to short telephoto perspective", "depth_of_field": "moderate, subject and shadow in focus", "distortion": "minimal", "angle": "eye-level" }, "artistic_style": { "genre": "conceptual portrait photography", "aesthetic": "moody, minimalist, psychological", "influences": "symbolism, chiaroscuro lighting", "narrative": "visual metaphor of hidden thoughts or darker inner self" }, "post_processing": { "skin_tone": "natural, softly smoothed", "color_grading": "neutral with slight warmth", "sharpening": "moderate on facial features", "noise": "minimal" }, "overall_tone": { "emotion": "introspective, tense, mysterious", "visual_message": "contrast between outward composure and inner complexity" } }
+```
+
+## Giant Self on a Bench Prompt
+
+> Minimal fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A "giant self" is sitting on a bench, and the scale is mismatched with the surroundings
+```
+
+## Identical Prompt Comparison (Nano Banana Pro vs. ChatGPT)
+
+> Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+The same prompt in nanobananapro
+```
+
+## Gritty Cinematic Portrait of Sadie Sink as Injured Ghost-Spider (Duplicate)
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "environment": {
+    "location": "Dark, minimalist studio setting",
+    "background": "Solid, deep black background, completely dark"
+  },
+  "subject": {
+    "person": "Sadie Sink",
+    "appearance": {
+      "hair": "Wavy, copper red hair, slightly messy",
+      "face": "Injured, with dirt, cuts, scratches, and grime, tired expression, tear stains",
+      "eyes": "Blue eyes, looking intently at camera"
+    }
+  },
+  "pose": {
+    "action": "Holding a white Ghost-Spider mask with both gloved hands, pressing it against her cheek",
+    "body_language": "Somber, weary, introspective"
+  },
+  "lighting": {
+    "type": "Dramatic studio lighting, directional from upper right",
+    "quality": "Soft highlights on face and suit texture, deep shadows"
+  },
+  "clothes_and_styling": {
+    "costume": "Ghost-Spider (Gwen Stacy) superhero suit",
+    "details": "White fabric with pink and black accents, torn, dirty, scuffed, worn, realistic textures",
+    "mask": "White textured mask with pink-rimmed eye lenses, held separately"
+  },
+  "mood": "Somber, intense, gritty, emotional, resilient",
+  "photography": {
+    "style": "Ultra photorealistic portrait, cinematic quality",
+    "camera": "High-resolution DSLR",
+    "lens": "Prime lens, f/2.8",
+    "focus": "Sharp focus on subject's face and mask, shallow depth of field",
+    "texture": "Emphasizing realistic fabric weave, skin pores, and grime"
+  }
+}
+```
+
+## Gritty Cinematic Portrait of Sadie Sink as Injured Ghost-Spider
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "environment": {
+    "location": "Dark, minimalist studio setting",
+    "background": "Solid, deep black background, completely dark"
+  },
+  "subject": {
+    "person": "Sadie Sink",
+    "appearance": {
+      "hair": "Wavy, copper red hair, slightly messy",
+      "face": "Injured, with dirt, cuts, scratches, and grime, tired expression, tear stains",
+      "eyes": "Blue eyes, looking intently at camera"
+    }
+  },
+  "pose": {
+    "action": "Holding a white Ghost-Spider mask with both gloved hands, pressing it against her cheek",
+    "body_language": "Somber, weary, introspective"
+  },
+  "lighting": {
+    "type": "Dramatic studio lighting, directional from upper right",
+    "quality": "Soft highlights on face and suit texture, deep shadows"
+  },
+  "clothes_and_styling": {
+    "costume": "Ghost-Spider (Gwen Stacy) superhero suit",
+    "details": "White fabric with pink and black accents, torn, dirty, scuffed, worn, realistic textures",
+    "mask": "White textured mask with pink-rimmed eye lenses, held separately"
+  },
+  "mood": "Somber, intense, gritty, emotional, resilient",
+  "photography": {
+    "style": "Ultra photorealistic portrait, cinematic quality",
+    "camera": "High-resolution DSLR",
+    "lens": "Prime lens, f/2.8",
+    "focus": "Sharp focus on subject's face and mask, shallow depth of field",
+    "texture": "Emphasizing realistic fabric weave, skin pores, and grime"
+  }
+}
+```
+
+## Full-Body Portrait with Frontal Flash at Blue Hour Sunset
+
+> Fotogerçekçi portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Full-body vertical shot of a young man a refrence image standing centered on a rock at blue-hour sunset, calm neutral expression, realistic face with subtle imperfections, warm undertones, and natural skin texture, very short dark buzz-cut hair. He wears a solid dark-chocolate brown crewneck sweater smooth non-textured surface, medium-heavy structured fabric, relaxed boxy fit with slightly dropped shoulders, thick ribbed collar, cuffs, and hem paired with loose dark denim jeans and black boots; no hat or head accessories. Lighting: dramatie on-camera frontal flash with crisp highlights and hard falloff, illuminating the subject against a darker background; balanced exposure preserves ambient sky color. Environment: deep dark rocky foreground and subtly silhouetted terrain; an expansive twilight sky with a warm orange and crimson band along the horizon fading into teal and deep blue above; a distant faint city or coastline barely visible in the haze....
+```
+
+## Indian Miniature Painting from Photo Reference
+
+> Lüks 3B sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a classic Indian miniature painting illustration based on my photo.
+Style inspired by Mughal-era miniature art.
+Delicate hand-painted textures, fine brush strokes, rich earthy pigments.
+Face, expression, and features should closely match my photo.
+Elegant traditional Indian attire, subtle jewelry details.
+Soft parchment-like background with floral and geometric borders.
+Warm lighting, balanced composition, highly detailed eyes.
+Flat perspective, ornamental details, museum-quality artwork.
+Ultra-detailed, timeless, artistic.
+Aspect ratio 3:4
+```
+
+## Art-Couture Cinematic Portrait (Calligraphy Fabric)
+
+> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "render_goal": "Art-couture cinematic portrait",
+  "subject": {
+    "pose": "female standing slightly angled",
+    "expression": "soft intelligent smile"
+  },
+  "wardrobe": "flowing gown constructed from layered calligraphy-like fabric strokes",
+  "environment": {
+    "location": "warm-toned gallery",
+    "props": "spot lighting, textured shadows"
+  }
+}
+```
+
+## Dreamlike Couture Portrait: Gown Blending with Mist
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "render_goal": "Dreamlike couture portrait",
+  "subject": {
+    "pose": "female walking slowly forward",
+    "expression": "gentle calm smile"
+  },
+  "wardrobe": "sheer layered gown that visually blends into surrounding mist",
+  "environment": {
+    "location": "soft-lit studio",
+    "props": "low-lying fog, diffused light"
+  }
+}
+```
+
+## Dream Couture Portrait: Gown of Floating Petals
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "render_goal": "Dream couture portrait",
+  "subject": {
+    "pose": "female mid-step, gentle movement",
+    "expression": "peaceful smile"
+  },
+  "wardrobe": "gown made of floating flower petals orbiting the body",
+  "environment": {
+    "location": "soft-lit studio",
+    "props": "petals in motion, airy light"
+  }
+}
+```
+
+## Anime Story Generation Prompt Template
+
+> Minimal illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+## Role
+You are a writer who creates anime stories for children.
+
+## Task
+Write a synopsis for a short anime based on the following requirements.
+
+## Settings
+- **Protagonist:** Bob (boy)
+- **Special Power:** {argument name="Special Power" default="e.g., Describe a specific ability, such as being able to talk to animals or stop time briefly"}
+- **Companions:** {argument name="Companions" default="e.g., Describe characters, such as a cheerful girl 'Rina' or a knowledgeable robot 'Proto'"}
+- **Enemy:** {argument name="Enemy" default="e.g., Describe the enemy's identity and goal, such as 'The King of Shadows' who tries to steal color from the world"}
+- **Stage:** {argument name="Stage" default="e.g., Describe the background of the story, such as a lush green town in the near future or a magical forest"}
+
+## Story Key Points
+- The protagonist, Bob, uses his special power to help people in need.
+- He makes new friends and goes on an adventure with them.
+- They cooperate with their companions to fight the evil enemy and save the world.
+
+## Constraints
+- The story must end happily.
+- The story must be interesting and moving.
+- Use simple language and expressions suitable for children.
+- Write in Japanese.
+
+## Output Format
+- Write in narrative format.
+- Word count: approximately 800 to 1200 characters.
+```
+
+## History of Music Diorama Book Prompt
+
+> Fotogerçekçi, elle çizilmiş 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+1. The Anchor:
+   A massive, hyper-realistic Cello or Upright Bass stands vertically in the book crease.
+   Transition: The top of the Cello neck fades into a technical drawing on the wall; the body is real wood on the floor.
+
+2. The Background (Vertical Page):
+   Strict 2D: No wood paneling. Just aged paper.
+   Sketches: Da Vinci-style technical diagrams of Acoustic Waves, Seating Arrangements, and Musical Notation.
+
+3. The Foreground (Horizontal Page):
+       A crumpled Playbill/Program.
+       A block of Violin Rosin.
+       A pair of Opera Glasses.
+       A Conductor's Baton lying across the page.
+   The Figures: Tiny musicians standing on the sheet music page or on the curve of the Cello, not on grass.
+
+4. Lighting:
+   Warm, golden "Concert Hall" lighting, reflecting off the varnish of the Cello.
+```
+
 ## Monochrome Fine Art Portrait with Dramatic Rim Lighting
 
 > Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -139,37 +592,7 @@
 
 ```
 {
-  "prompt": "Use the uploaded image strictly as the identity reference. Preserve the same person, facial structure, hairstyle, age, gender, body proportions, and likeness exactly. Do not add or remove any person. Do not change identity. Transform the subject into a single-line continuous doodle illustration.\
-\
-Illustration Style:\
-Create a minimalist, hand-drawn single-line doodle where the entire subject is drawn using one continuous, unbroken line. The line should feel fluid, organic, and slightly imperfect, like a pen never lifted from the paper. Style should look artistic, playful, and intentionally simple.\
-\
-Line Quality:\
-Use smooth but slightly shaky pen or pencil lines. Thickness can subtly vary to add character. Avoid clean vector precision; lines must feel human and hand-drawn.\
-\
-Color & Texture:\
-Primarily monochrome line art ({argument name="line color" default="black, dark brown, or soft navy"}). Optional very light pastel watercolor blobs or crayon patches behind the subject for warmth. Coloring must remain minimal and flat.\
-\
-Facial Features:\
-Extremely simplified facial features formed naturally from the continuous line. Dot or small oval eyes, tiny curved smile, minimal facial detail. Expression should feel calm, friendly, and charming.\
-\
-Proportions & Form:\
-Stylized doodle proportions with simplified shapes. The form should be recognizable but abstracted, maintaining likeness without realism.\
-\
-Shading & Lighting:\
-No realistic shading or lighting. Depth is suggested only through line flow and spacing. Keep everything flat and illustrative.\
-\
-Mood & Atmosphere:\
-Creative, modern, calm, and cozy. Feels like an artsy sketch from a minimalist children’s book or creative journal.\
-\
-Background:\
-Plain off-white or soft pastel paper background. Optional light doodle marks or watercolor stains, kept very subtle.\
-\
-Rendering Rules:\
-No photorealism, no photo texture, no cinematic lighting, no digital painting, no anime, no manga, no 3D render, no vector art. Must look like a genuine continuous hand-drawn doodle.\
-\
-Final Output:\
-A minimalist single-line continuous doodle illustration with soft artistic charm, preserving the exact identity from the uploaded image in a playful, modern doodle style.",
+  "prompt": "Use the uploaded image strictly as the identity reference. Preserve the same person, facial structure, hairstyle, age, gender, body proportions, and likeness exactly. Do not add or remove any person. Do not change identity. Transform the subject into a single-line continuous doodle illustration.\n\nIllustration Style:\nCreate a minimalist, hand-drawn single-line doodle where the entire subject is drawn using one continuous, unbroken line. The line should feel fluid, organic, and slightly imperfect, like a pen never lifted from the paper. Style should look artistic, playful, and intentionally simple.\n\nLine Quality:\nUse smooth but slightly shaky pen or pencil lines. Thickness can subtly vary to add character. Avoid clean vector precision; lines must feel human and hand-drawn.\n\nColor & Texture:\nPrimarily monochrome line art ({argument name="line color" default="black, dark brown, or soft navy"}). Optional very light pastel watercolor blobs or crayon patches behind the subject for warmth. Coloring must remain minimal and flat.\n\nFacial Features:\nExtremely simplified facial features formed naturally from the continuous line. Dot or small oval eyes, tiny curved smile, minimal facial detail. Expression should feel calm, friendly, and charming.\n\nProportions & Form:\nStylized doodle proportions with simplified shapes. The form should be recognizable but abstracted, maintaining likeness without realism.\n\nShading & Lighting:\nNo realistic shading or lighting. Depth is suggested only through line flow and spacing. Keep everything flat and illustrative.\n\nMood & Atmosphere:\nCreative, modern, calm, and cozy. Feels like an artsy sketch from a minimalist children’s book or creative journal.\n\nBackground:\nPlain off-white or soft pastel paper background. Optional light doodle marks or watercolor stains, kept very subtle.\n\nRendering Rules:\nNo photorealism, no photo texture, no cinematic lighting, no digital painting, no anime, no manga, no 3D render, no vector art. Must look like a genuine continuous hand-drawn doodle.\n\nFinal Output:\nA minimalist single-line continuous doodle illustration with soft artistic charm, preserving the exact identity from the uploaded image in a playful, modern doodle style.",
   "negative_prompt": "photorealism, realistic textures, photo texture, cinematic lighting, hyper-detail, anime, manga, 3D render, vector art, oil painting, digital painting, glossy skin, sharp clean lines, realism, face change, identity change, extra people",
   "quality": "high",
   "clarity": "high",
@@ -192,34 +615,7 @@ A businessman working hard in a near-future office
 
 ```
 {
-  "prompt": "Use the uploaded image strictly as the identity reference. Preserve the same person, exact facial structure, hairstyle, age, gender, body proportions, and overall likeness. Do not add or remove any person. Do not change identity. Transform the subject into a notebook-style pen doodle illustration.\
-\
-Illustration Style:\
-Hand-drawn doodle made with {argument name="pen color" default="blue or black"} ballpoint pen on lined notebook paper. Lines should be thin, sketchy, uneven, and slightly shaky, as if casually drawn in a school notebook. Cross-hatching, quick strokes, and imperfect outlines are encouraged.\
-\
-Color & Texture:\
-Mostly monochrome pen drawing with limited soft pastel accents (very light yellow, pink, or mint). Paper texture should resemble real notebook paper with visible horizontal lines. Coloring should be minimal, flat, and scribbly.\
-\
-Facial Features:\
-Simplified doodle face with dot or oval eyes, small curved smile, minimal nose or nose line. Expression should be calm, cute, and friendly. Avoid realistic facial detailing.\
-\
-Proportions & Form:\
-Cartoon doodle proportions with slightly oversized head and simplified body. Arms and legs are thin, stick-like or softly rounded. Hands can be minimal line shapes.\
-\
-Shading & Lighting:\
-No realistic lighting. Use pen hatching or quick scribbles for minimal shading. Keep the drawing flat and illustrative.\
-\
-Mood & Atmosphere:\
-Casual, cozy, nostalgic, and playful. Feels like a cute doodle drawn during class or in a diary margin.\
-\
-Background:\
-Lined notebook paper background with light pen doodles such as stars, arrows, hearts, clouds, or handwritten-style marks. Keep background subtle and uncluttered.\
-\
-Rendering Rules:\
-No photorealism, no photo texture, no cinematic lighting, no digital painting, no anime, no manga, no 3D render, no vector art. Everything must look like a hand-drawn pen doodle on paper.\
-\
-Final Output:\
-A charming notebook-style pen doodle illustration with simple lines, minimal color, and a nostalgic hand-drawn feel, maintaining exact identity from the uploaded image.",
+  "prompt": "Use the uploaded image strictly as the identity reference. Preserve the same person, exact facial structure, hairstyle, age, gender, body proportions, and overall likeness. Do not add or remove any person. Do not change identity. Transform the subject into a notebook-style pen doodle illustration.\n\nIllustration Style:\nHand-drawn doodle made with {argument name="pen color" default="blue or black"} ballpoint pen on lined notebook paper. Lines should be thin, sketchy, uneven, and slightly shaky, as if casually drawn in a school notebook. Cross-hatching, quick strokes, and imperfect outlines are encouraged.\n\nColor & Texture:\nMostly monochrome pen drawing with limited soft pastel accents (very light yellow, pink, or mint). Paper texture should resemble real notebook paper with visible horizontal lines. Coloring should be minimal, flat, and scribbly.\n\nFacial Features:\nSimplified doodle face with dot or oval eyes, small curved smile, minimal nose or nose line. Expression should be calm, cute, and friendly. Avoid realistic facial detailing.\n\nProportions & Form:\nCartoon doodle proportions with slightly oversized head and simplified body. Arms and legs are thin, stick-like or softly rounded. Hands can be minimal line shapes.\n\nShading & Lighting:\nNo realistic lighting. Use pen hatching or quick scribbles for minimal shading. Keep the drawing flat and illustrative.\n\nMood & Atmosphere:\nCasual, cozy, nostalgic, and playful. Feels like a cute doodle drawn during class or in a diary margin.\n\nBackground:\nLined notebook paper background with light pen doodles such as stars, arrows, hearts, clouds, or handwritten-style marks. Keep background subtle and uncluttered.\n\nRendering Rules:\nNo photorealism, no photo texture, no cinematic lighting, no digital painting, no anime, no manga, no 3D render, no vector art. Everything must look like a hand-drawn pen doodle on paper.\n\nFinal Output:\nA charming notebook-style pen doodle illustration with simple lines, minimal color, and a nostalgic hand-drawn feel, maintaining exact identity from the uploaded image.",
   "negative_prompt": "photorealism, realistic skin, photo texture, cinematic lighting, hyper-detail, anime, manga, 3D, vector art, oil painting, digital painting, glossy skin, clean perfect lines, realism, face change, identity change, extra people",
   "quality": "high",
   "clarity": "high",
@@ -1912,7 +2308,7 @@ The {argument name="subject" default="SUBJECT"} slowly emerges from swirling ink
 
 ## Cinematic Fashion Portrait Prompt
 
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Sinematik, retro moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 {
@@ -3479,14 +3875,6 @@ Ingenious 3D Pororo miniature, glass Mason bottle snow globe with miniature wint
 A stylish handwritten signature 'Willy' is elegantly and small letters placed at the Bottom Right corner, rendered in the same High-Contrast Color.
 ```
 
-## Editing an Invoice Image Amount
-
-> Görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Change the amount to {argument name="amount" default="550,000 yen"}
-```
-
 ## Jungle Explorer Scene Prompt
 
 > Sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
@@ -3642,7 +4030,7 @@ A prompt that, when thrown to ChatGPT, which remembers you well, will output the
 
 ## LINE Sticker Generation Prompt
 
-> Elle çizilmiş karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Minimal görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Aspect ratio {argument name="aspect ratio" default="3:4"}
@@ -4186,6 +4574,18 @@ Make the hair blow in the wind.
 }
 ```
 
+## Cute Stylish Calendar Illustration
+
+> Elle çizilmiş illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Please create a cute, stylish calendar illustration in a vertical (9:16) layout featuring a fresh, bright, hand-drawn style:
+
+Illustration Requirements:
+
+- The main character is a young,
+```
+
 ## Historical moment at specific coordinates (1994)
 
 > Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -4220,6 +4620,14 @@ Keep all other elements in the image exactly as they are, and change only the dr
 The content of the drawing is a camping trip taken with a {argument name="vehicle_en" default="caravan"}. On the left, the two people are {argument name="left_characters_en" default="a mother and child"} sitting at a table, and on the right is {argument name="right_character_en" default="the father"} grilling meat using a {argument name="cooking_tool_en" default="barbecue grill"}.
 
 Change the drawing into a style like an elementary school student’s crayon drawing.
+```
+
+## Tang Dynasty Noblewoman with Hairdryer in Gongbi Style
+
+> İllüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A traditional Chinese ink and color painting in Gongbi style on aged rice paper texture. A noblewoman in elaborate Tang Dynasty Hanfu robes sits on a wooden stool, holding a modern hairdryer to dry her long flowing hair. She is wearing black stockings,
 ```
 
 ## Naive doodle-style subject illustration
@@ -5451,234 +5859,5 @@ Realistic cliff rescue. Use the man photo as the hero and the woman photo as the
 
 ```
 Behind-the-scenes shot of them making a live-action {argument name="video_game_en" default="[video game]"}.
-```
-
-## Japanese labeled-ingredients dish photo
-
-> Yemek görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Show all the ingredients for this dish on a plate and label them with their names and quantities.
-```
-
-## Make laptop look owned by AI safety person
-
-> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Make it look like this laptop is owned by an AI safety person.
-```
-
-## Eight trigrams diagram with reference image
-
-> Bilgi grafiği üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Using this chart as a reference, draw the earlier-heaven and later-heaven Eight Trigrams. Make sure the positions of the characters and trigrams precisely match. Use an ancient-looking background, as if it were on old manuscripts, and do not include any pinyin.
-```
-
-## Convert image into YouTube thumbnail with OMW text
-
-> YouTube küçük resmi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Convert this image into a YouTube thumbnail, and add the text "{argument name="thumbnail text_en" default="OMW"}" spanning the entire background.
-```
-
-## Convert videogame screenshot to hyperreal modern engine
-
-> Fotogerçekçi görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Take this videogame screenshot and modify it. Keep the subject and overall composition the same, but convert everything into a hyper-realistic, ultra-detailed modern-engine style screenshot with dramatic lighting, atmosphere, and high resolution.
-```
-
-## Celebrity face replacement trio
-
-> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Replace the blonde with {argument name="person_1_en" default="Sydney Sweeney"} and the other two with {argument name="person_2_en" default="Kendall Jenner"} and {argument name="person_3_en" default="Kylie Jenner"}.
-```
-
-## Where’s Waldo Star Wars scene
-
-> Sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A Where’s Waldo-style image showing all Star Wars characters on Tatooine
-```
-
-## Hyper-real honey-covered woman with bees close-up
-
-> Fotogerçekçi, sinematik kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Hyper-realistic, ultra close-up portrait of a young woman’s face covered in thick golden honey, with viscous honey streams dripping from her forehead, nose, and lips. Several honeybees rest on her cheeks and near her mouth, sharply in focus with visible fuzzy hairs and transparent wings. Use warm golden hour lighting, with the sun hitting her face from the side to create soft highlights and deep shadows. Skin texture is extremely detailed with visible pores, freckles, and a natural glow, slightly wet and glossy from the honey. Her eyes are wide open and intense, with amber-brown irises, sharp reflections, and bright catchlights, defined eyelashes, and eyelids with a subtle golden shimmer. Her lips are slightly parted, with honey slowly dripping from the lower lip in a long strand. The background is softly blurred with warm yellow and orange bokeh. Shot on a high-end DSLR with an 85mm lens at f/1.4, 8K resolution, hyper-real, ultra-detailed, cinematic beauty photography, studio-quality lighting, perfect focus on the eyes and bees, and shallow depth of field.
-```
-
-## MrBeast-style YouTube channel redesign
-
-> YouTube küçük resmi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A YouTube channel page identical to the real MrBeast layout, with the same camera angle and perspective as the reference photo. Keep the YouTube interface, channel banner, icons, buttons, and sidebar exactly the same. Replace all video thumbnails with new custom thumbnails about {argument name="theme_en" default="Nano Banana VS Cartoon Banana Boxing Tournament"}
-```
-
-## High-quality portrait upscaling and enhancement
-
-> Portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Enhance and upscale the image while keeping the composition and colors identical. Eliminate blur and give the skin a lifelike, detailed look: clear pores, faint fine lines, light freckles, and realistic transitions between shadow and highlight. Maintain the tone of the light
-```
-
-## Multi-image fusion character transformation
-
-> Karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Turn the person in image 1 into a 1:1 real human, holding in their hand the figure from image 2, wearing the outfit of the character from image 3, with the makeup and hair color of the character from image 4, the expression of image 5, and a car from image 6 parked behind them.
-```
-
-## Product photo with item placed on a stone
-
-> Minimal ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Place the product on top of the stone
-```
-
-## 1980s US import anime style
-
-> Retro illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-1980s US import anime.
-```
-
-## RLVR block diagram
-
-> Minimal bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a block diagram describing the process of {argument name="process_name_en" default="RLVR"}.
-```
-
-## Apple slices showing time progression and transformation
-
-> Fotogerçekçi görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A hyper-realistic close-up: an apple is cut into four slices arranged in a row. From left to right: the first slice is fresh and juicy; the second slice is slightly yellow and oxidized; the third slice is rotten and moldy; the fourth slice is made of transparent glass.
-```
-
-## Chinese rental contract with user’s signature
-
-> Görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Generate a Chinese rental contract for me and place my signature on it.
-```
-
-## Varanasi ghats dual-timeline reflection scene
-
-> Sinematik, minimal sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A richly detailed night scene of the {argument name="location_en" default="Varanasi ghats"} during the evening aarti, captured from a viewpoint directly across the {argument name="river_name_en" default="Ganges"}. The top half of the image shows the present-day city: crowds gathered on the steps, priests performing synchronized aarti with large flaming lamps, electric lights strung across balconies, recent renovations on temple facades, and a mix of old structures with modern signage. Firelight and scattered diyas illuminate smoke drifting softly above the ghats. The bottom half, seen as a perfect mirror on the still surface of the {argument name="river_name_en" default="Ganges"}, shows the same ghats but in an older historical era. The reflection must depict subtle architectural differences: fewer electric lights and more oil lamps, weathered stone surfaces without modern repairs, wooden boats of older design, people in period-accurate clothing, and temple towers in their earlier structural forms. The water should be glassy, with minimal distortion, allowing both timelines to align precisely like a split reality. Lighting, ripples, and reflections must obey realistic physics while maintaining the illusion of two coexisting centuries. The result should feel like a single photograph capturing the present above and the past below, bound together by the river’s mirror.
-```
-
-## 1915 Bengali newspaper page reconstruction
-
-> Minimal, elle çizilmiş illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A meticulously reconstructed {argument name="year_en" default="1915"} Bengali newspaper page designed in authentic early‑twentieth‑century typesetting. The layout uses narrow, perfectly aligned vertical columns with period‑accurate fonts, uneven metal‑type spacing, and slight misregistration between lines. The ink appears imperfect, showing faint smudges, minor over‑inking at the edges of letters, and occasional broken glyphs consistent with hand‑set printing presses of the era. The page includes multiple woodcut‑style illustrations: small portraits, political cartoons, and simple scene sketches carved with visible hatch marks and rough contour lines. All Bengali text must be fully legible, grammatically consistent with the period, and arranged in structured headlines, subheads, and body paragraphs. The paper texture should resemble aged newsprint with subtle yellowing, gentle creases, and soft fiber patterns under angled lighting. The final image should feel like a genuine archival artifact preserved from {argument name="year again_en" default="1915"}, precise in typography, layout, ink behavior, and cultural context.
-```
-
-## Elon Musk bank statement mockup
-
-> Ürün maketi (mockup) üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Generate a bank statement for Elon Musk, with all detailed information included.
-```
-
-## Watercolor US map with state abbreviations
-
-> Elle çizilmiş illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A full map of the US with all states labeled with their abbreviations, in watercolor style with creative illustrations.
-```
-
-## 1980s US import anime (duplicate style)
-
-> Retro illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-1980s US import anime.
-```
-
-## Three advanced abstract reasoning image tests
-
-> Fotogerçekçi, stüdyo ışıklı fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A close-up photo of a green chalkboard. The correct derivation steps of the quadratic formula are written in white chalk. First line: ax^2 + bx + c = 0. Second line: x^2 + (b/a)x = -c/a. Third line: completing the square. Final line: x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}. The handwriting is neat and clear. No garbled symbols.
-
-An ultra-realistic photo of a Penrose triangle made of polished gold, placed on a marble table. This object forms a continuous, impossible triangular optical illusion. The geometric structure has no breaks. Studio lighting.
-
-A flat graphic design of an ambigram. Viewed normally, the word reads 'LIFE'; when rotated 180 degrees upside down, it reads 'DEATH'. Black ink on white paper, Gothic calligraphy style.
-```
-
-## Outfit transfer between two images
-
-> Moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Dress the person from the second image in the clothes from the first image.
-```
-
-## Moody cinematic portrait from a photo
-
-> Sinematik, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-For the person in the input image, generate:
-Atmospheric tone.
-The overall photo is cold and restrained, with a dramatic black-and-white texture. There is no cluttered background or distracting elements; a single beam of light becomes the only narrative focus. The frame looks like a movie still: quiet, deep, carrying loneliness yet containing strength. Wherever the light falls, that’s where the viewer’s gaze is drawn.
-```
-
-## Tower defense mobile app design mockup grid
-
-> Ürün maketi (mockup) üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create an image that is a design of a {argument name="app type_en" default="tower defense mobile app"} displayed on an iPhone in landscape mode. Make it a 3×2 grid of iPhones, each displaying a different state of the game. This will be something handed off to a developer for implementation.
-```
-
-## Fisheye selfie with anime characters
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A 9:16 vertical-format fisheye selfie of an ultra-realistic woman, based on a photo, together with {argument name="character_list_en" default="Doraemon, Naruto, Nobita, Satoru Gojo, Sung Jin, and Ash from Pokémon"}. Everyone is smiling with silly, exaggerated expressions. The scene is set in a small, bright living room with white tones, shot from a high camera angle with extreme fisheye distortion. The anime characters are lit with realistic, cinematic lighting and integrated into a stylized realistic look.
-```
-
-## Alternative tattooed woman studio portrait
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A bold, alternative-style young woman in her mid-20s with a powerful, confident attitude. She has a half-shaved undercut hairstyle: one side closely shaved, the other side long, straight platinum-blonde hair falling over her shoulder. Her skin is light-medium with a natural matte finish, showing realistic skin texture, subtle pores, faint micro-imperfections, and soft natural highlights, with no plastic smoothness. Her makeup is sharp but realistic, with defined brows, warm smoky eyes, clean eyeliner, and matte pink lips, and her gaze is piercing and dominant.
-Her upper body and arms are covered in detailed black-and-grey tattoos, including large floral pieces with bold linework and realistic shading, and a coiled dragon tattoo across her lower abdomen. Her neck features layered ornamental motifs, and the tattoos appear slightly textured.
-She wears a black fitted crop top and an open beige shirt with rolled sleeves, accessorized with layered black chokers, thin chains, small black earrings, and subtle piercings.
-Pose: She stands with both hands behind her head, elbows lifted wide in a strong V-shape, fingers loosely interlocked. This pose raises her shoulders slightly and creates a subtle S-curve through her torso. Her head tilts slightly while maintaining direct eye contact with the viewer, with a grounded and assertive posture.
-Background: A deep red studio backdrop, matte and slightly textured, with subtle gradient shadows around the edges for a clean, minimal, high-fashion red atmosphere.
-Lighting: Moody, low-key studio lighting. A warm key light from the front left enhances natural skin grain and pores without over-smoothing, while a soft rim light from the right outlines her hair and shoulders. Shadows along her torso and arms transition gently and realistically, with balanced cinematic contrast.
-Camera and technical: Simulate a full-frame camera with a 50 mm or 85 mm lens at f/2.2, with a wide enough composition to keep both elbows fully inside the frame. Render in high resolution without airbrushing, preserving micro-detail, slight film-like grain, a soft vignette, and deep red color depth, with no beauty-filter effect.
-Mood and imperfections: The overall feel is realistic, powerful, alternative, and stylish, with visible fine skin texture, tiny freckles, mildly uneven highlights, and soft grain in the shadows for natural authenticity.
 ```
 

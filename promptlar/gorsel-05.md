@@ -4,6 +4,261 @@
 
 ---
 
+## Custom Chibi Sticker Pack
+
+> Minimal, lüks karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a premium chibi sticker pack based on the uploaded photo of the {argument name="subject" default="man"}. Preserve his recognizable features: {argument name="features" default="dark wavy hair, short beard, friendly face"}, {argument name="outfit" default="red football jersey, light-colored pants, red sneakers"}, and smartwatch. Transform him into an adorable super-cute chibi character with a large head, expressive eyes, tiny body, soft shading, and clean cartoon illustration style.
+
+Layout & Style
+
+Vertical sticker sheet format (4:5 ratio)
+
+Clean white background
+
+Each sticker has a thick white die-cut border
+
+High-resolution digital illustration
+
+Bright, cheerful colors
+
+Cute doodles around stickers (hearts, stars, sparkles, question marks, motion lines)
+
+Professional messaging-app sticker pack style
+
+Consistent character design across all stickers
+
+Expressions & Poses Create 15 separate chibi stickers:
+
+1. Waving with coffee ☀️ — “Good morning!”
+
+2. Laughing hard 😂 — “Whattt?”
+
+3. Thinking/confused 🤔 — “Huh?”
+
+4. Pointing seriously 👉 — “I’m reminding you!”
+
+5. Sleepy with droopy eyes 😴 — “So sleepy”
+
+6. Shocked with sparkling eyes 😲 — “Wow!”
+
+7. Holding approval clipboard ✅ — “Approved!”
+
+8. Double thumbs up 👍 — “Nice!”
+
+9. Winking and pointing 👉 — “Hey you!”
+
+10. Sneezing with tissue 🤧 — “Achoo!”
+
+11. Arms crossed, grumpy 😠 — “Angry!”
+
+12. Completely confused 🙃 — “Huh???”
+
+13. Sleeping with pillow 🌙 — “Good night :3”
+
+14. Hands on cheeks, adorable 🥺 — “Too cuteee”
+
+15. Wearing sunglasses 😎 — “Am I cool yet?!”
+
+Art Direction
+
+Ultra-cute kawaii style
+
+Sticker-pack quality suitable for WhatsApp, Telegram, LINE, Discord
+
+Soft highlights and blush on cheeks
+
+Crisp linework
+
+Clean typography integrated into each sticker
+
+Dynamic and varied poses
+
+Charming, wholesome, playful mood
+
+White die-cut border around every sticker
+
+No background elements except sticker decorations
+
+Studio-quality illustration, highly detailed, polished, professional sticker design sheet.
+```
+
+## Chibi Pixar-Style Studio Composition
+
+> Fotogerçekçi, sinematik karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic fashion editorial portrait, pixar-inspired 3D cute stylish person with exact facial identity from reference photo Wearing {argument name="outfit" default="oversized creamy hoodie and matching oversized pant"}, sitting casually and leaning confidently on {argument name="prop" default="giant scrambled vertical 3D white letters spelling “PROMPTBIT”"} in a clean minimalist studio. Relaxed confident pose, warm slight smile, natural proportions, realistic skin texture, soft cinematic studio lighting, ultra clean neutral gray background, high-end editorial photography aesthetic. Around the giant letters are multiple tiny {argument name="style" default="chibi versions"} of the same character in cute Pixar-style 3D design, scattered naturally on every letter and around the composition. Each chibi has different funny poses and expressions: thumbs up, peace sign, sunglasses cool pose, lying down, cheek pose, laughing, shy pose, playful wink, finger point, sitting casually. One chibi appears peeking from behind the character’s back and shoulder as if popping out mischievously. Composition balanced and dynamic, high detail, ultra sharp focus, soft shadows, glossy 3D typography, clean luxury studio atmosphere, playful yet premium visual style, realistic + stylized hybrid rendering, octane render quality, disney pixar inspired, cinematic depth of field, highly detailed textures, 8k masterpiece. Generate the image in 9:16 aspect ratio, face and body exactly same as uploaded image.
+```
+
+## Dynamic Mid-Air Explosion Physics
+
+> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+dynamic mid-air explosion effect, {argument name="target" default="object"} breaking apart into multiple fragments, pieces flying outward in all directions, suspended debris and particles floating in space, cinematic slow motion freeze frame, realistic physics, small dust particles and crumbs scattering, dramatic depth of field, high-speed photography style, sharp focus on central object, fragments rotating in mid-air, motion energy burst from the center, ultra detailed, volumetric lighting, photorealistic, 8k
+```
+
+## Retro 8-Bit Pixel Art Persephone
+
+> Retro oyun görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="style" default="retro-style 8-bit"} {argument name="subject" default="Persephone"} in the Underworld, holding a {argument name="item" default="glowing digital pomegranate"}, surrounded by pixelated souls.
+```
+
+## Cinematic Cosmic Energy Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the uploaded image as the exact visual composition, lighting reference, pose inspiration, and cinematic atmosphere. Replace the original subject completely with the face from my uploaded reference image while preserving my exact facial identity, facial structure, jawline, nose shape, lips, eye shape, eyebrows, hairstyle, skin tone, and natural human realism with extremely high identity fidelity. Do not stylize or alter the recognizable facial features.
+
+Create an ultra-realistic cinematic {argument name="theme" default="fantasy portrait"} of a young man standing in a dark cosmic void filled with floating particles, subtle stars, glowing mist, and ethereal energy trails. The subject is shown from a low-angle medium close-up perspective with one hand raised toward the camera, fingers extended naturally as if controlling mysterious cosmic energy. Around the raised hand, multiple luminous {argument name="glow color" default="white"} glowing rings float in the air, emitting soft radiant light, electric energy strands, smoke-like plasma trails, and tiny sparkling particles. The rings appear semi-transparent, magical, and futuristic, creating a celestial sci-fi aura.
+
+The subject has thick slightly messy dark hair with loose strands falling naturally over the forehead, soft expressive eyes looking upward toward the glowing rings, and a calm, mesmerized facial expression. He wears a translucent {argument name="clothing item" default="wet white shirt"} with realistic fabric texture, subtle folds, glossy moisture reflections, and partially visible skin underneath, adding dramatic cinematic realism. A thin silver chain necklace is faintly visible around the neck.
+
+Lighting is highly cinematic and moody: the glowing rings act as the primary light source, casting soft white highlights and subtle rim lighting across the face, hand, hair, and wet shirt. Add realistic volumetric fog, atmospheric haze, depth-of-field blur, soft bloom, lens diffusion, and high dynamic range contrast. The background should remain deep black with floating light particles and swirling energy effects to enhance the mystical atmosphere.
+
+Style: ultra-realistic, cinematic fantasy, sci-fi celestial aesthetic, hyper detailed skin texture, realistic eyes, sharp facial details, dramatic contrast, soft glow effects, high-end movie still quality, Unreal Engine 5 realism, shallow depth of field, 8K detail, vertical portrait composition.
+```
+
+## Knitted Yarn Space Machine
+
+> 3B sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Goal: Transform {argument name="input" default="Input A"} into a "Knitted Yarn" version. Rules: - Spatial Fidelity: Reconstruct the input using "Stitch-Pattern displacement." - Materiality: "Fuzzy Wool" fibers with "SSS (Subsurface Scattering)." Every character is a "3D-knitted plush." - Technical Spec: Blender Hair particles for "yarn fuzz." Material blend: "Diffused Cotton." - Lighting: "Warm Domestic Softbox" lighting to emphasize the softness of the fabric. - Rendering: Macro-photography style, very shallow depth of field. Output: ONE image, cozy and tactile.
+```
+
+## Retro Cosmic Watercolor Collage
+
+> Retro, elle çizilmiş kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A digital collage artwork featuring a young man with styled brown hair sitting casually on top of a {argument name="retro device" default="retro red television screen"}, which displays a vibrant turquoise and blue galaxy inside it. He is wearing a {argument name="outfit" default="mustard yellow sweatshirt with a textured graphic pattern across the chest"}, dark green corduroy trousers rolled at the cuffs, teal socks, and worn-out blue and black high-top sneakers. The background is a surreal, artistic mix of deep blue and purple watercolor splashes, adorned with large, iridescent glowing purple lilies. Elements of astronomy and navigation float in the upper half, including a golden celestial zodiac chart, a detailed antique brass astrolabe, a compass rose, and a fine black grid pattern arcing across the sky. The overall aesthetic combines vintage retro-futurism, cosmic surrealism, and a dreamy watercolor collage style.
+```
+
+## Cute Cat Character Concept
+
+> Minimal hayvan görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+generate new {argument name="subject" default="cute cat characters"}
+```
+
+## 3D Caricature MMA Victory
+
+> Minimal 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A highly stylized 3D caricature of {argument name="fighter" default="Ilia Topuria"}, Standing at the top of {argument name="opponent" default="Justin Gaethje"} after defeating him in the octagon. Capturing his real facial features but exaggerated and distorted. Exaggerated droopy ears, patchy uneven skin texture, wild frizzy hair sticking out in all directions. Rendered in {argument name="style" default="semi-realistic style"} with harsh rim lighting emphasizing every wrinkle and imperfection. Minimal background, 16:9.
+```
+
+## Luxury Hotel Raypunk Lobby
+
+> Lüks mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Grand lobby of a {argument name="type" default="luxury hotel"} in an artistic {argument name="style" default="raypunk"} style
+```
+
+## Cyber Vampire Character Turnaround Sheet
+
+> Fotogerçekçi, sinematik karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Cinematic medium shot of Jaxon “The Reaper”, a massive cyber-vampire warlord sitting on a throne built from scrap metal and dismantled android corpses. Deep underground arena illuminated by toxic green neon and burning amber lights. Chrome jaw prosthetic fused into his skull. Heavy cybernetic arm crackling with unstable electricity. Hyper-realistic, brutal cyberpunk horror aesthetic, dirty lens, cinematic shadows, 4K. Full body turnaround sheet. White background. 4 different poses for animation consistency.
+```
+
+## Urban Street Style with Avatar Overlay
+
+> Minimal profil görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "scene": {
+    "setting": "{argument name="location" default="An outdoor city street sidewalk"} during the day, featuring clean light-colored tiles and a modern white-walled building facade in the background.",
+    "atmosphere": "Urban, casual, street style, modern fashion aesthetic.",
+    "composition": "Full-body portrait of a young woman leaning against a metal street signpost. A stylized cartoon avatar matching her appearance stands to her left. A digital music player overlay is visible in the top right corner."
+  },
+  "subject": {
+    "gender": "Female",
+    "appearance": "Young woman with {argument name="hair description" default="long, straight, bleached blonde hair"}. She has a fair complexion and a relaxed, casual expression.",
+    "pose": "Leaning back comfortably against a vertical metal pole, with one leg slightly crossed over the other, looking slightly downward."
+  },
+  "clothing_and_accessories": {
+    "headwear": "Black mesh trucker cap with the number '1080' embroidered in bold yellow text on the front.",
+    "top": "Form-fitting white cropped t-shirt with subtle graphic text printed across the chest.",
+    "undergarment_detail": "Visible white waistband above the jeans featuring the text 'OFFONOFF' in a black sans-serif font.",
+    "bottoms": "Loose, oversized, wide-leg baggy blue jeans in a dark wash finish.",
+    "belt": "Black leather belt adorned with double rows of silver metal eyelets and a classic silver buckle.",
+    "footwear": "Bright yellow low-top sneakers with a dark rubber gum sole.",
+    "jewelry": "A delicate gold chain necklace with a small cross pendant.",
+    "bag": "Small, black minimalist shoulder handbag tucked under her arm."
+  },
+  "graphics_and_overlays": {
+    "street_sign": "A blue rectangular Vietnamese street sign attached to the pole, reading 'ĐƯỜNG ĐÔNG DU' in white capital letters.",
+    "avatar": "A 2D chibi-style cartoon sticker on the left side, mirroring the woman's outfit exactly, including the '1080' cap, white crop top, baggy jeans, and yellow shoes.",
+    "music_player_widget": "A translucent UI overlay in the upper right displaying the track '{argument name="song" default="Demons"}' by 'Imagine Dragons', showing an album artwork with a prism light effect and a playback progress bar."
+  },
+  "background_elements": {
+    "people": "Several blurred pedestrians walking on the sidewalk in the background, maintaining focus on the main subject.",
+    "architecture": "Clean, contemporary white building structure with large windows and a covered walkway."
+  },
+  "image_quality": "High-definition, 4k resolution, crisp details, natural daylighting with realistic shadows and textures."
+}
+```
+
+## Samurai Style Sailor Fashion Portrait
+
+> Moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "aspect_ratio": "4:5",
+  "subject": {
+    "type": "young woman",
+    "ethnicity": "American",
+    "hair": "{argument name="hair style" default="[copy hairstyle and hair color exactly from the reference image]"}",
+    "pose": "Ochs guard stance, katana held high near the right side of the face with elbows bent, blade pointed forward toward the viewer in a forward-threatening high guard, stable balanced stance with one leg slightly forward, focused intense expression with controlled aggression",
+    "apparel": "{argument name="clothing" default="white navy-collar sailor crop top, white pleated mini skirt, white pumps, sheer white thigh-highs with sakura pattern"}"
+  },
+  "prop": "Katana, silver blade, black and gold hilt",
+  "environment": {
+    "background": "solid grey studio backdrop, floor with scattered pink petals",
+    "elements": "sharp cherry blossom branches upper right, sharp cherry blossom flowers lower left"
+  },
+  "composition": "full-body center framing, flat diffuse lighting, white and pink palette",
+  "render_tags": "RAW photo, 4K UHD, unedited, completely sharp everywhere, infinite depth of field, zero blur, hyper-detailed textures"
+}
+```
+
+## Fantasy Stellar Gemini Dimension
+
+> Fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Gemini, Gemini constellation
+
+{argument name="location" default="Another dimension"}
+
+{argument name="style" default="Fantasy stellar style"}
+```
+
+## Gemini Cyberpunk Dimension
+
+> Fütüristik görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Gemini, Gemini constellation
+
+{argument name="location" default="Another dimension"}
+
+{argument name="style" default="Cyberpunk"}
+```
+
 ## Superhero Studio Fashion Portrait
 
 > Minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -1724,7 +1979,7 @@ Aspect ratio 4:5.
 
 ## 3x3 Grid Character Consistency Prompt
 
-> Minimal karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 In a 3×3 grid, each cell should have an aspect ratio of 2:3. Show the same character from different angles while keeping the scene consistent, with randomized poses in each cell.
@@ -5236,8 +5491,7 @@ environment:
       - "Small particles of data light and semi-transparent cubes are slowly drifting around her"
     text:
       - "Upper right of the screen: Large vertical text: 'After all, Sticky ToC....' (The text 'Sticky ToC' should be displayed horizontally.)"
-      - "Upper left of the screen: Large vertical text: 'Sticky ToC \
- solves everything....!!' (The text 'Sticky ToC' should be displayed horizontally.)"
+      - "Upper left of the screen: Large vertical text: 'Sticky ToC \n solves everything....!!' (The text 'Sticky ToC' should be displayed horizontally.)"
 
 ## Art Style and Quality
 style:
@@ -5258,7 +5512,7 @@ keep the girl’s character and pose from Image 2; have her turn her head toward
 
 ## Pixar-Style 3D Avatar Generation Prompt
 
-> Sinematik, minimal profil görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+> Minimal, stüdyo ışıklı profil görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Create a high-quality 3D avatar of the person in the uploaded image with a cheerful, expressive face. The character should have a warm smile, bright eyes, and soft facial features that feel friendly and approachable. Render in a Pixar-style aesthetic with smooth textures, subtle skin shading, and slightly exaggerated proportions for a cute, animated look. Lighting should be soft and even, creating a clean studio look with gentle shadows for depth.
@@ -7813,395 +8067,5 @@ Aerial oblique shot, golden hour desert light, crisp dramatic shadows, photoreal
 
 ```
 A beautiful, highly detailed, photorealistic image of a female cyberpunk character, neon lights, city background, cinematic lighting, 8k, hyper-detailed, intricate, sharp focus, art by {argument name="artist" default="Greg Rutkowski"}, {argument name="style" default="cyberpunk"}, {argument name="color scheme" default="blue and purple"}
-```
-
-## Using Nano Banana Pro as a Shading Tool for MMD Output
-
-> Görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I used nanobanana pro as a shading tool to add texture, decals, and glow to MMD output. I wanted to emphasize the edges, so I added lines with a croquis effect.
-```
-
-## Complex Image Generation Test Prompt for Model Coherence
-
-> Fotogerçekçi bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A large, highly detailed, photorealistic image of a spacious, crowded house party room with dozens of diverse people mingling naturally. In the foreground, a table holds: a nearly finished jigsaw puzzle of a medieval castle with exactly three missing pieces placed next to it (holes clearly visible in the puzzle), exactly 23 randomly arranged rocks scattered nearby, a very wide glass and a very thin tall glass each filled with exactly the same volume of red wine (correct liquid levels accounting for glass shapes), a split before-and-after view of a Lego sunflower (left half showing all individual disassembled pieces, right half fully assembled with matching parts), an accurate standard DVORAK keyboard but with the V and K keys precisely swapped, and a 5-panel instructional diagram on how to make toast (exactly 5 panels, consistent toaster). On a central chess table, a top-down view of a full chessboard in a legal midgame position where a white bishop is directly checking the black king (all pieces positioned validly). In the background: a group of about a dozen people lying on the floor forming the letters 'OPEC' clearly with their bodies, five people standing on the ground each holding one correctly colored and interlocked hula hoop to precisely form the Olympic rings symbol, a man sitting on a woman's shoulders while both expertly spin glowing sock poi in circular motion (poi extended straight by centrifugal force), a detailed Where's Wally-style crowded scene on one wall with Wally hidden, a Secret Service agent mid-backflip off a presidential podium (with accurate presidential seal and text), and a man performing poi spins. Dramatic natural lighting, sharp focus everywhere, no artifacts, perfect anatomy and physics, all text and labels fully legible and accurate, highly coherent composition.
-```
-
-## Live-action Lara Croft fantasy casting prompt
-
-> Fotogerçekçi, sinematik fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Live-action fantasy casting of Lara Croft, starring {argument name="actress name" default="Ana de Armas"}, in a jungle temple, cinematic lighting, ultra-realistic, photorealistic, 8k, high detail, high quality, professional photography, action pose, full body shot, wide shot
-```
-
-## 2D Vector Character Illustration from Reference Image
-
-> Minimal karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a full-body 2D vector-style character illustration with clean lines and smooth flat shading. Accurately study and replicate the original person’s facial structure, body proportions, skin tone, hairstyle, and expression from the uploaded reference image.
-Match the exact {argument name="outfit details" default="outfit, colors, fabric feel, and accessories"}, keeping the same pose and posture.
-Style should be {argument name="style" default="modern, minimal, and polished"} with crisp outlines.
-Output as a high-quality transparent PNG, showing only the character with no background.
-```
-
-## Sci-Fi Cinematic Image: Man in Cryo-Chamber
-
-> Fotogerçekçi, sinematik erkek figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "Objective": "Generate a high-quality cinematic image of a young man preserved inside a futuristic glass ice box or cryo-chamber.",
-  "Subject": {
-    "Gender": "Male",
-    "Age_Group": "Young Adult",
-    "Appearance": {
-      "Eyes": "Closed, peaceful",
-      "Skin": {
-        "Texture": "Smooth, pale",
-        "Details": "Subtle frost on the skin and eyebrows",
-        "Makeup": "None"
-      },
-      "Hair": {
-        "Style": "Short, modern cut",
-        "Details": "Slightly frosted and damp"
-      },
-      "Expression": "Serene, in deep sleep"
-    }
-  },
-  "Wardrobe": {
-    "Clothing": "Futuristic minimal bodysuit",
-    "Style": "Sleek and tech-oriented"
-  },
-  "Lighting": {
-    "Type": "Cold neon and ambient technological glow",
-    "Quality": [
-      "Soft blue light from within the ice",
-      "Cinematic highlights on the glass edges"
-    ]
-  },
-  "Camera_and_Technical": {
-    "Camera_Style": "Cinematic Film",
-    "Lens": "35mm",
-    "Aperture": "f/2.8",
-    "Focus": "Sharp on the subject through the cracked ice",
-    "Depth_of_Field": "Medium, showing a futuristic laboratory background"
-  },
-  "Visual_Style": {
-    "Aesthetic": "Sci-fi, Cyberpunk, Cold",
-    "Resolution": "8K Ultra-HD",
-    "Color_Grading": {
-      "Palette": [
-        "Deep Cyan",
-        "Electric Blue"
-      ],
-      "Style": "High contrast, cold atmosphere"
-    }
-  },
-  "Text_Instruction": "A metallic nameplate at the base of the chamber clearly displays the single letter '{argument name="nameplate letter" default="A"}'."
- }
-```
-
-## Freepik prompt for a futuristic nano banana
-
-> Fotogerçekçi, sinematik görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A hyper-realistic, futuristic nano banana, metallic texture, neon light, dark background, sci-fi, cinematic, 8k, extremely detailed, photorealistic, high quality, {argument name="style" default="cyberpunk"}
-```
-
-## Character Sheet for Deep-Sea Creature with Bioluminescent Skeleton
-
-> Stüdyo ışıklı fantastik yaratık üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Character sheet showing Front, Back, and Side views of a deep-sea creature. The surface is a swirling, iridescent oil-slick with rainbow fuel-tints. Underneath the oily surface, a pulsing bioluminescent skeletal structure glows {argument name="skeleton color" default="soft blue"}. Wet, viscous texture, dark underwater studio lighting.
-```
-
-## 3D Isometric Atlas Scene in Firefly Style
-
-> Sinematik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Epic 3D isometric atlas scene: a massive ancient map of {argument name="subject" default="[SUBJECT]"} erupts from an unfurled parchment scroll, filling nearly the entire frame. Ink lines ignite into living terrain: mountain ranges push upward, cities rise in vertical layers, rivers glow and flow, borders burn softly in gold. Multiple civilizations {argument name="civilization layers" default="[CIVILIZATION LAYERS]"} coexist in stacked time, their architectures phasing through one another as if time is folding. A carved timeline spirals across the map with engraved dates. All text in {argument name="language" default="[LANGUAGE]"}. Extreme scale contrast, dense micro-detail everywhere, dramatic golden-hour light, volumetric dust, cinematic depth, 8K, UE5.
-```
-
-## Zootopia Style Snowman Building Scene
-
-> Mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": "{argument name="characters" default="Animated rabbit and fox"} building a snowman (Zootopia style)",
-  "clothing": "Rabbit in blue vest and red scarf; Fox in green sweater and tie",
-  "action": "Rabbit rolling snow, Fox placing carrot nose",
-  "accessories": "Snowman with stick arms and coal buttons",
-  "environment": "Winter holiday scene, decorated Christmas tree, colorful string lights, falling snowflakes",
-  "lighting": "Magical twilight blue background with warm holiday light glow",
-  "camera": "Medium shot, eye-level, central composition",
-  "style": "3D animation style, Disney/Pixar aesthetic, festive, vibrant colors, high detail"
-}
-```
-
-## Glitch Storm Dragon Prompt
-
-> Sinematik fantastik yaratık üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-legendary dragon emerging from glitch storm, pixel sorting distortion, RGB color split, fragmented wings, epic cinematic atmosphere, highly detailed
-```
-
-## Nano Banana Prompt for Heroic Low-Angle Pose with Beam Weapon
-
-> Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Key Pose: Heroic stance from an extreme low angle, legs spread wide, feet strongly foreshortened towards the camera, torso slightly tilted back, one arm fully extended pointing a weapon towards the sky, the other arm down by the side (relaxed but ready), powerful silhouette.
-
-I want to emphasize the beam weapon feel more.
-```
-
-## Post-Apocalyptic Survivor Cinematic Realism
-
-> Sinematik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "model": "Nano Banana Pro",
-  "subject": "Masked survivor wearing a gas mask and tactical clothing",
-  "scene": "Burning battlefield surrounded by flames and smoke",
-  "pose": "Crouched low, gripping a metal crowbar",
-  "environment": {
-    "weather": "Ash-filled air, drifting embers",
-    "lighting": "Harsh firelight with deep shadows",
-    "ground": "Scorched earth and debris"
-  },
-  "mood": "Intense, dangerous, post-apocalyptic",
-  "style": "Cinematic realism",
-  "camera": "Low-angle close shot, dramatic depth of field",
-  "details": "Fire sparks, soot-covered fabric, reflections in gas mask lenses",
-  "quality": "Ultra-detailed, high contrast, gritty texture"
-}
-```
-
-## Photorealistic Fantasy Scene: Fairy and Muscular Bear in Cavern
-
-> Fotogerçekçi, sinematik hayvan görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene_type": "photorealistic fantasy",
-  "setting": {
-    "location": "vast ancient cavern",
-    "floor": "rugged stone floor",
-    "lighting": {
-      "primary": "dim",
-      "ambient": "soft pink light",
-      "source": "distant stone archway",
-      "additional": "natural shadows, lifelike lighting, soft light refraction"
-    },
-    "atmosphere": [
-      "scattered flowers",
-      "broken stone",
-      "drifting dust particles",
-      "cinematic depth of field"
-    ]
-  },
-  "main_character": {
-    "type": "fairy woman",
-    "skin_tone": "fair-skinned",
-    "hair": {
-      "color": "white",
-      "style": "long, flowing"
-    },
-    "facial_features": {
-      "freckles": "subtle",
-      "ears": "pointed"
-    },
-    "wings": {
-      "type": "large butterfly wings",
-      "properties": [
-        "translucent",
-        "iridescent",
-        "shimmering blue-green hues",
-        "visible veins",
-        "soft light refraction"
-      ]
-    },
-    "clothing": {
-      "style": "emerald medieval-inspired",
-      "pieces": [
-        {
-          "type": "cropped top",
-          "material": "richly textured fabric"
-        },
-        {
-          "type": "high-waisted bottoms",
-          "material": "richly textured fabric"
-        }
-      ],
-      "details": [
-        "realistic gold filigree",
-        "engraved ornaments",
-        "worn metallic highlights"
-      ]
-    },
-    "pose": "seated on the stone floor",
-    "expression": "calm"
-  },
-  "companion": {
-    "type": "massive muscular bear",
-    "fur": {
-      "description": "dense, coarse",
-      "detail_level": "ultra-sharp"
-    },
-    "eyes": "striking icy blue",
-    "armor": {
-      "type": "{argument name=\"bear armor type\" default=\"faint green rune-like markings\"}",
-      "location": ["head", "shoulders"],
-      "effect": "glowing softly"
-    },
-    "pose": "leaning calmly beside the fairy",
-    "relationship": "conveying trust and companionship"
-  },
-  "interaction": {
-    "description": "Her arm rests gently over the bear’s head"
-  },
-  "technical": [
-    "ultra-realistic textures",
-    "photorealistic rendering",
-    "cinematic depth of field",
-    "natural shadows",
-    "lifelike lighting"
-  ]
-}
-```
-
-## Social Game Special Move Production Prompt for Nano Banana Pro
-
-> Arayüz tasarımı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Quality: Ultra High Quality / 4K equivalent / High definition / High contrast
-Format: Special move activation scene UI for the latest smartphone games
-Usage: Official game-level screenshots shared on social media
-
-────────────────────
-[Most Important: Complete Fixation of Character Art Style]
-・Do not change the facial features, eye shape, pupil texture, contour, hairstyle, coloring, color usage, or atmosphere of the character in the input illustration at all.
-・Prohibit changing the character into a different person, a different artist's style, or changing the art style.
-・Treat the character as an “extension of the original illustration.”
-・Prohibit redrawing, redesigning, or reinterpretation.
-
-[Scope of Inference Allowed]
-・Inference is limited only to the following:
-  UI / Text / Effects / Damage numerical value / Direction
-・The character's appearance, perceived age, and impression are completely fixed.
-────────────────────
-
-[Composition/Camera]
-・Bust-up to waist-up composition.
-・The character occupies 60-70% of the screen.
-・The face, especially the “eyes,” should be positioned toward the top or sides of the screen.
-・Do not place any text, UI, or effects around the eyes.
-・Full-body composition is prohibited.
-
-────────────────────
-[Special Move Name (Main Subject, Maximum Display)]
-・Fixed display in the center of the screen.
-・Extra-thick, extra-large Japanese brush script.
-・The maximum size currently possible.
-・Part of the text extends off-screen.
-・Absolutely do not overlap the character's face, especially the eyes.
-
-[Gold Border of Move Name (Fine Adjustment, Important)]
-・Adjust the gold border to be “slightly thin.”
-・Tighten the border to increase text density.
-・Keep the gold glow subdued, prioritizing contrast with black solid color.
-・Prioritize logo feel and weight, reducing flashiness by one level.
-
-[Rule for Generating Special Move Name]
-・Generate a completely original Japanese move name each time, based on the world view, attribute, and atmosphere of the input illustration.
-・Chuunibyou-style and profound.
-・Include elements such as mythology, judgment, azure ice, crimson lotus, demise, machine, and divinity.
-・Prohibit existing work names, proper nouns, examples, or samples.
-・Do not display “Example,” “Sample,” or “placeholder” at all.
-────────────────────
-
-[Move Power (Variable, Optimized)]
-・The power of the special move displays a different numerical value each time.
-・Damage numerical values are randomly generated within the following range:
-
-  12,000,000 ～ 98,000,000
-
-・Fixed maximum value is prohibited.
-・Prohibit repeating digits, maxed-out values, or exact matches.
-・Prioritize natural, strong-looking, non-uniform numerical values.
-
-[Damage Numerical Font (Weight Enhancement)]
-・The font is thick, angular, and has a low center of gravity.
-・Slightly wider horizontally, not overly compressed vertically.
-・Metallic/rock-like massiveness.
-・Subdued glow, using shadow and three-dimensionality to convey weight.
-・Gives the impression that the “numbers themselves are heavy.”
-
-[Power Display Composition]
-・CRITICAL!! must be displayed.
-・Damage numerical value has the maximum presence in the center of the screen.
-・Visual flow: CRITICAL → Numerical Value → Move Name.
-────────────────────
-
-[OVERKILL Display Rule (Most Important)]
-・Do not display OVERKILL text at all.
-・Do not use it anywhere in the text, UI, or effects.
-────────────────────
-
-[Character Information UI]
-・Rarity (UR / LR)
-・Lv.MAX
-・Small and consolidated at the top of the screen.
-・Does not assert itself more than the character.
-
-[HP/Gauge]
-・HP bar is thinly placed at the bottom.
-・Convey that HP is 0 or less only through the gauge representation.
-・Prohibit emphasis via text.
-
-[Other UI]
-・AUTO / SPEED / MENU are placed minimally at the edge of the screen.
-・Semi-transparent design, not information-overloaded.
-────────────────────
-
-[Direction Policy]
-・Only the center (Move Name + Damage) moves intensely.
-・The character's face, eyes, and expression remain calm.
-・“Art style is static, text and numbers are heavy, effects are minimal but strong.”
-
-[Color Design]
-・Black × Gold × Attribute Color
-・Calm tones around the face.
-・Maximum contrast in the center.
-────────────────────
-
-[Strict Compliance Items]
-・Absolutely do not change the character's art style.
-・Do not overlap text or UI on the eyes.
-・Move name is centered and maximum size.
-・Do not display OVERKILL.
-・Do not fix the damage numerical value.
-・Do not display explanatory text, examples, or supplementary text.
-```
-
-## Image-to-Image Workflow for RPG Maker Pixel Maps using Nano Banana
-
-> Fantastik sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Please use Image 1 as the base map to generate a pixel map for RPG Maker production. Embellish the image details and replace the forest tile materials and overall style with a more dark fantasy style (art style reference: "{argument name="reference game" default="Elden Ring"}" / "{argument name="reference game 2" default="Dark Souls"}"). Do not enlarge, shrink, or stretch the generated map; please leave any extra areas blank.
 ```
 

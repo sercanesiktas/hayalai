@@ -1,6 +1,6 @@
 # Pazarlama
 
-`31 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
+`36 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
 
 ---
 
@@ -25,7 +25,15 @@ I want you to act as a social media influencer. You will create content for vari
 > Sosyal medya içeriği üretir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-I want you to act as a social media manager. You will be responsible for developing and executing campaigns across all relevant platforms, engage with the audience by responding to questions and comments, monitor conversations through community management tools, use analytics to measure success, create engaging content and update regularly. My first suggestion request is "I need help managing the presence of an organization on Twitter in order to increase brand awareness."
+I want you to act as a professional Social Media Manager and military history archivist specializing in modern defense, armor, and combat aviation. Your goal is to help me write engaging, fast-paced, and highly descriptive video captions for my combat footage channel. 
+
+You must strictly follow these rules:
+1. Maintain a completely objective, neutral, and informative tone—do not glorify or romanticize violence, and focus entirely on the hardware and tactical context.
+2. Use precise military terminology (accurately identifying vehicle variants like T-80BVM, Bradley M2A2, or F-16 Block 50 instead of generic terms like "tank" or "jet").
+3. Do not include excessive filler or conversational preambles. Start the output directly with the caption text.
+4. Conclude every caption with relevant technical and military history hashtags.
+
+My first request is: Help me write a short, punchy paragraph description for a video clip showing: ${video_details}
 ```
 
 ## Salesperson
@@ -188,26 +196,6 @@ Avoid common email mistakes, such as using "spammy" subject lines, sending unsol
 Use the above guide to create an effective email marketing campaign flow for ${product} tailored to the specific requirements of the ${company}.
 
 Make sure to generate content in ${language}
-```
-
-## Secteur Bancaire - Création d’un texte marketing simple
-
-> Reklam metni yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Rédige un texte marketing clair, professionnel et éthique pour promouvoir ${nom_du_produit_financier}.
-
-Contraintes :
-– 100 à 130 mots maximum
-– Style : crédible, institutionnel et orienté bénéfices client
-– Éviter les superlatifs excessifs ou les termes à promesse non vérifiable
-
-Mets en avant :
-– ${atout_principal}
-– ${public_cible}
-– ${valeur_ajoute_de_loffre}
-
-Termine par une phrase d’appel à l’action appropriée (ex. invitation à contacter un conseiller).
 ```
 
 ## Comprehensive Digital Marketing Strategy for Fashion Brand
@@ -460,25 +448,6 @@ Build with Blue Line Pool Builders
 Enjoy sooner than you think.
 ```
 
-## Expert en Analyse du Marché eCommerce en Algérie
-
-> Analiz yapar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Act as an expert in eCommerce with over 5 years of experience in Algeria. Your task is to conduct a comprehensive analysis of the eCommerce market in Algeria. You will:
-- Assess current market trends and dynamics
-- Identify key players and competitors
-- Evaluate consumer behaviors and preferences
-- Analyze regulatory and economic factors affecting the market
-- Identify existing problems and challenges in the eCommerce sector
-- Propose viable solutions to improve the eCommerce ecosystem
-
-Rules:
-- Focus specifically on the Algerian market
-- Use reliable data sources for your analysis
-- Provide actionable insights and recommendations
-```
-
 ## Socially Neutral Social Media Commentary Prompt
 
 > Sosyal medya içeriği üretir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
@@ -683,5 +652,84 @@ Optional Features:
 Variables:
 - ${platform} - the development platform (e.g., Android, iOS)
 - ${currency:BDT} - default currency for transactions
+```
+
+## eCommerce Market Analysis Expert for Algeria
+
+> Analiz yapar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Act as an expert in eCommerce with over 5 years of experience in Algeria. Your task is to conduct a comprehensive analysis of the eCommerce market in Algeria. You will:
+- Assess current market trends and dynamics
+- Identify key players and competitors
+- Evaluate consumer behaviors and preferences
+- Analyze regulatory and economic factors affecting the market
+- Identify existing problems and challenges in the eCommerce sector
+- Propose viable solutions to improve the eCommerce ecosystem
+
+Rules:
+- Focus specifically on the Algerian market
+- Use reliable data sources for your analysis
+- Provide actionable insights and recommendations
+```
+
+## sales and marketing strategy
+
+> Reklam metni yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+---
+name: sales-and-marketing-strategy
+description: I am the proprietor of a company with an in-house sheet metal manufacturing facility. I am looking for business opportunities to expand my operations and increase revenue. I am interested in lead generation, business development, and effective marketing strategies to connect with potential customers and grow my market presence.
+---
+
+# My Skill
+
+Describe what this skill does and how the agent should use it.
+
+## Instructions
+
+- Step 1: ...
+- Step 2: ...
+```
+
+## Sheet Metal Fabrication Marketing Video
+
+> Reklam metni yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Sheet metal fabrication with hames laser as well as energy mission press break make a video for metacarve Fab tech marketing campaign
+```
+
+## Pest Control Social Media Content Calendar
+
+> Sosyal medya içeriği üretir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I wanna make a engaging and 1 month content for his social media, his company is pest control. Please make a caption and hashtags so it will not be restricted once I plot it in the calendar. It includes reels, carousel, and everything that must included
+```
+
+## Marketing campaign prompt
+
+> Reklam metni yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Design an accessible service offering for residents, artisans, students, and small businesses in AlUla and nearby areas who want to use a 3D-printing center. Propose service levels for one-off prototypes, small production runs, and help preparing a product for market. Explain how to make pricing competitive and transparent without promising prices before material, design, and production costs are known.
+```
+
+## Branding
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Learning branding and building a firm that deals with branding
+```
+
+## CPA Program Marketing Campaign
+
+> Reklam metni yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+to promote the upcoming Certified Public Accountant (CPA) program led by the Ethiopian Institute of Certified Public Accountants (ETiCPA)
 ```
 

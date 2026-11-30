@@ -4,6 +4,1240 @@
 
 ---
 
+## Avant-Garde Botanical Alchemist Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{"vibe_title_en": "The Amber Spiral", "master_prompt": "A hyper-realistic, medium-format portrait of The Protagonist staring directly into the lens with a piercing, ethereal gaze. They are wearing an impossible, avant-garde sculptural headpiece and neck-wrap made entirely of layered, translucent skeletal leaves, organic amber mesh, and spiraling ribbed plant veins, twisting in a perfect golden-ratio spiral around their head. The setting is a pitch-dark, densely cluttered, chaotic botanical alchemist's archive. Behind them, barely visible in the deep shadows, are towering, chaotic stacks of dried flora, amber specimens, and hanging papery seed pods creating a textured, busy void. Cinematic lighting: high-contrast chiaroscuro, with a single, soft golden Rembrandt key light illuminating the intricate micro-details of the leaf veins and the natural pores of the subject's skin. Shot on Hasselblad H6D-100c, 100mm f/2.2 lens, focusing razor-sharp on the eyes and the front of the leaf-sculpture, while the densely packed background falls off into a rich, dark, bokeh-filled abyss. Authentic film grain, Kodak Portra 160 color science, deep ochre and golden-yellow palette against pure black. NO NEON.", "meta": {"intent": "Create an avant-garde, surreal editorial portrait blending high-fashion practical effects with organic botany in a deeply shadowed environment.", "priorities": "Skin texture, intricate structural leaf/mesh details, chiaroscuro lighting, and a dense but deeply shadowed background.", "device_profile": "Medium Format Digital"}, "frame": {"aspect": "Portrait", "composition": "Symmetrical, center-framed bust portrait.", "layout": "The subject dominates the center, wrapped tightly in the spiraling structure, with a dense, shadowy botanical archive filling the extreme edges.", "camera_angle": "Eye-level, straight-on.", "tilt_roll_degrees": "0"}, "subject": {"gender": "Female", "identity": "The Protagonist", "demographics": "Ageless, androgynous, universal features.", "face": "Symmetrical, hyper-detailed skin pores, flawless but natural, subtle moisture on the lips.", "hair": "Completely concealed by the organic spiraling headpiece.", "body": "Shoulders and neck completely engulfed by the sculptural leaf structure.", "expression": "Stoic, ethereal, intense, unblinking gaze.", "pose": "Perfectly still, facing directly forward into the lens."}, "wardrobe_accessories": {"garments": [{"item": "Avant-garde spiraling headpiece and neck-wrap", "material": "Translucent skeletal leaves, organic ribbed plant veins, microscopic amber mesh", "color": "Golden-yellow, ochre, translucent amber", "fit": "Architectural, sculptural, wrapping tightly around the neck and expanding outward"}], "accessories": [{"item": "Microscopic ambient floating dust motes mimicking pollen", "color": "Gold", "material": "Organic dust", "brand_style": "Macro practical effect"}]}, "environment": {"setting": "A pitch-dark, deeply cluttered botanical alchemist's archive.", "surfaces": "Dried flora, brittle papery leaves, glass amber vials hidden in shadow.", "depth": "Deep, shadowy depth of field. The background is densely packed but falls into absolute darkness.", "atmosphere": "Dusty, dry, ancient, silent. Heavy shadow.", "lens_interaction": "Soft bokeh on the chaotic background elements, sharp micro-contrast on the foreground leaf veins."}, "lighting": {"key": "Soft, directional golden key light (Rembrandt style) from slightly above and to the right.", "fill": "Barely-there bounce light to retain faint detail in the darkest shadows of the headpiece.", "rim": "Subtle amber rim light separating the subject from the busy dark background.", "shadows": "Deep, rich, crushing blacks. High-contrast chiaroscuro.", "color_temperature": "Warm, 3200K.", "sensor_flare": "None. Clean optical rendering."}, "camera": {"lens_type": "Prime portrait lens.", "focal_length": "100mm", "aperture": "f/2.2", "focus": "Razor-sharp on the subject's irises and the immediate edge of the leaf sculpture.", "sensor_format": "Medium Format", "perspective_distortion": "Subtle compression from the telephoto lens, flattening the spiral slightly."}, "post_processing": {"color": "Rich ochres, golden-yellows, amber, pure blacks.", "tonality": "High contrast, deep shadows, preserved highlights.", "texture": "Authentic Kodak Portra 160 film grain, tactile micro-contrast on skin and leaves.", "digital_sharpening": "None. Natural medium format sharpness.", "chromatic_aberration": "Extremely subtle on the extreme outer edges of the frame."}, "negative_specifications": ["Neon", "Cyberpunk", "Digital painting", "3D render", "Illustration", "Smooth plastic skin", "Empty minimalist background", "Bright white background", "Casual clothing"]}
+```
+
+## Hyper-detailed Indian Woman Portrait
+
+> Fotogerçekçi portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an 8K, Ultra-HD, Hyper-detailed, Photorealistic, Portrait image. Beautiful {argument name="subject" default="young fair Indian woman"}, long wavy dark brown hair, soft glam makeup, gold drop earrings, pendant, bangles. {argument name="outfit" default="Leopard print spaghetti-strap slip dress"}, draped neck, sheer chiffon asymmetric hem. Leaning on {argument name="location" default="warm beige wall corner"}, hand touching hair, confident direct gaze. Dramatic directional lighting, sharp shadow to her left.
+```
+
+## Luxury Yacht Male Model Portrait
+
+> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A confident young {argument name="subject" default="male model"} stands centered facing the camera, radiating a posed yet leisurely confidence. He features a medium-short wavy layered haircut, roughly three to four inches on top and reaching the nape of his neck, styled back with a glossy, wet-look pomade that retains its natural texture, revealing delicate flyaways and a slight frizz at the crown. He is dressed in a {argument name="outfit" default="navy blue long-sleeve knit polo shirt"} with two crisp white buttons undone, paired with dark trousers. His neutral, closed mouth conveys sophisticated composure beneath black angular sunglasses. His right hand is raised deliberately to his face, with the index finger and thumb lightly gripping the bottom rim of the sunglasses in a precise adjustment gesture, while his left hand rests naturally near his waist with fingers slightly curled inward, partially obscured by his dark trousers and the surrounding shadows. He stands on the outdoor deck of a {argument name="location" default="luxury yacht"} with warm light brown striped teak wood flooring underfoot. In the pristine foreground to his left, three horizontal tubular bars of stainless steel boat railings and a smooth, glossy white and gray fiberglass curved deck structure anchor the layered composition. Beyond the deck, a deep spatial background reveals a glamorous maritime expanse where a small classic wooden speedboat with a dark hull and passengers in white cruises through the right midground, while two pristine, large white multi-deck superyachts with dark tinted windows and an extended aft deck float in the distant deep blue sea. The sun-drenched Riviera atmosphere is defined by bright, single-source natural sunlight from above, creating a highly directional and energetic hard light. This intense illumination throws a harsh, deep black, long shadow diagonally across the subject's lower torso, right arm, and legs from an off-camera object, establishing an asymmetric, high-contrast visual hierarchy. Cool, highly saturated tones of navy, ocean, and sky blue dominate the monochromatic scene, punctuated by bright white accents and extreme specular highlights gleaming off the chrome fixtures, metal railings, polished fiberglass, and the subject's glossy hair and forehead. Captured as a tack sharp, straight-on digital commercial photograph using a 50mm lens at f/8, 1/1000s, and ISO 100, the realistic image features a deep depth of field with absolute clarity and zero grain, enhanced by blue color grading in the shadows and sky, increased overall contrast, and deep crushed blacks to cement the wealthy luxury lifestyle aesthetic, all perfectly framed in a 2:3 aspect ratio.
+```
+
+## Rapeseed Field Editorial Fashion Photography
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic editorial fashion photography of a {argument name="subject" default="young East Asian woman"} standing in the middle of an {argument name="location" default="endless blooming yellow rapeseed flower field"} under a crystal-clear deep blue sky. She is captured from a slightly low-angle, three-quarter side profile while turning her head back toward the camera with a calm, dreamy expression. One arm is naturally extended toward the viewer as if inviting them to follow, creating strong depth and perspective. Her posture is relaxed with subtle body twist, shoulders open, and natural movement. She has shoulder-length silky black hair with soft wispy bangs, smooth porcelain skin, warm natural makeup, glossy coral lips, dark almond-shaped eyes, and a tiny beauty mark near her cheek. She wears a {argument name="outfit" default="delicate white floral corset camisole"} with thin spaghetti straps, a white lace ribbon tied around her neck, a loose oversized blue plaid overshirt casually draped off one shoulder, and a flowing high-waisted white skirt. A simple wooden bracelet is worn on her wrist. The background features endless vibrant yellow flowers stretching to the horizon, rolling green mountains, and an intense cloudless summer sky. Bright golden-hour sunlight creates soft natural highlights on her face and hair, realistic shadows, cinematic depth, and rich color contrast. Shot on a Sony A7R V with an 85mm f/1.4 GM lens, shallow depth of field, creamy bokeh, HDR, ultra-detailed skin texture, realistic fabric folds, natural hair strands, lifelike lighting, high dynamic range, crisp focus, cinematic composition, editorial fashion style, premium travel photography, vibrant colors, 8K UHD, photorealistic, masterpiece, award-winning photography, no text, no watermark, no logo, no artifacts, no distortion, no extra fingers, anatomically correct, natural proportions.
+```
+
+## 80s Retro Miami Ferrari Portrait
+
+> Sinematik, retro portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Subject: A charismatic late-20s man. Clothing: {argument name="clothing brand" default="WHITES"} linen blazer (sleeves rolled up), {argument name="t-shirt color" default="turquoise"} t-shirt, white pleated trousers. Footwear: White leather loafers with no socks. Accessories: Aviator sunglasses (mirrored), chunky gold chain necklace, gold watch. Pose: Leaning against a white {argument name="car model" default="Ferrari Testarossa"}, one hand on the car door, looking coolly over his sunglasses. Camera Setup: Canon 1DX Mark III, 35mm lens, f/4.0. Angle of Capture: Medium wide shot, low angle. Setting: Ocean Drive, Miami, at sunset with palm trees. Lighting/Mood/Time of Day: Vibrant golden hour, neon signs beginning to glow, energetic and stylish mood. Style and Finish: Retro cinematic, highly saturated colors, strong bokeh on the background, 80s film grain.
+KEEP FACE FEATURES IDENTICAL FROM ATTACHED PHOTO
+Negative Prompt 62: Modern clothing, dull colors, formal attire, blur, bad anatomy, extra limbs, poor quality, noisy, out of focus, duplicate elements, weird textures, digital, beige turtleneck
+```
+
+## Avant-Garde Asian Fashion Model
+
+> Minimal, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+upper body portrait of a high-fashion {argument name="model ethnicity" default="Asian"} female model wearing eyeglasses, avant-garde styling, sleek hair tucked behind ears, statement makeup with glossy skin and defined lips, sharp jawline, confident and slightly cold expression, editorial pose, centered composition, full head visible with space above, clean {argument name="background" default="pure white"} background, dramatic yet soft studio lighting, luxury fashion campaign style, ultra detailed, shot on {argument name="lens" default="85mm"} lens, shallow depth of field, 4k, premium magazine quality, minimal but striking
+```
+
+## Street-Style Fashion Portrait
+
+> Fotogerçekçi moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Photorealistic street-style portrait of a {argument name="subject" default="stunning young woman in her early 20s"} with tanned olive skin, light freckles across her nose and cheeks, full lips with natural makeup, and long wavy dark brown hair styled in a messy half-up bun with loose strands framing her face. She wears black rectangular sunglasses, large thin gold hoop earrings, and a delicate gold necklace with a small four-leaf clover pendant. She is dressed in a {argument name="top" default="tight light-blue ribbed short-sleeve crop top with white text reading \"[enter your text]\""} across the chest, paired with low-rise light-wash blue denim jeans. A sleek black leather shoulder bag hangs from her right shoulder. She leans casually against a textured light-grey concrete wall with concrete stairs visible on the right side, one hand tucked into her front jeans pocket, body slightly angled, head turned looking off to the side with a calm confident expression. Soft natural daylight, sharp focus, realistic skin texture, high detail, fashion photography style --ar 3:4 --stylize 250 --v 6
+```
+
+## Urban Street Style Male Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A handsome male in his late twenties to early thirties stands at the center of the frame angled in a forty-five-degree turn with tilted shoulders and his weight perfectly centered. He possesses a bronze tan, a sharply defined jawline, and subtle stubble, exuding a confident, candid demeanor as he gazes away from the lens with a neutral, unsmiling expression. He wears a {argument name="shirt" default="highly saturated navy blue unbuttoned linen shirt"} complemented by clear-framed sunglasses and a single white wireless earbud. His medium-short hair reaches the nape of his neck and is styled in a {argument name="hairstyle" default="slicked-back pompadour undercut variation"} holding a high-shine wet-look pomade that reveals distinct comb marks and organic separation. Natural imperfections give the hair absolute realism showcasing slight flyaways at the crown, uneven texture patterns near the ears, and organic clumping of strands rather than perfect smoothness, with volume concentrated at the front in a natural slightly off-center swept direction. He stands isolated within a {argument name="background" default="deep outdoor urban street environment"} where the midground and background remain tack sharp. To the left midground, a weathered rough matte red brick building features exposed surfaces, visible mortar lines and multiple windows. The right background is dominated by an aged light gray stone and concrete building with large glass windows, architectural cornices, and dark trash bins resting at the concrete street level. Above it all, a small silhouette of a bird flies against the expansive negative space of a highly saturated sky blue canopy on the top left creating an asymmetric balance. The scene is bathed in bright highly directional hard natural front sunlight emitting a warm golden temperature that establishes a split-complementary color palette of striking warm tans, gray, and cool blues. This harsh single-source illumination carves out deep black short shadows with harshly defined edges under the subject's jaw, inside his shirt collar, and casting sharp angles across the right side of his face and neck. Intense specular highlights gleam on his forehead, the tip of his nose, cheekbones, sunglasses frames, and shirt buttons, entirely devoid of ambient fill to maintain a dramatic high-contrast energetic summer mood. Captured as a realistic digital photograph blending street-style fashion portraiture with contemporary lifestyle imagery from a low angle perspective, the shot is executed with a wide lens at a high aperture for a deep depth of field, an ISO of 100, and a fast shutter speed to freeze details, then treated with enhanced blue and orange-teal color grading, sharp clarity, and high contrast adjustments, framed perfectly in a 4:5 aspect ratio.
+```
+
+## Studio Editorial Denim Fashion Portrait
+
+> Minimal, stüdyo ışıklı moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A full-length studio editorial portrait of {argument name="subject" default="Madison Beer"} with straight hair parted down the middle. She is sitting on a light wood dining chair with a woven straw seat, her body turned away from the camera so her back is primarily facing the viewer. She looks over her right shoulder in profile toward the lens. She wears a {argument name="top style" default="fitted black spaghetti-strap tank top"}, {argument name="bottoms" default="light-wash denim cut-off shorts"} with frayed hems and a silver button closure with a small sign 'Keor' embroidered on border, and a simple black choker necklace. She is wearing red high heels stilettos, with long yellow-painted fingernails and toenails. She is wearing large silver hoop earrings and rings on her left hand.
+She has a sculpted, athletic physique and assumes a relaxed yet commanding pose with her legs positioned apart—one leg extended slightly forward and the other bent, her left hand resting on the backrest of the chair and her right hand on the seat. She stares into the lens with a confident, striking expression, a subtle smile, a sharp cat-eye eyeliner, elaborate makeup, and a soft lipstick tone.
+The background is a clean, seamless off-white backdrop with no distractions. Shot on a medium format Hasselblad H6D-100c with an 85mm f/1.4 lens at eye level, capturing a precise vertical full-body frame from head to toe. Diffuse, even studio lighting with soft shadows, rich textures, visible skin micro-details, critical sharpness locked on the iris, f/8 depth of field, and a confident, bold mood.
+```
+
+## Glamorous Studio Fashion Portrait
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": "{argument name="subject description" default="A stunning young woman in her mid-20s with warm medium skin tone, long voluminous dark hair dramatically blowing to the side, soft closed eyes, full lips with glossy finish, and elegant facial features."}",
+  "body": "Curvaceous figure with defined waist and smooth glowing skin.",
+  "outfit": "{argument name="top style" default="Sparkly silver-and-black zebra print sequined halter top"} with lace trim along the bust, paired with a {argument name="skirt style" default="tight black satin mini skirt"}, multiple silver bangles on one wrist, and rings on her fingers.",
+  "pose": "Standing against a plain wall, body slightly angled, head tilted downward with eyes closed, one hand lightly resting near her hip, hair caught in motion.",
+  "expression": "Soft, sensual, and dreamy expression with closed eyes and parted lips.",
+  "lighting": "Soft studio lighting with directional side light creating dramatic shadows on the wall and beautiful highlights on the sequins and skin.",
+  "setting": "Minimalist studio with a plain light gray wall, clean and focused composition.",
+  "style": "Photorealistic, ultra-detailed 8k, cinematic fashion portrait, realistic sequin sparkle and fabric textures, sharp focus on subject, high-end editorial photography.",
+  "camera": "Shot on Sony A7R V, 85mm lens, f/2.0, natural depth of field",
+  "mood": "Sensual, glamorous, dramatic, and stylish"
+}
+```
+
+## Monochromatic Editorial Male Portrait
+
+> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A confident young male model stands centered and facing the camera in a deliberately posed, sophisticated stance, wearing {argument name="eyewear" default="high-contrast dark sunglasses"} and a {argument name="shirt" default="black V-neck polo shirt"}. His posture is upright with level shoulders and centered weight, his arms crossed with his right hand relaxed, resting gently on a surface while holding a draped dark cardigan. His facial expression is cool and detached, featuring a neutral mouth and relaxed features beneath the stark eyewear. He is positioned indoors within a shallow spatial depth against a {argument name="background" default="pristine, perfectly smooth matte pure white painted drywall"}. To the left, crisp rectangular wall molding paneling adds architectural detail, while a pristine white painted wood radiator cover with vent holes anchors the bottom background, all rendered in tack-sharp focus. The scene is bathed in highly directional, bright, and hard artificial light from a single front source, simulating near-axis strobe flash photography. This creates a dramatic, high-contrast monochromatic atmosphere devoid of ambient fill, casting a harsh, defined, deep black shadow of medium length directly onto the white wall behind him while leaving brilliant specular highlights on his face. Captured as a tack-sharp digital photograph with a realistic, perfectly smooth, grain-free texture, the image channels high-fashion editorial aesthetics with camera settings reflecting f/8, 1/200s, and ISO 100, refined by a stark black-and-white conversion with pushed clarity and shadow clipping, all beautifully framed in a 4:5 aspect ratio.
+```
+
+## High-Fashion B&W Male Model Portrait
+
+> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A confident {argument name="subject" default="young male model"} stands centered and facing the camera in a deliberately posed, sophisticated stance, wearing {argument name="accessories" default="high-contrast dark sunglasses and a black V-neck polo shirt"}. His posture is upright with level shoulders and centered weight, his arms crossed with his right hand relaxed, resting gently on a surface while holding a draped dark cardigan. His facial expression is cool and detached, featuring a neutral mouth and relaxed features beneath the stark eyewear. He is positioned indoors within a shallow spatial depth against a {argument name="background" default="pristine, perfectly smooth matte pure white painted drywall"}. To the left, crisp rectangular wall molding paneling adds architectural detail, while a pristine white painted wood radiator cover with vent holes anchors the bottom background, all rendered in tack-sharp focus. The scene is bathed in highly directional, bright, and hard artificial light from a single front source, simulating near-axis strobe flash photography. This creates a dramatic, high-contrast monochromatic atmosphere devoid of ambient fill, casting a harsh, defined, deep black shadow of medium length directly onto the white wall behind him while leaving brilliant specular highlights on his face. Captured as a tack-sharp digital photograph with a realistic, perfectly smooth, grain-free texture, the image channels high-fashion editorial aesthetics with camera settings reflecting f/8, 1/200s, and ISO 100, refined by a stark black-and-white conversion with pushed clarity and shadow clipping, all beautifully framed in a 4:5 aspect ratio.
+```
+
+## Parisian Café Coffee Splash
+
+> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-resolution, ultra-realistic realistic photograph of a beautiful young woman sitting at an {argument name="location" default="outdoor Parisian café table"}. She is wearing a {argument name="outfit" default="light pink corset dress with thin shoulder straps"}. In one hand, she is holding a white coffee mug as coffee dramatically splashes upward into the air with detailed frozen liquid droplets and splash dynamics. In her other hand, she holds a freshly baked golden croissant. The background features vibrant pink bougainvillea flowers crawling over a rustic stone wall, with classic European architecture and warm, golden hour sunlight creating soft bokeh. Shot on 85mm lens, f/1.8, cinematic lighting, sharp detail, photorealistic.
+```
+
+## Dark Academia Urban Street Male Portrait
+
+> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A full-length portrait captures a male model with {argument name="features" default="dark hair and a well-groomed beard"}, striking a confident, guarded stance in the center-right of the frame. He is dressed in {argument name="style" default="minimalist dark academia urban street style"}, wearing a long, tailored black overcoat over a crisp white shirt, paired with black trousers and chunky black loafers. His body is angled forty-five degrees to the left, leaning slightly back with centered weight and level shoulders, while his head turns further left, his eyes completely obscured by dark sunglasses above a closed, neutral mouth. His relaxed left hand is raised to chest level revealing a sleek silver watch on his wrist, while his right hand remains entirely concealed within the deep right pocket of his overcoat. The scene unfolds against an asymmetrically balanced outdoor setting of a pristine modern urban building, where wide, dark grey stone foreground stairs on the bottom left, framed by black metal handrails and holding a solitary fallen yellow leaf, lead the eye upward. The midground is dominated by a sleek architectural facade featuring perfectly smooth, dark charcoal grey matte composite cladding with clean grid lines, black metal balcony railings and modern black outdoor planters. The model stands on grey concrete pavement marked by a large rectangular grid pattern. A slightly blurred background introduces medium spatial depth on the right, showcasing a weathered tall pine tree alongside dormant deciduous trees with bare branches, framing an aged building with brown and orange paneling and standard rectangular windows in the top right distance. An overcast sky casts {argument name="lighting" default="moody, mysterious, and sophisticated illumination"} from a single diffused light source directly above, washing the scene in a cool, blue-tinted ambient fill that creates a soft, flat, low-contrast, and deeply desaturated monochromatic color palette. Soft, gradual short grey shadows pool beneath the subject and the building balconies, while subtle specular highlights gently catch on his forehead, his raised left hand, his metallic watch, and the dark frames of his sunglasses. Captured through realistic digital photography from a low-angle perspective, the composition isolates the tack-sharp subject with a medium depth of field, bringing a matte texture and moderate digital noise to the image, enhanced by post-processing that lifts crushed blacks for a faded shadow look, clarifies structural lines, and applies a cool white balance bias, all beautifully framed in a 4:5 aspect ratio.
+```
+
+## Cinematic B&W Studio Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an ultra-realistic cinematic studio portrait of the person in the reference image. Preserve the person’s facial features and identity while styling them in a luxury editorial fashion. Give them a {argument name="hairstyle" default="modern textured quiff hairstyle"} with medium-length hair, voluminous top, natural lift, slightly messy brushed-back texture, subtle side taper, clean sides, and realistic individual hair strands. Add {argument name="glasses" default="thin silver metal aviator eyeglasses"} with large rounded lenses, minimalist frame, clear lenses, elegant luxury design, perfectly fitted to the face. Dress them in a {argument name="outfit" default="tailored black suit"}, crisp white dress shirt, and black tie. Pose them looking directly into the camera with a calm, confident, serious expression. Use dramatic low-key studio lighting with a single large octabox positioned 45° above the subject, classic Rembrandt lighting, deep cinematic shadows, subtle rim light around the hair and shoulders, black seamless background, high contrast black-and-white grading, rich tonal range, crisp eyes with natural catchlights, highly detailed skin texture, realistic pores, subtle facial hair detail, shallow depth of field, Leica SL2 with APO-Summicron 90mm lens, f/2.2, ISO 100, HDR, editorial fashion photography, timeless Hollywood portrait, museum-quality, photorealistic, ultra-sharp, 8K resolution, masterpiece.
+```
+
+## Vintage Americana Fashion Editorial
+
+> Sinematik, retro moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a high-end fashion editorial portrait of a {argument name="subject description" default="stylish young woman in her early 20s with a slim figure, fair skin with warm-neutral undertones"}. She has a soft, defined jawline, high cheekbones, a small straight nose, full lips wearing glossy coral lipstick, thick naturally arched eyebrows, and shoulder-length light brown hair styled in soft, voluminous tousled waves with a center part. Her expression is calm and confident, with a relaxed gaze and slightly parted lips. Dress her in an {argument name="clothing" default="oversized beige and brown plaid wool coat layered over a white ruched camisole"}. Complete the look with rose-tinted rectangular sunglasses, gold layered chain necklaces, and classic gold hoop earrings, creating a modern retro-chic fashion aesthetic inspired by vintage Americana. Pose her seated inside a {argument name="setting" default="classic retro diner booth"}, facing the camera with a relaxed lean and her head tilted slightly upward. Her hands remain naturally outside the frame, giving the composition an effortless editorial feel. Set the scene inside a nostalgic American diner featuring turquoise tiled walls, vintage red booth seating, retro menu boards, and classic wall décor. Use a moderately shallow depth of field to keep the subject perfectly sharp while softly blurring the background for a cinematic editorial look. Light the portrait with soft, high-contrast artificial interior lighting from a frontal overhead direction, creating glossy skin highlights, rich vibrant colours, and a nostalgic retro atmosphere. Frame the shot at eye level as a medium portrait with razor-sharp focus on the face. Finish the image with professional editorial retouching, subtle vintage-inspired colour grading, minimal noise, outstanding sharpness, and a premium magazine-quality fashion photography aesthetic.
+```
+
+## Cinematic Black and White Studio Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an ultra-realistic cinematic studio portrait of the person in the reference image. Preserve the person’s facial features and identity while styling them in a luxury editorial fashion. Give them a modern textured quiff hairstyle with medium-length hair, voluminous top, natural lift, slightly messy brushed-back texture, subtle side taper, clean sides, and realistic individual hair strands. Add thin silver metal aviator eyeglasses with large rounded lenses, minimalist frame, clear lenses, elegant luxury design, perfectly fitted to the face. Dress them in a {argument name="clothing" default="tailored black suit, crisp white dress shirt, and black tie"}. Pose them looking directly into the camera with a calm, confident, serious expression. Use {argument name="lighting" default="dramatic low-key studio lighting"} with a single large octabox positioned 45° above the subject, classic Rembrandt lighting, deep cinematic shadows, subtle rim light around the hair and shoulders, black seamless background, {argument name="color grading" default="high contrast black-and-white grading"}, rich tonal range, crisp eyes with natural catchlights, highly detailed skin texture, realistic pores, subtle facial hair detail, shallow depth of field, Leica SL2 with APO-Summicron 90mm lens, f/2.2, ISO 100, HDR, editorial fashion photography, timeless Hollywood portrait, museum-quality, photorealistic, ultra-sharp, 8K resolution, masterpiece.
+
+Negative Prompt
+
+cartoon, anime, illustration, CGI, plastic skin, beauty filter, overprocessed skin, blurry, low quality, low resolution, distorted face, asymmetrical eyes, duplicate face, extra glasses, oversized glasses, thick frames, text, watermark, logo, cropped head, poor lighting, noisy image, unrealistic hair, exaggerated hairstyle, overexposed, underexposed
+```
+
+## Classical Engraving Illustration Style
+
+> Retro illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Hyper-detailed {argument name="style" default="engraved illustration style"}, cross-hatching and fine line pen drawing technique, classical engraving mixed with modern illustration, ultra-dense linework forming realistic human face and upper body, tactile woven texture across skin and fabric, {argument name="influence" default="baroque and rococo influence"}, ornate clothing details, gold embroidery and chain accents, dramatic chiaroscuro lighting, {argument name="color palette" default="muted yet bold color accents (pink, gold, blue, cream, black)"}, painterly ink texture, vintage print aesthetic blended with contemporary surreal portrait art, high contrast, museum-grade detail, editorial illustration quality, dark textured background, intellectual and artistic mood.
+```
+
+## Nineties Fashion Fur Hat Portrait
+
+> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+90s fashion beauty portrait, ultra realistic close-up of a young woman wearing a {argument name="outfit" default="fluffy light beige fur hat and a matching fluffy fur coat"}, {argument name="hairstyle" default="long glossy Hollywood waves"}, light tan skin, soft peach blush, groomed brows, eyeliner and long lashes. Thin metal aviator eyeglasses, black leather gloves; one gloved hand adjusts the glasses near her forehead. Natural relaxed mouth expression, calm confident look to camera. Clean white studio background, strong frontal flash, crisp shadows, slightly bright highlights, glossy magazine style, {argument name="vibe" default="90s fashion editorial vibe"}. Shot on Nikon D850, 85mm lens, ISO 100, very high detail in skin and hair, realistic texture, 8K, Kodak Portra 160 film look, warm tones, minimal grain, subtle vignette.
+```
+
+## Strong Man Gym Fitness Portrait
+
+> Minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Subject: {argument name="subject description" default="A strong late-20s man"}. Clothing: {argument name="clothing" default="Dark grey breathable tank top, black tapered athletic joggers"}. Footwear: Minimalist cross-training sneakers. Accessories: Sweatband on the wrist, gym towel draped over the neck. Pose: {argument name="pose" default="Standing next to a heavy squat rack, taking a deep breath, hands on his hips"}. Camera Setup: Canon EOS R3, 85mm lens, f/2.5, gym fluorescent lighting with some fill. Angle of Capture: Close-up, medium shot. Setting: Modern, industrial-style gym interior. Lighting/Mood/Time of Day: Intense, focused lighting, motivational and strong mood. Style and Finish: Fitness editorial, high contrast, sweat detail, clean composition.
+KEEP FACE FEATURES IDENTICAL FROM ATTACHED PHOTO
+Negative Prompt 14: Extra weights, blurry background, missing muscles, poor quality, ugly, cartoon, painting, bad perspective, watermark, extra people, beige turtleneck.
+```
+
+## Sophisticated Mediterranean Night Portrait
+
+> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{argument name="subject" default="An adult male"} stands confidently with a 45-degree turn to the right, his weight centered and shoulders level, dressed in {argument name="clothing" default="a sleek, all-black button-down shirt and trousers"}. His deliberately posed expression exudes a calm sophistication, featuring relaxed eyebrows, a neutral, unsmiling mouth, and a gaze directed away from the camera. His relaxed left hand is tucked casually into his trouser pocket with the thumb resting outside, displaying a silver watch with a crisp white dial on his wrist, while his right hand holds a partially obscured black leather clutch at hip level. He is situated in a {argument name="setting" default="deep, layered Mediterranean-style courtyard at night"}, standing on a solid dark grey concrete floor. In the immediate left foreground, a thriving, dominant olive tree with a knotted, thick trunk and dense foliage anchors the asymmetric composition, while a pristine midground reflecting pool with dark water perfectly mirrors the environment below. In the background to the right, a pristine building facade rises, constructed of perfectly smooth, matte warm-white plaster that transitions in a subtle gradient, detailed with clean white columns, geometric cutouts, and recessed windows fitted with wooden lattice screens. An upscale evening ambiance permeates the space, defined by an analogous color palette of deep blacks, warm whites, and rich olive greens. Multiple artificial light sources bathe the scene in a warm, golden glow, combining uplighting at the base of the olive tree, moderately directional, diffused frontal hard light from above, and glowing interior architectural lights. This moody, high-contrast setup casts short, dramatic, deep black shadows under the man's jaw, behind the tree, and within the recessed architectural cutouts, while careful highlights are preserved on the subject's face, the metallic watch face, the textured tree trunk, and the smooth white columns. Captured straight on as realistic digital photography with a contemporary luxury editorial influence, the image utilizes a medium depth of field to render the background architecture slightly soft, finished with warm color grading, lifted shadows, and a grainy texture exhibiting moderate digital noise appropriate for low-light conditions, all seamlessly framed in a 4:5 aspect ratio.
+```
+
+## East Asian Woman Bubble Tea Cafe Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject" default="beautiful young East Asian woman"} with long wavy black hair, soft makeup, bright smile showing teeth, looking at the camera. She is wearing a {argument name="clothing" default="tight black sleeveless tank top"} and black high-waisted athletic shorts. She is leaning casually against a dark wooden counter with one knee bent, wearing white ankle socks. Her right hand is raised near her chin with a silver ring on her finger and a thin gold bracelet on her wrist. In her left hand she holds a white paper bubble-tea cup with a blue circular logo containing Chinese characters and a black straw. Behind her on the counter are a shiny silver tote bag with bold black text “HEYING BAMAY” and a beige handbag. {argument name="setting" default="Indoor café setting"} with warm wood-paneled walls, soft natural lighting, realistic photography style, full body shot from mid-thigh up.
+```
+
+## High-End Fashion Editorial Studio Portrait
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic, high-end fashion editorial studio portrait of a beautiful young {argument name="subject ethnicity" default="Korean woman"} standing confidently in a {argument name="setting" default="luxury photography studio"}. The scene uses an intentionally minimal lighting setup with a nearly black seamless backdrop, allowing the subject to become the sole focus. A single large softbox positioned slightly to one side creates soft sculpting light across her face, while a subtle rim light gently separates her silhouette from the dark background. No props, no distractions, and no environmental elements.
+
+She poses with effortless confidence, maintaining elegant posture and direct eye contact with the camera. She wears a {argument name="outfit" default="modern, sophisticated fashion-forward outfit consisting of a tailored black cropped blazer layered over a sleek ivory satin camisole"}. Her long glossy dark hair falls naturally with a clean center part, complementing natural Korean-inspired makeup featuring flawless luminous skin, soft neutral eyeshadow, defined lashes, subtle eyeliner, and muted rose lips.
+
+The composition is clean, premium, and editorial, emphasizing her facial features, outfit, and confident presence. Rich shadows, cinematic contrast, refined skin texture, realistic fabric details, and luxury magazine aesthetics. Captured on a full-frame professional camera with an 85mm portrait lens at f/1.8, shallow depth of field, razor-sharp focus on the eyes, ultra-high resolution, true-to-life colors, Vogue-quality fashion photography, masterpiece, photorealistic, premium commercial studio shoot. Vertical 9:16 composition.
+```
+
+## Emerald Dress Wisteria Courtyard Portrait
+
+> Sinematik, retro portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A full-length cinematic portrait of a {argument name="subject" default="young East Asian woman with short dark hair"}, wearing a {argument name="outfit" default="silky emerald green floral slip dress"} cinched with a brown belt, paired with brown suede ankle boots. She is standing gracefully in a {argument name="location" default="sunlit historic stone courtyard"}, leaning against an ancient stone archway covered in hanging wisteria blossoms. On the textured stone wall next to her, a whimsical black-ink sketch of a winged griffin inside a cloud with floating stars appears as if drawn directly onto the stone. She holds a vintage leather-bound book and a pen, gazing dreamily upwards with a soft, thoughtful smile. The warm, golden hour sunlight casts gentle shadows and a magical glow across the cobblestone ground and lush garden background.
+```
+
+## Retro Film Fashion Editorial Park Portrait
+
+> Minimal, retro moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a high-end fashion editorial photograph inspired by retro film photography and contemporary outdoor lifestyle editorials. Capture a calm, thoughtful young woman in {argument name="age group" default="her early 20s"} with a slim build, fair skin with neutral undertones, an oval face, softly defined jawline, subtle cheekbones, a straight nose, natural lips with a muted coral tint, and straight dark eyebrows. She has smooth, shoulder-length dark brown hair styled in a center-parted straight bob tucked neatly behind her ears. Her expression is focused, with a slightly intense gaze directed over the top of the paperback book she is reading.
+
+Dress her in an {argument name="clothing item" default="oversized black cardigan"} layered over a crisp white button-up shirt, paired with high-waisted brown wide-leg trousers secured with a black belt. Complete the look with large silver over-ear headphones and amber-tinted rectangular sunglasses, creating a minimal academic aesthetic with strong vintage influences. She is lying comfortably on a lush green park lawn, viewed from a high-angle top-down perspective. One hand holds the open paperback book while the other gently adjusts her headphones. Her head is slightly raised toward the camera, giving the composition a relaxed yet artistic editorial feel.
+
+The entire frame is filled with vibrant green grass, creating a clean and minimal outdoor setting. Shoot during daytime using soft natural sunlight from overhead, producing gentle directional shadows and a warm nostalgic atmosphere. Use a moderately shallow depth of field with subtle softness around the edges while maintaining sharp focus on the subject. Frame the image as a medium full-body portrait from directly above, combining crisp central detail with authentic vintage softness.
+
+Apply cinematic analog-inspired color grading with realistic film grain, rich olive green, black, white, and dark brown tones accented by warm amber highlights, silver metallic details, and natural skin tones. The final image should resemble a {argument name="overall aesthetic" default="premium retro fashion editorial"}, blending timeless film photography, quiet intellectual style, outdoor reading, minimal fashion, and nostalgic analog aesthetics in a refined, artistic composition.
+```
+
+## Editorial Bedroom Lifestyle Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "description": "{argument name="subject details" default="Young woman with fair skin, dark brown hair styled in a loose updo with soft stray wisps framing her face"}",
+    "pose": "{argument name="sitting pose" default="Sitting on a bed with one arm raised gracefully above her head"}",
+    "expression": "Serene and confident"
+  },
+  "attire": {
+    "outer_layer": "Long-sleeved sheer white robe draped open",
+    "under_layer": "Matching white embroidered top with delicate gold detailing that coordinates with the robe"
+  },
+  "accessories": {
+    "necklace": "Dark green beaded choker with gold accents",
+    "earrings": "Large dangling green and gold earrings",
+    "bracelets": "Multiple colorful bangles on left wrist"
+  },
+  "setting": {
+    "location": "{argument name="bedroom setting" default="Bedroom with a vibrant, patterned bedspread"}",
+    "background": "Soft peach-colored wall"
+  },
+  "lighting": {
+    "type": "Warm natural sunlight",
+    "effect": "Gentle shadows cast across the scene"
+  },
+  "style": {
+    "type": "Editorial fashion photography",
+    "quality": "Realistic, high quality",
+    "aesthetic": "Soft, warm, intimate lifestyle portrait"
+  },
+  "color_palette": [
+    "white",
+    "gold",
+    "dark green",
+    "peach",
+    "natural skin tones"
+  ]
+}
+```
+
+## Executive Corporate Editorial Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-fidelity, corporate editorial portrait of {argument name="subject name" default="[NAME]"} with long wavy hair swept to her left side. She has a serene, neutral expression, looking directly into the camera lens. She is sitting in a black executive ergonomic office chair in a modern high-rise executive office, with her body angled slightly to the left while keeping her torso and face turned toward the camera. She has a curvy, hourglass silhouette with a defined waist, wearing a buttoned-up, fitted {argument name="shirt color" default="white"} dress shirt with a structured collar, a slim black necktie, and a high-waisted {argument name="skirt color" default="gray"} pencil miniskirt with a subtle slit. Her legs are crossed at the knees, her right arm rests naturally on the chair's armrest, and her left hand with impeccably manicured nails rests gently over a sleek brushed-aluminum laptop on her well-organized desk. Her wrist features a fine, delicate bracelet, and she wears dangling polished silver geometric earrings. In the background, floor-to-ceiling panoramic windows reveal the New York City skyline under a clear blue sky, alongside neat potted ornamental plants on the desk. Shot at eye level with an 85mm f/2.8 lens on a 61MP full-frame camera (ISO 100, 1/200s), the lighting is soft, indirect natural light from the side windows, creating gentle highlights, smooth catchlights in her eyes, and balanced fill shadows with a shallow depth of field and cream optical bokeh. The mood is calm, confident, focused, and sophisticated, captured with razor-sharp micro-focus on her eyes and clothing textures, wide dynamic range, and a 9:16 aspect ratio.
+```
+
+## Urban Mystery Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic close-up portrait of a {argument name="subject" default="man in his 30s"} with neatly styled short hair swept upward. He is wearing {argument name="eyewear" default="sleek black rectangular sunglasses"} with dark reflective lenses that mirror the urban surroundings. His head is tilted slightly upward and to the side, chin raised, eyes hidden behind the shades, brows gently furrowed, lips closed in a serious, intense, and slightly aloof expression that radiates quiet confidence and mystery.He wears a {argument name="clothing" default="dark charcoal gray henley-style t-shirt"} with small metal buttons, layered under an open black hooded utility jacket with silver snap buttons and a structured collar. The jacket sits casually on his shoulders, revealing the neckline of the shirt. Soft natural daylight illuminates his sharp jawline, high cheekbones, and the subtle texture of his skin, creating gentle highlights and soft shadows. Camera angle is a tight three-quarter close-up from a slightly low angle, focusing tightly on his face and upper chest, with a shallow depth of field that softly blurs the modern urban background of glass buildings and dark architectural lines. The overall mood is cool, sophisticated, and enigmatic — a frozen moment of quiet intensity and modern coolness, as if captured from a high-fashion editorial or a stylish action-thriller character introduction. Photorealistic, sharp facial details, cinematic color grading, soft bokeh background.
+```
+
+## Nighttime Waterfront Smartphone Aesthetic
+
+> Lüks şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject" default="young adult male"} stands confidently in the center of the frame, facing the camera with a subtle, posed closed-mouth smile, relaxed eyebrows, and a direct gaze. His shifted weight creates a relaxed leaning posture with level shoulders. He is dressed in {argument name="outfit" default="a loosely buttoned vertical-striped linen shirt and relaxed off-white linen trousers paired with tan suede loafers"}. His hands rest deeply inside his front trouser pockets, causing the linen fabric to bunch slightly on the left and stretch smoothly across his hips on the right while gently pulling the shirt hem open. He is situated on {argument name="setting" default="a light warm gray concrete promenade scattered with subtle natural debris"}, framed in the immediate foreground by dense, small-leaved evergreen boxwood shrubs thriving on the left and a rough, matte split-face stone mosaic wall on the right featuring sharp, horizontally arranged rectangular tiles. The deep spatial layout sweeps back into a layered midground showcasing tall pine trees with rough bark and needle clusters, one trunk elegantly wrapped in warm golden string lights, alongside a faintly visible metal bollard. Beyond the trees lies a pristine, dark expanse of water, whose smooth surface reflects long, vertical streaks of golden light radiating from the distant cityscape, where illuminated structures and streetlights form a softly glowing horizon line. The calm, warm summer evening atmosphere is defined by a high-contrast, split-complementary color palette dominated by off-white, deep forest green, night black, and golden yellow accents. A bright, highly directional hard frontal flash pierces the casual nighttime setting, preserving vivid specular highlights on the subject's face, forehead, the front of his striped shirt, and the folded ridges of his linen trousers. This intense light casts harsh, deep black, short-edged shadows sharply under his chin, directly behind his legs onto the concrete and stone wall, and deep within the surrounding dense foliage. Captured straight on as a realistic digital photograph with a casual smartphone aesthetic, the image features a deep depth of field, slightly soft textures, and visible digital noise, finalized with post-processing that deepens the black tones in the night sky and water while warming the highlights, all naturally framed in a 3:4 aspect ratio.
+```
+
+## Miniature Pop-up Book City Diorama
+
+> Fotogerçekçi 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+2x2 grid, do this for 4 important Asian cities: Generate a photoreal miniature pop-up book diorama for {argument name="subject" default="[SUBJECT]"}.Rules:- infer SUBJECT_DNA automatically- use {argument name="base document" default="BASE_DOCUMENT"} as the physical foundation- the subject must rise from the page as a paper-engineered 3D world- include inferred landmarks, architecture, terrain, infrastructure, cultural motifs, and small scale cues- show folded platforms, stairs, slots, hinges, support struts, and hidden paper mechanics- integrate the subject name or symbolic typography as raised paper letters or structural forms- the base page should contain an inferred map, diagram, blueprint, or printed context relevant to SUBJECT- everything must feel crafted from paper, cardstock, ink, miniature model materials, and precise pop-up engineering- no hard-coded city, landmark, tower, temple, map, color, or text unless supplied
+```
+
+## Editorial Man Portrait with Silver Glasses
+
+> Sinematik, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-end editorial portrait of a {argument name="subject" default="35-year-old man"} with a flawless porcelain-smooth complexion and refined bone structure. He is looking down in a relaxed, candid pose. He wears elegant, thin-framed silver glasses, a black ring on his finger, and a luxury Rolex-style watch visible on his wrist. His hair is styled in a modern, textured curtains look with a few strands gently falling over his forehead. He is wearing a {argument name="knit sweater description" default="premium, textured oversized knit sweater in black with striking mustard-yellow and earthy brown horizontal block patterns"}. The background is a softly blurred, warm-toned luxury indoor environment with beautiful bokeh. Captured with an {argument name="lens type" default="85mm"} lens at f/1.8, cinematic chiaroscuro lighting highlighting his facial features, professional photography.
+```
+
+## Cinematic Warm Portrait Illustration
+
+> Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A premium semi-realistic digital portrait illustration with a refined editorial aesthetic. Soft painterly rendering combined with clean, precise linework and smooth skin blending. Warm cinematic color grading dominated by {argument name="colors" default="golden amber, honey brown, caramel, soft beige, and subtle peach tones"}. Delicate facial modeling with silky skin, naturally sculpted features, expressive eyebrows, long detailed eyelashes, and softly defined lips. Highly detailed flowing hair featuring individually rendered strands, smooth highlights, and elegant braided textures. Gentle ambient lighting with {argument name="lighting" default="warm golden-hour illumination, soft rim lighting, and subtle atmospheric glow"}. Smooth tonal transitions, high dynamic range, crisp edges on facial features while maintaining a soft overall appearance. Background rendered with {argument name="background" default="a dreamy shallow depth of field, softly blurred cityscape silhouettes and warm sunset bokeh"}. Balanced composition, elegant visual harmony, polished concept-art quality, ultra-detailed digital painting, premium illustration, 4K–8K quality, portrait-oriented (AR 9:16).
+```
+
+## Hong Kong Street Style Fashion Portrait
+
+> Sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="location" default="Hong Kong-inspired"} background featuring traditional dim sum restaurants, noodle shops, and authentic Hong Kong street scenery. {argument name="makeup" default="Soft, natural Korean-style pink makeup"}. {argument name="hair style" default="Long, straight hair with light C-curls"} at the ends, flowing naturally in the wind. Silver accessories. A fitted ivory shirt dress with moderate volume and built-in padding. A black mini designer leather shoulder bag worn over one shoulder. Fine, subtle film grain, soft bloom around bright light sources with delicate red halation, slightly lifted blacks, calm cinematic colour grading, highlights diffused like a Black Pro-Mist filter, and a shallow depth of field.
+```
+
+## Luxury Automotive Editorial Portrait
+
+> Minimal, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a premium luxury automotive editorial portrait of a stylish {argument name="subject" default="man in his mid-20s"} during a daytime drive. He has an athletic build, fair skin with warm-neutral undertones, an oval face with a sharp angular jawline, well-defined facial features, moderately prominent cheekbones, a straight nose, medium lips, thick groomed eyebrows, and a short, neatly trimmed beard and mustache. His {argument name="hair style" default="dark brown medium-length hair is styled in a voluminous brushed-back side part"} with a smooth texture and a slight natural wave. His expression is calm, focused, and confident as he looks toward the road. Dress him in a {argument name="clothing" default="black leather jacket layered over a light beige zip-up collared sweatshirt"}, styled in a refined quiet luxury aesthetic. He wears black rectangular sunglasses with silver metal temples, and a visible seatbelt completes the authentic driving scene. He is seated in the driver's seat of a modern luxury vehicle, captured in a three-quarter profile with his head turned slightly to the left. His posture is upright, composed, and effortless, while his hands remain outside the frame. The interior features a clean, premium cabin with a headrest, dashboard, side window, and roof liner subtly visible in the background. Illuminate the scene with soft natural golden-hour sunlight entering from the driver's side window, creating warm highlights across his face and clothing while gentle shadows define his facial structure and enhance depth. Use a moderately shallow depth of field to keep the subject tack sharp while softly blurring the car interior. Photograph the scene from a slightly above eye-level perspective using a medium close-up composition. Maintain razor-sharp focus on the face, sunglasses, hair, and clothing while preserving a softly blurred background. Apply premium editorial colour grading with natural skin texture, exceptional sharpness, minimal noise, and a sophisticated luxury fashion aesthetic. The overall mood should feel confident, composed, refined, minimal, and luxurious, using a palette of black, charcoal, ivory, warm grey, and soft beige accented by silver details and warm golden sunlight, reminiscent of a high-end men's fashion campaign for a luxury automotive brand.
+```
+
+## Graphic Eyeliner and Lace Nails Portrait
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the face from the uploaded photo, preserve her appearance. Close-up, eye-level portrait [3:4]. Poised expression, hand near the mouth highlighting {argument name="nail style" default="stiletto nails with a dark translucent lace pattern"}. Bold graphic black eyeliner with sharp wings, hair slicked back in a wet look. A real {argument name="butterfly type" default="black-and-white"} butterfly in the hair and another on the chest. Accessories: delicate gold chain and ring, cream chunky knit sleeve visible. Minimal neutral background, soft diffused frontal lighting, organic muted palette (gold, ivory, deep black). Hyper-realistic skin detail, professional clarity, Sony Alpha a7R V, 85mm.
+```
+
+## Fashion Photography Studio Portrait
+
+> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic portrait of a young woman with long dark hair in a {argument name="hairstyle" default="high ponytail"}, glancing back over her shoulder with a confident smile. She wears a {argument name="outfit" default="fitted white crop top, a short plaid skirt, and white thigh-high stockings"}. Standing indoors against soft even studio lighting against a plain pale wall corner with gentle shadow. Casual lifestyle fashion photography, relaxed pose, natural skin texture, warm tones, shallow depth of field, realistic lighting, candid expression, high detail, photorealistic
+```
+
+## Opulent Velvet Interior Portrait
+
+> Mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="setting" default="private interior space"} draped in dark wood paneling and deep purple-magenta velvet breathes an atmosphere of late-night opulence. A close-up of a solitary woman reclines with cool detachment, her dark ponytail and direct gaze exuding an aura of controlled allure. A {argument name="clothing" default="liquid black satin slip short dress"} clings gracefully beneath an open faux-fur coat with a small sign 'Keor' embroidered on border, draped loosely across her shoulders and hips. Plus she wears black stockings. {argument name="lighting" default="Soft warm key light"} sweeps gently from the side, illuminating her silhouette against the rich velvet texture of the sofa. Deep jewel tones and dark wood shadows merge into a softly muted palette anchored by subtle crimson accents. The quiet composition captures a transcendent editorial moment where sculptural poise seamlessly meets intimate, high-fashion mystery.
+```
+
+## Surrealist Voyeur Fashion JSON
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{"vibe_title_en": "Surrealist Voyeur", "master_prompt": "A hyper-realistic, voyeuristic 200mm telephoto shot of The Protagonist as an Avant-Garde Visionary, captured with a Hasselblad H6D-100c on Kodak Portra 400 film. The subject is sitting on a massive, perforated pumice-stone sphere in the center of a highly dense, chaotic sculptor's archive. The environment is overwhelmingly busy, filled to the brim with hanging geometric wireframes, shattered plaster molds, and stacked ceramic lattices creating extreme foreground occlusion. The camera shoots through a narrow gap between cracked, frosted glass and overlapping hanging perforated metal sheets, heavily blurring the foreground. The Protagonist wears an impossible, high-budget practical effect garment: a rigid, 3D-printed ivory lattice dress that extends upward into a massive, spiked sun-burst halo framing their head. Inside the halo is a concealed, glowing tungsten ring light. The subject has wet-look, slicked-back hair and flawlessly textured skin with visible pores, wearing round orange-tinted sunglasses pushed slightly down to reveal a direct, calm, unwavering gaze piercing through the chaotic foreground. Bright, natural sunlight streams through the dust-heavy air from an unseen skylight, creating sparkling, intricate highlights on the lattice adornments and casting complex, fragmented shadows. Cinematic depth of field, macro-level tactile realism, volumetric dust motes, absolute photorealism, no neon.", "meta": { "intent": "To create a high-fashion, surrealist editorial photograph using a voyeuristic perspective and intense environmental density.", "priorities": "Photographic realism of surreal elements, heavy foreground occlusion, telephoto compression, tactile material textures.", "device_profile": "High-end Medium Format Digital/Film emulation" }, "frame": { "aspect": "4:5", "composition": "Voyeuristic long-lens compression, framed through heavy foreground clutter", "layout": "Center-weighted subject framed tightly by deeply blurred foreground architectural elements", "camera_angle": "Eye-level, distant observer perspective", "tilt_roll_degrees": "0" }, "subject": { "gender": "Female", "identity": "The Protagonist / Avant-Garde Visionary", "demographics": "Androgynous, ageless, high-fashion editorial archetype", "face": "Flawless skin texture, visible pores, calm, striking bone structure", "hair": "Wet-look, slicked back tightly", "body": "Erect posture, confident and statuesque", "expression": "Calm, self-assured, with a direct and unwavering gaze", "pose": "Sitting upright on a massive textured sphere, holding a book but looking up directly into the distant lens" }, "wardrobe_accessories": { "garments": [ { "item": "Avant-garde structural dress and collar", "material": "Rigid 3D-printed ivory-colored ceramic lattice", "color": "Ivory/Bone white", "fit": "Architectural, flared, completely defying gravity" }, { "item": "Massive spiked sun-burst halo", "material": "Laser-cut resin and integrated tungsten lighting", "color": "Ivory with a warm glowing center", "fit": "Framing the entire head and shoulders" } ], "accessories": [ { "item": "Round oversized sunglasses", "color": "Orange-tinted lenses, white frames", "material": "Acetate and glass", "brand_style": "Retro-futuristic" } ] }, "environment": { "setting": "A dense, chaotic sculptor's archive and architectural salvage warehouse", "surfaces": "Perforated metal, frosted glass, carved pumice stone, shattered plaster", "depth": "Extreme depth compression, very shallow depth of field, heavy foreground and background layering", "atmosphere": "Volumetric dust motes suspended in the air, thick atmospheric haze", "lens_interaction": "Foreground elements heavily blurred (bokeh), sparkling specular highlights on the ceramic lattice" }, "lighting": { "key": "Bright natural sunlight streaming from a top-angle skylight", "fill": "Concealed warm tungsten ring light built into the practical halo", "rim": "Sunlight catching the edges of the spiked halo and slicked hair", "shadows": "Complex, fragmented, geometric shadows cast by the dense lattice and hanging wires", "color_temperature": "Mixed lighting (5600K daylight mixed with 3200K practical tungsten glow)", "sensor_flare": "Subtle, organic light bleed around the edge of the physical halo" }, "camera": { "lens_type": "Telephoto Prime", "focal_length": "200mm", "aperture": "f/2.8", "focus": "Pin-sharp on the subject's eyes, dropping off immediately before and after", "sensor_format": "Medium Format (Hasselblad H6D-100c)", "perspective_distortion": "Telephoto compression, flattening the space and pulling the background closer" }, "post_processing": { "color": "Kodak Portra 400 film emulation, rich warm tones, true-to-life skin tones", "tonality": "High contrast with a soft, cinematic roll-off in the extreme highlights", "texture": "Subtle analog film grain, hyper-detailed skin and material textures", "digital_sharpening": "None, relying purely on high-end optical sharpness", "chromatic_aberration": "Minimal, only visible on extreme blurred foreground edges" }, "negative_specifications": [ "No neon lights", "No digital art look", "No simple backgrounds", "No empty space", "No flat lighting", "No CGI smoothness", "No illustration", "No wide-angle distortion" ] }
+```
+
+## Fashion Portrait with Custom Graffiti Wall
+
+> Fotogerçekçi, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Photorealistic portrait of a beautiful blonde-haired woman squatting against a white wall in a grey sleeveless crop tank top, loose-fitting with thin straps and a deep side cutout prominently visible revealing skin, and white black plaid skirt with white lace-up high heels stilettos. Add small elegant 'Keor' embroidery on the border of her outfit and colorful graffiti 'Keor' on the wall behind her. Bright natural daylight, highly detailed skin, hair, and fabric textures.
+```
+
+## Cinematic Fashion Portrait with Luxury Car
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": "{argument name=\"subject\" default=\"A stunning young Indian woman in her mid-20s with warm medium skin tone, long wavy dark brown hair with subtle highlights, sharp defined eyebrows, expressive dark eyes with subtle makeup, full lips in a neutral expression, and confident facial features.\"}",
+  "body": "Curvaceous figure with toned legs, smooth glowing skin.",
+  "outfit": "{argument name=\"outfit\" default=\"Oversized blue denim jacket with multiple pockets and distressed details worn as a mini dress, short length showing legs, casual cool street style.\"}",
+  "pose": "Sitting on the hood of a {argument name=\"luxury car\" default=\"black luxury car\"}, legs crossed or slightly apart, one hand resting on the hood near the headlight, the other hand on the car, body angled toward the camera with a direct gaze.",
+  "expression": "Neutral yet confident and alluring expression with soft lips, strong eye contact.",
+  "lighting": "Bright even indoor lighting with soft reflections on the car, clean modern garage atmosphere.",
+  "setting": "Indoor parking garage with concrete walls in white and brown stripes, black Mercedes-Benz or similar luxury sedan in the foreground.",
+  "style": "Photorealistic, ultra-detailed 8k, cinematic fashion portrait, realistic denim texture and car reflections, sharp focus on subject, high-end lifestyle and automotive photography style.",
+  "camera": "Shot on Sony A7R V, 50mm lens, f/2.0, natural depth of field",
+  "mood": "Confident, bold, urban, luxurious and edgy"
+}
+```
+
+## Mecha Suit and Woolen Drapery Macro
+
+> Sinematik, minimal fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An elegant, minimal macro photograph showcasing the fusion of a {argument name="mecha element" default="pristine white polymer mecha-suit collar"} with {argument name="fabric element" default="heavy, dark-folded woolen drapery"}. Simple, powerful composition. {argument name="lighting" default="Cinematic side-lighting"} reveals the fine details of the high-tech seams and the deep, shadowy folds of the protective veil.
+```
+
+## Purple Bob Fashion Editorial Portrait
+
+> Stüdyo ışıklı moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-fashion editorial portrait of a young woman with {argument name="hair color" default="vibrant purple"} short hair in a {argument name="hair cut" default="chic bob cut with bangs"}, light freckles across her nose, wearing dark stylish sunglasses. She is wearing a sleek, sleeveless black tailored jumpsuit. She stands in a dynamic posture against a neutral dark grey studio backdrop, extending one arm forward toward the camera holding a {argument name="accessory" default="large, structured burgundy leather satchel handbag"} with a gold metal clasp close to the lens. Low angle shot, forced perspective, three-quarter body framing, sharp detail, professional studio lighting.
+```
+
+## Candid Sunrise Mountain Portrait
+
+> Fotogerçekçi, lüks manzara üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Amateur realism photography, candid {argument name="time of day" default="sunrise moment"}, natural and spontaneous feel, shot on Canon EOS R5 with 35mm lens, natural available light, subtle motion blur on hair, realistic skin texture, film grain, photorealistic, highly detailed, 8k. A stunningly beautiful {argument name="subject" default="young Japanese woman in her early 20s"}, flawless porcelain-smooth skin with soft milky almost translucent Japanese "lokum" texture, extremely smooth poreless velvety skin, subtle natural blush on cheeks, perfect fair Japanese skin tone with delicate pink undertones, luminous radiant masterpiece skin details. Long flowing black hair with gentle waves, some strands moving in the wind. Delicate natural makeup, big expressive doe-like eyes with soft genuine gaze, gentle real smile. Wearing a premium {argument name="outfit style" default="sporty luxury set"}: soft beige oversized hoodie with subtle logo embroidery, high-waisted black seamless leggings with mesh panels, white and gold chunky sneakers, cropped windbreaker jacket tied around waist, thin gold chain necklace. ITOUCH branding subtly embroidered in gold on hoodie sleeve and leggings waistband. Pose: Standing on a scenic mountain trail at sunrise, one foot on a rock, body slightly leaning forward, hands on hips, confident and energetic posture, looking at the horizon with a fresh smile, hair gently blowing. Golden sunrise lighting, rich orange and green tones from nature, fresh energetic mood, cinematic natural light, amateur realism, 8k, masterpiece.
+```
+
+## High-End Urban Fashion Editorial Portrait
+
+> Lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-end commercial fashion editorial portrait of {argument name="subject" default="Millie Bobby Brown"} with long hair styled in a sleek, side-high ponytail tied with a small red silk ribbon, and soft long bangs delicately framing her face. She has a subtle natural blush and a serene, focused expression while looking down at her phone. She has a defined hourglass silhouette and is dressed in a {argument name="top" default="long-sleeved white cotton button-down shirt"} with sleeves neatly rolled up to her forearms, unbuttoned at the top to create a deep V-neckline. She wears a structured, high-waisted {argument name="skirt" default="beige linen pencil skirt"} with a matching thin leather belt and a front slit. Her accessories include subtle diamond stud earrings, a delicate thin gold chain with a small geometric pendant, a sleek gray smartphone held in her right hand at chest height, a paper coffee cup with a green logo, and a cream tote bag with dark brown leather straps held in her left hand. She is captured mid-stride, walking gracefully forward along a polished urban sidewalk on a bustling, sun-drenched metropolitan avenue during the mid-afternoon peak. Softly blurred pedestrians in tailored corporate attire walk in the background, framed by modern glass architectural facades and lush green urban trees. The scene is bathed in bright natural sunlight creating high-contrast dynamic highlights and soft, realistic shadow projections on the concrete pavement. The vibe is modern, sophisticated, and energetic-a candid moment of high-end urban lifestyle. Shot on a Leica M11 with a Noctilux-M 50mm f/0.95 ASPH lens at eye level. Full medium shot, tack-sharp focus on {argument name="subject" default="Millie Bobby Brown"} with creamy, smooth optical background bokeh. RAW photo quality, 8K UHD resolution, rich dynamic range, detailed skin texture, impeccable optical sharpness, and rich micro-contrast. Aspect ratio 9:16.
+```
+
+## Interactive Subject and Chibi Doll Portrait
+
+> Minimal, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the {argument name="reference image" default="uploaded image"} only for the female subject’s identity, facial features, hair, and overall likeness. Preserve her apparent age correctly. Do not change her age group, facial maturity, or body proportions. Create a high-quality studio portrait in a vertical 4:5 aspect ratio. Show the subject seated on a clean seamless white studio floor/background in a soft, charming, visually pleasing pose. She is seated with her knee bent upward and her leg extending forward toward the camera, creating a natural foreground perspective. One hand rests gently against her cheek, while the other arm relaxes naturally across the bent knee or lap. Her body is angled slightly to the side, and her gaze is directed softly sideways with a gentle, warm, natural smile. Dress her in a {argument name="outfit" default="soft pastel pink knitted cardigan, a light beige pleated long skirt, white socks, and white Mary Jane shoes"}. Add a small pink ribbon bow clipped to one side of her hair. Keep the styling neat, soft, elegant, and feminine. Place a small premium 3D {argument name="companion" default="chibi doll version of the same subject"} beside her near her knee or leg. The doll should clearly resemble the subject’s face, hairstyle, age impression, and outfit colors, wearing the same pink cardigan, beige skirt, white socks, and matching bow. The doll should have a cute polished animated look with large expressive eyes, soft detailed hair, and a cheerful expression. The real subject and the animated doll should look like they are clearly interacting and communicating with each other — as if sharing a sweet moment. Their eye-lines, facial expressions, and body language should feel connected, with the doll looking up at the subject and the subject appearing engaged with the doll in a natural, affectionate, visually clear way. Use soft diffused high-key studio lighting, subtle natural shadows, clean minimal composition, realistic skin texture, crisp fabric texture, detailed hair strands, and a warm, innocent, premium mood. Keep the main subject dominant, the doll proportionally smaller, and the framing close, balanced, and subject-focused with minimal empty space. No text, watermark, or extra props.
+```
+
+## Monochrome Yin Yang Splash Portrait
+
+> Fotogerçekçi, fütüristik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "vibe_title_en": "The Flawless and Chaotic Dance of Monochrome",
+  "master_prompt": "90-degree top-down bird's-eye view. The Protagonist lies flat on a chaotic studio floor, casting an enigmatic, sharp glance upward, face half-obscured by deep shadow. Bare shoulders, hyper-realistic skin pores. Surrounding them is an overwhelmingly busy, practical-effect explosion of thick black oil and heavy white cream, violently splashing to form a massive Yin-Yang. The dense floor is littered with shattered obsidian and porcelain fragments. Hasselblad H6D-100c, 80mm lens, f/8.0. High-contrast chiaroscuro lighting. Kodak Tri-X 400 film grain. No neon.",
+  "meta": {
+    "intent": "Surreal Editorial Photography",
+    "priorities": "Liquid Dynamics, Overhead Perspective, High-Contrast Texture",
+    "device_profile": "High-End Medium Format"
+  },
+  "frame": {
+    "aspect": "4:5",
+    "composition": "Central subject framed by a massive circular liquid splash",
+    "layout": "Symmetrical Yin-Yang fluid dynamics",
+    "camera_angle": "90-degree top-down bird's-eye view",
+    "tilt_roll_degrees": "0"
+  },
+  "subject": {
+    "gender": "Female",
+    "identity": "The Protagonist",
+    "demographics": "Universal adult",
+    "face": "Enigmatic sharp glance, partially obscured by heavy shadow",
+    "hair": "Slicked back, merging seamlessly into the black oil",
+    "body": "Bare shoulders, submerged in the chaotic fluid",
+    "expression": "Mysterious, intense, locked onto the lens",
+    "pose": "Lying perfectly flat on the back"
+  },
+  "wardrobe_accessories": {
+    "garments": [
+      {
+        "item": "Strapless illusion bodice",
+        "material": "Skin and thick liquid",
+        "color": "Monochrome",
+        "fit": "Seamlessly blended into the floor"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "Shattered fragments",
+        "color": "Black and White",
+        "material": "Obsidian and Porcelain",
+        "brand_style": "Raw, jagged shards scattered densely"
+      }
+    ]
+  },
+  "environment": {
+    "setting": "Chaotic, flooded photography studio floor",
+    "surfaces": "Swirling, physically thick black oil and white cream",
+    "depth": "Flattened orthographic depth against the fluid floor",
+    "atmosphere": "Overwhelmingly dense, kinetic, and frozen in explosive motion",
+    "lens_interaction": "Micro-droplets frozen mid-air inches from the lens"
+  },
+  "lighting": {
+    "key": "Hard overhead strobe with a tight grid",
+    "fill": "Deep negative fill to absorb bounce",
+    "rim": "Harsh specular catchlights on the liquid peaks",
+    "shadows": "Deep, stark Rembrandt-style shadows halving the face",
+    "color_temperature": "5500K (Daylight balanced for pure monochrome contrast)",
+    "sensor_flare": "None"
+  },
+  "camera": {
+    "lens_type": "Medium Format Prime",
+    "focal_length": "80mm",
+    "aperture": "f/8.0",
+    "focus": "Tack sharp on the eyes and the highest liquid splashes"
+```
+
+## Cinematic Woman with BMW Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic, high-resolution photograph of a stylish young woman in the uploaded image with sunglasses, sitting confidently on the hood of a {argument name="car color" default="matte dark grey"} BMW M4. She is wearing a light blue denim jacket over a black shirt, dark grey wide-leg jeans, and clean white sneakers. The car is parked on a {argument name="setting" default="winding mountain road at sunset"}. The background features rolling green hills covered in pine trees under a warm, glowing sky with orange and yellow clouds. Photorealistic, shallow depth of field, golden hour lighting, 8k resolution, shot on a 35mm lens. 3:4 aspect ratio.
+```
+
+## Luxury Summer Lifestyle on Boat
+
+> Lüks fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A confident {argument name="subject" default="man"} in a {argument name="outfit" default="beige linen suit"} and sunglasses sits center-left, angled in a relaxed 45-degree turn while casually leaning to his right. His facial expression is neutral and deliberately posed, with his eyes obscured by dark lenses and his shoulders comfortably dropped. His left hand rests softly on his left thigh with fingers naturally curled, while his relaxed right hand is draped effortlessly over the edge of the boat, its fingers hanging loose. A subtle touch of dark burgundy serves as a striking accent against the textured beige linen of his attire. He sits upon the pristine white fiberglass floor of a boat deck in the foreground, where a highly polished stainless steel railing on the bottom right catches sharp reflections. Just beyond the deck, the midground opens up to a thriving, {argument name="sea color" default="deep blue sea"} actively churning with crisp white foam from the boat's wake. The deep spatial depth reveals a slightly blurred background featuring a picturesque coastal town, dotted with pristine terracotta roofs nestled among rolling, tree-lined hills. The scene radiates the sophisticated, energetic mood of a luxurious summer evening on the water, heavily shaped by bright, natural, single-source hard light striking from a strict 90-degree side angle. This golden, warm illumination creates a dramatic, high-contrast atmosphere, carving harsh-edged, deep black shadows under the suit lapels, across the right side of the man's face, and sharply down onto the deck. Conversely, brilliant, preserved specular highlights kiss the left side of his face, his left shoulder, and the sleek surfaces of the boat. Captured as a tack-sharp digital photograph using a straight-on perspective, mimicking a 50mm lens shot at f/4.0, 1/500s, and ISO 100 for a medium depth of field that separates the subject from the sweeping background, processed with warm color grading and enhanced contrast to elevate its clean, realistic editorial luxury lifestyle aesthetic, and finally framed in a 3:4 aspect ratio.
+```
+
+## Woman enjoying fast food commercial portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A beautiful young woman with {argument name="eye color" default="crystal-blue"} eyes, {argument name="hair style" default="long golden blonde"} hair, a glowing champagne-fair complexion, wearing a {argument name="top style" default="royal blue high-neck full-sleeve shirt"}, holding a juicy cheeseburger and a chilled soft drink. Ultra-realistic, cinematic lighting, luxury fast-food ad, soft bokeh, 8K, photorealistic.
+```
+
+## Crimson Velvet Studio Portrait
+
+> Sinematik, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-resolution, cinematic studio portrait of a sophisticated young woman with {argument name="hair style" default="wavy brown"} hair, captured in a striking profile pose against a deep, monochromatic red background. She is wearing a form-fitting, high-neck {argument name="fabric" default="crimson velvet"} garment that exudes elegance and texture. Her makeup is refined, featuring bold, classic red lipstick and soft, luminous skin that catches the light, while a single pearl earring adds a subtle touch of luxury. The lighting is dramatic and moody, utilizing soft shadows to contour her features and highlight the rich, velvety texture of her clothing, creating an atmosphere of mystery, allure, and timeless fashion photography.
+```
+
+## Candid Bedroom Lifestyle Portrait
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A photorealistic, candid lifestyle medium shot of {argument name="subject" default="[NAME]"} with long hair cascading over her shoulders, captured from a slightly elevated side angle looking down. She is lying on her stomach on a bed with softly wrinkled white sheets, propped up on her forearms with her upper body slightly raised. With a serene and neutral expression, her head is tilted down, and her eyes are focused intently on a silver smartphone she holds with both hands. Her skin texture is smooth with a natural finish, enhanced by subtle, natural makeup and a faint pink tint on her lips. She is wearing a white ribbed cropped camisole top paired with high-waisted, fitted black athletic shorts, with her lower body extending back along the bed. The setting is a bright, clean, minimalist bedroom interior. In the background, a window lets in bright, soft, and diffused natural daylight that casts gentle highlights on her skin, hair, and clothing with minimal harsh shadows. Next to the window, a clear glass vase holds a fresh bouquet of white hydrangeas. The overall mood is calm, intimate, relaxed, and modern, with sharp focus on her face and upper body, clean details, and a soft depth of field blurring the background. Aspect ratio 3:4.
+```
+
+## Cinematic Studio Fashion Portrait
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Reference image: conceptual variant. Photorealistic cinematic close-up portrait of a stunning young woman against a plain light wall during {argument name="lighting" default="soft even studio lighting with gentle side illumination"} creating beautiful glow on skin and dramatic shadows, sophisticated and alluring mood. She poses with her right hand gently resting on her cheek and jaw, head slightly tilted, direct intense gaze at the camera with slightly parted lips. Camera: eye-level tight close-up shot, 85mm lens, very shallow depth of field, ultra sharp focus on eyes, makeup, pleated fabric and skin texture, clean seamless background. Clothing (exact match): {argument name="gown" default="flowing beige pleated off-shoulder gown with dramatic ruffled sheer long sleeves"}, voluminous pleated bodice and cinched waist. Large gold statement earrings and ornate gold ring. Hairstyle: {argument name="hair style" default="long sleek straight hair with deep side part"}, smooth and voluminous framing the face
+```
+
+## Seoul Rainy Day Lookbook
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create one single square (1:1)ultra-realistic editorial photograph featuring an original {argument name="subject" default="young Korean woman"} enjoying a quiet rainy afternoon. She is walking naturally through a charming {argument name="location" default="Seoul alleyway"} beneath a transparent umbrella. She glances toward the camera with a soft smile as if someone just called her name. Her long hair gently moves with the breeze while tiny raindrops sparkle on the umbrella. One hand holds the umbrella while the other casually slips into the pocket of her {argument name="outfit" default="oversized cream knit cardigan"}. Outfit: Oversized cream knit cardigan, White fitted camisole, Relaxed light-wash denim jeans, White sneakers, Small pearl earrings, Delicate silver necklace. Environment: Quiet Seoul neighborhood, Small flower shop, Traditional brick buildings, Cozy cafés, Wet stone pathway, Hydrangeas, Warm window lights, Fresh greenery, Light summer rain, Soft puddle reflections. Photography Style: Trending Korean lookbook aesthetic, Gen Z fashion campaign, Pinterest-inspired lifestyle photography, Vogue Korea editorial, Sony A7R V, 35mm lens, f/2.0, natural overcast lighting, realistic rain droplets, creamy pastel color palette, cinematic composition, realistic skin texture, shallow depth of field, premium magazine photography, masterpiece, 8K.
+```
+
+## Urban Street Fashion Candid Portrait
+
+> Minimal, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Outdoor portrait in a medium shot on an urban street during daytime. A beautiful young woman wearing a modern, minimalist clean-girl street-style outfit. She has neatly styled brown hair pulled back into a sleek medium bun. She is wearing a plain white tight-fitting long-sleeve T-shirt paired with a voluminous white puffy balloon mini skirt. Her makeup is fresh, natural, and minimal, featuring naturally tinted lips, long naturally curled eyelashes, and almond brown contact lenses. She is wearing large black over-ear wireless headphones, a delicate silver necklace with a small pendant, several dainty rings on her fingers, and carrying a small silver leather handbag with a thin silver chain strap. She is holding an iced black coffee takeaway cup. She is standing casually on the edge of an asphalt road, facing forward with one hand resting on the handbag at her hip while looking directly into the camera with a relaxed, calm, playful, and slightly flirty expression. The background features faded white road markings on the asphalt, neatly trimmed green bushes, and a large leafy tree directly behind her. In the distance is a modern glass-fronted building with a brightly illuminated yellow Lamborghini shield logo above the entrance of a luxury car dealership. Soft natural daylight evenly illuminates the scene. The image has the look of a high-quality candid smartphone photo with natural contrast, a clean modern aesthetic, editorial fashion street-style, realistic skin texture, and a premium smartphone photography feel. Negative prompt: professional studio lighting, perfect studio photography, cinematic 3D render, CGI, cartoon, anime, illustration, bad anatomy, deformed hands, extra fingers, mutated fingers, missing fingers, blurry, low quality, high contrast, oversaturated neon colors, flawless airbrushed plastic skin, text, watermark, signature, ugly, distorted faces, asymmetrical eyes.
+```
+
+## Luxury Watch Commercial Sequence
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic cinematic luxury fashion commercial featuring a confident, well-dressed gentleman wearing an elegant premium luxury wristwatch. He is dressed in a perfectly tailored black suit, crisp white shirt, and silk tie, standing inside a modern luxury penthouse overlooking a breathtaking city skyline at golden hour. The camera begins with an extreme macro close-up of the luxury watch on his wrist, revealing the flawless sapphire crystal, polished stainless-steel case, deep sunburst dial, luminous hands, diamond-cut hour markers, and smooth sweeping second hand. As he adjusts his cuff, the watch catches the warm sunlight, creating beautiful cinematic reflections. The camera slowly circles around his wrist while the intricate mechanical movement is visible through the transparent exhibition case back. Premium leather strap with handcrafted stitching, scratch-resistant finish, exceptional craftsmanship, precision engineering, timeless elegance, luxury lifestyle, confidence, success, sophistication. Soft golden sunlight, volumetric lighting, shallow depth of field, realistic skin textures, premium fashion photography, smooth cinematic camera movement, ARRI Alexa 65 look, 8K HDR, hyper-realistic, luxury advertisement, masterpiece quality, no logos, no text, no watermark.Ultra-realistic cinematic luxury watch commercial,
+ 8-second sequence. The film opens with an extreme macro shot of a premium luxury wristwatch emerging from darkness as a single golden spotlight slowly illuminates every detail. The camera performs a smooth 360° orbit around the watch while the polished stainless-steel case reflects elegant studio lights. The sapphire crystal sparkles with flawless clarity, revealing a deep sunburst dial with diamond-cut hour markers and precision-crafted luminous hands. The sweeping second hand moves perfectly smoothly, emphasizing the high-precision automatic movement. The camera transitions into the transparent exhibition case back, where hundreds of intricate mechanical gears, polished bridges, ruby jewels, and the oscillating balance wheel move in perfect harmony. Slow-motion water droplets glide across the scratch-resistant sapphire crystal and premium metal case, demonstrating exceptional water resistance. Fine leather strap stitching and luxury finishing are revealed through cinematic macro close-ups. Floating golden dust particles, soft volumetric lighting, elegant reflections, dramatic black background, shallow depth of field, premium product cinematography, ARRI Alexa 65 look, 8K HDR, hyper-realistic textures, smooth camera motion, luxury advertisement, timeless elegance, precision engineering, exclusivity, masterpiece quality, no text, no logos, no watermark.
+```
+
+## Luxury Menswear Suede Jacket Editorial
+
+> Minimal, lüks fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A confident adult male in his thirties stands in a medium waist-up framing, facing the camera with a relaxed fifteen-degree turn to the left. He has short, textured brown hair styled in a subtle quiff and a neat, short stubble beard, his expression serious yet candid with a closed neutral mouth and relaxed eyebrows visible above round, dark sunglasses that obscure his slightly off-camera leftward gaze. He wears a heavy black crew-neck t-shirt layered beneath a rich black suede zip-up jacket, the sharp focus highlighting the fine, matte grain of the suede fabric and the natural texture of his facial hair. His shoulders are level and completely relaxed, leading down to an organic, casual hand gesture at his lower waist, where his left hand rests with fingers naturally curled holding the edge of the jacket, while his right hand reaches gently across his torso to lightly grasp the jacket zipper and his left hand. He is positioned slightly center-right within a pristine, modern architectural interior characterized by medium spatial depth, balancing perfectly against a dominant midground feature on the left: a series of evenly spaced, warm brown vertical wooden slats that allow soft light to filter through their pristine gaps. Behind him on the center-right, the environment transitions into a perfectly smooth, matte warm taupe and beige painted drywall that fades further back into the subtle shadows of a clean, dark brown doorway frame. The sophisticated, relaxed luxury of the scene is illuminated by warm, golden, moderately directional mixed window and softbox lighting cutting across from a forty-five-degree angle on the left, casting subtle, elegant highlights across his forehead, nose bridge, left cheek, and the left shoulder of his suede jacket. This soft lighting creates gradual gray shadows that naturally shape the right side of his face, pool in the deep folds of his black jacket, and gently fall across the right side of the background, establishing a balanced, analogous palette of warm brown neutrals anchored by heavy rich blacks. Captured with the cinematic polish of modern commercial menswear editorial digital photography, shot straight-on using an 85mm lens at f/2.8, 1/200s, and ISO 400 to achieve a medium depth of field that isolates the tack-sharp subject against the softly recognizable architectural background without digital grain, featuring a warm color balance, a subtle contrast curve that preserves rich black tones, and gentle skin retouching, entirely framed in a 9:16 aspect ratio.
+```
+
+## Creative 3D Brand Advertisement
+
+> Minimal 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Creative 3D ad for {argument name="brand" default="[BRAND]"}, with surreal object made from it, matching background color, real slogan below, logo on top, miniature person interacting, minimal and clever concept
+```
+
+## Minimalist Cyber Fashion Portrait
+
+> Minimal, fütüristik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A scene featuring the {argument name="subject" default="woman"} Face: serious focused expression, lips slightly open. Hair: pulled back into sleek tight bun. Pose: close-up portrait, hand with leather glove near lips, stylized gesture. Outfit: {argument name="outfit" default="fitted shirt with chunky silver chain necklace"}; sporty sunglasses reflecting studio lights Lighting: cool studio tones with soft background, minimal shadows. Camera: macro portrait, ultra-sharp lens, centered framing. Mood: {argument name="mood" default="futuristic minimalism - cyber fashion editorial"}, bold and clean. Format: portrait 3:4
+```
+
+## Cinematic European Bridge Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-photorealistic cinematic portrait, young woman wearing the same pink floral dress, walking away across an old European bridge, turning her upper body and looking back over her shoulder toward the camera with a playful smile, one hand gently lifting the flowing dress, hair moving naturally in the breeze, warm sunset glow illuminating her face, dreamy background bokeh, dramatic depth of field, cinematic storytelling composition, soft film grain, luxury fashion editorial, golden hour lighting, extremely realistic, vertical 4:5. Wide ultra-low ground-level fashion shot, full figure from feet to head visible, young woman in black crop top and yellow plaid mini skirt towering dramatically against vast electric blue sky, arms outstretched wide, golden hair glowing in warm sunlight, intense downward gaze toward camera, green tree visible at edge, blurred foreground elements at both lower corners, negative space in sky for caption text, warm amber and electric blue color grade, vertical 4:5 composition --ar 4:5 --v 6
+```
+
+## Emerald Silk Fashion Portrait
+
+> Sinematik, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A series of cinematic, high-fashion portrait photographs captures the same {argument name="subject" default="East Asian woman"} with dark, wavy hair and a thoughtful gaze, leaning against or positioned near a dark, textured architectural wall. In all variations, she is wearing a {argument name="dress" default="deep, emerald green silk-satin dress"}, paired with delicate gold jewelry including a long pendant necklace (featuring a medallion that drapes down her back), a bracelet, and rings. The defining characteristic of the entire collection is the dramatic chiaroscuro lighting, where a sharp, focused beam of warm light rakes across her face and shoulder from the side, creating deep, enveloping shadows and high contrast. Her poses are varied and elegant: she is seen looking back over her shoulder with her hand gracefully near her face (showcasing the jewelry and the back detail of the dress), sitting contemplatively in a {argument name="furniture" default="dark velvet armchair"} with her hand on her chin, and standing while looking directly at the camera with a poised expression. The mood remains moody, sophisticated, and intimate throughout, with a shallow depth of field that emphasizes the texture of the fabric and her features against the dark, rich background.
+```
+
+## Photorealistic High-Angle Fashion Portrait
+
+> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{"subject": {"description": "A beautiful young woman with tanned skin, long dark hair in a high ponytail, striking dark eyes, and full lips with a neutral, confident expression. She has a toned, curvaceous figure.", "pose": "Standing from a high-angle view, looking directly up at the camera with hands near her waist.", "clothing": {"original": "Orange strapless tube top and distressed green jeans.", "modifications": "Change the top to a bright pink strapless tube top. Remove the jeans and replace with a short black skirt. Add pink high-heel stilettos."}, "accessories": "Gold cross necklace and large hoop earrings."}, "setting": {"environment": "Modern minimalist room with white walls, black seating area with pillows, and large gray tiled floor.", "modifications": "Add a small, elegant 'Keor' engraving or inlaid text on the floor near her feet, in a stylish font."}, "style": {"photography": "Realistic, high-resolution fashion photograph taken from a high angle. Sharp details on skin, hair, clothing, and floor tiles. Strong natural lighting with clear shadows.", "mood": "Confident and bold.", "composition": "Full-body high-angle shot emphasizing the figure and outfit."}, "full_prompt": "Photorealistic high-angle full-body portrait of a beautiful woman with dark hair in a high ponytail, wearing a bright red strapless tube top, short white skirt, and red high-heel stilettos. She stands on a large gray tiled floor looking up at the camera with a confident expression. Add elegant 'Keor' engraving on the floor near her feet. Modern minimalist interior with white walls and black seating in background, natural lighting, highly detailed skin, hair, and fabric textures."}
+```
+
+## Athletic Man Monochrome Studio Portrait
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic black-and-white studio portrait of a confident athletic man standing directly facing the camera with his arms folded across his chest.
+The man occupies approximately 75–80% of the vertical frame, cropped from mid-thigh upward. He wears a {argument name="clothing" default="fitted premium black turtleneck sweater"} with subtle fabric texture, perfectly tailored around the shoulders, chest, and arms. His physique is muscular yet elegant, with broad shoulders and defined arms visible throuHis head is slightly tilted to his right (viewer’s left), not perfectly straight, creating a natural confident pose. He maintains direct eye contact with the camera through calm, intense eyes. Expression is serious, composed, masculine, and sophisticated, with relaxed lips and a subtle contemplative look. No smile.
+
+Hair is neatly slicked back with a clean, polished finish and visible texture. Sharp jawline, clean-shaven face, refined facial features. Small stud earring in one ear.
+
+Camera is positioned straight in front of the subject at eye level. Medium portrait {argument name="focal length" default="85mm"}, creating a premium fashion-editorial look with natural facial proportions and slight background compression.
+
+Soft studio lighting from the front-left, producing gentle shadows along one side of the face while preserving skin texture and facial definition. High-end fashion photography lighting, balanced contrast, luxury magazine aesthetic.
+
+Background is a {argument name="background" default="seamless light gray-to-white studio backdrop"} with a smooth gradient, completely clean and uncluttered. No props, no furniture, no text, no graphics.
+
+Monochrome black-and-white color grading, ultra-sharp details, luxury fashion campaign style, premium editorial portrait, centered composition, professional studio photography, crisp focus on eyes, subtle depth, timeless elegance, minimalist aesthetic, 4:5 aspect ratio.
+```
+
+## Bunnies Detailing a Car
+
+> Fotogerçekçi, minimal araç görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A group of cute baby bunnies cleaning and polishing a {argument name="car color" default="[COLOR]"} {argument name="car model" default="[CAR MODEL]"}, some bunnies vacuuming the interior, others polishing the exterior with microfiber cloths, surrounded by colorful Easter eggs, cheerful spring atmosphere, soft natural lighting, high detail, ultra-realistic style, car detailing scene, 8k
+```
+
+## Editorial Smartphone Flash Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic editorial half body portrait, authentic smartphone photography, dynamic motion shot, captured on an iPhone 16 Pro Max, 48MP main camera, 24mm equivalent lens, HDR enabled, ultra-high-resolution 8K, subtle handheld movement, cinematic composition, premium luxury beauty campaign, direct on-camera flash combined with ambient light, natural motion blur, realistic optical imperfections, soft lens bloom, glowing camera flare, dreamy light leaks, authentic smartphone lens reflections, realistic sensor bloom, premium editorial photography. Subject: A stunning young woman with a soft feminine oval face, perfectly balanced facial proportions, naturally radiant complexion, healthy glow, realistic pores, subtle peach fuzz, flawless yet natural skin texture, delicate jawline, elegant long neck, naturally flushed pink cheeks, and refined feminine facial features. Face Details: Large almond-shaped {argument name="eye color" default="hazel-brown"} eyes with glossy reflections. Long, wispy lashes enhanced with thick layered black mascara. Soft straight brows with feathered individual hair strokes. softly highlighted bridge nose. Full naturally plump soft-pink lips featuring blurred edges, a soft matte finish, lighter ombré color around the outer lip line, and a well-defined cupid's bow. Slightly parted lips creating a calm, effortless expression. Direct eye contact toward the camera. Hair: Ultra-long, thick silky {argument name="hair color" default="jet-black"} hair extending below the bust with a precision butterfly layered haircut and soft U-shaped ends. Thick full straight bangs gently grazing the eyebrows. Luxurious salon blowout with an ultra-glossy glass-hair finish. Smooth roots transition seamlessly into feathered face-framing layers. Fine individual strands remain visible around the face, while natural flyaways and baby hairs catch the camera flash beautifully. Hair flows naturally from body movement with subtle lift from motion and airflow, creating a cinematic mid-motion hair swing with soft reflective highlights. Outfit: {argument name="outfit" default="minimalist fitted white ribbed crop tank top"} crafted from premium stretch cotton, naturally contouring the silhouette. Clean neckline highlighting the collarbones. Oversized white linen shirt casually slipping off one shoulder with soft natural folds. Thin layered gold necklace paired with large textured gold hoop earrings, maintaining a clean luxury editorial aesthetic.
+```
+
+## Pink Monochromatic Office Fashion Editorial
+
+> Minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A highly realistic conceptual fashion editorial photograph of a young woman standing beside a large office multifunction copier in a seamless monochromatic pink studio. The entire floor and background are the exact same matte bubblegum pink, creating an infinite studio cyclorama with no visible corners. The woman has a long haircut with natural shine, soft side bangs partially covering her forehead. She wears an oversized pastel pink short-sleeve plaid shirt dress made from lightweight cotton fabric. White over-the-knee socks with soft wrinkles around the knees and ankles. Black glossy leather Mary Jane shoes with silver buckles. She is bent forward approximately 90 degrees at the waist, creating a slouched, exhausted posture. Her left cheek rests directly on the flatbed scanner glass of the photocopier, compressing her face slightly. Her expression is emotionally detached, tired, blank, almost melancholic. Eyes looking directly toward the camera with minimal emotion. Her right arm hangs naturally downward into the open lower paper tray of the copier, fingers loosely touching the paper compartment. Left arm is hidden behind her body, naturally supporting the leaning pose. The industrial office copier occupies nearly half the frame. Scanner lid remains open about 70 degrees. Multiple pastel sticky notes (light blue and pale yellow) are attached randomly across the machine. Small colorful fluffy pom-pom decorations sit on top near the scanner hinge. Several white A4 sheets of paper lie scattered randomly across the pink floor in the foreground. One paper stack is partially open with colorful printed documents visible. Composition feels intentionally awkward and surreal, combining office life with fashion editorial aesthetics. Camera positioned at approximately waist height, perfectly vertical, no tilt. Medium full-body framing from shoes to slightly above the copier lid. Camera distance around 2.5–3 meters. Subject positioned slightly left of center while copier dominates the right side of the frame. Shot using a full-frame camera with a 50mm lens for natural perspective. Aperture f/5.6 to maintain sharpness across both model and copier. ISO 100. 1/160 shutter speed. Soft diffused studio lighting using one giant overhead softbox combined with a large frontal soft source, producing almost shadowless illumination. Extremely even lighting with smooth transitions, no harsh highlights. Very soft reflected fill from both sides. Colors are pastel but highly saturated. Bubblegum pink dominates the entire image. Neutral beige office copier creates visual contrast. Skin tones remain natural with soft warm undertones. Editorial fashion photography inspired by modern Korean magazine campaigns, minimalist conceptual art, absurd everyday surrealism, contemporary commercial photography. Ultra-clean studio environment. Matte surfaces. Slight realistic texture visible on copier plastic and clothing fabric. High-end beauty retouching while preserving realistic skin texture and fabric detail. Sharp focus across the image. Moderate depth of field. No motion blur. Premium color grading with subtle Kodak Portra softness mixed with modern digital editorial processing. Slight magenta bias. Soft contrast. Gentle highlight roll-off. Muted blacks. Natural skin rendering. Fine almost invisible analog film grain (3–5%). Minimal digital noise. No compression artifacts. Ultra-realistic. Museum-quality commercial photography. Hyper-detailed. 8K resolution. Camera & Composition Camera height: waist level (≈100 cm) Lens: 50mm Full Frame Angle: straight-on Tilt: 0° Perspective: natural Framing: medium full-body Aspect Ratio: 2:3 portrait Subject occupies ≈40% of frame Copier occupies ≈50% Empty pink negative space on the left Lighting Giant overhead softbox Large frontal diffusion panel White reflectors on both sides Soft wrap-around light No hard shadows Even illumination Studio cyclorama Color Palette Bubblegum Pink (#F28DB6) Soft Beige Copier Pastel Blue Sticky Notes Pale Yellow Sticky Notes White Socks Glossy Black Shoes Natural Skin Tone Atmosphere surreal office life emotionally detached deadpan expression contemporary fashion campaign minimalist absurdism quiet loneliness playful but melancholic Korean editorial aesthetic clean studio conceptual realism Texture soft cotton fabric matte painted floor smooth copier plastic subtle skin pores realistic paper texture slight fabric wrinkles clean reflections Color Grading Kodak Portra inspired soft contrast lifted blacks pastel saturation creamy highlights warm skin tones subtle magenta cast premium editorial look Image Quality Ultra photorealistic Hyper detailed 8K HDR crisp focus realistic skin natural shadows extremely clean image fine film grain 3% minimal digital noise Negative Prompt cartoon, anime, CGI, illustration, painterly, low quality, blurry, oversharpened, overexposed, underexposed, distorted anatomy, extra limbs, duplicated objects, incorrect perspective, harsh shadows, strong vignette, heavy film grain, watermark, logo, text, jpeg artifacts, plastic skin, unrealistic colors, fisheye lens, wide-angle distortion, motion blur, low resolution, cluttered background, dramatic lighting, glossy floor reflections.
+```
+
+## Studio Portrait with Finger Heart Gesture
+
+> Minimal, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Professional studio portrait, using the face and likeness from the uploaded photo, subject making a {argument name="gesture" default="finger heart gesture"} with one hand raised near chest height, thumb and index finger forming a small heart shape, warm friendly smile, {argument name="outfit" default="casual black outfit"}, soft even studio lighting, {argument name="background" default="clean neutral gray background"}, sharp focus on face and hand, natural skin texture, high-end editorial photography, consistent facial identity preserved from the uploaded photo, vertical portrait format, high resolution
+```
+
+## High-Angle Korean Street Style Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Fashion lifestyle portrait shot from extreme ground-level low angle looking dramatically upward, young East Asian woman with {argument name="hair style" default="short wavy bob haircut"}, wind-blown hair with one strand crossing face while one eye makes sharp direct eye contact with camera, {argument name="makeup" default="bold red lipstick"} as single makeup accent, wearing fitted white t-shirt tucked into {argument name="skirt" default="high-waisted pink denim mini skirt"}, delicate gold chain necklace, standing against urban chain-link fence with building wall edge visible, vast deep electric blue sky dominating upper two-thirds of frame making her tower dramatically against it, utility pole visible at edge of background, strong directional midday sunlight, saturated electric blue sky color grade, pink skirt warmed slightly for contrast pop, vertical 4:5 composition, Korean street style editorial photography --ar 4:5 --v 6
+```
+
+## Photorealistic Fashion Model Summer Variations
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Don't change her face—keep her original identity 100% authentic with perfect facial symmetry, preserving every facial feature exactly as in the reference. A stunning youthful woman with fair porcelain skin, soft blush, natural pink lips, large expressive grey-brown eyes with long curled lashes, defined eyebrows, and light freckles across the cheeks and nose. Her {argument name="hair" default="light golden-brown hair"} is styled in a loose low messy bun with soft face-framing strands naturally blowing in the breeze. She wears elegant butterfly-and-flower chain earrings, layered pearl and twisted gold chain necklaces, and a luxurious silky satin {argument name="brand" default="Louis Vuitton"} monogram shirt featuring a dreamy sky-and-mountain print in soft blue, white, and warm orange tones with a relaxed open collar. The scene takes place outdoors beneath a {argument name="background" default="vibrant deep-blue summer sky with fluffy white clouds"}, illuminated by bright natural midday sunlight that creates soft, flattering shadows and realistic skin highlights. Ultra-realistic DSLR photography with shallow depth of field, crisp focus, cinematic color grading, natural skin texture, subtle wind movement, premium fashion editorial aesthetic, 85mm lens, f/1.8, HDR, 8K resolution.
+Create four natural variations while maintaining identical identity, outfit, hairstyle, accessories, lighting, and background: (1) a calm front-facing selfie with a soft neutral expression looking directly into the camera, (2) a playful selfie with one eye winking, tongue slightly out, and a raised peace sign close to the face, (3) a graceful three-quarter side profile while gently touching her hair near the butterfly earring and gazing into the distance, and (4) an over-the-shoulder pose holding a bouquet of pastel pink and cream flowers, smiling softly toward the camera. Maintain consistent character identity across all images with photorealistic quality, realistic skin, natural wind-blown hair, luxury fashion styling, and a bright, airy summer atmosphere.
+```
+
+## Fashion Editorial Grid Portrait
+
+> Minimal, lüks moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Editorial four-panel portrait grid, using the face and likeness from the uploaded photo, model wearing a {argument name="clothing" default="plain white ribbed tank top"}, {argument name="hair style" default="sleek wet-look hair"} pulled back tightly with a natural hairline, soft clean studio lighting against a {argument name="background" default="neutral beige-white backdrop"}, four different angles: front-facing close-up portrait, three-quarter body shot, slight side-angle close-up, and over-the-shoulder side profile shot, minimal skincare-fresh makeup, dewy natural skin, neutral relaxed expression, high-end fashion campaign aesthetic, sharp focus, soft even shadows, consistent identity and facial features preserved across all four panels, high resolution photography
+```
+
+## Luxury Fashion Editorial Male Portrait
+
+> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an ultra-realistic luxury fashion editorial portrait of a lean athletic {argument name="subject" default="European man"}, approximately {argument name="age range" default="22 to 30 years old"}, with a long oval face, a sharp jawline, fair neutral skin with a soft matte finish, smooth editorial-quality texture with natural pores, medium-thick groomed eyebrows, a straight refined nose, medium-full relaxed lips, and a clean-shaven face. His medium chestnut-brown hair is styled in a sleek side part, combed back with subtle natural volume and a light satin shine. He wears oversized geometric luxury sunglasses with thick matte {argument name="color" default="emerald-green"} acetate frames and dark smoke polarized lenses, giving the portrait a bold, contemporary statement.
+
+Dress him in an oversized forest-green crewneck sweatshirt made from premium heavyweight cotton fleece with a relaxed luxury fit, layered over a white crew-neck T-shirt with only a minimal portion of the collar visible. Pose him slightly leaning forward toward the camera with his head gently tilted toward camera-right. His eyes remain hidden behind the sunglasses while his expression is calm, confident, effortless, and subtly playful.
+
+Photograph the subject inside a professional studio against a seamless soft warm-white matte background with a clean, minimal aesthetic. Use large softbox beauty lighting positioned 45 degrees to camera-left, complemented by a subtle fill light to create soft diffused illumination, low-to-medium contrast, clean soft shadows, and evenly lit neutral backgrounds.
+
+Compose the image as a tight head-and-shoulders portrait in a vertical 4:5 aspect ratio from eye level using an off-center editorial composition. Capture it as if shot on a Sony A7R V with an 85mm f/1.4 GM lens at f/2.0, 1/200 second shutter speed, and ISO 100 for exceptional sharpness and shallow depth of field.
+
+Use a refined color palette dominated by emerald green, forest green, warm white, charcoal black, natural skin tones, and soft brown hair. Apply clean commercial luxury color grading with medium contrast, bright controlled highlights, soft neutral blacks, and rich greens while maintaining realistic skin tones.
+
+Finish with premium magazine-quality retouching that preserves natural skin texture and pores, high clarity, wide dynamic range, zero visible noise, and flawless commercial quality. The overall aesthetic should evoke the visual language of luxury designer campaigns inspired by Gentle Monster, Jacquemus, Bottega Veneta, CELINE, Prada, and Vogue Hommes. Produce an ultra-photorealistic, commercial-ready 8K image with a clean, premium editorial look.
+
+Negative prompt: low quality, low resolution, AI artifacts, plastic skin, overprocessed face, watermark, logo, text, noise, motion blur, distorted anatomy, extra limbs, oversaturated colors.
+```
+
+## Woman with Giant Plush Mascot
+
+> Stüdyo ışıklı kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+studio portrait, young woman sitting cross-legged, hugged by giant white plush mascot doll with black smiling face, messy bun with {argument name="hair accessory" default="black bow"}, {argument name="clothing" default="oversized black graphic tee"} with pastel cartoon print, denim shorts, white socks, white sneakers, cream beige backdrop, soft studio lighting, commercial photography, warm tones --ar 4:5 --stylize 250 --v 6
+```
+
+## High Fashion Sherpa Coat Editorial
+
+> Minimal moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject" default="stylish skinhead man"} from the reference, poses in a high-fashion aesthetic, wearing an {argument name="outfit" default="oversized, textured sherpa coat featuring a bold violet and orange color-blocked design"}. The subject is positioned against a {argument name="backdrop" default="vibrant, seamless gradient backdrop shifting from warm magenta to golden yellow"}, creating a clean studio isolation effect. Soft, diffused lighting wraps around the subject’s facial features, emphasizing subsurface scattering on the skin while minimizing harsh shadows. The thick, tactile pile of the synthetic fleece absorbs light, providing a rich contrast to the translucent, reflective surface of the rose-colored lenses. The composition is a sharp, centered portrait that prioritizes saturated color harmony and minimalist visual impact.
+
+* Style: High-fashion studio photography, editorial portraiture
+
+* Key elements: Color-blocked sherpa coat, rose-tinted sunglasses, fade haircut, gradient backdrop
+
+* Lighting: Soft-box diffused, front-facing, warm color temperature
+
+* Camera: Medium close-up, 85mm lens, eye-level angle
+```
+
+## Rugged Male Outdoor Portrait
+
+> Sinematik, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Clean cinematic outdoor lifestyle portrait of a {argument name="subject" default="young rugged male figure"} standing in three-quarter angle, head bowed slightly downward and turned to the side, gaze cast down with a calm, quietly contemplative expression. He has voluminous dark curly hair with natural texture and volume, tousled and full. A full well-groomed dark beard and mustache cover his jaw and cheeks. He wears a {argument name="clothing" default="dark navy-black technical hooded jacket/anorak"} — structured and outdoorsy with a relaxed hood resting behind the neck, clean minimal design with a small zippered chest pocket detail, both hands tucked casually into the front pockets. Dark olive-green trousers visible at the bottom of the frame, with a hint of a light-colored base layer peeking at the waist. He stands on a sandy, gravelly outdoor ground surface. Directly behind him, a {argument name="vehicle" default="rugged vintage off-road vehicle"} — a classic boxy 4x4 SUV in dark forest green with a white roof and roof rack — is parked and softly blurred, suggesting an adventure or overlanding lifestyle setting. The background beyond the vehicle shows soft blurred dark green trees and foliage, suggesting a forest or wilderness campsite location. The lighting is bright, natural, and directional — strong outdoor daylight from the upper right catching his hair, forehead, and the jacket shoulder in warm natural highlights, with soft natural shadow across the rest of the face and body. Color palette: dark navy jacket, olive green trousers, warm natural skin tones, muted forest green vehicle and background, warm sandy ground tones. Photography style: outdoor adventure lifestyle editorial, clean natural light, 85mm lens, shallow depth of field with vehicle and background softly blurred, photorealistic, 8K.
+Use the provided face reference image for all facial details — bone structure, eyes, brow, nose, jawline, beard, and skin tone should be taken entirely from the reference photo. Apply only the downward contemplative gaze and bright natural outdoor lighting on top of the reference face.
+```
+
+## Modern Luxury Mansion Architecture
+
+> Fotogerçekçi, sinematik mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra realistic modern luxury mansion, grand architectural design, large floor-to-ceiling glass windows, white marble facade, warm golden sunlight, landscaped garden, infinity pool, luxury driveway with a premium sports car, cinematic composition, highly detailed textures, realistic reflections, HDR photography, 8k quality, luxury lifestyle aesthetic, vibrant colors, professional real estate photography, centered composition, square format, 1080x1080 Ultra realistic luxury mansion at night, black stone and dark wood exterior, dramatic cinematic lighting, glowing interior lights through large glass walls, reflecting infinity pool, modern minimalist architecture, wet driveway reflections, moody atmosphere, luxury sports car silhouette, ultra detailed textures, photorealistic, HDR, 8k quality, luxury real estate photography, centered composition, square format, 1080x1080.
+```
+
+## Handcrafted Fashion Graphite Sketch
+
+> Minimal, elle çizilmiş moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-premium handcrafted fashion portrait illustration blending {argument name="aesthetic" default="elegant semi-realistic anime aesthetics"} with expressive fine-art graphite sketching. Delicate, confident pencil linework merges seamlessly with refined digital painting, featuring soft painterly skin transitions, luminous porcelain complexion, natural rosy blush, glossy lips, highly expressive crystal-clear eyes, and ultra-detailed individual hair strands rendered with loose flowing curls and wispy flyaway hairs. Clean manga-inspired facial construction combines with luxury editorial fashion illustration, refined anatomy, graceful proportions, and sophisticated minimalist composition. Crisp yet organic ink contours gradually dissolve into subtle graphite construction lines and unfinished sketch marks around the edges, creating an authentic hand-drawn appearance. Smooth painterly rendering is balanced with visible pencil texture, gentle cross-hatching, and delicate shading. {argument name="color palette" default="Warm ivory, cream, peach, soft coral, muted beige, warm brown, and subtle charcoal tones"} dominate the palette, with {argument name="lighting" default="soft diffused studio lighting"}, elegant highlights, and natural shadow transitions. Minimal uncluttered background on textured fine-art paper with faint sketch traces, emphasizing timeless beauty, contemporary editorial elegance, and museum-quality mixed-media illustration. Ultra-detailed, handcrafted, refined, sophisticated, expressive, soft, luxurious, non-photorealistic.
+```
+
+## Cinematic Intense Gym Session Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic close-up shot of a {argument name="subject" default="fit young man lifting heavy dumbbells"} in an intense gym session, {argument name="attire" default="shirtless, wearing black joggers and wrist wraps"}. His muscles are fully engaged—veins visible across his arms, sharply defined abs, chest, and shoulders under strain. His messy medium-length dark hair is slightly damp with sweat, partially covering his eyes, giving a focused, determined expression. One frame captures him mid-rep during a dumbbell curl, biceps flexed at peak contraction.
+
+The gym environment is {argument name="lighting" default="dimly lit with dramatic overhead lighting"}, creating strong shadows and highlights that sculpt his physique. Sweat glistens on his skin, emphasizing realistic texture and muscle definition. Blurred background with gym equipment like racks and plates faintly visible. Subtle haze in the air for a cinematic atmosphere. Shallow depth of field, editorial fitness photography style, ultra-realistic, natural but high contrast color grading. Face 100% same as reference photo.
+```
+
+## Urban Night Suit Portrait
+
+> Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject" default="striking middle-aged man"} with an intense, direct gaze looks slightly downward toward the lens, his strong jawline framed by a thick, meticulously groomed beard peppered with subtle hints of lighter brown and gray. His dark brown, wavy hair is styled upward with natural volume and texture, featuring delicate flyaways that catch the ambient rim light. He wears glossy tortoiseshell square-framed eyeglasses, the smooth acetate catching sharp specular reflections from nearby light sources. He is dressed sharply in a {argument name="suit" default="rich caramel-brown tailored suit jacket crafted from a heavy, textured fabric resembling wool or felt"}, layered cleanly over a crisp white collared dress shirt and a solid black tie with a subtle weave. He is positioned outdoors in a {argument name="setting" default="classic European urban street setting at night"}, with a grand, ornately detailed stone building featuring tall, curved bay windows and arched ground-floor doorways looming in the left background. To his right, the environment opens up to a receding city street lined with warmly glowing, out-of-focus streetlamps. The atmosphere is defined by dramatic, high-contrast directional lighting originating from the right, which casts intense, warm amber and sodium-vapor yellow highlights across the right side of his face, the frame of his glasses, and his jacket lapel, while plunging the left side of his features into deep, cinematic shadows in a classic chiaroscuro effect. This sophisticated, moody color profile seamlessly balances the rich earth tones of his attire with the golden luminescence of the urban night, captured with a shallow depth of field that keeps his facial features in razor-sharp focus while melting the distant street architecture and lights into a soft, glowing bokeh, reflecting the technical aesthetic of modern high-resolution low-light street portraiture, all framed in a 4:5 aspect ratio.
+```
+
+## Urban Bridge Lifestyle Photography
+
+> Şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Wide urban lifestyle shot, woman in {argument name="outfit" default="deep blue ribbed tank top"} standing on or near {argument name="setting" default="industrial steel bridge"}, long dark hair blown dramatically by wind, slim blue-tinted sunglasses, confident upward chin tilt, full steel lattice structure and blue sky visible in background with slight blur, strong directional sunlight, {argument name="color grade" default="electric blue"} color grade, negative space in sky for caption text, vertical 4:5 composition --ar 4:5 --v 6
+
+Close-up lifestyle portrait, woman with long wind-blown dark hair crossing her face, sharp direct gaze through slim rectangular blue-tinted sunglasses, warm glowing skin, deep blue ribbed tank top strap visible at shoulder, blurred blue steel structure and sky background, strong directional sunlight, electric blue color grade, shallow depth of field, vertical 4:5 --ar 4:5 --v 6
+
+Extreme close-up beauty portrait, woman's face with wind-blown dark hair strands crossing cheek, sharp direct gaze through slim silver-frame sunglasses with blue mirror lenses reflecting sky and steel structure, warm sun-kissed skin texture visible, strong directional sunlight, cool electric blue color grade, shallow depth of field, vertical 4:5 --ar 4:5 --v 6
+```
+
+## Korean Model Fashion Studio Editorial
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-photorealistic luxury fashion editorial, premium studio campaign, a beautiful young {argument name="model description" default="Korean woman"} with flawless porcelain skin, delicate facial features, naturally glossy lips, expressive almond-shaped eyes, and long voluminous soft-wave dark hair. She wears an elegant {argument name="outfit" default="deep mocha-brown satin halter-neck draped blouse with luxurious fluid silk texture, paired with impeccably tailored high-waisted wide-leg chocolate trousers"}, pointed dark-brown leather stilettos, a minimalist luxury wristwatch, delicate gold earrings, and carries a structured premium dark leather handbag. She is captured in a powerful full-body confident runway walk directly toward the camera. One hand is casually inside the trouser pocket while the other naturally holds the handbag. Long graceful stride, straight posture, relaxed shoulders, elongated neck, confident fashion-model body language, subtle editorial expression, calm luxury attitude, eyes looking slightly upward and away from the camera, cinematic elegance. Shot inside a minimalist premium mocha luxury photography studio with a {argument name="background" default="seamless matte brown infinity backdrop"}, polished reflective floor, subtle atmospheric haze, and a perfectly centered warm circular spotlight glow behind the model creating a luxurious halo effect. The environment is clean, uncluttered, and highly realistic with no props except the handbag. Lighting: large overhead octabox as key light, soft front beauty fill, warm golden backlight creating a subtle halo around the hair, gentle rim lighting defining the silhouette, realistic soft shadows, premium commercial studio lighting, luxury perfume campaign aesthetic. Color grading: rich mocha brown palette, warm bronze highlights, deep chocolate shadows, cinematic HDR contrast, natural skin tones, subtle filmic richness, premium Vogue editorial look, extremely realistic reflections and fabric texture. Camera: full-body vertical composition, eye-level perspective, 85mm lens, f/2.8, shallow depth of field, razor-sharp facial details, ultra-clean skin texture, realistic hair strands, physically accurate fabric folds, luxury commercial fashion photography. Hyper-realistic, ultra-detailed, true-to-life, 8K HDR, professional fashion photoshoot, Vogue cover quality, Hasselblad medium-format realism, flawless anatomy, natural proportions, premium luxury campaign, no text, no watermark, no logo, no extra people.
+```
+
+## Luxury Mediterranean Menswear Editorial Portrait
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an ultra-realistic luxury lifestyle fashion editorial portrait of a Mediterranean man {argument name="age range" default="between 22 and 30"} years old with a lean, athletic build. He has a defined oval face with a sharp jawline, light olive skin featuring natural matte texture with subtle sunlit highlights, thick masculine eyebrows, a straight nose, natural matte lips, and light designer stubble. His hair is dark brown, styled into a short textured quiff with soft natural volume and a slightly windswept matte finish. He wears matte black rectangular luxury sunglasses with dark polarized lenses, looking confidently toward the camera through them with a calm, composed expression that conveys understated confidence.
+
+He is photographed from the waist up, leaning slightly forward with his arms naturally extended, while his head tilts subtly downward. He wears a {argument name="clothing" default="premium heavyweight off-white crewneck sweatshirt"} with a relaxed tailored fit underneath a light beige washed cotton twill overshirt worn open. No accessories are visible, reinforcing a clean, minimalist aesthetic.
+
+The setting is {argument name="setting" default="an open coastal viewpoint"} beneath a vast, clear deep-blue sky with only a few minimal clouds. The background is intentionally uncluttered, featuring expansive negative space that emphasizes the simplicity and elegance of the composition. The portrait is framed asymmetrically with a slightly low camera angle, allowing the dramatic blue sky to dominate much of the image while maintaining a refined editorial balance.
+
+The scene is illuminated by bright natural midday sunlight coming from the high front-left, producing crisp natural shadows, medium-high contrast, and a subtle daylight rim light that cleanly separates the subject from the background. The overall atmosphere feels fresh, relaxed, confident, effortlessly stylish, and distinctly modern.
+
+Photographed on a Sony A1 II with a Sony FE 50mm f/1.2 GM lens at f/2.8, 1/2000 second shutter speed, ISO 100, in a 4:5 portrait aspect ratio. Apply premium luxury lifestyle campaign color grading with slightly warm tones, clean contrast, bright but controlled highlights, deep natural blacks, soft realistic saturation, and wide dynamic range. Preserve realistic skin texture with high-end editorial retouching, maintaining natural detail and clarity without an artificial appearance.
+
+The overall aesthetic should resemble a luxury menswear campaign inspired by Zegna, Brunello Cucinelli, Theory, COS, and Vogue Hommes, emphasizing quiet luxury, minimal fashion, modern masculine elegance, coastal sophistication, designer eyewear, natural sunlight, and commercial-ready 8K photorealistic quality.
+
+Negative prompt: low quality, AI artifacts, plastic skin, oversharpening, watermark, text, noise, extra limbs, bad anatomy, cartoon, anime, oversaturated colors.
+```
+
+## Cinematic Male Street Portrait
+
+> Sinematik, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject" default="handsome man in his early thirties"} with a serious, contemplative expression gazes intensely off-camera to his left with a subtle squint. His thick, dark brown hair is volumized and swept back, featuring a natural texture with visible flyaways and slight frizz catching the light around the edges. His face is defined by rugged, dense medium-length stubble that darkens naturally around his mustache and chin. He is dressed in a {argument name="clothing" default="dark grey marled crew neck sweater layered under a glossy, slightly stiff black leather jacket"} featuring a structured, pointed collar and a distinct silver snap button on the right chest pocket flap. His shoulders are angled subtly in a confident, chest-up posture. Behind him, the shallow depth of field softly blurs an {argument name="background" default="architectural midground and background, revealing out-of-focus whitewashed concrete walls"} and indistinct recessed dark structural geometry. Diffused, cool-toned natural daylight illuminates the scene, casting soft, realistic shadows beneath his strong jawline and the jacket collar, while producing sharp, bright specular highlights along the sleek, reflective shoulders and lapels of the leather jacket. The dominant color profile relies on the stark, moody contrast between deep blacks, textured charcoal greys, warm natural skin tones, and the bright, muted whites of the background, creating a dramatic, cinematic atmosphere. Captured with an 85mm portrait lens to achieve a shallow depth of field, the hyper-sharp focal plane rests precisely on his facial features and the jacket collar, embodying high-end editorial street photography with a realistic, crisp aesthetic, framed in a 2:3 aspect ratio.
+```
+
+## Moody Introspective Hoodie Portrait
+
+> Sinematik, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A moody cinematic album-cover style portrait of a {argument name="subject" default="young male figure"} standing beside a large window, head bowed downward and gaze cast down — expression quiet, withdrawn, and deeply lost in thought, as if absorbed entirely in music and disconnected from the world around him. He wears large over-ear black wireless headphones, positioned securely over his ears with the visible headband and ear cup detail rendered in clean product-level clarity. His hair is {argument name="hair style" default="medium-length, dark brown, naturally wavy and tousled"}, falling forward across his forehead and partially obscuring one eye. He wears a {argument name="clothing" default="soft heather-grey pullover hoodie"}, unzipped or crew-style, the hood relaxed behind his neck, drawstrings hanging loosely at the chest. A thin dark audio cable is visible trailing down from the headphones toward the lower frame. He stands beside a large floor-to-ceiling window — vertical window frame visible on the left edge of the composition — with a blurred nighttime city skyline visible through the glass, soft out-of-focus warm amber and white building lights scattered throughout the darkness outside. The overall lighting is cool, moody, and cinematic — deep blue-grey ambient tones dominate the entire image, with only soft cool light from the window gently illuminating the side of his face and headphones, while the rest of the frame remains in deep atmospheric shadow. Color palette: deep cool blue-grey, muted charcoal hoodie, soft warm bokeh city lights in background, cool skin tones. Photography style: cinematic mood-board album cover aesthetic, introspective youth culture photography, 50mm lens, shallow depth of field with city lights blurred, photorealistic, 8K. Use the provided face reference image for all facial details — bone structure, eyes, brow, nose, jawline, and skin tone should be taken entirely from the reference photo. Apply only the downward introspective gaze, headphones, and cool moody window lighting on top of the reference face.
+```
+
+## Luxury Rooftop Golden Hour Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use my reference image only for facial identity and facial features. Generate an ultra-photorealistic lifestyle portrait of the same woman with identical facial structure, expression, hairstyle, and natural beauty. She is standing outdoors on a {argument name="location" default="modern rooftop terrace"} during golden hour, wearing a clean, premium-quality fitted {argument name="outfit" default="white crew-neck T-shirt"} (instead of a crop top), with a relaxed grey pinstripe overshirt casually draped off one shoulder. She wears minimalist round black sunglasses with thin silver metal frames, a delicate silver pendant necklace, and her long dark wavy hair falls naturally over both shoulders with subtle movement from a light breeze. The background features a warm sunset sky with soft dramatic clouds, lush green trees, and a small potted palm, softly blurred with creamy bokeh. Warm golden sunlight creates natural rim lighting around her hair and soft highlights on her face while maintaining realistic skin texture. She faces the camera directly with a subtle closed-mouth smile, relaxed posture, shoulders slightly angled, creating an effortless {argument name="aesthetic" default="luxury lifestyle"} aesthetic. Photography: Shot on a Sony A7R V, 85mm GM lens, f/1.8, ISO 100, 1/500s, shallow depth of field, HDR, true-to-life color science, cinematic golden-hour lighting, realistic shadows, natural skin pores, detailed hair strands, authentic fabric texture, premium editorial fashion photography, luxury Instagram campaign quality, ultra-detailed, 8K, photorealistic, vertical 4:5 composition. Negative Prompt: cartoon, CGI, AI artifacts, plastic skin, excessive skin smoothing, beauty filter, over-sharpening, unrealistic eyes, distorted hands, extra fingers, asymmetrical face, low resolution, blurry, noise, oversaturated colors, exaggerated makeup, watermark, text, logo, duplicate features, deformed anatomy.
+```
+
+## Shy Studio Fashion Portrait
+
+> Minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "type": "image_prompt",
+  "description": {
+    "subject": {
+      "identity": "{argument name="subject name" default="Madison Beer"}",
+      "appearance": {
+        "hair": "Medium-length dark hair secured with a silver hair clip on the left side, naturally falling with a few loose strands framing her face.",
+        "expression": "Looking downward with a subtly shy, soft, and gentle expression.",
+        "accessories": [
+          "Silver earrings on the left ear, including a hoop earring",
+          "Silver hair clip"
+        ]
+      }
+    },
+    "outfit": {
+      "top": "White short-sleeve button-up shirt featuring a heart-shaped chest cutout. The shirt is slightly cropped, revealing the midriff and navel.",
+      "bottom": "Navy blue and white plaid pleated mini skirt.",
+      "belt": "Black leather belt with metal eyelets, a decorative silver floral-emblem buckle, and a long hanging strap."
+    },
+    "pose": {
+      "body": "Standing facing forward with a relaxed posture.",
+      "head": "Slightly tilted downward, gaze directed down and slightly to the side.",
+      "right_hand": "Raised gently, fingers lightly touching her hair near the temple.",
+      "left_hand": "Resting naturally against her thigh.",
+      "legs": "Slightly apart, visible from the upper thighs downward.",
+      "overall_feeling": "A candid, spontaneous moment conveying quiet shyness."
+    },
+    "environment": {
+      "location": "Minimalist photography studio.",
+      "background": "Clean seamless light lavender/pastel purple backdrop that isolates the subject."
+    },
+    "lighting": {
+      "type": "Soft professional studio lighting.",
+      "description": "Evenly balanced illumination that gently defines facial features while revealing the texture of the clothing with natural contrast and controlled highlights."
+    },
+    "composition": {
+      "framing": "Medium shot, framed from the knees to the top of the head.",
+      "camera_angle": "Eye-level.",
+      "focus": "Eyes in perfect focus with consistent sharpness across the subject."
+    },
+    "mood": {
+      "atmosphere": "Casual, intimate, aesthetically harmonious, and subtly alternative.",
+      "emotion": "Quiet confidence mixed with gentle shyness."
+    },
+    "technical": {
+      "camera": {
+        "lens": "85mm prime lens",
+        "aperture": "f/4",
+        "shutter_speed": "1/200s",
+        "iso": "100"
+      },
+      "style": "High-fidelity studio portrait photography with realistic color reproduction and balanced dynamic range.",
+      "quality": [
+        "Ultra-high-definition skin and fabric textures",
+        "Critical subject sharpness",
+        "Controlled depth of field",
+        "Clean background separation",
+        "Noise-free image",
+        "Natural skin rendering"
+      ],
+      "aspect_ratio": "9:16"
+    },
+    "negative_prompt": [
+      "low resolution",
+      "blur",
+      "motion blur",
+      "noise",
+      "overexposure"
+    ]
+  }
+}
+```
+
+## Colossal Product Advertising Visual
+
+> Fotogerçekçi, sinematik şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A colossal {argument name="product" default="luxury sneaker"} naturally integrated into {argument name="location" default="a busy city square"}, hovering low above the ground/water with realistic scale, accurate perspective, soft contact shadows, reflected light, environmental reflections on the product surface, people and vehicles reacting below, cinematic advertising composition, hyper-realistic photography, ultra-detailed materials, dramatic lighting, vibrant color grading, high-resolution commercial render.
+```
+
+## Sophisticated Dark Editorial Portrait
+
+> Sinematik, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic, high-end editorial portrait series featuring a {argument name="subject" default="young man with dark, shoulder-length hair and light stubble"}, dressed in a {argument name="outfit" default="sharp black button-down shirt"}. The images capture a range of contemplative moods and professional poses, set against a {argument name="background" default="stark, solid black background"} that emphasizes the dramatic lighting and refined aesthetic. The composition utilizes intimate, tight framing to focus on the subject's expressive features, incorporating varied hand gestures—such as resting under the chin, touching the temple in a thoughtful pose, or adjusting the collar—to create a sophisticated, commercial-ready look perfect for a fashion magazine or brand advertisement.
+```
+
+## Luxury Mediterranean Fashion Editorial
+
+> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+an ultra-realistic luxury lifestyle fashion editorial portrait of a lean athletic {argument name="ethnicity" default="Mediterranean man"} in his 20s, embodying contemporary quiet luxury with a confident, relaxed, sophisticated, and effortless presence. He is casually leaning against a modern waterfront railing on a coastal promenade overlooking a large suspension bridge and metropolitan skyline. His left arm rests naturally on the railing while his right hand is tucked into the pocket of his warm ivory tailored relaxed-fit trousers. His head is turned slightly toward the horizon, looking away from the camera with a calm, self-assured expression. He has an oval face with a defined jawline, light olive skin with a healthy natural glow, and premium editorial skin retouching that preserves realistic pores and texture. His eyebrows are thick and naturally shaped, his lips have a soft matte natural finish, and he is clean-shaven. His medium-length dark chocolate brown hair features naturally defined curls with soft movement and a healthy matte finish. His eyes are partially hidden behind minimal black geometric luxury designer sunglasses with dark polarized lenses and matte acetate frames. He wears a {argument name="shirt type" default="tailored black ribbed knit polo shirt"} made from premium stretch cotton knit, paired with {argument name="pants color" default="warm ivory tailored trousers"}. Complete the look with a stainless steel luxury sports watch and a fine silver chain featuring a minimalist geometric pendant, creating a refined, high-end resort menswear aesthetic. The background showcases a calm deep blue sea, a softly blurred suspension bridge, and a bright blue sky filled with scattered cumulus clouds. Use a shallow depth of field with natural background compression to separate the subject from the environment while maintaining the elegance of the waterfront setting. Light the scene with warm golden hour sunlight coming from camera-right, creating soft cinematic shadows and a subtle warm rim light along the hair and shoulders. Compose the image in a vertical 9:16 portrait orientation with a waist-up crop, using a slightly below eye-level camera angle and a balanced rule-of-thirds composition that leaves elegant negative space for the skyline and sky. Capture the image as if shot on a Sony A1 II with an FE 85mm f/1.4 GM II lens at f/2.0, 1/1600s, ISO 100. Apply luxury travel editorial color grading with warm tones, refined medium-high contrast, soft golden highlights, deep yet detailed shadows, natural premium saturation, high clarity, wide dynamic range, and professional lens correction. Preserve authentic skin texture while delivering commercial-grade luxury beauty retouching. The overall aesthetic should resemble premium campaigns from Brunello Cucinelli, Ralph Lauren Purple Label, Tom Ford, Zegna, Loro Piana, and Vogue Hommes, delivering an aspirational waterfront fashion portrait with cinematic realism, quiet luxury, and commercial-ready 8K quality.
+```
+
+## Ethereal Cinematic Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"Poetic cinematic close-up portrait of a {argument name="subject" default="young woman"} partially obscured by {argument name="flower color" default="soft pink"} blossoms and petals in the foreground.",
+ "subject_details": {
+ "appearance": "Young woman, expressive green eyes, calm introspective expression, natural beauty",
+ "skin_texture": "Ultra-realistic skin texture",
+ "apparel": "Shimmering {argument name="dress color" default="rose-gold"} high-neck dress that catches warm sunlight"
+ },"composition_and_framing": {
+ "framing": "Close-up, face in sharp focus through gaps in the flowers",
+ "foreground": "Soft pink blossoms and petals, soft blur",
+ "background": "Deep blue sky, creamy bokeh",
+ "depth": "Shallow depth of field"
+ },
+ "lighting_and_color": {
+ "lighting_source": "Golden-hour lighting",
+ "effects": "Delicate shadows of petals across skin, dress catching sunlight","palette": "Pastel pinks, warm peach tones, rose-gold, deep blue"
+ },
+ "atmosphere_and_style": {
+ "mood": "Romantic spring atmosphere, ethereal, poetic",
+ "style": "Editorial fashion photography",
+ "grading": "Cinematic color grading"
+ },
+ "technical_specs": {
+ "quality": "8K resolution, high detail",
+ "visuals": "Ultra-realistic"
+ }
+```
+
+## Black and White Editorial Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A fine art black-and-white editorial portrait of a stylish young woman wearing an {argument name="blazer style" default="oversized black blazer"}, {argument name="shirt style" default="plain white crew-neck t-shirt"}, and tailored black trousers. She stands in a relaxed pose with both hands in her pockets, head turned slightly to the side, looking away from the camera with a calm, introspective expression. Her {argument name="hair color" default="dark hair"} is loosely tied in a messy updo with soft wispy bangs framing her face. A large, soft shadow profile is cast on a light gray studio wall behind her, creating a minimalist double-image effect. Soft diffused side lighting, high-end fashion magazine aesthetic, monochrome, subtle skin glow, clean background, cinematic composition, medium shot, negative space, timeless elegance, ultra-realistic, medium-format photography, 85mm lens, f/2.8, high detail, fine art portrait, luxury editorial style.
+```
+
+## Monochrome Luxury Editorial Portrait
+
+> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject" default="handsome, sophisticated man with sharp facial features, a strong jawline, and perfectly groomed light stubble"} gazes intensely and directly into the lens with a calm, confident expression. His dark hair is swept back with a natural side part, displaying subtle texture where individual strands catch the soft ambient light. He is dressed in a sharply tailored dark suit jacket accented by a dark patterned pocket square, layered over a crisp white dress shirt left casually unbuttoned at the collar. Sitting in a relaxed posture, his hands are raised to mid-chest, gently gripping the inner edges of his jacket lapels in a subtle adjustment, revealing the glint of a metallic wristwatch on his left wrist. He is seated in a {argument name="setting" default="plush, curved light-colored upholstered armchair pulled up to a smooth, veined white marble table"} in the immediate foreground, which holds a closed black leather notebook, a pen, a pair of folded dark-rimmed eyeglasses, and the partial view of a glowing ribbed glass table lamp. Behind him in the midground, the textured, arching fronds of a large indoor palm tree frame his head, while other patrons blur slightly into the ambiance, including a man seated to the left and a blonde woman relaxing at a softly lit table to the right. The background extends into a grand, high-ceilinged interior lounge featuring tall, dramatic dark vertical drapery, imposing architectural columns, and a softly illuminated arched glass display case. Rendered entirely in a {argument name="style" default="rich black-and-white monochrome palette"}, the lighting is soft yet directional, carving out precise specular highlights on the man's cheekbones, his watch, and the polished marble surface, while deep, velvety shadows gather in the heavy folds of his suit, the curtain pleats, and the distant recesses of the room to forge a moody, luxurious atmosphere. Captured with a classic 50mm lens for an editorial fashion aesthetic, utilizing a shallow depth of field to isolate the razor-sharp subject against the softly blurred environment, processed with a high-contrast tonal range and subtle photographic film grain, framed in a 4:5 aspect ratio.
+```
+
+## Alpine Woman Fashion Pictorial
+
+> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high fashion magazine pictorial of an {argument name="subject" default="Alpine-looking woman in her early 20s"} who {argument name="pose" default="stands still, looking at the camera, turning her head in the center"}, {argument name="background" default="surrounded by a blurry silhouette of people passing"}
+```
+
+## Luxury Beverage Portrait with Frozen Splash
+
+> Fotogerçekçi, sinematik yemek görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic lifestyle portrait of a beautiful woman standing in a luxurious outdoor café during golden hour, wearing a shimmering {argument name="top color" default="mint-green"} sleeveless knit top, elegant white high-waisted trousers, gold hoop earrings, bracelets and rings. She is holding a crystal {argument name="drink type" default="whiskey"} glass very close to the camera, creating a dramatic forced-perspective composition. The glass contains an amber-colored sparkling drink with large ice cubes, fresh {argument name="fruit slices" default="peach"} slices, mint leaves, and an explosive splash frozen mid-air. Floating peach slices, mint leaves, and droplets suspended around the glass. The woman's face remains perfectly sharp behind the drink with a confident, soft expression, cinematic warm lighting, creamy bokeh, lush green plants in the background, shallow depth of field, premium luxury aesthetic, editorial beverage photography, ultra-detailed glass reflections, HDR, photorealistic, 85mm lens, f/1.8, natural skin texture, 8K, masterpiece, commercial advertising quality.
+```
+
+## Professional Office Woman Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A confident young woman in her late 20s standing full-body in a modern professional {argument name="location" default="office"}, photorealistic, highly detailed. She has fair skin, striking {argument name="eye color" default="green"} eyes, and {argument name="hair color" default="dark brown"} hair styled in a stylish messy updo bun with soft loose strands framing her face. She is smiling subtly with a friendly, professional expression. She is wearing a tailored cream-colored blazer over a sage green satin button-up shirt, grey high-waisted tailored trousers with a slim fit, a black leather belt with a silver buckle, and black leather loafers. She carries a brown leather shoulder bag over her left shoulder and holds a tablet (iPad) and some documents/folders in her right hand. She wears a silver watch on her left wrist. The background features a contemporary office interior with warm wood-paneled walls, polished light wood flooring, recessed ceiling lights, potted green plants, a large monitor displaying business charts and graphs, and modern bookshelves. Soft natural and artificial lighting creates a clean, professional atmosphere. Sharp focus, cinematic composition, 8k photorealistic quality.
+```
+
+## Parisian Cafe Editorial Portrait
+
+> Minimal, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-fidelity medium shot of a stylish, well-groomed man with messy dark hair and well groomed beard sitting at an outdoor Parisian-style café. The man is wearing a sharp, tailored {argument name="jacket style" default="black blazer"} over a matte black t-shirt and classic dark wayfarer sunglasses. He sits with his legs crossed, holding an open copy of {argument name="newspaper" default="*The New York Times*"} newspaper, while his head is turned sharply to the right in profile, looking away from the camera. A luxury silver watch with a black leather strap is visible on his left wrist. He is seated on a classic woven rattan café chair with a black and cream checkerboard pattern. In the foreground, a round black café table with a polished gold metal rim holds a {argument name="drink type" default="white ceramic cup containing a latte with heart-shaped latte art"}, a faceted glass of water, a leather-bound menu sheet, and a second pair of round black sunglasses resting flat. The background features a large, dark-framed multi-pane glass window reflecting warm interior tones, set against a clean, off-white stucco building wall with structured horizontal masonry lines. The lighting is soft, diffused natural daylight coming from the front-left, casting gentle contours on his jawline and clothing folds, creating a sophisticated, high-end lifestyle editorial atmosphere with a shallow depth of field.
+```
+
+## Surreal Macro Fashion Atelier
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic macro fashion atelier where a skilled {argument name="subject" default="young seamstress"} is delicately hand-sewing a {argument name="item" default="miniature couture dress"} worn by a tiny, perfectly identical version of herself seated gracefully on a {argument name="setting" default="plush velvet pin cushion"}. The life-sized woman and the miniature share the exact same face, hairstyle, facial expression, and elegant cream dress, creating a seamless surreal scale illusion. She carefully guides a fine sewing needle through the tiny garment while gently pulling a silk thread taut with her other hand. The miniature dress features impeccably scaled buttons, crisp seams, realistic pleats, natural fabric weight, and luxurious textile folds. The workbench is filled with golden tailor's scissors, precision tweezers, chalk, rulers, sewing patterns, thread spools, and colorful pins embedded in the cushion. Warm cinematic studio lighting highlights realistic skin pores, fabric weave, thread fibers, polished metal reflections, and soft shadows. Ultra-shallow macro depth of field, luxury fashion editorial photography, handcrafted couture atmosphere, impossible miniature realism, premium photorealistic textures, symmetrical composition, ultra-detailed, hyper-realistic, 8K, no text, no CGI, no cartoon, no fantasy, realistic proportions, square 1:1.
+```
+
+## Male Vacation Lifestyle Portrait
+
+> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A handsome young man with a neatly trimmed dark beard and short textured hair stands facing the camera in a centered, full-body composition. He wears a slightly unbuttoned, {argument name="shirt style" default="bright linen blue shirt"} and {argument name="trousers" default="crisp white linen trousers"} paired with {argument name="footwear" default="beige suede loafers"}. His posture is comfortably upright with centered weight and relaxed shoulders, while his hands rest deep within his front trouser pockets in an organic, casual gesture. His expression is candid and calm, featuring a closed neutral mouth and relaxed eyebrows as his eyes gaze casually away to the left. He stands upon a warm, medium brown wooden resort deck where linear planks run diagonally toward the water, anchoring a deeply layered environment. Symmetrically framing him in the midground are pristine, neatly folded and tied olive green patio umbrellas alongside teak wood lounge chairs outfitted with thick olive green cushions and matching headrest pillows. Small, naturally weathered terracotta clay pots are scattered near the loungers. Beyond the deck, a calm horizontal band of smooth water reflects the clear, soft sky blue above, leading to dominant, tree-covered hills rolling from the top right to the center background alongside distant coastline buildings. The scene exudes the serene, warm mood of a relaxed luxury vacation evening, enveloped in natural, diffused golden hour sunlight. Soft, gradual gray shadows pool short beneath the subject and lounge chairs, casting gently to the right. The subject rests in even, warm ambient light, while bright, preserved highlights catch slightly on his right shoulder and face, with direct golden illumination bathing the peaks of the distant hills. The overall complementary palette vividly balances the cool linen blue and crisp white of the primary subject against earthy olive greens and warm woods. Captured straight on as tack sharp digital photography in a structured, contemporary travel influencer aesthetic, the image utilizes a 35mm lens at f/8 and ISO 100 for a deep depth of field that renders both the subject and the sweeping background in pristine, realistic focus. Subtle post-processing applies a gentle warmth to the color grading and lifts the shadows on the subject's face to effortlessly balance the diffused backlighting, culminating in a beautiful composition framed in a 3:4 aspect ratio.
+```
+
+## Luxury Riviera Style Male Portrait
+
+> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A confident young adult male sits squarely in the center of the frame, angled straight toward the camera while leaning slightly to his left in a relaxed, seated posture. His face projects a formal sophistication, featuring a closed, unsmiling mouth, relaxed eyes concealed behind {argument name="sunglasses" default="dark tortoiseshell sunglasses"}, and neutral eyebrows below short, styled {argument name="hair" default="light brown"} hair. He is dressed in luxury Riviera-style casual wear, wearing a {argument name="clothing" default="beige sand-colored knit polo tucked into linen trousers"}, with a brown-and-white striped sweater elegantly draped and tied over his shoulders. His left hand rests casually over the pristine back edge of the sofa, fingers softly curled downward and gracefully adorned with a gleaming gold watch and matching gold bracelet, while his right hand rests lightly on his right thigh with organically, naturally curled fingers. He is seated on a pristine white-and-cream outdoor sofa characterized by plush cushions and a visible black metal frame at the back, set upon a solid light gray-beige gravel surface. In the midground to the left, a large, weathered terracotta urn with an ornate lip rests heavily, holding dark soil. The softly blurred background reveals a low, rough-textured plaster wall completely overtaken by dense, thriving dark green climbing ivy, with a sliver of manicured bright green grass lawn peering over the ivy line on the right. The scene is bathed in bright, soft, diffused front lighting from a single natural source, casting a warm golden glow that perfectly captures a calm, affluent Old Money summer afternoon. Preserved specular highlights catch on his forehead, the tip of his nose, and the top ridges of the white sofa cushions, while short, gray shadows with soft gradual edges fall gently under his chin, beneath his arms, and downward from the cushions. The complementary color palette masterfully balances the dominant sand tones of his clothing and the cream furniture against the rich ivy greens and earthy terracotta accents with moderate saturation and medium contrast. Rendered as a tack-sharp, grain-free digital photograph shot straight on with an 85mm lens at f/2.8 to f/4.0, ISO 100, and a fast shutter speed, the image boasts a clean, editorial men's lifestyle aesthetic. Expert post-processing applies a subtle warm color grade to enhance the beige and green tones, lifted shadows to maintain a pristine softness, and a slight clarity boost to emphasize the rich knitwear textures, all elegantly framed in a 3:4 aspect ratio.
+```
+
+## High Fashion Sparkling Black Dress
+
+> Lüks, stüdyo ışıklı moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+High fashion photoshoot of the {argument name="reference person" default="woman from the reference image"}. She has the same {argument name="hair style" default="dark hair styled up"} and is wearing the same {argument name="dress" default="black halterneck dress with sparkling beads and diamond jewelry"}. Thigh-up shot, standing with hands on her hips, portrait-oriented. Professional studio lighting, bokeh background.
+```
+
+## Low-Key Fine Art Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an ultra-realistic fine art portrait using {argument name="face reference" default="my uploaded face"} as the exact identity. Preserve my facial structure, skin tone, eye shape, nose, lips, jawline, hairstyle, and all unique facial features with complete accuracy. Do not beautify, alter, or change my identity.
+
+Compose the portrait as an extreme close-up where only half of my face is visible, emerging dramatically from deep black shadows. One eye should be fully illuminated and razor sharp, while the other half remains hidden in darkness. Use cinematic low-key lighting with a {argument name="lighting color" default="warm golden light"} softly washing across my cheek, nose, and lips, creating rich contrast against the black background.
+
+Enhance every skin pore and natural texture with hyper-realistic detail. Add subtle glossy lips, crisp eyelashes, realistic catchlights in the eye, and smooth transitions between light and shadow. The mood should feel mysterious, elegant, luxurious, and emotionally powerful, with a timeless editorial fashion aesthetic.
+
+Background should be completely black with no distractions. High dynamic range, dramatic contrast, ultra-photorealistic, fine art photography, luxury beauty campaign style, {argument name="lens" default="85mm portrait lens"}, f/1.8, shallow depth of field, studio-quality lighting, 8K resolution, flawless detail, premium color grading, museum-quality realism.
+```
+
+## Minimalist Fashion Editorial Portrait
+
+> Minimal, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A minimalist fashion editorial portrait of a {argument name="subject" default="woman with a sharp black bob haircut"}, preserving a consistent facial structure, looking directly towards the camera with a confident, calm expression. She is leaning against a {argument name="background" default="clean pastel blue wall corner"}, posed in a side-profile view with her hands tucked into the pockets of her dark charcoal jeans. She is wearing a {argument name="clothing" default="cream-colored minimalist t-shirt featuring a black trefoil logo and athletic striped trim on the collar and sleeves, paired with a burnt-orange wool beret and translucent orange-tinted round sunglasses"}. Strong, direct natural sunlight cuts across the scene, casting sharp, dramatic geometric shadows on the wall behind her. High-end fashion aesthetic, muted Scandinavian color grading, realistic cotton fabric and denim textures, clean architectural lines
+```
+
+## Editorial Menswear Fashion Portrait
+
+> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{argument name="subject" default="An adult male with a meticulously groomed beard"} stands positioned center-left in a confident, serious 45-degree turn, his level and relaxed shoulders carrying a {argument name="clothing" default="light double-breasted suit over a crisp white shirt"}. His hair features faded sides with a three-inch swept-back top, styled with a matte finish that preserves its natural texture and allows for slight, realistic flyaways. He projects a sophisticated, polished demeanor, his neutral, unsmiling face turned to look away from the camera. His deliberately posed left hand rests mid-chest, gently grasping the edge of his jacket lapel, adorned with a ring and a sleek square watch that serves as a secondary focal point along the visual hierarchy. He is situated just behind a {argument name="foreground" default="solid light grey concrete and stone parapet"} in the immediate foreground, anchoring the composition before yielding to a deep spatial depth. The midground and background unfold into a beautifully blurred outdoor cityscape, featuring the soft, weathered shape of a distant architectural domed building resting center-left beneath an expansive, uniform open sky. Rendered in a strictly monochromatic black and white palette composed of dominant light greys, dark grey accents, and pristine white highlights, the scene is washed in bright, high-key natural diffused light originating from a single front-top source. This soft, ambient illumination wraps smoothly around his features, casting short, soft-edged gradual gray shadows neatly beneath his chin and lapels while delicately placing subtle, luminous highlights across his forehead, nose, and the crest of his textured hair, culminating in an atmosphere of elegant urban calm and professional composure. Captured as a realistic editorial menswear fashion portrait via digital photography with an 85mm lens at f/1.8, 1/250s, and ISO 100, the straight-on perspective maintains tack sharp focus on the subject while melting into soft bokeh through a shallow depth of field, elegantly finalized with minimal film grain, subtle dodge and burn post-processing, a medium contrast curve, and naturally framed in a 3:4 aspect ratio.
+```
+
+## Cinematic Subway Platform Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Cinematic portrait of a {argument name="subject" default="stylish man"} standing on a {argument name="setting" default="busy subway platform"}, wearing a {argument name="outfit" default="dark tailored suit and black turtleneck with round glasses"}, serious confident expression, commuters rushing past creating motion blur around him, subway train beside the platform with metallic reflections, urban underground atmosphere, dramatic fluorescent subway lighting, shallow depth of field, subject sharply in focus while the crowd is blurred, modern thriller movie scene aesthetic, ultra-realistic photography, 85mm lens, high detail, 8K
+```
+
+## Ultra-Realistic Café Portrait of a Young Woman
+
+> Fotogerçekçi, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{argument name="subject" default="Ultra-realistic portrait of a beautiful young woman"} sitting in a {argument name="setting" default="cozy modern indoor café corner filled with lush tropical indoor plants"}, dark olive matte walls, warm ambient lighting, and soft glowing wall sconces creating a calm, intimate atmosphere. She wears a {argument name="outfit" default="fitted white ribbed square-neck camisole"} with delicate straps, layered with an oversized off-white zip-up hoodie casually draped off one shoulder for a relaxed effortless look. A delicate silver butterfly pendant necklace rests elegantly on her collarbone. Her long silky jet-black hair is styled into two loose braided pigtails with a soft center part, face-framing wispy strands, subtle volume at the crown, and naturally flowing ends for a youthful, feminine aesthetic. She is seated naturally with her body slightly angled away from the camera, one arm gently hugging the oversized hoodie across her chest while the other shoulder is subtly exposed. Her head is slightly tilted, eyes looking softly off-camera with a gentle dreamy smile, creating a candid, warm, and approachable expression. soft glam with a doll like beauty aesthetic flawless dewy base, pink blush concentrated on the cheeks and nose bridge, subtle contouring, large contact-lens effect eyes, wispy dramatic lashes, well defined brows, and glossy peach pink gradient lips with a hydrated finish. harsh direct flash photography in daylight, slightly overexposed highlights, rich saturated colors, cinematic composition, dreamy vibe, add small aesthetic signature watermark sabine , shallow depth of field, 35mm lens look, high detail, realistic lighting, candid fashion editorial style ar 9:16 -v.6.1 do not alter face.
+```
+
+## Elegant Mirror-Work Sharara Set Portrait
+
+> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create A beautiful woman with {argument name="hair style" default="hips touching brown hair"}, wearing a {argument name="outfit" default="Zeelfashion beige embroidered sharara set"} featuring heavy mirror work on the kurta and duppata.scalloped trim along the edges of the dupatta and sleeves. She has light makeup, including pink lipstick and blush, and is smiling subtly while looking to her right. The background is {argument name="background" default="luxurious restaurant backside"}.eyes down cost.attached the both are feet hill golden sandals.
+```
+
+## East Asian Woman Beach Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic portrait of a {argument name="subject description" default="beautiful young East Asian woman"} standing on a {argument name="background" default="quiet beach during blue hour just after sunset"}, side profile, long wavy black hair, soft natural makeup, fair porcelain skin, {argument name="clothing" default="elegant white satin mini dress with sheer off-shoulder tulle sleeves and a long translucent scarf draped around her neck flowing behind"}, slim figure, hands gently clasped, calm and dreamy expression, gentle ocean waves, wet sand with scattered seaweed, distant mountains silhouetted on the horizon, vibrant orange, pink, and deep blue sunset sky, cinematic lighting, smartphone flash illuminating the subject while the sunset remains visible in the background, shallow depth of field, highly detailed skin texture, natural colors, photorealistic, HDR, 85mm lens, f/1.8, ultra-sharp focus, professional photography, 8K, vertical composition, aspect ratio 9:16.
+```
+
+## Elderly Fisherman Mediterranean Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Editorial portrait photography, {argument name="subject" default="elderly fisherman with weathered skin"} mending nets at dawn in a Mediterranean harbor, golden hour side lighting, shallow depth of field, shot on 85mm f/1.4, natural skin texture, {argument name="color palette" default="Kodak Portra 400 color palette"}
+```
+
+## Cinematic Night Balcony Fashion Portrait
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic IMAX-level Netflix-style cinematic fashion lifestyle portrait, 9:16 vertical composition, use the uploaded image as the primary facial and pose reference, create a beautiful young adult woman standing casually by a modern balcony railing at night in a relaxed elegant pose, one hand holding a clear plastic iced coffee cup with a black straw while the other hand lightly holds a pair of stylish sunglasses near her shoulder, her face turned slightly to the side with a calm dreamy expression, soft feminine confidence, relaxed brows, thoughtful eyes and naturally defined lips, her luminous fair porcelain milky-white skin rendered with an ultra-smooth clean texture, soft natural pink glow and perfect face-to-body skin tone consistency, her long soft {argument name="hair color" default="brown"} hair styled in loose smooth waves falling over her shoulders with a few delicate face-framing strands, wearing an {argument name="top color" default="olive green"} loose stylish top with relaxed sleeves and a flattering cropped drape, paired with {argument name="bottom color" default="pastel pink"} comfortable fitted bottom wear, elegant minimal jewelry including earrings, bracelet, rings and a delicate necklace, background featuring a dark night city ambience with soft blurred bokeh lights and a premium balcony setting, lighting soft and cinematic with gentle diffused night light shaping her face, hair, outfit and hands, creating subtle highlights, smooth shadows and a luxurious editorial mood, ultra-rich color grading with olive green and pastel pink contrast, creamy skin glow, deep black night backdrop, warm soft highlights and refined fashion depth, captured in a premium portrait lens look with shallow depth of field, HDR lighting, global illumination, photorealistic rendering, masterpiece quality, ultra-detailed textures, 8K production detail.
+```
+
+## Monochromatic Coastal Riviera Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject" default="confident man"} sits centered facing the camera in a {argument name="clothing" default="crisp white shirt"} and dark sunglasses, exuding an effortless candid demeanor with a subtle, closed-mouth smile and relaxed eyebrows. His dark, wavy hair, cut to about three to four inches, features a tousled, unstructured volume with a natural matte finish, slight frizz, and visible flyaways. His shoulders are entirely relaxed as his weight rests symmetrically, with his left hand casually resting on a surface and his right hand organically grasping a glass tumbler in a fluid, relaxed gesture. He is layered seamlessly into a {argument name="setting" default="deep outdoor coastal setting"}, framed from above by thriving, dense leafy canopy vines in the foreground. The midground reveals a weathered, rough matte mid-gray stone masonry wall with patchy, visible mortar on the left, alongside a worn industrial fan mounted to the canopy frame on the right. He sits above a gray checkered tile floor, with the scene extending outward to a pristine background ocean marked by a perfectly flat horizon. The monochromatic atmosphere is rendered in a strict black-and-white high-contrast palette where the bright whites of the shirt and sky balance against deep black shadows and mid-gray midtones. Bright, natural light filters down from multiple sources above but strikes with a hard, directional quality, creating dramatic, harshly defined deep black shadows under the lush canopy, across his neck, and down the right side of his face, while meticulously preserving brilliant specular highlights on the shoulders of his shirt and the distant sky to evoke a sophisticated Italian Riviera summer lifestyle mood. Captured as a tack-sharp digital editorial photograph shot straight on at f/4.0, 1/500s, and ISO 100, the realistic image features a medium depth of field and distinct digital noise, refined with high-contrast curve adjustments to emphasize its organic visual style, all framed in a 4:5 aspect ratio.
+```
+
+## Minimalist Realistic Studio Portrait
+
+> Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A highly detailed realistic portrait photograph of a young woman with {argument name="facial features" default="fair skin and subtle natural freckles"}, featuring {argument name="hair style" default="long straight brown hair styled in a sleek high ponytail with a center part, wispy strands framing her face"}. She has expressive brown eyes with defined eyebrows, wearing bold red lipstick on full lips, and a neutral contemplative expression while gazing directly at the viewer. She is dressed in a {argument name="outfit" default="fitted white ribbed sleeveless tank top and black pants"}, seated in a relaxed pose with one leg bent, leaning against a plain light-colored minimalist studio wall. Soft dramatic lighting from the side creates gentle shadows and highlights on her face and clothing, with a clean modern indoor setting, high resolution, sharp focus, cinematic composition, and professional photography style.
+```
+
+## Arabian Cobra Stapler Hybrid
+
+> Hayvan görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+a photo of an {argument name="animal" default="arabian cobra"}, but the head is replaced with a {argument name="object" default="stapler"}, seamless, perfect animal-object combination, the object matches the animal coloring, and they feel naturally together, aspects of the object cleverly form the face like a pareidolia (none of the original animal face is visible), seamless and perfectly integrated
+```
+
+## Photorealistic Luxury Editorial Male Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the uploaded reference image as the appearance reference for the subject. Create an ultra-photorealistic, high-end editorial portrait with natural facial proportions and realistic human features. Preserve the overall appearance from the reference while maintaining a natural photographic look. The subject is standing confidently in a {argument name="setting" default="modern luxury city street"} during golden hour, wearing a {argument name="outfit" default="perfectly tailored black suit, white dress shirt, and an elegant wristwatch"}. Captured on a professional full-frame camera with an {argument name="lens" default="85mm portrait lens"} at f/1.4, producing beautiful background bokeh and razor-sharp focus on the eyes. Realistic skin texture with visible pores, natural hair strands, lifelike eyes with authentic reflections, physically accurate lighting, cinematic HDR color grading, subtle volumetric sunlight, realistic shadows, premium fashion photography, magazine-cover composition, highly detailed fabric textures, natural expression, balanced exposure, incredibly realistic colors, RAW photography style, ultra-high detail, professional commercial photography, 8K quality, visually indistinguishable from a real photograph.
+```
+
+## Man on Vintage Leather Sofa
+
+> Retro erkek figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{argument name="subject" default="A young man with dark hair and a beard"} sits in the center of the frame, angled at a 45-degree turn and leaning slightly to his right with casually tilted shoulders. His expression is intentionally posed and serious, featuring relaxed eyebrows, a neutral mouth with no trace of a smile, and eyes thoughtfully looking away. He is dressed in a {argument name="clothing" default="black v-neck t-shirt and white trousers"}, accessorized with a gold digital watch, a silver pendant necklace, and a silver bracelet. His left hand rests softly on his thigh in a naturally relaxed state, while his right hand is organically draped over the back of the furniture with a comfortably loose wrist. He is seated on a dominant, {argument name="furniture" default="vintage brown button-tufted leather Chesterfield sofa"} that shows slight, authentic wear in the foreground. Situated in the midground to his right is a vintage floor lamp featuring a beige fringed shade and a distinctly carved spiral wood stand. The indoor setting utilizes a shallow spatial depth that meets a rough, matte raw concrete wall, highly detailed with patchy cool gray tones, horizontal lines, realistic pitting, and industrial cracks. The calm, relaxed indoor lifestyle atmosphere is illuminated by soft, moderately directional mixed front lighting with ambient fill from multiple sources, blending neutral light with a warm practical glow. A complementary color palette of cool grays, warm browns, deep blacks, and light beiges is balanced by medium-length, soft-edged gray shadows that pool naturally under the subject and across the textured leather, paired with subtle specular highlights gently catching on his face and the sofa's surface. Captured straight on as an organically styled, realistic digital photograph using a 50mm lens at f/2.8, the composition blends contemporary lifestyle aesthetics with industrial interior design, utilizing a medium depth of field and slightly soft overall sharpness with zero grain, finished with subtle contrast enhancements and meticulously preserved shadows, framed naturally in a 1:1 aspect ratio.
+```
+
+## Luxury Fashion Editorial Studio Shoot
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-end luxury fashion editorial photoshoot of a {argument name="subject" default="stylish model"} standing in a relaxed, confident pose with hands casually in pockets or by their sides, looking directly at the camera with a calm, sophisticated expression. The outfit features {argument name="outfit" default="modern minimalist tailoring in neutral tones, including a structured jacket layered over a premium knit or polo top, paired with relaxed wide-leg tailored trousers"} and clean leather sneakers or elegant footwear. The styling embodies quiet luxury with impeccable fit, premium fabrics, and understated elegance. Photographed in a professional studio against a {argument name="backdrop" default="seamless solid-color backdrop"} with a matching floor. Soft diffused lighting creates natural skin tones, gentle shadows, and subtle depth. Full-body composition, centered framing with generous negative space, eye-level perspective, clean and balanced composition. Luxury campaign aesthetic inspired by premium fashion houses, contemporary editorial styling, ultra-realistic photography, medium-format camera, 85mm lens, f/4, shallow depth of field, matte color grading, realistic fabric textures, crisp details, cinematic lighting, premium commercial fashion campaign, magazine cover quality, 8K, highly detailed, natural proportions, no logos, no text, no watermark, timeless minimalist aesthetic.
+```
+
+## Cinematic Aurora Heart Lovers Photography
+
+> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic cinematic photography. {argument name="subject" default="Two lovers"} reach toward each other while a luminous heart formed from {argument name="light effect" default="flowing aurora light"} floats between their hands. Purple, cyan, and emerald colors softly illuminate their faces. {argument name="time of day" default="Twilight sky"}, distant city skyline blurred in the background, emotional eye contact, dreamy atmosphere, natural skin texture, volumetric lighting, 8K HDR, luxury fashion editorial style.
+```
+
+## Formal Menswear Coastal Editorial
+
+> Minimal, retro fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A {argument name="subject clothing" default="handsome man in a sharp, pitch-black double-breasted suit layered over a crisp white shirt"} stands perfectly centered in a medium-scale shot, exuding a sophisticated menswear aesthetic in a sharp, pitch-black double-breasted suit layered over a crisp white shirt with a defined V-neckline and a stark black tie. His posture is upright with level shoulders, facing the camera directly, while his head is turned sharply to the left in a strict profile. His sleek, slicked-back hair reflects the intense light, and vintage sunglasses obscure his eyes as he looks away with a serious, deliberately posed expression, his mouth resting in a closed, neutral line. Both of his hands are tucked away, resting relaxed in his suit pockets as he stands isolated against a {argument name="background" default="deeply spacious, minimal coastal background"}. The top and midground are dominated by a pristine, sky blue expanse completely devoid of clouds, meeting a dark ocean blue at the bottom of the frame that is subtly textured with gentle waves along a perfectly clear horizon line. The scene conveys a confident, formal isolation driven by {argument name="lighting style" default="harsh, highly directional natural sunlight striking from the top right"}. This bright, hard light establishes a dramatic, cool, and high-contrast color palette, casting deep black, harshly defined short shadows directly under his chin, beneath his nose, and across the left side of his face. Conversely, crisp specular highlights are meticulously preserved on the right side of his face, his hair, and his right shoulder, with absolutely no ambient fill to soften the intense blacks and vibrant blues. Captured on an 85mm lens as a realistic digital editorial photograph from a straight-on perspective, the tack-sharp image features a medium depth of field with zero grain, utilizing camera settings of ISO 100, f/5.6, and 1/1000s. The classic fashion photography influence is finalized by post-processing that applies a high contrast curve, a blue channel saturation boost, and crisp sharpening to highlight the subtle warm skin tones, with the entire composition gracefully framed in a 4:5 aspect ratio.
+```
+
+## High Contrast Monochrome Male Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic high-contrast black-and-white portrait captured from a three-quarter side angle, featuring a {argument name="subject" default="confident man"} turning his face toward the camera while maintaining intense eye contact. His thick, textured dark hair is naturally tousled, complemented by a neatly groomed beard and mustache. Instead of lowering his sunglasses straight down, he lightly grips one temple of his {argument name="accessory" default="classic double-bridge aviator sunglasses"} with his right hand as if about to remove them, revealing one eye more prominently than the other. A bold square signet ring with a dark onyx inlay is visible on his right ring finger. He wears a fitted black button-up shirt with the top buttons undone and sleeves slightly rolled, adding a relaxed yet refined look. {argument name="lighting" default="Soft directional lighting from behind and to the side"} creates a dramatic rim light along his hairline, cheek, and hand while a gentle fill illuminates his eyes and facial texture. The background is a dark, softly blurred industrial wall with subtle texture and deep shadows. Ultra-realistic, editorial fashion photography, moody monochrome tones, fine film grain, shallow depth of field, 85mm lens, premium luxury campaign aesthetic, photorealistic, 8K
+```
+
+## South Asian Woman in Vibrant Bazaar
+
+> Sinematik, lüks kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"subject": {"person": {"appearance": "{argument name="person appearance" default="Young South Asian woman with a warm smile, featuring a slightly different facial structure compared to previous iterations, hair styled in an elegant updo bun tied at the back."}","attire": "Wearing a deep maroon (burgundy) long-sleeved dress, intricately embroidered with golden traditional patterns along the neckline, sleeves, and hem."},"animal": {"type": "{argument name="cat breed" default="Fluffy, long-haired white Persian cat"}","action": "Being held gently in the woman's arms"}},"setting": {"location": "{argument name="market location" default="Traditional Middle Eastern or South Asian outdoor market (bazaar) with a narrow stone-paved pathway."}","background_elements": ["Overhead fabric canopies providing shade","Stalls lined with vibrant textiles, rugs, and tapestries","Tables displaying various colorful spices in bowls and traditional brass/copper metalware","Blurred figures of people walking in the distance"],"lighting": "Warm, atmospheric golden-hour sunlight filtering through the market overheads, creating soft highlights and a rich, inviting mood."},"technical_specifications": {"style": "Cinematic portrait photography","quality": "4k resolution, highly detailed textures","focus": "Sharp focus on the subject, shallow depth of field with a softly blurred background","composition": "Full-length shot showing the subject seated on a wooden bench"}
+```
+
+## Luxury Mediterranean Fashion Portrait
+
+> Fotogerçekçi, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an ultra-realistic luxury lifestyle fashion portrait in a vertical 4:5 composition, inspired by the refined elegance of Mediterranean editorials and premium designer eyewear campaigns. The image should embody quiet luxury, effortless sophistication, and contemporary masculine style, capturing the atmosphere of an international luxury commercial advertisement. Feature a lean, athletic Mediterranean-European man between {argument name="age range" default="26 and 34"} years old with a strong angular oval face, defined masculine jawline, prominent square chin, and warm olive-beige skin with natural pores and a soft matte finish illuminated by warm Mediterranean sunlight. His expression is calm, thoughtful, reserved, and quietly confident, with slightly relaxed lips and his gaze directed away from the camera. His eyes remain hidden behind classic rectangular sunglasses featuring premium matte black acetate frames and polarized charcoal-black lenses with subtle daylight reflections, making the eyewear the hero element of the composition. His hair is medium-length dark chocolate brown with naturally textured soft wavy curls, full volume around the crown, and a slightly wind-swept appearance. A short, well-groomed designer stubble enhances the masculine aesthetic while preserving a natural editorial look. Style him in a {argument name="clothing" default="tailored black fine-gauge merino wool or premium cotton knit sweater"} with a high crew neck, reflecting understated luxury and timeless European menswear. The overall wardrobe should communicate quiet luxury, premium casual fashion, and an old-money Mediterranean lifestyle without relying on formal tailoring. Pose the subject standing in a three-quarter profile with his head turned over his shoulder. Frame the portrait from the head to the upper torso with relaxed shoulders and natural body language that conveys effortless confidence and timeless sophistication. Use a tight editorial crop with the subject positioned slightly toward the right side of the frame, allowing generous negative space formed by a clean architectural wall. The visual hierarchy should naturally emphasize the sunglasses, facial profile, textured hair, and black knitwear. Photograph the scene outdoors against a {argument name="background" default="warm beige limestone or stucco wall"} with subtle plaster texture, creating a minimal Mediterranean architectural setting free from distractions. The environment should feel exclusive, refined, and luxurious through its simplicity. Illuminate the portrait with soft late-afternoon Mediterranean sunlight coming from camera left, complemented by gentle natural fill light reflected from pale stone walls. The lighting should produce sculpted facial shadows, warm highlights across the skin, and a natural commercial finish with medium contrast. Capture the image using a 105mm portrait lens at f/2.8 from eye level to create strong portrait compression, shallow depth of field, and precise focus on the sunglasses, face, and hair texture while rendering the background softly
+```
+
 ## Cinematic Woman and Cat Portrait
 
 > Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -405,14 +1639,6 @@ A candid, serious profile shot of a {argument name="subject" default="male subje
 
 ```
 A handsome male in his {argument name="age" default="mid-30s"} with an athletic build stands in a confident, deliberately posed stance, his direct gaze meeting the lens with a sophisticated, neutral expression. His {argument name="hair description" default="medium-length, wavy brown hair"} is pushed back, revealing natural texture and subtle strands caught in the sun. He is dressed in casual elegance, wearing {argument name="outfit" default="a fitted, dark charcoal grey button-down shirt with rolled-up sleeves, sharply tailored bright white trousers, and tan suede slip-on loafers"}. His body is gently angled, weight resting comfortably to the left as his right shoulder leans against a massive stone structure, with one leg casually crossed over the other at the ankle. Both hands are relaxed in front of his waist, loosely clasping the left and right sides of a pair of dark sunglasses, with his fingers lightly gripping the frame. He is anchored in an ancient Mediterranean historical site, specifically leaning against a dominant, highly weathered square pillar in the left foreground constructed of large, irregular, porous grey stone blocks complete with deeply pitted surfaces and visible rough masonry joints. The mid-level spatial depth reveals an earthy tan and brown floor of irregular cobblestones and flat stone slabs. To the right midground sits a worn, rectangular cut-stone block bench with subtle panel details, and just behind it, a classic aged stone archway frames a brightly sunlit, heavily textured interior wall crafted from raw stone and plaster. The scene is bathed in hard, highly directional natural sunlight cascading from the front-left and slightly elevated, creating a warm, energetic, and sun-drenched atmosphere. This intense, golden single-source light sculpts high-contrast, harsh-edged, deep black shadows, deliberately casting the man's silhouette directly onto the rough stone pillar behind his right side and across the cobblestone ground. Bright, preserved highlights strike his left cheek, his left shoulder, the crisp folds of his white trousers, and the vivid ochre and yellow-orange textured earth of the distant arched wall, establishing a split-complementary palette that beautifully contrasts the cool stone greys with warm, vibrant accents. Captured as a photorealistic, tack-sharp digital editorial travel lifestyle portrait using a 50mm lens with a deep depth of field, ensuring both the subject and the architectural background remain perfectly in focus. The aesthetic features a high contrast curve to emphasize the dramatic interplay of hard light and deep shadow, along with a saturation boost on the warm golden and ochre tones to create distinct color separation and emphasize the raw, porous textures of the masonry and clothing fabrics, all perfectly framed in a 4:5 aspect ratio.
-```
-
-## Cinematic Urban Night Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic cinematic portrait of a {argument name="subject" default="young woman wearing glasses"} sitting casually on concrete urban stairs at night, wearing {argument name="outfit" default="an all-black outfit consisting of a black open button-up shirt layered over a black crew-neck t-shirt and loose black trousers"}. Messy dark hair with softly styled strands, well-defined facial features, smooth skin, youthful feminine elegance. Silver rectangular pendant necklace hanging from a thin chain, black luxury wristwatch on the right wrist. Relaxed seated pose with one arm resting on a raised knee and the other hand placed casually near the lap. Head tilted upward and turned slightly to the side, looking away from the camera with a calm, detached, contemplative expression. Fashion-model body language, effortless confidence, modern streetwear aesthetic. Urban architecture background with a concrete pillar on the left side and a small black sign reading “{argument name="sign text" default="ESCAPE THE ORDINARY"}”. Dark city environment with blurred buildings and deep shadows in the background. Shallow depth of field creating creamy bokeh and strong subject separation. Shot from a low-angle perspective, making the subject appear taller and more dominant. Soft diffused ambient city lighting mixed with subtle cinematic fill light, emphasizing facial structure and jawline. Deep blacks, muted colors, high contrast, luxury editorial color grading, premium street-fashion campaign aesthetic. Captured on a full-frame camera, 85mm lens, f/1.8 aperture, ISO 400, ultra-sharp focus on face, realistic skin texture, detailed hair strands, natural fabric folds, photorealistic, cinematic depth, luxury fashion photography, modern urban editorial, magazine-quality retouching, masterpiece, 8K.
 ```
 
 ## Luxury Velvet Suit Neon Portrait
@@ -1013,7 +2239,7 @@ A {argument name="subject" default="stylish young man"} sitting relaxed in a {ar
 
 ## Cozy Morning Lifestyle Portrait
 
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 A high-fashion, high-fidelity 8K lifestyle portrait in a 9:16 aspect ratio, capturing a candid, cozy morning moment. A {argument name="subject" default="beautiful young woman"} with flawless skin, striking green eyes, and rich dark brown hair styled in elaborate, neat crown braids that flow into a voluminous, wavy low ponytail on the side. She is smiling subtly while taking a bite of a thick slice of golden-brown brioche toast topped with creamy scrambled eggs. She is wearing a casual, off-the-shoulder white oversized t-shirt with a minimalist cartoon dog graphic on the front that says "Life is GREAT!!".
@@ -1233,29 +2459,7 @@ Create a realistic cinematic portrait based on the uploaded blue studio referenc
 > Sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A {argument name="subject" default="young woman with a slim figure"}, with a noticeably fuller bust and hips, poses on a {argument name="location" default="beach at sunset"}. Her body and clothing are slightly wet from the seawater.\
-\
-Pose: She is sitting on the beach sand facing the camera, with her body slightly turned to the side while ocean waves wash against her.\
-\
-Makeup & Hairstyle\
-\
-Her hair is styled in a slightly messy bun, with a white frangipani flower tucked behind her right ear. Her makeup appears natural with a glowing, glass-skin effect that highlights her facial features under the natural lighting.\
-\
-Clothing & Accessories\
-\
-Top: She is wearing a fitted {argument name="clothing" default="brown long-sleeve cropped T-shirt"}.\
-\
-Bottom: She is wearing a thin wrap skirt (sarong) in yellowish olive green and brown tones, tied around her hips. The knot is decorated with a large yellow-orange orchid flower replica.\
-\
-Background & Atmosphere\
-\
-Lighting: The photo is taken during the golden hour, with the setting sun positioned behind the model on the left side. The sunlight creates a strong shimmering effect on the ocean surface and casts a warm backlight along one side of her body.\
-\
-Environment: The model is in a shallow, rocky beach area. Small white-foamed waves can be seen breaking around the black rocks surrounding her.\
-\
-Sky: The evening sky is lightly clouded, displaying gradients of silvery gray, white, and golden-yellow hues around the setting sun.\
-\
-Overall, the image presents an exotic tropical aesthetic, combining the natural beauty of the beach with detailed and artistic summer fashion.
+A {argument name="subject" default="young woman with a slim figure"}, with a noticeably fuller bust and hips, poses on a {argument name="location" default="beach at sunset"}. Her body and clothing are slightly wet from the seawater.\n\nPose: She is sitting on the beach sand facing the camera, with her body slightly turned to the side while ocean waves wash against her.\n\nMakeup & Hairstyle\n\nHer hair is styled in a slightly messy bun, with a white frangipani flower tucked behind her right ear. Her makeup appears natural with a glowing, glass-skin effect that highlights her facial features under the natural lighting.\n\nClothing & Accessories\n\nTop: She is wearing a fitted {argument name="clothing" default="brown long-sleeve cropped T-shirt"}.\n\nBottom: She is wearing a thin wrap skirt (sarong) in yellowish olive green and brown tones, tied around her hips. The knot is decorated with a large yellow-orange orchid flower replica.\n\nBackground & Atmosphere\n\nLighting: The photo is taken during the golden hour, with the setting sun positioned behind the model on the left side. The sunlight creates a strong shimmering effect on the ocean surface and casts a warm backlight along one side of her body.\n\nEnvironment: The model is in a shallow, rocky beach area. Small white-foamed waves can be seen breaking around the black rocks surrounding her.\n\nSky: The evening sky is lightly clouded, displaying gradients of silvery gray, white, and golden-yellow hues around the setting sun.\n\nOverall, the image presents an exotic tropical aesthetic, combining the natural beauty of the beach with detailed and artistic summer fashion.
 ```
 
 ## Powerful Studio Portrait with Low-Key Lighting
@@ -2877,34 +4081,7 @@ A well-groomed adult male stands confidently as the central focal point, wearing
 > Fotogerçekçi, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-{\
-  \"prompt\": \"Ultra-photorealistic editorial fashion portrait of a {argument name=\"subject\" default=\"young blonde woman\"} in an {argument name=\"outfit\" default=\"elegant fitted black strapless dress\"}, posing over her shoulder with one hand in her hair, luxury studio setting with {argument name=\"backdrop\" default=\"soft taupe curtains backdrop\"}, flawless glowing skin, natural glam makeup, delicate gold jewelry including earrings, necklace, bracelets, soft direct flash photography, high-fashion magazine aesthetic, sharp focus, realistic skin texture, 85mm lens, shallow depth of field, premium beauty campaign style\",\
-  \"negative_prompt\": [\
-    \"blurry\",\
-    \"low resolution\",\
-    \"distorted anatomy\",\
-    \"extra fingers\",\
-    \"bad hands\",\
-    \"asymmetrical face\",\
-    \"plastic skin\",\
-    \"cartoon\",\
-    \"anime\",\
-    \"cgi\",\
-    \"watermark\",\
-    \"text\",\
-    \"duplicate limbs\",\
-    \"overprocessed\"\
-  ],\
-  \"parameters\": {\
-    \"width\": 896,\
-    \"height\": 1280,\
-    \"steps\": 30,\
-    \"cfg_scale\": 7.5,\
-    \"sampler\": \"DPM++ 2M Karras\",\
-    \"style\": \"photorealistic editorial\",\
-    \"lighting\": \"soft direct flash\"\
-  }\
-}
+{\n  \"prompt\": \"Ultra-photorealistic editorial fashion portrait of a {argument name=\"subject\" default=\"young blonde woman\"} in an {argument name=\"outfit\" default=\"elegant fitted black strapless dress\"}, posing over her shoulder with one hand in her hair, luxury studio setting with {argument name=\"backdrop\" default=\"soft taupe curtains backdrop\"}, flawless glowing skin, natural glam makeup, delicate gold jewelry including earrings, necklace, bracelets, soft direct flash photography, high-fashion magazine aesthetic, sharp focus, realistic skin texture, 85mm lens, shallow depth of field, premium beauty campaign style\",\n  \"negative_prompt\": [\n    \"blurry\",\n    \"low resolution\",\n    \"distorted anatomy\",\n    \"extra fingers\",\n    \"bad hands\",\n    \"asymmetrical face\",\n    \"plastic skin\",\n    \"cartoon\",\n    \"anime\",\n    \"cgi\",\n    \"watermark\",\n    \"text\",\n    \"duplicate limbs\",\n    \"overprocessed\"\n  ],\n  \"parameters\": {\n    \"width\": 896,\n    \"height\": 1280,\n    \"steps\": 30,\n    \"cfg_scale\": 7.5,\n    \"sampler\": \"DPM++ 2M Karras\",\n    \"style\": \"photorealistic editorial\",\n    \"lighting\": \"soft direct flash\"\n  }\n}
 ```
 
 ## Cinematic Editorial Identity Reference Portrait
@@ -3913,2201 +5090,5 @@ Ultra realistic beautiful young woman with long wavy black hair, wearing elegant
 
 ```
 luxury boho sticker collection, {argument name="subject" default="elegant deer with golden antlers"}, {argument name="elements" default="soft rainbow arc, sparkling stars and delicate crescent moon, fluffy pastel clouds, wildflowers and botanical sprigs, beaded garland and ornate dreamcatcher"}, watercolor hand drawn illustration, subtle paper texture, harmonious natural color palette in muted pastels and warm neutrals, isolated separate printable sticker elements, crisp white background, high resolution
-```
-
-## Mediterranean Luxury Summer Portrait
-
-> Sinematik, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A vibrant celebration of high-summer luxury captures a sun-drenched moment of pure citrus inspiration on a white coastal balcony. Bathed in brilliant Mediterranean light, a woman with long, sun-kissed waves and stylized ivory sunglasses looks toward the horizon with effortless grace. Her ensemble sings with a cheerful pastel harmony. At the core is a ribbed-knit, halter-neck swimsuit in a warm lemon yellow, beautifully offset by a lightweight pastel pink shirt loosely draped around her shoulders like a soft breeze. Wrapped around her waist, a gossamer-thin white sarong with delicate, abstract watercolor strokes of amber and yellow catches the light, its dramatic high slit emphasizing a sense of free-spirited movement. The background is a stark, beautifully geometric white structure contrasted against the endless depth of a sparkling sapphire sea under a clear sky. The powerful sunlight accentuates the fine, ribbed patterns of the swimwear and the crinkled texture of the linen-like wrap, creating a pristine, magazine-cover aesthetic that epitomizes a bright, breezy, and luxurious seaside getaway. { "meta": { "quality": "Exquisite high-fashion editorial grade with intricate micro-texture rendering, optimized for vibrant color fidelity and perfect luminous depth.", "style": "Sun-soaked resort minimalism combining bold high-contrast architectural backdrops with a soft, cinematic lifestyle narrative.", "aspect_ratio": "A dynamic vertical framing designed to elevate the statuesque posture and capture the sweeping coastal horizons." }, "subject_aura": { "capture_type": "A high-key, emotionally resonant portrait capturing a sense of sophisticated wanderlust and serene, unbothered elegance.", "outfit_vibe": "A playful yet luxurious tri-color symphony featuring a ribbed lemon-yellow swimsuit, a breezy pastel-pink draped shirt, and an airy, sheers patterned sarong.", "pose_flow": "An elegant, asymmetric stance looking away from the camera, conveying a natural narrative of carefree confidence and refined leisure." }, "scene_aesthetics": { "location_feel": "An idyllic Mediterranean cliffside resort, marked by immaculate white geometric stonework and a seamless transition to the vast open sea.", "lighting_mood": "Brilliant, direct summer sunlight that sculpts the contours cleanly, washing the scene in a radiant, golden-hour warmth.", "color_palette": "A refreshing sorbet-inspired palette blending lemon yellow, soft carnation pink, stark architectural white, and deep ocean azure." }, "technical_illusion": { "camera_style": "Premium large-format editorial aesthetic that balances razor-sharp focus on the subject with a beautifully compressed, painterly background.", "lens_feel": "A legendary portrait lens simulation creating a creamy, organic falloff while perfectly capturing the fine weave of textiles and skin glow." } }
-```
-
-## Street Style Fruit Market Portrait
-
-> Fotogerçekçi, retro portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Photorealistic editorial street-style portrait of a young {argument name="subject" default="red-haired woman"} crouching outside a neighborhood fruit market in warm afternoon sunlight, sipping a bright red smoothie through a straw. She has long copper hair with bangs, subtle glam makeup, and wears a {argument name="outfit" default="fitted glossy red crop top, black mini shorts, and black boots"}, with wired earphones connected to a vintage silver MP3 player clipped at her waist. Fresh fruit stands with oranges, pineapples, apples, and market storefront details in the background. A {argument name="accessory" default="red designer-style handbag"} placed beside her. Realistic skin texture, candid fashion photography aesthetic, high detail, natural urban lighting.",
-  "negative_prompt": "blurry, low resolution, distorted anatomy, extra limbs, extra fingers, malformed hands, unrealistic face, duplicate person, cartoon, anime, overprocessed skin, watermark, text, bad proportions, poor lighting",
-  "size": "768x1344",
-  "style": "photorealistic",
-  "camera": {
-    "angle": "street fashion candid portrait",
-    "lens": "50mm",
-    "aperture": "f/2.2"
-  }
-}
-```
-
-## Cinematic Car Window Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Photorealistic cinematic portrait of a {argument name="subject" default="blonde woman"} leaning through an open {argument name="car type" default="luxury car"} window during golden hour, warm sunlight illuminating her face and long wavy hair, wearing a fitted mauve tank top and a delicate cross necklace. Shot from inside a premium black leather car interior with visible door details and side mirror, with a quiet roadside landscape, bare trees, and blue sky in the background. Moody contrast, realistic skin texture, shallow depth of field, high detail, editorial lifestyle photography aesthetic.",
-  "negative_prompt": "blurry, low resolution, distorted anatomy, extra limbs, extra fingers, malformed hands, unrealistic face, bad proportions, cartoon, anime, overprocessed skin, duplicate person, watermark, text, poor composition",
-  "size": "768x1344",
-  "style": "photorealistic",
-  "camera": {
-    "angle": "inside car cinematic portrait",
-    "lens": "50mm",
-    "aperture": "f/1.8"
-  }
-}
-```
-
-## Minimalist Living Room Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Photorealistic full-body portrait of a beautiful young woman with fair skin and light freckles, early 20s, striking blue-green eyes, subtle makeup with natural glow, long wavy reddish-brown hair styled in a messy high bun with loose strands framing her face. She is sitting elegantly on a round beige fabric ottoman in a modern minimalist living room, legs crossed with one bare foot extended forward. She wears a {argument name="dress style" default="short, tight-fitting silver sequin halter mini dress with deep plunging neckline and cowl drape"}, multiple layered delicate silver necklaces with pendants, and a thin red beaded anklet on her right ankle. Her hands are clasped together resting on her knee. Soft natural lighting from the side, warm ambient light from a modern wall sconce in the background. Detailed realistic skin texture, fabric shimmer on sequins, shallow depth of field. Background features a {argument name="background sofa" default="neutral-toned sofa with a large white daisy-shaped pillow (green center)"}, paneled walls, light wood flooring, and a small gold side table. Cinematic composition, highly detailed, 8k resolution, photorealistic, natural pose, elegant and confident expression with direct gaze slightly to the side",
-  "negative_prompt": "blurry, low resolution, deformed, ugly, extra limbs, bad anatomy, watermark, text, cartoon, painting, illustration, overexposed, underexposed, plastic skin, doll-like, heavy makeup, distorted proportions, extra fingers, poorly drawn hands, childlike",
-  "style": "photorealistic",
-  "aspect_ratio": "9:16",
-  "quality": "high",
-  "model": "grok-imagine"
-}
-```
-
-## Editorial Portrait in Minimalist Bedroom
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic editorial fashion portrait of a {argument name="subject" default="blonde woman"} reclining on a white luxury bed in a bright minimalist bedroom. She is wearing a {argument name="outfit" default="light blue elegant strapless dress"} with a soft flowing drape, styled in a high-fashion aesthetic. Natural daylight pours into the room, creating soft shadows and a warm airy atmosphere. In the background, a decorative model ship is displayed in an arched wall niche with subtle luxury decor elements and neutral tones. The scene has a calm, sophisticated, coastal-inspired luxury vibe. Shot on a professional full-frame camera, shallow depth of field, soft focus background, cinematic lighting, highly detailed skin texture, fashion magazine style composition, 8K resolution.
-```
-
-## Male Model Streetwear Campaign in Daisy Field
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic cinematic fashion campaign shot of a handsome male model lying relaxed in a vast {argument name="setting" default="blooming daisy field"} during golden hour sunset. The camera angle is slightly low and close-up, capturing the model reclining naturally among thousands of white daisies with yellow centers. Warm sunlight softly illuminates the face and flowers, creating dreamy highlights and gentle shadows.
-
-The model is wearing the exact provided oversized {argument name="wardrobe" default="white graphic t-shirt"} from the product image, maintaining the same eagle artwork placement, proportions, fabric texture, neckline, sleeve fit, and overall design without any modifications. Styled with loose black trousers.
-
-Expression is calm andconfident, looking directly toward the camera.
-
-Background filled endlessly with soft-focus daisies and natural greenery, creating a peaceful editorialluxury aesthetic. Shallow depth of field, soft cinematic bokeh in foreground flowers, muted earthy tones, premium streetwear campaign vibe, highly detailed skin texture, natural hair, realistic lighting, fashion magazine photography, shot on 85mm lens, ultra photorealistic, high-end editorial styling, 1:1 aspect ratio.
-```
-
-## Dermatology Realism Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic 8K RAW portrait photo of a woman uploaded image with natural skin texture, centered full face, straight-on camera angle, neutral facial expression, no makeup, visible pores, fine lines, under-eye texture, subtle redness around nose, realistic skin imperfections, soft peach fuzz on cheeks, natural lips with slight dryness texture, natural eyebrows, light green-grey eyes with realistic iris detail, soft diffused daylight coming from left side (window light), smooth soft shadows on right side of face, neutral grey blurred studio background, shallow depth of field, shot on 85mm macro lens, f/2.8, ISO 100, natural skin tone color grading, cinematic but clinical sharpness, no retouching, no smoothing, high dynamic range, professional dermatology-style photography, extreme micro-detail, hyperreal texture, true-to-life color science, no glam, no beauty filter
-Negative prompt: airbrushed skin, smooth skin, plastic skin, beauty retouch, glam makeup, cinematic color grading, oversharpened, cartoonish, digital painting, soft blur, artificial glow
-Ratio 4:5
-```
-
-## Studio Fashion Photography Portrait
-
-> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "style": "Photorealistic fashion photography",
-  "subject": {
-    "name": "{argument name="subject" default="Sydney Sweeney"}",
-    "features": "Slender, curvy, and fit physique, subtle makeup, pale pink lips, teal teardrop dangle earrings",
-    "pose": "Sitting on the floor with her back to the camera, legs bent upward, looking back softly over her right shoulder with a neutral expression"
-  },
-  "clothing": {
-    "top": "{argument name="clothing top" default="Light-blue ribbed long-sleeve cropped top with an open back and crisscross tie details"}",
-    "bottom": "Slim-fit light-blue jeans",
-    "shoes": "Black patent leather stiletto high heels with ankle straps"
-  },
-  "environment": {
-    "setting": "Seamless light-gray studio background, minimal and distraction-free",
-    "lighting": "Soft, diffused studio lighting, delicate highlights on hair and skin, subtle shadows emphasizing fabric textures"
-  },
-  "technical": {
-    "framing": "Medium shot, positioned slightly low to emphasize the seated pose",
-    "quality": "Highly detailed, sharp focus, 8k resolution, professional studio quality",
-    "aspect_ratio": "9:16"
-  }
-}
-```
-
-## Urban Street Photography Portrait
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "A high-quality, 8k resolution realistic photograph of the same woman from the uploaded reference image, now wearing a {argument name="outfit" default="simple white t-shirt and blue jeans"}, walking confidently through a {argument name="setting" default="busy, crowded city street"}. The background is filled with people walking, urban city architecture, shops, vehicles, and a bustling atmosphere. Natural daylight, highly detailed, sharp focus on the woman, professional street photography style.",
-  "parameters": {
-    "resolution": "8k",
-    "quality": "photorealistic",
-    "lighting": "natural daylight",
-    "subject_consistency": "maintain facial features of the woman from the reference image",
-    "setting": "busy urban city street with crowds"
-  }
-}
-```
-
-## Cinematic Portrait of English Woman on Snowy Mountain
-
-> Fotogerçekçi, sinematik manzara üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic cinematic portrait of an {argument name="subject" default="elegant English woman"} standing on top of a {argument name="location" default="snowy mountain peak"}. She is wearing a {argument name="outfit" default="stylish black winter outfit with a fitted jacket, black pants, and boots"}. She has black sunglasses on, with long open hair flowing in strong cold wind. The cool mountain breeze moves her hair naturally. Snow-covered peaks surround her in the background with a dramatic cloudy sky and soft sunlight breaking through. Cinematic lighting, high contrast, sharp focus, shallow depth of field, ultra-detailed skin texture, realistic fashion photography style, 8K resolution, dramatic and powerful mood, editorial outdoor winter shoot.
-```
-
-## Cinematic Subway Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Cinematic editorial portrait of a {argument name="subject" default="man in his early 30's"} standing motionless at the center of a moving crowd. Short {argument name="hair style" default="platinum blonde hair cut unevenly"} with loose strands falling across his forehead, icy blue eyes staring directly into the camera with a detached melancholic expression, fair skin with visible pores and faint redness around the cheeks, defined jawline, slightly parted lips. He wears a {argument name="outfit" default="dark charcoal herringbone tweed blazer"} with subtle vertical pinstripes layered over an olive-green button-up shirt with the collar unbuttoned. Surrounding him, blurred silhouettes of commuters caught in heavy radial motion blur - heads, shoulders, hair streaking outward from the frame edges - while only he remains in perfect razor-sharp focus. Dimly lit underground subway station setting, atmospheric haze drifting through the air, moody desaturated teal-green color grade with warm amber highlights on his face. Deep crushed shadows, strong vignette around the corners, shallow depth of field, 35mm film aesthetic with subtle grain, cinematic overhead lighting. Mood of isolation, introspection, melancholy. Hyper-realistic photographic quality, fashion editorial style, vertical composition, no AI artifacts, zero plastic skin texture.
-```
-
-## Surreal Croissant Puffer Fashion
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{"vibe_title_en": "Surreal Pastry Euphoria", "master_prompt": "Medium close-up (chest-up) of The Protagonist in an ecstatic trance, head thrown back, eyes closed in euphoric pleasure, hair blowing in a sudden draft. Wearing an avant-garde, massive oversized puffer coat constructed entirely from hyper-realistic, giant, flaky croissants with stark white inner padding over a crisp white turtleneck. Setting: a frenetic, flour-dusted, high-end patisserie kitchen during peak rush hour. The background is extremely busy: densely packed industrial baking racks, flying clouds of powdered sugar, and blurred silhouettes of bakers in motion. Intense bi-color lighting: a warm, piercing golden-orange glow from an open industrial oven clashing against a harsh, cool cyan-blue fluorescent rim light spilling from a walk-in freezer. Shot on Hasselblad H6D-100c, 80mm lens at f/2.8. Cinestill 800T film stock, capturing hyper-detailed skin pores, the buttery sheen and flaking crust of the surreal coat, and the chaotic airborne flour particles. Cinematic, highly textured, practical-effect surrealism. NO NEON.", "meta": {"intent": "Conceptual Fashion Surrealism", "priorities": "Texture fidelity, contrasting bi-color lighting, ecstatic expression", "device_profile": "High-end Medium Format Film Hybrid"}, "frame": {"aspect": "3:4", "composition": "Center-weighted, medium close-up (chest-up)", "layout": "Subject occupying foreground with massive garment, dense background", "camera_angle": "Eye-level, slightly angled up to emphasize the thrown-back head", "tilt_roll_degrees": "0"}, "subject": {"gender": "Female", "identity": "The Protagonist", "demographics": "Ageless, ethereal", "face": "Eyes closed, ecstatic expression, sharp jawline", "hair": "Blowing wildly in an invisible draft", "body": "Enveloped in massive surreal proportions", "expression": "Euphoric trance, passionate release", "pose": "Head thrown back, neck exposed, dynamic movement"}, "wardrobe_accessories": {"garments": [{"item": "Massive surreal puffer coat", "material": "Hyper-realistic flaky croissant pastry and white nylon lining", "color": "Golden brown and pure white", "fit": "Absurdly oversized"}, {"item": "Turtleneck sweater", "material": "Ribbed cotton", "color": "Crisp white", "fit": "Form-fitting"}], "accessories": [{"item": "Powdered sugar dusting", "color": "White", "material": "Sugar Powder", "brand_style": "Organic debris"}]}, "environment": {"setting": "Chaotic, high-end Parisian patisserie kitchen during morning rush", "surfaces": "Stainless steel, dusted flour, stacked metal baking racks", "depth": "Deep but heavily layered with flying particles and blurred figures", "atmosphere": "Frenetic, humid, flour-filled air", "lens_interaction": "Cinestill halation on oven lights, bokeh on floating flour"}, "lighting": {"key": "Warm golden-orange light from industrial oven", "fill": "Ambient bouncing off white flour", "rim": "Cool cyan-blue fluorescent from walk-in freezer", "shadows": "Deep, colorful, highly sculpted", "color_temperature": "Bi-color extreme (3200K vs 7000K)", "sensor_flare": "Slight warm halation on highlights"}, "camera": {"lens_type": "Medium Format Prime", "focal_length": "80mm", "aperture": "f/2.8", "focus": "Tack sharp on face and pastry crust texture", "sensor_format": "Medium Format (Hasselblad)", "perspective_distortion": "None, natural compression"}, "post_processing": {"color": "High contrast bi-color, rich golds and deep cyans", "tonality": "Cinematic film curve, lifted blacks", "texture": "Prominent analog film grain, tactile pastry flakes", "digital_sharpening": "Subtle, preserving organic film softness", "chromatic_aberration": "Minimal, edge of frame"}, "negative_specifications": ["Neon", "Flat lighting", "CGI look", "Plastic skin", "Empty background", "Static pose", "Eyes open", "Boring garments", "Library", "Coffee shop", "Rooftop"]}
-```
-
-## Luxury Lavender Spa Selfie
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "generation_request": {
-    "meta_data": {
-      "task_type": "luxury_lavender_skincare_closeup",
-      "language": "en",
-      "style": "ultra_photorealistic_beauty_selfie_editorial",
-      "version": "v2.0_CLEAN_MINIMAL_PRODUCT"
-    },
-    "output": {
-      "aspect_ratio": "9:16",
-      "orientation": "vertical",
-      "quality": "ultra high resolution, premium realistic beauty finish, sharp facial details, natural skin texture"
-    },
-    "scene": {
-      "concept": "close-up luxury skincare selfie with a soft pastel lavender spa aesthetic",
-      "environment": "minimal clean bathroom or spa setting, soft cream background, bright diffused natural light, calm beauty atmosphere",
-      "lighting": "soft front-facing beauty light, glossy highlights on hydrated skin, gentle cool reflections, no harsh shadows",
-      "mood": "calm, dreamy, feminine, luxurious, evening wind-down spa energy"
-    },
-    "subject": {
-      "description": "young woman in an extreme close-up vertical selfie crop, face filling most of the frame, realistic facial proportions, natural beauty, expressive eyes, long lashes, soft full lips, natural brows, visible pores and authentic skin texture",
-      "pose": "soft relaxed pout, holding a minimal white skincare tube gently near the lips, calm intimate selfie feeling",
-      "skin": "glowy hydrated face covered with a {argument name="mask style" default="translucent shimmering lavender glitter face mask"}, wet glossy texture, fine iridescent sparkle, realistic product thickness across forehead, cheeks, nose and chin",
-      "eye_masks": "pastel lavender star-shaped under-eye masks with subtle tone-on-tone star pattern, glossy hydrogel finish, placed naturally under both eyes",
-      "hair_and_towel": "hair fully wrapped in a fluffy {argument name="color" default="pastel lavender"} towel, realistic towel fibers, soft plush volume, cozy spa texture",
-      "wardrobe": "matching pastel lavender fluffy spa robe visible at the bottom of the frame, plush fabric texture"
-    },
-    "product": {
-      "description": "minimal matte white skincare tube held near the lips, completely plain and unmarked",
-      "texture": "smooth soft-touch cosmetic packaging, realistic cap ridges, subtle clean highlights"
-    },
-    "camera_style": {
-      "framing": "extreme close-up vertical selfie crop, slightly off-center natural composition, candid beauty framing",
-      "lens": "smartphone macro beauty lens look blended with high-end editorial clarity",
-      "focus": "sharp eyes, lashes, under-eye masks, lips, hand, and glossy skincare texture; soft background blur",
-      "details": "realistic pores, tiny skin imperfections, natural shine, detailed towel fibers, glossy mask sparkle, no plastic smoothing"
-    },
-    "color_palette": [
-      "pastel lavender",
-      "soft cream",
-      "pearl white",
-      "glossy lilac",
-      "subtle iridescent sparkle",
-      "warm natural skin tones"
-    ]
-  }
-}
-```
-
-## Luxury Editorial Fashion Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic editorial fashion portrait of a {argument name="model" default="blonde woman reclining on a white luxury bed"} in a bright minimalist bedroom. She is wearing a {argument name="dress" default="light blue elegant strapless dress"} with a soft flowing drape, styled in a high-fashion aesthetic. Natural daylight pours into the room, creating soft shadows and a warm airy atmosphere. In the background, a {argument name="decor" default="decorative model ship"} is displayed in an arched wall niche with subtle luxury decor elements and neutral tones. The scene has a calm, sophisticated, coastal-inspired luxury vibe. Shot on a professional full-frame camera, shallow depth of field, soft focus background, cinematic lighting, highly detailed skin texture, fashion magazine style composition, 8K resolution.
-```
-
-## Luxury Brand Campaign Portrait
-
-> Sinematik, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A chic, high-fashion promotional image in the style of a {argument name="style type" default="luxury brand campaign"}. Create an elegant woman using the referenced image with straight hair wearing a {argument name="outfit" default="tailored black pantsuit and black stiletto heels"}, sitting confidently cross-legged in a massive armchair. The large armchair is upholstered in a black fabric repeating the "{argument name="brand monogram" default="MK"}" monogram pattern, styled with gold chain accents. She holds a stylish quilted black leather Michael Kors handbag with a prominent gold clasp on her lap. In the background, large 3D metallic gold letters on the wall spell out "MICHAEL KORS". The setting is a luxurious marble-floored hall with an elegant archway, flanked by modern gold floor lamps featuring the MK logo. The lighting is soft and cinematic, creating an upscale, sophisticated atmosphere.
-```
-
-## Luxury Car Night Editorial Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic editorial portrait of a glamorous red-haired woman reclining in the back seat of a luxury car at night, wearing a {argument name="dress color" default="champagne"} satin halter evening gown with deep neckline, gold statement earrings and bracelets, soft dewy makeup, eyes closed, cinematic flash photography, shallow depth of field, motion blur city lights outside the window, high fashion magazine aesthetic, warm skin tones, luxurious ambiance, photorealistic, 85mm lens
-```
-
-## Detailed Embroidery Portrait Effect
-
-> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Close-up portrait transformed into detailed embroidery artwork, realistic thread stitching across facial features, layered cotton textures, handcrafted patch aesthetic, visible fabric fibers, fashion editorial lighting, premium streetwear campaign style
-```
-
-## Luxury Skincare Spa Selfie
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{"generation_request": {"meta_data": {"task_type": "luxury_cucumber_green_skincare_closeup", "language": "en", "style": "ultra_photorealistic_beauty_selfie_editorial", "version": "v2.2_CUCUMBER_GREEN_SPA_LUXURY_PRODUCT"}, "output": {"aspect_ratio": "9:16", "orientation": "vertical", "quality": "ultra high resolution, premium realistic beauty finish, sharp facial details, natural skin texture"}, "scene": {"concept": "close-up luxury skincare selfie with a fresh cucumber-green spa aesthetic", "environment": "minimal clean bathroom or spa setting, soft cream and pale green background, bright diffused natural light, calm beauty atmosphere", "lighting": "soft front-facing beauty light, glossy highlights on hydrated skin, gentle warm reflections, no harsh shadows", "mood": "fresh, glowy, optimistic, luxurious, sunday morning spa energy"}, "subject": {"description": "young woman in an extreme close-up vertical selfie crop, face filling most of the frame, realistic facial proportions, natural beauty, expressive eyes, long lashes, soft full lips, natural brows, visible pores and authentic skin texture", "pose": "slightly playful pout, holding a luxury skincare product gently near the lips, bright candid selfie feeling", "skin": "glowy hydrated face covered with a translucent shimmering cucumber-green gel mask, wet glossy texture, fresh dewy finish, realistic product thickness across forehead, cheeks, nose and chin", "cucumber_details": "small delicate cucumber pieces or tiny fresh cucumber slices naturally placed on parts of the face, subtly integrated into the mask aesthetic, decorative but realistic, fresh spa-inspired look", "eye_masks": "soft pastel green under-eye masks with a glossy hydrogel finish, placed naturally under both eyes", "hair_and_towel": "hair fully wrapped in a fluffy pastel green towel, realistic towel fibers, soft plush volume, cozy spa texture", "wardrobe": "matching pastel green fluffy spa robe visible at the bottom of the frame, plush fabric texture"}, "product": {"description": "a luxury cucumber mask product held near the lips, designed as the premium version of the face mask she is wearing", "packaging": "elegant high-end cosmetic tube or bottle in soft cucumber green and pearl white tones, refined minimal premium design, glossy or satin finish, luxurious skincare branding aesthetic, no readable brand name", "texture": "smooth luxury cosmetic packaging, realistic cap ridges, subtle highlights, sophisticated clean beauty appearance", "relation_to_mask": "the product in her hand should clearly feel like the elevated premium version of the cucumber-green glow mask applied on her face"}, "camera_style": {"framing": "extreme close-up vertical selfie crop, slightly off-center natural composition, candid beauty framing", "lens": "smartphone macro beauty lens look blended with high-end editorial clarity", "focus": "sharp eyes, lashes, under-eye masks, lips, hand, product packaging, cucumber details, and glossy skincare texture; soft background blur", "details": "realistic pores, tiny skin imperfections, natural shine, detailed towel fibers, glossy gel mask texture, visible cucumber freshness, no plastic smoothing"}, "color_palette": ["fresh cucumber green", "soft pastel green", "soft cream", "pearl white", "glossy dewy highlights", "warm natural skin tones"], "negative_prompt": ["busy packaging", "cluttered background", "plastic skin", "over-smoothed face", "blurred eyes", "melted facial features", "uneven eye masks", "bad anatomy", "extra fingers", "warped hand", "dirty towel", "low resolution", "cartoon", "anime", "3D render", "overexposed face", "harsh shadows", "messy cucumber placement", "unrealistic product shape", "cheap packaging"]}}
-```
-
-## Luxury Beach Club Vacation Portrait
-
-> Fotogerçekçi, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A {argument name="subject" default="handsome young man"} sits squarely in the center of the frame on the edge of a daybed, leaning comfortably forward with his relaxed shoulders naturally hunched. He features dark hair, a neat goatee, and a broad, happy, open-mouthed smile revealing his upper teeth, his gaze directed off-camera to his right from behind round black sunglasses. His casual, {argument name="attire" default="upscale vacation attire consists of a crisp, bright white t-shirt, loose-fitting light cream trousers, and tan slide sandals"}. His hands are loosely clasped and resting naturally between his inner thighs, with the fingers of his left hand, which is adorned with a silver watch featuring a black dial, draped loosely over his right hand. He is seated on a wooden daybed featuring a slatted wood base and a soft gray textile cover, grounded on a light beige sand floor textured organically with subtle footprints. Receding into a deep, layered background of a {argument name="location" default="luxury beach club"}, clearly defined wooden cabanas frame the scene on the left and right, constructed with matte warm medium brown square pillars, smooth wood grain, and slatted roofs. Pristine, light beige sheer fabric curtains are elegantly tied back to the wooden posts alongside a closed canvas beach umbrella tied around a wooden pole on the center-right. A bright sky blue stretches overhead as highly directional, hard natural sunlight bathes the scene from the top front-left, creating a cheerful, sun-drenched summer atmosphere. This golden light preserves intense highlights on the top of his hair, the shoulders of his white t-shirt, his left arm, and the top of his thighs, while casting deep black to dark gray, sharply edged shadows beneath his chin, under his body, and projecting short-to-medium lengths onto the sand toward the bottom right. The high-contrast interplay between complementary warm sand-beige neutrals and cool blue accents brings a vibrant, structured aesthetic to the space with minimal ambient fill. Executed as a tack-sharp, grain-free digital photograph shot straight on at eye level with deep depth of field that keeps the receding cabanas relatively defined with only slight optical softening, the image channels modern luxury travel lifestyle photography, finalized with a crisp color grade that balances brilliant whites against warm wood tones, all beautifully framed in a 4:5 aspect ratio.
-```
-
-## Seaside Deck Fashion Portrait
-
-> Lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"Medium portrait shot of {argument name=\"subject name\" default=\"[NAME]\"} in an outdoor fashion and lifestyle photography style. She has a slender, elegant posture, standing on a rustic wooden seaside deck with her back to the camera, gracefully twisting her upper body to look back over her right shoulder directly into the lens. She has a soft, neutral expression with slightly parted lips and a captivating gaze. Her makeup is natural, featuring soft peachy-pink blush, subtle contour, delicate pink lips, defined eyelashes, and natural highlights on her nose and cheekbones. She is wearing a {argument name=\"outfit\" default=\"flowy, vibrant pink backless dress\"} with ultra-thin straps and a deep draped cowl back made of lightweight, soft fabric that fully exposes her arched back and side profile. Her right arm is raised, with fingers resting lightly in her hair on top of her head. She is wearing small stud earrings and a thin silver ring on her raised ring finger. The lighting is radiant, bounced, and diffused natural daylight, creating soft highlights on her face, shoulders, hair, and dress, minimizing harsh shadows. The background is a sunny, serene seaside setting, intensely blurred with bokeh, showing calm blue waters, wooden deck railings, pillars, a table with a white cloth, wicker chairs, and green foliage hanging delicately in the top left corner. Shot from the lower back up at eye level using an 85mm short telephoto lens, f/1.4 aperture, ISO 100, 1/2000s shutter speed. High resolution, perfectly balanced exposure, sharp focus on the pupils, with visible skin pores and fabric texture. Serene, summery, relaxed, alluring, and softly romantic mood. --ar 9:16"
-```
-
-## Anatolian Kilim Motif Makeup Art
-
-> Minimal, lüks illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "concept": "{argument name="concept" default="wearable_art_makeup_anatolian_kilim_motifs_turkish_series"}",
-  "format": "{argument name="format" default="vertical 4:5 close-up beauty editorial portrait, single hero frame, face-as-canvas composition"}",
-  "style": "{argument name="style" default="luxury editorial beauty portrait inspired by Anatolian kilim motifs, woven symbolism, and couture wearable-art makeup"}",
-
-  "styling_harmony": {
-    "core_rule": "All elements must derive from Anatolian kilim language: woven geometry, symbolic motifs, Turkish red, indigo blue, warm ivory, earthy terracotta, and subtle gold accents."
-  },
-
-  "subject": {
-    "type": "young female model, face as cultural canvas",
-    "skin_finish": "real skin pores, soft natural glow, visible texture, no plastic smoothing",
-    "expression": "quietly grounded, warm, strong, direct gaze"
-  },
-
-  "makeup_artwork": {
-    "approach": "Anatolian kilim symbolism translated into refined editorial face painting",
-    "eye_band": "horizontal mask band across both eyes composed of woven-looking geometric patterning in indigo blue, Turkish red, ivory, and terracotta accents",
-    "central_motif": "an elegant Elibelinde motif centered over the bridge of the nose, balanced with Koçboynuzu-inspired horn curves extending subtly across the brow line",
-    "supporting_strokes": "tiny kilim diamond forms, comb motifs, fine woven-border accents, minimal gold micro-lines",
-    "eyes_treatment": "natural eye color visible, subtle black liner, delicate lashes",
-    "lips": "glossy ombre with Turkish red upper lip and warm terracotta-gold lower lip",
-    "cheeks": "bare, fresh, luminous"
-  },
-
-  "hair": {
-    "description": "long dark glossy hair, center part, simple and smooth, softly framing the face",
-    "harmony_logic": "the clean hairstyle lets the woven geometry remain crisp and legible"
-  },
-
-  "hands_visible": {
-    "show_hands": false
-  },
-
-  "wardrobe": {
-    "garment": "warm ivory silk or matte satin drape with a narrow kilim-inspired embroidered edge in Turkish red and indigo blue",
-    "details": "minimal couture drape, no folk-costume excess",
-    "tonal_logic": "the ivory base keeps the portrait elegant while the red-blue embroidered edge extends the kilim language from face to garment"
-  },
-
-  "accessories": {
-    "principle": "no modern jewelry, no rings, no visible hands"
-  },
-
-  "environment": {
-    "background": "soft warm beige backdrop with faint woven-textile atmosphere, subtle and out of focus"
-  },
-
-  "camera": {
-    "lens": "120mm macro beauty prime",
-    "aperture": "f/5.6",
-    "focus": "sharp on motif geometry, eyes, lips, and skin texture"
-  },
-
-  "color_palette": [
-    "Turkish red",
-    "indigo blue",
-    "warm ivory",
-    "terracotta",
-    "soft gold",
-    "beige"
-  ],
-
-  "negative_prompt": "different woman, identity drift, cartoon kilim, tourist-folk costume, visible hands, modern jewelry, plastic skin, messy geometry, busy background, watermark, logo"
-}
-```
-
-## Cryogenic Surreal Editorial Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "vibe_title_en": "Crystallized Silence",
-  "master_prompt": "A hyper-realistic, medium format surreal portrait of The Protagonist in a {argument name=\"setting\" default=\"subterranean cryogenic acoustic chamber\"}. The setting features frost-covered sound-dampening foam and brushed steel walls. The Protagonist is captured in an over-the-shoulder pose, looking back intensely at the lens, reacting to a sudden atmospheric pressure drop. Surreal practical effect: Their hair is a {argument name=\"hair effect\" default=\"towering, gravity-defying sculpted wave of flash-frozen cerulean ferrofluid and spun glass\"}, mimicking a frozen oceanic crest. High-end practical makeup features genuine crushed sapphire dust scattered across the cheekbones, catching the light. Wardrobe: A {argument name=\"outfit\" default=\"rigid, haute-couture bodice crafted from oxidized silver filigree and frost-bitten blue silk\"}. Lighting: Cinematic Rembrandt lighting with a soft, cool-toned key light highlighting the hyper-detailed skin pores and peach fuzz, contrasted by deep teal shadows and a sharp, icy rim light separating the frozen glass hair from the background. Volumetric frost haze lingers in the air. Shot on Hasselblad H6D-100c, 100mm f/2.2 lens, Kodak Portra 400 pushed for deep cool tones, ultra-fine film grain, physical light refraction through the spun glass. NO NEON, NO DIGITAL 3D FEEL. Authentic, tactile, high-budget editorial photography.",
-  "meta": {
-    "intent": "Surreal Editorial Portrait",
-    "priorities": "Photographic Surrealism, Practical Effects, High-End Texture, Cinematic Framing",
-    "device_profile": "High-Res Portrait Display"
-  },
-  "frame": {
-    "aspect": "9:16",
-    "composition": "Over-the-shoulder medium-close-up, subject positioned slightly off-center left, looking back",
-    "layout": "Vertical portrait, towering hair element filling the upper third",
-    "camera_angle": "Eye-level, intimate proximity",
-    "tilt_roll_degrees": "0"
-  },
-  "subject": {
-    "gender": "Female",
-    "identity": "The Protagonist",
-    "demographics": "Ageless, ethereal yet grounded",
-    "face": "Hyper-detailed skin pores, flawless but natural texture, crushed sapphire dust on cheekbones",
-    "hair": "Gravity-defying towering wave of flash-frozen cerulean ferrofluid and spun glass",
-    "body": "Over-the-shoulder posture, elegant neck and exposed shoulder",
-    "expression": "Intense, piercing backward gaze, a moment of silent realization",
-    "pose": "Turned away from the camera, looking back over the left shoulder"
-  },
-  "wardrobe_accessories": {
-    "garments": [
-      {
-        "item": "Haute-couture structured bodice",
-        "material": "Oxidized silver filigree and frost-bitten blue silk",
-        "color": "Cerulean and silver",
-        "fit": "Rigid, corset-like, sculpted"
-      }
-    ],
-    "accessories": [
-      {
-        "item": "Crushed sapphire dust makeup",
-        "color": "Glittering ice blue",
-        "material": "Mineral dust",
-        "brand_style": "Avant-garde editorial makeup"
-      }
-    ]
-  }
-}
-```
-
-## Korean Fashion Studio Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic studio fashion portrait of a beautiful {argument name="ethnicity" default="Korean"} woman posing against a clean light-gray studio wall, turning slightly toward the camera with a soft confident expression and relaxed elegant posture. One hand gently resting in her hair while leaning subtly against the wall. Wearing a {argument name="top style" default="fitted long black ribbed off-shoulder top"} that fully covers the waist and hips with dark washed jeans, creating a sleek minimal modern fashion aesthetic. Long silky black hair flowing naturally, glossy eyes, soft natural makeup, smooth realistic skin texture, youthful beauty aesthetic.
-
-Professional studio environment with visible softbox lighting equipment slightly blurred in the background, seamless white studio flooring, minimal neutral-toned backdrop, soft cinematic lighting with realistic shadows and highlights. Editorial fashion photography vibe with subtle moody contrast and clean composition.
-
-Minimalist fashion aesthetic, calm elegant atmosphere, candid model pose, shallow depth of field, highly detailed, photorealistic studio portrait, luxury lifestyle magazine feel, soft glow, realistic DSLR photography, modern studio styling.
-```
-
-## Minimalist Korean Fashion Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic studio fashion portrait of a {argument name="subject" default="beautiful Korean woman"} posing against a {argument name="background" default="clean light-gray studio wall"}, turning slightly toward the camera with a soft confident expression and relaxed elegant posture. One hand gently resting in her hair while leaning subtly against the wall. Wearing a {argument name="clothing" default="fitted long black ribbed off-shoulder top"} that fully covers the waist and hips with dark washed jeans, creating a sleek minimal modern fashion aesthetic. Long silky black hair flowing naturally, glossy eyes, soft natural Korean makeup, smooth realistic skin texture, youthful Korean beauty aesthetic.
-
-Professional studio environment with visible softbox lighting equipment slightly blurred in the background, seamless white studio flooring, minimal neutral-toned backdrop, soft cinematic lighting with realistic shadows and highlights. Editorial fashion photography vibe with subtle moody contrast and clean composition.
-
-Minimalist Korean fashion aesthetic, calm elegant atmosphere, candid model pose, shallow depth of field, highly detailed, photorealistic studio portrait, luxury lifestyle magazine feel, soft glow, realistic DSLR photography, modern studio styling.
-```
-
-## Korean Studio Fashion Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic studio fashion portrait of a beautiful {argument name=\"subject\" default=\"Korean woman\"} posing against a {argument name=\"background\" default=\"clean light-gray studio wall\"}, turning slightly toward the camera with a soft confident expression and relaxed elegant posture. One hand gently resting in her hair while leaning subtly against the wall. Wearing a {argument name=\"top\" default=\"fitted long black ribbed off-shoulder top\"} that fully covers the waist and hips with dark washed jeans, creating a sleek minimal modern fashion aesthetic. Long silky black hair flowing naturally, glossy eyes, soft natural Korean makeup, smooth realistic skin texture, youthful Korean beauty aesthetic.
-
-Professional studio environment with visible softbox lighting equipment slightly blurred in the background, seamless white studio flooring, minimal neutral-toned backdrop, soft cinematic lighting with realistic shadows and highlights. Editorial fashion photography vibe with subtle moody contrast and clean composition.
-
-Minimalist Korean fashion aesthetic, calm elegant atmosphere, candid model pose, shallow depth of field, highly detailed, photorealistic studio portrait, luxury lifestyle magazine feel, soft glow, realistic DSLR photography, modern studio styling.
-```
-
-## Minimalist Editorial Bedroom Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Photorealistic editorial portrait of a young woman reclining on a softly rumpled {argument name=\"bedding\" default=\"white bed\"} in a bright minimalist bedroom, soft natural daylight streaming through large windows, long wavy {argument name=\"hair color\" default=\"platinum blonde\"} hair with soft curtain bangs, fair skin with subtle freckles and rosy blush, light hazel-green eyes, soft glam natural makeup, neutral matte lips, direct gaze toward camera, wearing a {argument name=\"outfit\" default=\"cream knit halter top\"}, silver ribbon pendant necklace, draped in a luxurious spotted faux fur coat around shoulders and arms, elegant cozy high-fashion aesthetic, intimate lifestyle editorial composition, shallow depth of field, ultra-detailed skin texture, realistic hair strands, soft highlights, warm neutral tones, premium fashion photography, cinematic realism, 85mm portrait lens, soft diffused daylight, high resolution",
-  "negative_prompt": "low quality, blurry, distorted anatomy, extra fingers, malformed hands, duplicate limbs, unrealistic skin, plastic skin, overprocessed face, cartoon, anime, CGI, noisy image, watermark, text artifacts, harsh shadows, overexposed highlights",
-  "style": "photorealistic editorial fashion",
-  "camera": {
-    "lens": "85mm portrait lens",
-    "aperture": "f/1.8",
-    "angle": "eye-level close portrait",
-    "lighting": "soft natural diffused daylight"
-  },
-  "composition": {
-    "aspect_ratio": "2:3",
-    "framing": "medium close-up portrait",
-    "depth_of_field": "shallow"
-  },
-  "quality": {
-    "resolution": "high",
-    "detail": "ultra-detailed",
-    "render_style": "cinematic realism"
-  }
-}
-```
-
-## Ottoman Tulip Editorial Makeup Portrait
-
-> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "concept": "{argument name="concept" default="wearable_art_makeup_ottoman_tulip_miniature"}",
-  "format": "{argument name="format" default="vertical 4:5 close-up beauty editorial portrait, single hero frame, face-as-canvas composition"}",
-  "style": "{argument name="style" default="high-concept editorial makeup artistry merging Ottoman miniature painting, tulip-era decorative arts, illuminated manuscript details, and luxury couture beauty photography"}",
-
-  "styling_harmony": {
-    "core_rule": "Makeup, wardrobe, hair, accessories, and background must feel like one unified Ottoman miniature-inspired artwork. Every color, fabric, and texture must derive from the painted tulip motif.",
-    "makeup_priority": "The face painting is the hero; all styling must support the miniature tulip artwork without becoming costume-like."
-  },
-
-  "subject": {
-    "type": "young female model, face as artistic canvas",
-    "skin_finish": "real skin texture, visible pores, soft warm glow, natural peach-fuzz, no plastic smoothing",
-    "expression": "calm regal elegance, direct quiet gaze, slightly lifted chin"
-  },
-
-  "makeup_artwork": {
-    "approach": "Ottoman miniature and illuminated manuscript-inspired beauty makeup with fine brush precision",
-    "eye_band": "horizontal painted mask band across both eyes in deep turquoise and warm ivory, antique gold leaf around the inner eyes, coral-red tulip petals flowing toward the temples",
-    "central_motif": "hand-painted Ottoman tulip centered over the bridge of the nose, elongated elegant petals in coral red, ruby pink, ivory, and gold linework, fine miniature-style black contour lines",
-    "supporting_strokes": "tiny saz-leaf curves, gold arabesque vines, small cobalt blue floral dots",
-    "eyes_treatment": "natural eye color visible, soft black liner, delicate lashes",
-    "lips": "dual-tone metallic ombre: upper lip warm coral-red, lower lip pale turquoise with gold shimmer, glossy reflective finish",
-    "cheeks": "bare natural skin, no heavy blush or contour"
-  },
-
-  "hair": {
-    "description": "long glossy dark hair, middle part, smooth and straight, framing the face like a manuscript border",
-    "harmony_logic": "the sleek dark hair enhances the fine black miniature linework and keeps focus on the tulip motif"
-  },
-
-  "hands_visible": {
-    "show_hands": false
-  },
-
-  "wardrobe": {
-    "garment": "soft turquoise silk brocade drape at the shoulder line, suggesting an elegant Ottoman robe fold without costume styling",
-    "details": "subtle gold-thread arabesque edging, tiny coral-red silk accent near the collar",
-    "tonal_logic": "turquoise silk matches the eye band, gold edging echoes manuscript illumination, coral accent connects to the tulip petals"
-  },
-
-  "accessories": {
-    "principle": "no modern jewelry, no diamond rings, no visible hands, no statement accessories"
-  },
-  "environment": {
-    "background": "soft warm parchment backdrop with faint manuscript-page texture, uncluttered and elegant"
-  },
-  "camera": {
-    "lens": "120mm macro beauty prime"
-```
-
-## Hyper-Realistic Studio Fashion Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Ultra-realistic portrait of a young {argument name=\"hair color\" default=\"red-haired\"} woman sitting on a {argument name=\"furniture\" default=\"black leather couch\"} in a modern hotel room at night, wearing a {argument name=\"outfit\" default=\"deep red satin mini dress\"} with lace-up front detail and plunging neckline, soft ambient lamp lighting mixed with direct flash photography, long wavy copper hair, natural makeup, cinematic editorial aesthetic, warm luxury atmosphere, framed wall art, sheer curtains, intimate fashion magazine style, photorealistic skin texture, shallow depth of field, 50mm lens",
-  "negative_prompt": "low quality, blurry face, distorted anatomy, extra limbs, unrealistic skin, overprocessed, cartoon, anime, duplicate features, bad hands, washed out colors",
-  "style": "photorealistic",
-  "aspect_ratio": "2:3",
-  "camera": {
-    "lens": "50mm",
-    "lighting": "soft lamp light with direct flash",
-    "depth_of_field": "shallow"
-  },
-  "mood": "luxurious, intimate, cinematic",
-  "quality": "high"
-}
-```
-
-## Glamorous Editorial Car Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Ultra-realistic editorial portrait of a glamorous red-haired woman reclining in the back seat of a luxury car at night, wearing a champagne satin halter evening gown with deep neckline, gold statement earrings and bracelets, soft dewy makeup, eyes closed, cinematic flash photography, shallow depth of field, motion blur city lights outside the window, high fashion magazine aesthetic, warm skin tones, luxurious ambiance, photorealistic, 85mm lens",
-  "negative_prompt": "blurry face, low resolution, distorted anatomy, extra fingers, bad hands, overexposed skin, cartoon, anime, unrealistic proportions, duplicate jewelry, poorly rendered fabric",
-  "style": "photorealistic",
-  "aspect_ratio": "2:3",
-  "camera": {
-    "lens": "85mm",
-    "lighting": "direct flash with ambient city light",
-    "depth_of_field": "shallow"
-  },
-  "quality": "high"
-}
-```
-
-## Cinematic Metallic Fashion Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ "prompt_specification": { "type": "Ultra-realistic cinematic fashion portrait", "subject": { "identity": { "name": "Jennie Kim", "constraint_strictness": "100%", "directives": [ "Preserve exact facial identity from reference", "Unchanged body proportions from reference", "Same facial features only", "No face alteration", "No body reshaping", "No stylization", "Natural anatomy must remain accurate" ] }, "physical_attributes": { "body_type": "Curvy woman with natural proportions", "skin": { "tone": "Natural, exactly matching the reference", "texture": "Natural skin texture with visible pores", "highlights": "Realistic highlights", "negative_constraint": "No plastic skin" }, "hair": { "directive": "Identical to reference", "properties": [ "color", "length", "texture", "styling" ] }, "expression": "Strong confident pout toward the camera" }, "pose_and_action": { "stance": "Standing, posture balanced and anatomically correct", "limb_placement": { "arm_1": "gently on her neck", "arm_2": "resting on her thigh" }, "camera_view": "Medium low-angle, three-quarter front view" } }, "attire": { "garment": { "item": "One-piece swimsuit dress", "color": "Metallic bronze", "cut": [ "high-cut sides", "thigh-high slit" ], "fabric_physics": [ "realistic stretch", "folds", "sheen" ] }, "details": { "chest_piece": { "item": "Gold brooch detail at the bust", "note": "color change only, no design alteration" }, "jewelry": { "items": [ "Gold bangles", "gold hoop earrings" ], "properties": [ "realistic metallic reflections", "realistic scale" ] } } }, "environment": { "setting_type": "Clean natural coastal atmosphere", "composition_layers": { "foreground": "Pebbled beach (subject standing here)", "mid_ground": [ "turquoise sea behind the subject", "rocky coastal cliffs catching late afternoon light" ], "background/horizon": "small distant sailboat on the horizon" } }, "photography_style": { "aesthetic": [ "Hyper-detailed photorealism", "professional editorial finish", "high-end fashion editorial realism" ], "quality_metric": "8K RAW quality", "composition_ratio": "Vertical 9:16", "lighting": { "source": "Natural daylight", "time": "Warm late afternoon", "qualities": [ "cinematic lighting balance", "controlled highlights and shadows" ] }, "optics_and_focus": { "lens_emulation": "DSLR 85mm lens look", "focus_point": "Sharp focus on the subject", "depth_of_field": "Shallow with natural background separation" }, "post_process": "Refined cinematic color grading" }, "technical_constraints": { "safety": "Image-generation-model safe", "negative_prompts": [ "AI artifacts", "plastic skin", "exaggerated anatomy", "lighting inconsistencies", "stylization" ] } } }
-```
-
-## Dramatic Feather Explosion Fashion Shot
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A hyper-realistic, 35mm cinematic studio photograph with a dramatic low-angle shot. The setting is a completely white infinite studio. Thousands of black feathers are frozen mid-explosion, suspended in the air around the subject.
-
-[Insert Face Reference Here] as reference, preserving identical facial features and highly realistic skin textures perfectly.
-
-The subject is a {argument name="subject" default="young woman"} standing confidently in the center. She is wearing high-end fashion: a {argument name="top" default="fitted matte black crop top"} beneath a {argument name="coat" default="long, flowing black trench coat"}, tailored black trousers, and sleek black high-heeled leather boots. One hand is casually tucked inside her pocket, while the other hand slightly lifts the coat as if caught in dynamic motion. Her long hair flows naturally with the motion, adding cinematic energy to the scene.
-
-Lighting is soft overhead studio lighting, creating sharp, dramatic shadows beneath the floating feathers and the subject. The pure white environment contrasts intensely against the deep black wardrobe and particles.
-
-Cinematic shallow depth of field, with several foreground feathers positioned extremely close to the lens, creating a blurry, immersive perspective. Ultra-detailed fabric movement, intricate feather textures, luxury fashion campaign aesthetic, high-end editorial photography, minimalistic yet visually explosive composition. 8k resolution, high-fidelity detail.
-```
-
-## Celebrity Fitness Apparel Generator
-
-> Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{"celebrities": [{"name": "Sydney Sweeney", "profile": {"profession": "Actress & Producer", "nationality": "American", "famous_works": ["Euphoria", "The White Lotus", "Anyone But You"]}, "images_data": [{"outfit_color": "White", "apparel_details": "Lace-up open-back sports top with high-waisted leggings", "pose_description": "Lying on her stomach on a black mat, legs raised and ankles crossed, looking back over her shoulder with a smile."}, {"outfit_color": "Pink", "apparel_details": "Classic sleeveless crop top and matching compression leggings", "pose_description": "Seated on a black fitness mat, leaning back casually on one hand while facing forward."}, {"outfit_color": "Yellow", "apparel_details": "Lace-up open-back sports top with high-waisted leggings", "pose_description": "Lying on her stomach on a black mat, legs raised and ankles crossed, looking back over her shoulder with a smile."}]}, {"name": "Millie Bobby Brown", "profile": {"profession": "Actress & Entrepreneur", "nationality": "British", "famous_works": ["Stranger Things", "Enola Holmes", "Damsel"]}, "images_data": [{"outfit_color": "Red", "apparel_details": "Criss-cross multi-strap back sports top with matching active leggings", "pose_description": "Seated sideways on a pink yoga mat, "looking over her shoulder at the camera with her hand resting near her neck."}]}]}
-```
-
-## Futuristic Frozen Warehouse Fashion Shoot
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Hyper-realistic 35mm cinematic photography, dramatic low-angle studio shot of a young woman standing inside a massive dark warehouse studio. Gigantic glowing ice cubes are suspended midair around her, frozen in time. [Insert Face Reference Here], perfectly preserved facial details, realistic skin texture. The subject is wearing a heavy oversized icy white puffer jacket, layered over a fitted silver-gray thermal crop top, with white cargo pants and reflective chrome silver sneakers catching the icy blue lighting. One hand is slightly extended toward a floating ice cube inches from the camera lens. Cold vapor swirls naturally around the environment. Cinematic blue and white lights reflecting through transparent ice, creating complex refractions across the glossy black reflective studio floor and walls. Realistic frost particles visible in the air, subtle melting water textures on the ground. Shallow depth of field, foreground ice beautifully distorted near the lens. Luxury futuristic fashion editorial aesthetic, cold atmospheric energy, surreal visual storytelling.retio 3:4
-```
-
-## Jewel-Toned Velvet Fashion Editorial
-
-> Sinematik, retro moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A split-panel and single-shot fashion editorial showcasing a beautiful woman with wavy, shoulder-length brown hair and {argument name="lipstick color" default="deep plum"} lipstick. She wears an elegant, long-sleeved {argument name="fabric" default="velvet"} dress and a matching wide-brimmed fedora hat. The imagery features a rich, {argument name="color palette" default="autumnal"} color palette across different settings: a fitted burnt-orange dress with a dark green hat in a chic cafe, a royal blue wrap dress with a matching blue hat in a vintage Parisian cafe, a green wrap dress with a navy blue hat on a sunny terrace, and a mustard-yellow dress with a striking purple hat against a solid yellow backdrop. High-end fashion photography, sophisticated and cinematic lighting.
-```
-
-## Pink Chiffon Gown Wildflower Field
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic full-body fashion portrait of her with long dark brown hair and soft wispy bangs, walking through a vast field of blooming Pink wildflowers under natural daylight. She is captured from a slightly low-angle perspective, creating a cinematic editorial feel. She wears an elegant flowing light-Pink chiffon gown with delicate embroidery, sheer billowing sleeves, subtle lace detailing, and realistic fabric movement from a gentle breeze. The dress has a tasteful thigh slit and layered translucent textures that catch the sunlight naturally.
-
-She holds a fresh handpicked bundle of vivid Red wildflowers close to her chest while walking gracefully through the meadow. Her makeup is soft and refined with natural glowing skin, subtle peach blush, feathered brows, soft brown eyeliner, glossy muted rose lips, and realistic skin texture with visible pores and fine facial detail. Her expression is dreamy and contemplative, looking slightly away from the camera.
-
-Golden sunlight filters through scattered clouds in a bright blue sky, creating realistic highlights and soft shadows across her face, hair, and dress. The wind gently lifts strands of hair and flowing fabric. Foreground flowers are softly blurred with realistic depth of field, while distant wildflowers fade naturally into the background. Cinematic photography, ultra-detailed realism, luxury fashion editorial aesthetic, realistic anatomy, realistic hands, natural proportions, HDR photography, shallow depth of field, shot on a full-frame mirrorless camera, 85mm lens, f/1.8, high dynamic range, photorealistic textures, soft atmospheric lighting, Vogue-style outdoor editorial shoot, no fantasy elements, no CGI look, no anime style.
-```
-
-## Collage Portrait of Asian Woman
-
-> Retro, lüks kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
- "image_prompt": {
- "reference": {
- "face_identity": "uploaded reference image",
- "identity_lock": true,
- "pose_lock": true,
- "camera_angle_lock": true,
- "expression_lock": true,
- "face_preservation": "100% identical facial structure, proportions, eyes, lips, nose, brows, skin texture"
- },
-
- "composition": {
- "layout": "2x2 collage",
- "aspect_ratio": "1:1",
- "pose_matching": "exactly match reference image poses, angles, framing, and body orientation",
-      "no_variation_allowed": true
-    },
-
-    "panel_1": {
-      "view": "front-facing portrait",
-      "pose": "head slightly tilted, eyes toward camera, soft lips",
-      "framing": "chest-up selfie angle",
-      "expression": "calm, elegant",
-      "match_reference": true
-    },
-
-    "panel_2": {
-      "view": "back view",
-      "pose": "standing facing mirror, arms raised slightly",
-      "focus": "back of head and bow hairstyle",
-      "framing": "upper-body rear shot",
-      "match_reference": true
-    },
-
-    "panel_3": {
-      "view": "mirror selfie",
-      "pose": "phone covering part of face, body angled sideways",
-      "framing": "waist-up",
-      "match_reference": true
-    },
-
-    "panel_4": {
-      "view": "side portrait",
-      "pose": "head turned over shoulder looking into camera, holding bouquet close to chest",
-      "expression": "soft romantic gaze",
-      "framing": "upper torso",
-      "match_reference": true
-    },
-
-    "subject": {
-      "gender": "female",
-      "ethnicity": "{argument name="ethnicity" default="Asian"}",
-      "skin_tone": "fair with soft blush"
-    },
-
-    "hair": {
-      "style": "long straight hair, half-up",
-      "accessory": "{argument name="hair accessory" default="large cream ribbon bow"}",
-      "placement": "exact position as reference image"
-    },
-
-    "outfit": {
-      "dress": {
-        "color": "white",
-        "pattern": "blue floral print",
-        "style": "{argument name="dress style" default="vintage puff-sleeve dress"}",
-        "neckline": "square neckline"
-      },
-      "jewelry": [
-        "pearl necklace",
-        "delicate gold pendant"
-      ]
-    },
-
-    "environment": {
-      "location": "vintage-style indoor room",
-      "background": [
-        "ornate mirror",
-        "cream walls",
-        "soft floral decor",
-        "classic furniture"
-      ],
-      "match_reference_background": true
-    },
-
-    "lighting": {
-      "type": "soft indoor daylight",
-      "quality": "even, gentle, warm",
-      "shadow": "minimal",
-      "match_reference": true
-    },
-
-    "photography_style": {
-      "style": "romantic vintage lifestyle",
-      "lens": "DSLR portrait lens",
-      "depth_of_field": "shallow",
-      "color_grading": "soft pastel"
-    },
-
-    "render_quality": {
-      "realism": "photorealistic",
-      "resolution": "high",
-      "texture_detail": "natural skin and fabric detail",
-      "no_cartoon": true
-    }
-  }
-}
-```
-
-## Blush Pink Fashion Editorial
-
-> Lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Elegant fashion portrait of a young woman leaning against a blush pink textured wall with tropical palm leaf shadows, wearing a soft blush pink wrap blouse with layered ruffle sleeves and flowing sash detail, paired with white high-waisted wide-leg pants with bold black polka dots, loose braided wavy hairstyle, natural glam makeup, warm golden sunlight, terracotta tiled floor, Mediterranean resort vibe, soft feminine aesthetic, editorial fashion photography, full-body composition, realistic skin texture, shallow depth of field, ultra-detailed, high fashion magazine style..
-```
-
-## Celebrity Fitness Photo Shoot
-
-> Fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A structured data-driven prompt to generate fitness photography of Sydney Sweeney and Millie Bobby Brown, including specific details on apparel, poses, and professional background.
-```
-
-## Night Editorial Fashion Photography
-
-> Lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Editorial night fashion photography, medium shot of {argument name="celebrity name" default="Sadie Sink"} gracefully reclining in the back seat of a luxury vehicle. She has a curvy, full-bodied silhouette and styled loose, voluminous wavy hair. She wears a confident, captivating expression with lips softly parted. Her glowing, natural skin features realistic texture and visible pores, enhanced by glamorous party makeup including glossy red lips, sharp eyeliner, mascara, and a subtle blush. She is dressed in a tight, off-the-shoulder ribbed {argument name="dress color" default="white"} mini dress; both the straight neckline and the long sleeves are finished with a thick, fluffy white faux fur trim. She accessorizes with a thick silver rhinestone choker, small earrings, and strappy silver rhinestone stiletto sandals. Her pose is slightly angled: her left arm extends downward to support her weight, her right hand rests softly on her leg, and her legs are bent, tucked to the side, and slightly crossed, while she looks directly into the lens. The luxurious car interior features plush beige and black diamond-stitched quilted leather seats and hanging black seatbelts, with dark windows indicating a late-night party atmosphere. The scene is lit by harsh, direct frontal flash typical of paparazzi or nightlife photography, creating strong specular highlights on her skin and clothing, and casting sharp, dramatic shadows that emphasize the textures of the ribbed dress, the faux fur, and the leather. Shot with a {argument name="lens type" default="35mm"} lens, f/8 aperture, ISO 100, and 1/160s shutter speed for relentless sharp focus and a perfectly frozen scene against the darkened ambient light. Glamorous, alluring, and highly detailed. Aspect ratio 9:16.
-```
-
-## Luxury Skincare Selfie Concept
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{"generation_request": {"meta_data": {"task_type": "luxury_butter_yellow_skincare_closeup", "language": "en", "style": "ultra_photorealistic_beauty_selfie_editorial", "version": "v2.0_CLEAN_MINIMAL_PRODUCT"}, "output": {"aspect_ratio": "9:16", "orientation": "vertical", "quality": "ultra high resolution, premium realistic beauty finish, sharp facial details, natural skin texture"}, "scene": {"concept": "close-up luxury skincare selfie with a soft pastel butter yellow spa aesthetic", "environment": "minimal clean bathroom or spa setting, soft cream background, bright diffused natural light, calm beauty atmosphere", "lighting": "soft front-facing beauty light, glossy highlights on hydrated skin, gentle warm reflections, no harsh shadows", "mood": "sunny, glowy, optimistic, luxurious, sunday morning spa energy"}, "subject": {"description": "young woman in an extreme close-up vertical selfie crop, face filling most of the frame, realistic facial proportions, natural beauty, expressive eyes, long lashes, soft full lips, natural brows, visible pores and authentic skin texture", "pose": "slightly playful pout, holding a minimal white skincare tube gently near the lips, bright candid selfie feeling", "skin": "glowy hydrated face covered with a translucent shimmering butter yellow vitamin C glow mask, wet glossy texture, fine iridescent sparkle, realistic product thickness across forehead, cheeks, nose and chin", "eye_masks": "pastel butter yellow sun-shaped under-eye masks with subtle tone-on-tone sun ray pattern, glossy hydrogel finish, placed naturally under both eyes", "hair_and_towel": "hair fully wrapped in a fluffy pastel butter yellow towel, realistic towel fibers, soft plush volume, cozy spa texture", "wardrobe": "matching pastel butter yellow fluffy spa robe visible at the bottom of the frame, plush fabric texture"}, "product": {"description": "minimal matte white skincare tube held near the lips, completely plain and unmarked", "texture": "smooth soft-touch cosmetic packaging, realistic cap ridges, subtle clean highlights"}, "camera_style": {"framing": "extreme close-up vertical selfie crop, slightly off-center natural composition, candid beauty framing", "lens": "smartphone macro beauty lens look blended with high-end editorial clarity", "focus": "sharp eyes, lashes, under-eye masks, lips, hand, and glossy skincare texture; soft background blur", "details": "realistic pores, tiny skin imperfections, natural shine, detailed towel fibers, glossy mask sparkle, no plastic smoothing"}, "color_palette": ["pastel butter yellow", "soft cream", "pearl white", "glossy honey", "subtle iridescent sparkle", "warm natural skin tones"], "negative_prompt": ["visible product markings", "busy packaging", "cluttered background", "plastic skin", "over-smoothed face", "blurred eyes", "melted facial features", "uneven eye masks", "bad anatomy", "extra fingers", "warped hand", "dirty towel", "low resolution", "cartoon", "anime", "3D render", "overexposed face", "harsh shadows"]}}
-```
-
-## Luxury Resort Male Editorial Portrait
-
-> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{argument name="subject" default="A young adult male with an athletic build and naturally textured two-inch dark curly hair"} stands with his weight casually shifted, facing the camera straight on in a sophisticated luxury editorial portrait. His serious, contemplative face features relaxed eyebrows and eyes gazing off to the left, drawing the viewer's eye down to the crisp {argument name="top" default="white collar of his dark navy blue polo shirt"}. He wears warm khaki trousers secured by a brown leather belt; his right hand rests deliberately on his waist with the thumb casually hooked over the leather and fingers draped softly against the fabric, while his relaxed left hand, adorned with a silver watch and accented by a gold ring and bracelet, drops casually to his side, partially cropped by the bottom edge of the frame. He is positioned right-center in an asymmetric composition, grounding the foreground before a {argument name="setting" default="deep, pristine outdoor luxury resort setting"}. Just behind him in the midground, a serene infinity pool features a solid gray-beige concrete underwater step and a perfectly calm surface that ripples gently, mirroring the twilight sky. Stretching into the deep background, the expansive space reveals a single, tall palm tree silhouetted on the left beside low-profile modern resort architecture accented by lush tropical foliage and warm glowing lights, while a rugged rocky coastal outcrop on the right slopes gracefully toward the distant ocean horizon. A calm, old-money atmospheric mood is established by the twilight evening, illuminated by a single, diffused setting sun from the front-left that casts a golden, warm light. This soft illumination perfectly preserves the highlights on the left side of his face, nose bridge, and left forearm, while creating short, soft-edged, gradual gray shadows across the right side of his face, neck, and right arm, gently lifted by an ambient white bounce fill. The split-complementary color palette richly contrasts the dark navy and khaki of his clothing against the soft teal-green water and the muted peach and gray gradient of the open sky. Captured as a tack-sharp realistic digital photograph on a full-frame mirrorless camera with a 50mm lens and an f/2.8 aperture at 1/200s and ISO 400, the medium depth of field keeps the subject distinctly crisp while smoothly blurring the deep background. Post-processing introduces a hint of cinematic digital noise and a subtle teal-and-peach color grading that lifts shadows for a softer film-like contrast while protecting the sky's gradient, all perfectly framed in a 4:5 aspect ratio.
-```
-
-## Bizarre Salad with Tech and Fishing Lures
-
-> Fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-a bowl of {argument name="food" default="salad"} with {argument name="object one" default="SSDs"} and {argument name="object two" default="popper lures"}
-```
-
-## Pink Shirt Collage Portrait
-
-> Fotogerçekçi, minimal kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic collage portrait of a stylish young woman, {argument name="shirt color" default="light pink"} shirt, {argument name="pants color" default="beige"} wide leg pants, white platform sandals, long straight black hair, soft smile, standing full body pose with monochrome candid close-ups wearing sunglasses in background panels, modern aesthetic, soft natural lighting, minimal beige theme, high detail, 8K fashion photography.
-```
-
-## Sadie Sink and Natalia Dyer Close Portraits
-
-> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-"image_collection_analysis": {
-"subjects": [
-{
-"primary_subject": "{argument name="primary subject" default="Sadie Sink"}",
-"profession": "American Actress",
-"notable_work": "Stranger Things, The Whale, Fear Street",
-"appearance_details": {
-"hair_color": "Auburn/Red",
-"hair_style": "Soft wavy long hair, sometimes styled in a ponytail",
-"skin_tone": "Light/Fair"
-}
-},
-{
-"secondary_subject": "{argument name="secondary subject" default="Natalia Dyer"}",
-"notable_work": "Stranger Things",
-"appearance_details": {
-"hair_color": "Deep Brown",
-"hair_style": "Loose curly/wavy hair",
-"role_in_image": "Featured together with Sadie Sink in the second frame"
-}
-}
-],
-"detailed_visual_breakdown": {
-"image_1": {
-"scene_description": "Full-length shot of Sadie Sink at an outdoor golf practice range during the evening.",
-"outfit_analysis": {
-"top": "Dark mocha short-sleeve cropped polo shirt",
-"bottom": "Matching high-rise flared athletic leggings",
-"accessories": "Golf stick held in the right hand"
-},
-"environment": "{argument name="environment" default="Green practice turf, divider panels, and stadium floodlights creating a dramatic cinematic glow."}",
-"pose": "Looking back toward the camera with a confident expression."
-},
-"image_2": {
-"scene_description": "Relaxed indoor selfie of Sadie Sink and Natalia Dyer inside a hotel-style room.",
-"sadie_sink_outfit": "Soft mint ribbed tank top with dark navy shorts.",
-"natalia_dyer_outfit": "Bright blue fitted tee with a dark green slit mini skirt.",
-"lighting_and_mood": "Warm ambient bedside lighting creating a calm and intimate atmosphere.",
-"background": "White bedding, beige curtains, and distant city lights through the window."
-}
-},
-"technical_summary": {
-"aesthetic_themes": [
-"Athletic fashion",
-"Relaxed lifestyle photography",
-"Celebrity behind-the-scenes vibe",
-"Cinematic outdoor lighting"
-],
-"color_palette_overview": [
-"Warm earth shades",
-"Bold vibrant tones",
-"Soft neutral backgrounds"
-],
-"overall_vibe": "Polished yet natural, blending sporty aesthetics with casual personal moments."
-}
-}
-}
-```
-
-## Realistic Paper Sculpture Portrait
-
-> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-high-definition portrait of a {argument name="subject" default="woman bust"} designed as a {argument name="style" default="realistic paper sculpture"}. The figure is constructed from layered geometric paper folds with crisp edges and subtle textures. Blonde wavy hair made of folded paper strands flowing naturally over the shoulders. Soft beige, cream, and warm pastel tones. Gentle smile, bright blue eyes, symmetrical face. {argument name="background" default="Minimalist studio setting"} with a smooth light gray background. Soft diffused lighting, realistic shadows, sharp focus, highly detailed paper texture, clean composition, no text, no watermark, no logo, 8K quality.
-```
-
-## Luxury Cosmetics Beauty Campaign
-
-> Fotogerçekçi, minimal fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": "A professional 16k ultra-realistic commercial beauty campaign photograph for a luxury cosmetics brand, formatted in a 9:16 vertical aspect ratio. The image composition features a high-end, editorial aesthetic with a bold monochromatic magenta and gold color palette.",
-  "subject_and_composition": {
-    "primary_subject": "A beautiful female model with light skin, subtle freckles across her nose and cheeks, slicked-back dark hair, and sharp, elegant facial features. She wears a vibrant magenta satin or silk high-collar blouse and matching glossy, high-shine magenta latex gloves that extend up her forearms.",
-    "product_details": "The model is interacting with a premium luxury makeup compact (Gucci style). The compact features a polished, reflective gold exterior with an intricate, starburst/sunray engraved pattern on the lid. Inside, the compact houses a vibrant, finely-milled magenta pink powder blush pressed with a clean, embossed luxury brand logo.",
-    "pose_and_framing": "A medium close-up or close-up shot where the model holds the open gold compact near her face, showcasing her radiant makeup which features glowing skin, dewy magenta flushed cheeks, and soft pink eyeshadow. Her gloved hands hold the product with precise, elegant, high-fashion hand modeling postures.",
-    "additional_textures": "The background features a seamless blend of soft, premium aesthetics, incorporating elements of a clean, studio setting with a delicate, floating translucent pink chiffon or silk fabric draping gently in the periphery to add depth and motion."
-  },
-  "environment_and_background": {
-    "background_style": "A pristine, minimalist studio backdrop consisting of a soft, gradient pastel pink and off-white background that seamlessly complements the vibrant magenta tones of the clothing and makeup.",
-    "surface_elements": "The model is positioned near a highly reflective, clean mirror-like surface or glossy plexiglass that creates a crisp, clear inverted reflection of the luxury gold compact, makeup brush, and the surrounding pink color grading."
-  },
-  "lighting_and_atmosphere": {
-    "lighting_style": "High-end commercial studio lighting, utilizing softboxes to create a smooth, luminous glow on the model's skin while maintaining crisp, sharp highlights on the glossy latex gloves and the reflective surfaces of the gold compact. Zero harsh shadows, ensuring a radiant, dewy, and airbrushed look.",
-    "color_grading": "An ultra-premium, saturated color grade dominated by deep, rich magenta pinks, pristine metallic gold, and soft pastel pink undertones, delivering a cohesive and striking monochromatic visual identity."
-  },
-  "technical_specifications": {
-    "camera_settings": "Shot on a high-end medium format camera, 85mm lens, f/4 aperture for a perfectly sharp focus on the product and the model's facial features with a subtle, clean depth of field."
-  }
-}
-```
-
-## Surreal Product Soda Splash
-
-> Fotogerçekçi, sinematik fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ "resolution": "8K UHD", "style": "photorealistic AI-edited composite, cinematic realism", "scene_type": "surreal product-style composition", "camera": { "angle": "slightly elevated top-down angle", "focus": "sharp foreground with shallow depth of field", "lens_effects": [ "natural depth of field", "high clarity", "macro-level liquid detail" ] }, "environment": { "surface": "wooden table with visible grain texture", "lighting": { "type": "soft natural daylight", "direction": "from upper left", "shadows": "soft realistic shadows under objects" }, "background": { "indoor": true, "elements": [ "blurred interior background", "snowy outdoor scenery visible inside phone screen in one image" ] } }, "main_object": { "smartphone": { "position": "lying flat on wooden table", "orientation": "vertical portrait orientation", "color": "black", "screen_state": "visibly cracked glass with radial fracture lines", "screen_interaction": "screen appears broken outward, allowing subject to emerge" } }, "human_subject": { "visibility": "upper body visible through phone screen", "expression": "wide smile, visible teeth", "eye_direction": "looking toward the viewer", "gender_presentation": "female-presenting", "hair": { "color": "light brown", "style": "loose, shoulder-length" }, "clothing_variants": [ { "outfit": "casual indoor look", "details": "neutral top visible behind phone screen" }, { "outfit": "winter clothing", "details": [ "dark padded jacket", "light turtleneck sweater", "black gloves", "black fur hat" ] } ] }, "action": { "primary_action": "soda being poured into a transparent plastic cup", "motion": "liquid splash frozen mid-air", "liquid_behavior": [ "visible carbonation bubbles", "splash droplets", "overflow splash effect" ] }, "beverage": { "type": "cola", "cup": { "material": "transparent plastic", "filled_with": "dark carbonated soda with ice", "logo": "fanta" logo clearly visible" }, "bottle": { "material": "plastic", "label": "fanta branding visible", "condition": "condensation droplets on bottle surface", "held_by": "human hand entering frame from top right" } }, "secondary_objects": [ { "object": "book", "position": "left side of phone", "color": "light beige cover", "state": "closed" }, { "object": "pen", "position": "near book on table", "color": "black", "orientation": "diagonal" } ], "effects": { "surreal_elements": [ "subject emerging from phone screen", "physical interaction between digital and real space" ], "particles": [ "liquid droplets", "snow particles in winter scene variant" ], "glass_effects": [ "cracked screen shards", "reflections on broken glass" ] }, "color_palette": { "dominant_colors": [ "warm brown", "black", "deep cola brown", "blue and red branding accents" ], "contrast": "high contrast between warm table tones and cool screen elements" }, "post_processing": { "sharpness": "ultra-sharp", "clarity": "high micro-detail", "noise": "none", "dynamic_range": "high" }, "mood": "playful, surreal, visually striking", "realism_level": "high realism with intentional AI-edited surreal effect" }
-```
-
-## Floating Philippines Island Travel Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A hyper-realistic cinematic portrait of a young woman (use the uploaded image as a strict face reference for identity consistency: preserve authentic facial structure, natural skin texture, pores, subtle imperfections, and realistic proportions — no stylization, no cartoon, no anime). Her face should appear like a real DSLR photograph with lifelike detail and cinematic realism. She is sitting confidently on a breathtaking floating miniature island inspired by the Philippines, suspended high in the sky. The island contains ultra-detailed tropical scenery including white sand beaches, crystal-clear turquoise lagoons, coconut palm trees, Banaue rice terraces, Chocolate Hills, Mayon Volcano, and dramatic El Nido limestone cliffs — all miniaturized yet photorealistic. Small waterfalls cascade from the edges of the island into soft clouds below, surrounded by atmospheric mist and depth. She is wearing a luxurious beige travel suit with a modern fitted blazer and tailored pants, paired with a black inner top and stylish brown leather boots. Realistic fabric folds and premium textures are visible. A pair of sleek wireless headphones rests naturally around her neck. Her pose is relaxed, confident, and natural, looking slightly toward the horizon with accurate anatomy and cinematic posture. Beside her are a matte black suitcase and a luxury tan leather backpack with highly detailed textures, enhancing the premium travel aesthetic. The floating island is surrounded by a bright blue sky filled with soft volumetric clouds. Two commercial airplanes fly far in the background with subtle contrails. Lighting is warm natural sunlight with cinematic softness, realistic shadows, HDR global illumination, and depth of field. Style: photorealistic, Unreal Engine 5 + Octane Render aesthetic, ultra-detailed, 8K, HDR lighting, physically accurate rendering, natural cinematic color grading, premium travel advertisement vibe. Negative prompts: cartoon, anime, CGI-looking skin, plastic face, over-smoothed skin, distorted anatomy, unrealistic proportions, low detail, blurry face, fake lighting
-```
-
-## Fashion Editorial Style Portrait
-
-> Moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Fashion editorial photo of a {argument name="subject" default="woman"} standing
-```
-
-## Beauty Collage Lipstick Grid
-
-> Fotogerçekçi, minimal kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "aspect_ratio": "9:16",
-  "prompt": "An ultra-realistic, 16k resolution editorial beauty collage presenting a 3x3 grid of nine distinct close-up portraits of the same female model. The model has dark, wet-look styled hair featuring distinct, precise face-framing curl tendrils at her forehead, matching image_5.png. Her skin is radiant, glowing, and dewy with realistic, non-retouched dermal texture and fine pores. She has light-medium skin tone, blue-grey eyes, and natural, well-defined brows. Every portrait showcases her wearing high-gloss, ultra-saturated, vibrant candy-apple red lipstick and deep oxblood-maroon pointed stiletto nails. The grid follows the exact poses from image_5.png:
-  Top Row: 1. Head back, fingers near mouth. 2. Central application with square red lipstick tube. 3. Profiling right, pulling a red strawberry from her mouth.
-  Middle Row: 4. Laughing, winking, applying with square red lipstick tube. 5. Duck-face with fingers pulling mouth. 6. Winking with hand supporting cheek.
-  Bottom Row: 7. Open-mouth laughing, showing tongue, looking left. 8. Low angle looking up, applying with square red lipstick tube. 9. Winking laugh, showing teeth.
-  Lighting: Clinical, high-key, bright studio beauty lighting with soft shadows, making the lip gloss and skin dewiness glisten. Color Grade: Clean, high-contrast, vibrant, minimal background. Background: A seamless, stark, minimal white studio backdrop. Camera: Macro lens realism with crisp focus on lips and skin texture, polished commercial campaign style.",
-  "technical_details": {
-    "resolution": "16k UHD",
-    "sharpness": "Tack-sharp on lip lines and pores",
-    "skin_finish": "Hyper-realistic dermal texture, subsurface scattering",
-    "composition": "Strict 3x3 grid symmetry"
-  }
-}
-```
-
-## Ancient Roman terrace fashion portrait
-
-> Sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-The timeless gaze of a captivating woman, her warm, wavy locks catching the sun, reposed against the rich {argument name="background color" default="crimson"} of a velvet divan watching directly in camera. She is a vision of modern elegance, {argument name="top" default="gold sleeveless crop tank top"}, loose-fitting with thin straps and a deep side cutout prominently visible revealing skin made of a cascade of shimmering sequins, delicate three-dimensional floral blossoms, and playful, dancing fringe, exhalting her legs with deep neckline. The air is thick with the scent of an ancient roman style terrace, where sun-kissed stone columns stand sentinel, and a monumental, carved terracotta urn with little sign 'Keor' on it holds a lush, vibrant offering to the sky. A bold panel of deep carmine red frames her, while in the far distance, a roman temple scales a verdant hillside under the soft, blue expanse. Strong, natural golden sunlight sculpts her features and sets the embellishments ablaze. A high-fashion portrait captured with cinematic grace and poetic intensity.
-```
-
-## Plaid Fashion Portrait Photography
-
-> Minimal, stüdyo ışıklı moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-resolution fashion portrait photography of {argument name="name" default="Sydney Sweeney"} sitting directly on a {argument name="sofa color" default="light beige"} leather sofa in a minimalist indoor setting with a solid white background. Captured in a medium shot from mid-thigh to just above the head, the camera is positioned at a slightly elevated angle above her eye level to emphasize a delicate perspective. She has long, straight blonde hair styled with a thick pink fabric headband, expressive blue eyes with long natural eyelashes, well-defined eyebrows, pink lip gloss, and thick round pink glasses. She features a harmonious, curvy silhouette with natural body proportions. She is wearing a tight, short-sleeved white button-down cropped top paired with a pink and red plaid tie. Her outfit is completed by a matching high-waisted pleated {argument name="skirt pattern" default="plaid"} miniskirt featuring large flat orange buttons on the front waistband, red suspenders stretching from the skirt to her shoulders, and dark thigh-high socks. Her pose is relaxed but engaged; she faces the camera with her head slightly tilted down while looking directly into the lens, showing a slight, confident smile. Her legs are relaxed and slightly apart, and both arms are extended downwards with her hands resting flat on the sofa cushions next to her hips. The overall mood is confident, casual, and vibrant. The image is captured with professional high-key studio lighting using a full-frame camera and a 50mm prime lens. Technical details include an f/4 aperture to maintain consistent sharpness on her face and clothes while preserving a clean background, ISO 100, a 1/160s shutter speed, and a 5600K neutral studio white balance. The image features a precise focus on the eyes, highly detailed skin and fabric textures, balanced photographic lighting, and realistic optical rendering. Aspect Ratio 9:16.
-```
-
-## Playful Beauty Editorial Close-up
-
-> Fotogerçekçi, minimal fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_prompt_data": {
-    "subject": {
-      "demographics": "Young beautiful woman with playful feminine features and expressive eyes",
-      "hair": {
-        "style": "Soft updo with loose face-framing curls and slightly messy romantic strands"
-      },
-      "appearance": {
-        "skin_tone": "Fair warm skin tone with natural rosy undertones",
-        "skin_detail": "Ultra-realistic smooth skin texture with natural pores, soft blush glow, glossy hydrated finish and realistic facial highlights",
-        "makeup": "Soft pink glam makeup with flushed cheeks, glossy pink lips, subtle shimmer highlighter, feathered brows and long lashes"
-      },
-      "facial_expression": {
-        "eyes": "Cross-eyed playful expression looking upward",
-        "lips": "Open glossy lips holding a {argument name="prop" default="white sugar cube"} between teeth",
-        "overall_expression": "Cute cheeky playful beauty editorial mood"
-      }
-    },
-    "attire": {
-      "outfit": {
-        "style": "{argument name="outfit style" default="Soft pastel pink spaghetti strap top"} with minimal elegant styling"
-      },
-      "accessories": {
-        "jewelry": "Thin delicate gold necklace"
-      }
-    },
-    "environment": {
-      "location": "Minimal clean beauty studio",
-      "background": "Pure white seamless studio backdrop",
-      "atmosphere": "Playful luxury beauty campaign aesthetic"
-    },
-    "composition": {
-      "type": "Ultra-close beauty portrait",
-      "camera_angle": "Straight-on close-up angle",
-      "framing": "Tight crop focused on face, lips and expression",
-      "pose": {
-        "body": "Relaxed shoulders slightly forward",
-        "head": "Centered head position with playful facial pose"
-      }
-    },
-    "lighting": {
-      "type": "Ultra-realistic glossy studio beauty lighting",
-      "primary_source": "Soft diffused frontal studio light illuminating skin evenly",
-      "secondary_source": "Subtle reflector fill enhancing glossy cheeks, lips and nose bridge",
-      "shadow_behavior": {
-        "style": "Very soft clean editorial shadows",
-        "contrast": "Balanced bright beauty-commercial contrast"
-      },
-      "highlights": "Glossy realistic specular highlights on lips, cheeks and skin",
-      "realism_notes": "Maintain authentic skin texture and playful editorial realism with premium beauty photography lighting"
-    },
-    "camera_settings": {
-      "camera_type": "Professional high-end beauty photography camera",
-      "lens": "100mm macro portrait lens",
-      "aperture": "f/3.5",
-      "shutter_speed": "1/160 sec",
-      "iso": "100",
-      "focus": "Extremely sharp focus on eyes, lips, {argument name="prop" default="sugar cube"} and skin texture"
-    }
-  }
-}
-```
-
-## Tokyo drift editorial at Odaiba
-
-> Fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-real {argument name="style" default="Tokyo drift editorial"} at {argument name="location" default="Odaiba Marine Park"} facing the illuminated Rainbow Bridge at blue hour, shot on a full-frame 35mm prime with crisp on-camera flash over cool bay light, palette of teal, sodium amber, wet black, and brake-light red; a logo-free {argument name="car" default="crimson GR86-inspired coupe"} with a visible side air outlet, ducktail, bronze deep-dish wheels, and light directional tire smoke sits beside an adult woman in a black racer baby tee, cropped leather jacket, low-rise charcoal cargos, silver pointed ankle boots, glassy straight hair, chrome hoops, and slim visor shades, leaning on the front fender while friends film, one mechanic crouches by the rear wheel, and unopened canned coffee plus convenience-store skewers sit on the guardrail, giving expensive post-run Y2K crew energy. 
-
-Negative prompt: extra fingers, waxy skin, copied logos, warped wheel spokes, melted body panels, fake tire smoke, duplicated crew, muddy reflections, unreadable signage, underage-looking faces.
-```
-
-## Orange color block fashion portrait
-
-> Moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-This vertical fashion portrait features a {argument name="subject" default="woman"} in a side-profile pose, her face clearly visible with a sharp, focused expression. She wears a {argument name="outfit" default="sleek, long-sleeved black dress"} that fully covers her back, removing the open-back detail from the original reference. The composition utilizes a bold color-blocking style, setting the grayscale subject against a solid, {argument name="background color" default="vibrant orange"} background. To complete the look, she wears matching orange platform heels, creating a high-contrast and modern editorial aesthetic.
-```
-
-## High-End Menswear Editorial Photography
-
-> Minimal, lüks fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A male model stands centered and straight-on, exuding a serious, confident presence with his face featuring an even five o'clock shadow and a closed, neutral mouth, his gaze relaxed yet focused and directed away to the viewer's right. His hair is a three-to-four-inch medium-short classic taper cut with a layered top, swept back and parted slightly off-center to the left, styled with a matte paste that controls the naturally slightly wavy texture while revealing individual piecey strands, natural density variations, and minor organic flyaways along the hairline and crown for authentic imperfection. He is dressed in an {argument name="jacket style" default="oversized, textured dark espresso brown leather zip-up jacket"} with wide open collars over a crisp white crew-neck t-shirt, paired with warm tan trousers. His level shoulders and centered weight frame his meticulously positioned hands, both clad in dark espresso brown leather gloves; his left hand lightly pinches the left lens rim of a pair of round tortoiseshell sunglasses featuring dark purple-grey tinted lenses, while his right hand gently holds the right arm and hinge area with slightly curled fingers, suspending a fine gold-brass chain lanyard draped elegantly down across his torso. Directly behind him in the shallow midground stands a pristine outdoor architectural column made of smooth, matte painted plaster, boasting a crisp pure white surface and a perfect vertical corner line entirely devoid of scuffs or cracks. The scene is bathed in bright, highly directional natural sunlight striking from a forty-five-degree angle slightly top-down from the viewer's left, producing a dramatic, high-contrast atmosphere without any ambient fill. This hard light carves harsh, defined, deep black shadows under his jaw, beneath the jacket collar flaps, on the right side of his nose, and casts a heavy geometric shadow across the pristine white wall on the right, while meticulously preserving bright highlights on his forehead, nose bridge, right cheekbone, hair texture, and the top edges of the leather jacket shoulders. The overall mood is sophisticated and structured, heavily influenced by minimalist architectural fashion campaigns, balancing a neutral base with warm monochromatic accents. Captured as a high-end menswear editorial photograph, the image utilizes an 85mm lens at an aperture between f/5.6 and f/8, ISO 100, and a fast shutter speed to achieve tack-sharp, grain-free focus with a medium depth of field. The straight-on perspective is refined through post-processing with a high contrast curve, crisp sharpening to emphasize the leather grain and hair strands, and a neutral white balance ensuring deep, clean blacks, all perfectly framed in a 3:4 aspect ratio.
-```
-
-## Luxury Spa Editorial Portrait
-
-> Sinematik, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Realistic luxury spa editorial portrait of the same adult person from the reference image, keeping the exact same face and identity unchanged. Person relaxing in a {argument name="bath setting" default="marble bathtub with warm candlelight"}, wet wavy dark hair, calm confident expression, {argument name="outfit" default="modest white spa wrap or bathrobe-style covering"}, body tastefully covered and partially submerged in bath water with rose petals. Elegant marble bathroom, soft steam, cinematic warm lighting, shallow depth of field, realistic skin texture, premium wellness magazine photography. No face changes, no nudity, no explicit content.
-```
-
-## Minimalist Gold Velvet Portrait
-
-> Minimal, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-fashion, minimalist portrait featuring a woman in a {argument name="outfit" default="deep gold velvet off-the-shoulder dress"}, posed against a matching {argument name="background" default="textured mustard yellow backdrop"}. She wears a wide-brimmed purple felt hat tilted forward to dramatically obscure her eyes, complemented by bold, matte plum lipstick. The composition emphasizes a rich, regal color palette and elegant textures, capturing a sense of mysterious, modern sophistication.
-```
-
-## Noir Luxury Car Night Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Use the uploaded reference image as the exact identity reference. Preserve the same face shape, eyes, nose, lips, beard, haircut, age, skin texture, facial proportions, and overall masculine identity. Do not redesign the face. Create an ultra-realistic black-and-white cinematic portrait of the same man sitting in the {argument name="location" default="back seat of a luxury car at night"}. He wears a {argument name="attire" default="dark tailored suit, white shirt, loosened tie, and sunglasses"}. He leans slightly forward with one elbow on his knee, holding a cigarette near the open car window, smoke drifting outside. His expression is silent, tired, powerful, and cinematic. Background: blurred city lights through rain-covered car windows, leather seats, reflections on glass, night traffic bokeh. Lighting: {argument name="lighting" default="noir black-and-white contrast"}, soft side light across face, deep shadows, film grain, luxury crime-drama mood. Composition: vertical 4:5, intimate close-up from the front passenger angle. No text, no logo, no watermark.
-```
-
-## Platinum Blonde Portrait in Beadwork Gown
-
-> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A striking portrait featuring a woman with {argument name="hair style" default="short, platinum blonde hair styled with a deep part"}, looking directly at the viewer with an intense and captivating gaze from {argument name="eye color" default="green eyes"}. She holds her hands up, with her index fingers touching her temples, displaying multiple ornate rings, including several featuring prominent white pearls, on both hands. She wears a unique, wide, open-work silver cuff bracelet on her left wrist. The woman is dressed in an {argument name="gown style" default="exquisite, dark halter-neck gown heavily adorned with intricate black and charcoal beadwork"}, forming detailed geometric and swirling patterns across the bodice. The background is composed of large, rough-textured dark grey stone blocks, with a blurred hint of a modern fireplace visible in the distance. The lighting is focused and dramatic, highlighting the textures of her dress, her hair, and her jewelry.
-```
-
-## Surreal Food Ad: Saudi Lamb Kabsa
-
-> Fotogerçekçi, sinematik fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A massive saudi lamb Kabsa floating in mid-air with rice flowing over the sides. Salad and Pepsi rotate around the lamb Kabsa in dramatic slow motion. Steam rises intensely from the hot patty. Dark cinematic background, glossy commercial lighting, ultra-realistic fast-food advertisement style, high-detail textures, smooth spinning effect --ar 2:3
-```
-
-## Professional Street Style Menswear Editorial
-
-> Minimal, lüks şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A {argument name="subject" default="stylishly dressed man"} is captured mid-stride walking straight toward the camera in a confident, candid moment. He has short, messy, curly brown hair about 2 to 3 inches on top, styled with a matte texture that highlights natural flyaways. His facial expression is naturally relaxed, with a closed mouth and an effortless calmness behind striking black square sunglasses. He wears a tailored yet slightly oversized crisp white double-breasted blazer layered cleanly over a white polo shirt, paired with high-waisted dark trousers. His left hand is tucked deep into his left trouser pocket, while his relaxed right hand securely grasps the middle of a white paper coffee cup with a black lid, his thumb resting naturally on the camera-facing side to reveal a subtle gold ring on his pinky finger. He walks across a {argument name="ground surface" default="solid warm gray concrete sidewalk"}. In the right foreground, a pristine, smooth dark plum-brown structural pillar acts as a dominant framing element, while the midground on the left introduces elegantly weathered classical concrete columns with vertical fluting, painted in a matte warm cream and beige. A small, worn fire hydrant sits out of focus on the far left edge, establishing a medium spatial depth as the architectural background smoothly blurs away. The scene is bathed in {argument name="lighting" default="warm, golden natural daylight"} gently diffused from a single source above, creating a moderately directional soft illumination that establishes a professional yet casually sophisticated morning commute atmosphere. High-contrast analogous tones of off-white, stark black, warm cream, and dark plum-brown dominate the visual hierarchy. Soft, gradual gray shadows pool delicately under his chin, beneath the thick blazer lapels, and cast downwards across his trousers, while perfectly preserved highlights gracefully catch his forehead, the tip of his nose, and the top edges of his blazer shoulders, supported by a gentle ambient fill. Captured straight on as a high-end digital editorial photograph using an 85mm prime lens at an open aperture with a fast shutter speed to freeze motion, the image boasts tack-sharp focus on his face and the coffee cup against the shallow depth of field. Modern menswear street-style influences drive the clean aesthetic, enhanced by warm color balancing, gently raised black levels introducing a cinematic film grain, a subtle vignette, and authentic skin retouching, ultimately framed in a 4:5 aspect ratio.
-```
-
-## Tokyo Drift Fashion Editorial
-
-> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-High-impact {argument name="setting" default="Tokyo drift-show editorial outside Tokyo Big Sight at night"}, shot at 24mm with hard flash and cool architectural spill for an ice-white, cobalt, titanium, and signal-red palette; a {argument name="vehicle" default="white widebody GR Supra-inspired coupe"} with vented front fenders, carbon splitter, tall rear wing, and polished lip wheels frames an adult woman in {argument name="attire" default="a black asymmetric crop top, cropped silver racing shell, black low-rise tech pants"}, metallic point-toe ankle boots, a slick high ponytail, mirrored visor, chrome cuff, and fingerless gloves as she crouches by the front wheel while photographers kneel, dancers spin in the distance, and energy drink cans, an LED light wand, and a camera bag turn the scene into controlled show-car spectacle. Negative prompt: bad anatomy, warped architecture, fake carbon fiber, copied logos, doubled photographers, impossible wheel camber, unreadable event text, melted hands, flat lighting, cartoon haze.
-```
-
-## Candid Gym Workout Photography
-
-> Fotogerçekçi fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "type": "image_prompt",
-  "description": {
-    "subject": {
-      "identity": "{argument name=\"subject\" default=\"[NAME]\"}",
-      "appearance": {
-        "hair": "Hair tied back in a loose ponytail, with long and defined face-framing strands falling on both sides.",
-        "expression": "Focused and calm.",
-        "gaze": "Looking forward and away from the camera.",
-        "makeup": "Subtle and natural makeup enhancing her features.",
-        "lipstick": "{argument name=\"lipstick\" default=\"Bold berry-toned lipstick\"}",
-        "skin": "Soft natural glow with gentle highlights on the collarbones and shoulders."
-      },
-      "body_type": "Fit"
-    },
-    "clothing": {
-      "top": "{argument name=\"top\" default=\"Tight yellow sports top with thin shoulder straps and a rounded neckline\"}",
-      "shorts": "High-waisted fitted workout shorts in light green.",
-      "socks": "Blue ankle socks.",
-      "shoes": "White athletic sneakers with black side details."
-    },
-    "pose": {
-      "position": "Sitting upright on a black gym bench.",
-      "back": "Back pressed firmly and straight against the backrest.",
-      "arms": "Both arms extended horizontally to the sides at shoulder height, forming a T-shape.",
-      "action": "Holding dumbbells mid-lateral raise.",
-      "legs": "Relaxed, bent at the knees.",
-      "feet": "Fully planted on the floor."
-    },
-    "setting": {
-      "location": "Indoor gym environment.",
-      "floor": "Dark gray rubber flooring with small texture details.",
-      "background": "Softly blurred, showing glimpses of other gym equipment."
-    },
-    "props": {
-      "dumbbells": "Two black hexagonal dumbbells. The right dumbbell displays the text '{argument name=\"weight\" default=\"3kg\"}' and 'Giulia' in white letters.",
-      "bench": "Black adjustable gym bench with the word 'Giulia' printed in white on the lower frame."
-    },
-    "lighting": {
-      "style": "High-key lighting.",
-      "mood": "Bright and airy.",
-      "face_light": "Flat beauty lighting.",
-      "shadows": "Extremely soft shadows.",
-      "contrast": "Low contrast."
-    },
-    "mood": "Focused, disciplined, active, fitness-oriented, calm yet intense workout atmosphere.",
-    "technical": {
-      "framing": "Medium shot.",
-      "angle": "Side angle, slightly above head level.",
-      "depth_of_field": "Shallow depth of field with sharp subject focus and softly blurred background.",
-      "lens": "85mm full-frame",
-      "aperture": "f/2.8",
-      "iso": "400",
-      "shutter_speed": "1/320s",
-      "white_balance": "5200K",
-      "exposure": "Balanced exposure preserving natural skin tones and soft highlights."
-    },
-    "style": {
-      "genre": "Candid gym photography.",
-      "look": "Photorealistic, highly realistic, true-to-life."
-    },
-    "quality": {
-      "resolution": "8K",
-      "details": "Highly detailed, sharp focus, photorealistic skin textures, natural fabric folds."
-    },
-    "aspect_ratio": "9:16"
-  }
-}
-```
-
-## Professional Gym Fitness Photography
-
-> Fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ "type": "image_prompt", "description": { "subject": { "identity": "{argument name="subject name" default="[NOME]"}", "appearance": { "hair": "Hair tied back in a loose ponytail, with long and defined face-framing strands falling on both sides.", "expression": "Focused and calm.", "gaze": "Looking forward and away from the camera.", "makeup": "Subtle and natural makeup enhancing her features.", "lipstick": "Bold berry-toned lipstick.", "skin": "Soft natural glow with gentle highlights on the collarbones and shoulders." }, "body_type": "Fit" }, "clothing": { "top": "Tight yellow sports top with thin shoulder straps and a rounded neckline.", "shorts": "High-waisted fitted workout shorts in light green.", "socks": "Blue ankle socks.", "shoes": "White athletic sneakers with black side details." }, "pose": { "position": "Sitting upright on a black gym bench.", "back": "Back pressed firmly and straight against the backrest.", "arms": "Both arms extended horizontally to the sides at shoulder height, forming a T-shape.", "action": "Holding dumbbells mid-lateral raise.", "legs": "Relaxed, bent at the knees.", "feet": "Fully planted on the floor." }, "setting": { "location": "Indoor gym environment.", "floor": "Dark gray rubber flooring with small texture details.", "background": "Softly blurred, showing glimpses of other gym equipment." }, "props": { "dumbbells": "Two black hexagonal dumbbells. The right dumbbell displays the text '3kg' and '{argument name="personalized label" default="Giulia"}' in white letters.", "bench": "Black adjustable gym bench with the word '{argument name="personalized label" default="Giulia"}' printed in white on the lower frame." }, "lighting": { "style": "High-key lighting.", "mood": "Bright and airy.", "face_light": "Flat beauty lighting.", "shadows": "Extremely soft shadows.", "contrast": "Low contrast." }, "mood": "Focused, disciplined, active, fitness-oriented, calm yet intense workout atmosphere.", "technical": { "framing": "Medium shot.", "angle": "Side angle, slightly above head level.", "depth_of_field": "Shallow depth of field with sharp subject focus and softly blurred background.", "lens": "85mm full-frame", "aperture": "f/2.8", "iso": "400", "shutter_speed": "1/320s", "white_balance": "5200K", "exposure": "Balanced exposure preserving natural skin tones and soft highlights." }, "style": { "genre": "Candid gym photography.", "look": "Photorealistic, highly realistic, true-to-life." }, "quality": { "resolution": "8K", "details": "Highly detailed, sharp focus, photorealistic skin textures, natural fabric folds." }, "aspect_ratio": "9:16" } }
-```
-
-## Golden Hour Beach Walk
-
-> Fotogerçekçi, sinematik sahil sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic 8K photorealistic cinematic editorial image, 4:5 aspect ratio. A beautiful young woman MUST be walking barefoot along the shoreline on wet sand at the beach. Full-body framing with feet, legs, and shoes clearly visible. Body orientation slightly angled to the RIGHT relative to the camera while moving forward. Head turned to the RIGHT, head level. Gaze directed to the RIGHT at eye level. Facial expression relaxed and neutral with a soft, natural look. She MUST be holding a pair of {argument name="footwear" default="women’s loafers"} in her RIGHT hand, hanging downward naturally. LEFT arm relaxed by her side. Gentle ocean waves on the RIGHT side of the frame, shoreline stretching into the distance. Soft warm golden-hour lighting with subtle reflections on wet sand. Outfit MUST match: {argument name="outfit" default="lightweight white long-sleeve shirt with open collar and loose fit, sleeves slightly rolled; beige/tan slim-fit pants or wide-leg trousers rolled above the ankles"}. Barefoot. Accessories: {argument name="accessories" default="sunglasses MUST be present, simple elegant wristwatch on LEFT wrist, subtle delicate bracelet on RIGHT wrist"}. Hairstyle MUST be feminine and flowing, long wavy or straight hair gently moving in the breeze (match elegant feminine style suitable for the scene). Environment: calm beach, soft waves, lightly clouded sky, warm natural tones. Camera angle eye-level. No cropping tighter than full body.
-```
-
-## Gen Z Split Screen Advertising Poster
-
-> Fotogerçekçi, sinematik afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a split screen Gen Z FMCG advertising campaign poster featuring {argument name="product one" default="a futuristic strawberry milk drink bottle"} and {argument name="product two" default="a spicy instant ramen cup"} in one ultra cinematic composition. 1. {argument name="product one" default="a futuristic strawberry milk drink bottle"} floating in mid air with explosive pink milk splashes, fresh strawberries flying around, glossy reflections, transparent liquid droplets, {argument name="lighting" default="pastel neon lighting"}, dreamy soft pink and white gradient background, Y2K inspired aesthetic, playful Gen Z vibe, luxury beverage commercial style, high speed frozen motion, chrome typography, holographic particles, studio lighting, hyper realistic textures, fashion editorial energy, social media ad style, vibrant youthful atmosphere. 2. {argument name="product two" default="a spicy instant ramen cup"} exploding with noodles, fiery sauce splashes, floating chili peppers, sesame seeds, steam effects, glowing orange and red neon lighting, dark moody cyberpunk convenience store aesthetic, cinematic shadows, crunchy toppings suspended mid air, premium FMCG commercial photography, dramatic food styling, ultra detailed textures, streetwear inspired Gen Z branding, energetic motion blur, trendy TikTok advertisement vibe, glossy packaging reflections.
-```
-
-## Minimalist Luxury Jewelry Editorial
-
-> Minimal, lüks fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "Subject": {
-    "Model": "{argument name="model" default="Sadie Sink"}",
-    "Features": "Long vibrant wavy ginger red hair fair skin with light freckles blue eyes natural makeup soft pink lips",
-    "Jewelry": "{argument name="jewelry" default="Luxury diamond watches rose gold heart pendant necklace circular stud earrings matching cocktail rings"}"
-  },
-  "Apparel_Details": {
-    "Style": "Minimalist luxury editorial",
-    "Items": [
-      "{argument name="clothing" default="Off-white ribbed-knit long-sleeve top with sweetheart neckline"}",
-      "Vibrant red silk camisole with matching thick-ribbed knit cardigan",
-      "Cream sleeveless dress with smocked bodice and flowing silk skirt"
-    ],
-    "Colors": "Cream off-white vibrant red indigo blue",
-    "Materials": "Ribbed knit silk chiffon denim"
-  },
-  "Visual_Composition": {
-    "Background": "Soft powder blue studio backdrop and white interior with classic wall molding",
-    "Lighting": "High-key studio lighting soft diffusion professional fashion photography",
-    "Camera_Angle": "Eye-level medium shots and close-up portraits"
-  },
-  "Metadata": {
-    "Vibe": "Elegant sophisticated high-end fashion",
-    "Pose_Description": "Tilting head back leaning on wood surface seated on wooden stool candid laughter"
-  }
-}
-```
-
-## Cinematic McLaren 720S Night Photography
-
-> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A cinematic photo of a sleek {argument name="car model" default="McLaren 720S"} parked on a modern city street at night. A stylish young woman stands beside the car leaning casually against the door, wearing a {argument name="outfit" default="black jacket and sneakers"}. Neon lights from nearby buildings reflect on the glossy {argument name="car color" default="orange"} body of the car. The atmosphere is dramatic with wet pavement reflecting lights, shallow depth of field, ultra-realistic, 8K, professional photography, moody lighting, luxury lifestyle vibe.Photorealistic, ultra detailed, 8k, cinematic lighting, depth of field
-```
-
-## Luxury Bathroom Editorial Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ "prompt": "A realistic fashion editorial photo of a blonde-haired woman posing in a modern luxury bathroom, leaning against a stone vanity. She wears a fitted black halter-style outfit with a front zipper and tailored pants. Warm wall lighting, beige stone tiles, large mirror reflections, soft cinematic shadows, high-end hotel interior, confident elegant mood, natural skin texture, shallow depth of field, vertical composition.", "style": "photorealistic, cinematic, editorial fashion", "lighting": "warm ambient bathroom lighting", "camera": "portrait orientation, medium-full shot, 35mm lens look", "quality": "high detail, realistic textures" }
-```
-
-## Porsche 911 GT3 City Scene
-
-> Araç görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-In the image, a young woman is captured, similar to the reference photo, standing next to a {argument name="car model" default="black sports car — a Porsche 911 GT3 in Oak Green Metallic color"} on a city street. The girl is wearing a {argument name="outfit" default="black t-shirt under a beige bomber jacket and light blue jeans, paired with white Nike Force sneakers"}. She is standing semi-sideways next to the car, holding an iPhone in one hand and looking at the screen, while holding a can of Coca-Cola in the other hand. The car is a Porsche 911 GT3 sports car with the driver’s door open. On the rear of the vehicle, the license plate reads {argument name="license plate" default="M911MM11"}. The "GT3" badge is visible on the trunk, indicating the model of the car. The image depicts a city street, likely in Moscow, judging by the architecture and the view of one of the tall Stalinist-style high-rise buildings in the background. The street is paved with asphalt and has a pedestrian crossing. The road surface is wet. On the left and right are historic buildings with classical architecture, decorated with elements such as cornices, columns, and balconies. Some buildings have shop signs on the ground floor.
-```
-
-## Edgy Soft-Grunge Nightlife Fashion
-
-> Minimal moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "face": {
-    "description": "Use uploaded reference image, keep identity exact. Same facial structure, same eyes, same lips, same nose shape, same youthful appearance. Cute playful expression with a soft smirk, direct eye contact toward the camera, glossy lips, subtle natural blush, realistic skin texture, minimal makeup, natural imperfections."
-  },
-  "hair": {
-    "description": "Use uploaded reference image hair color exactly. Medium-length straight hair with a natural middle part, slightly messy soft strands around the face, realistic shine and texture."
-  },
-  "clothing_type": {
-    "description": "{argument name="outfit" default="orange leather jacket worn loosely over a dark lace-trim fitted top"}, {argument name="bottoms" default="shiny orange leather mini skirt"}, sheer black tights, {argument name="jewelry" default="silver necklace with a glossy red heart pendant"}, edgy soft-grunge nightlife aesthetic."
-  },
-  "position": {
-    "description": "Subject kneeling on the ground between wooden railings while slightly leaning upward toward the camera. One hand holding the railing while the other lightly pulls the jacket open. Head tilted slightly upward with a playful confident expression."
-  },
-  "environment": {
-    "description": "Outdoor nighttime setting with dry autumn leaves scattered across gravel ground, wooden staircase railings surrounding the subject, dark moody atmosphere with realistic textures and shadows."
-  },
-  "lighting": {
-    "description": "Strong direct flash photography with bright facial highlights, deep shadows behind the subject, glossy reflections on leather clothing and tights, authentic candid nightlife aesthetic."
-  },
-  "camera": {
-    "description": "High-angle flash photography shot looking downward toward the subject, candid editorial framing, sharp focus on the face and outfit, realistic perspective distortion."
-  },
-  "quality": {
-    "description": "Ultra realistic nightlife editorial photography, realistic skin texture, detailed leather and fabric textures, authentic flash camera aesthetic, cinematic moody atmosphere, premium candid fashion photography quality."
-  }
-}
-```
-
-## Latex Mini Dress Studio Portrait
-
-> Fotogerçekçi, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Vertical close-up portrait of beautiful brunette woman with high ponytail in a {argument name="outfit" default="tight shiny black latex mini dress"}, {argument name="accessories" default="long white gloves, and pink high heels"}, posing on glossy floor with hand on thigh, confident expression, small elegant '{argument name="label" default="Keor"}' embroidered on the lower border of the black dress, {argument name="lighting" default="dreamy pink studio lighting"}, photorealistic, detailed skin and latex textures, glamorous style, 8k",
-  "negative_prompt": "cropped, bad hands, blurry, low quality, pink dress, missing embroidery",
-  "parameters": {
-    "aspect_ratio": "9:16",
-    "lighting": "dramatic pink ambient"
-  }
-}
-```
-
-## Actress Studio Fashion Profiles
-
-> Elle çizilmiş, fütüristik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[ { "biographical_info": { "full_name": "Sadie Elizabeth Sink", "profession": "American Actress", "birth_year": 2002, "notable_works": ["Stranger Things (Max Mayfield)", "The Whale", "All Too Well: The Short Film"] }, "visual_analysis": { "physical_traits": { "hair_style": "Long, wavy, natural ginger/red hair", "eye_color": "Blue", "pose": "Sitting on floor, finger on lip direct gaze" }, "wardrobe_details": { "upper_garment": "Forest green corset-style top with black lace trim", "sleeves": "Detachable long black floral lace gloves/sleeves", "lower_garment": "High-waisted blue and white plaid pleated mini skirt", "hosiery": "Sheer black tights with small velvet heart patterns", "footwear": "Classic white pointed-toe stiletto pumps", "jewelry": "Thin white choker and a silver necklace with a red gemstone pendant" } }, "environment_metadata": { "location_type": "Indoor Studio/Room", "color_palette": ["Deep Red", "Emerald Green", "Warm Wood"], "background_props": [ "Large classical oil painting depicting a romantic couple", "Pink neon 'Keor Unreal' sign on the wall", "Light oak wooden sideboard/cabinet", "Polished hardwood flooring with natural sunlight shadows" ] } "biographical_info": { "full_name": "Ana Celia de Armas Caso", "profession": "Cuban-Spanish Actress", "notable_works": ["Blonde", "No Time to Die", "Blade Runner 2049", "Knives Out"] }, "visual_analysis": { "physical_traits": { "hair_style": "Long, dark brown flowing hair with the center part", "eye_color": "Green/Hazel", "pose": "Seated on a white fur stool, reflective expression" }, "wardrobe_details": { "upper_garment": "Royal blue satin corset with black lace overlays", "sleeves": "Full-length black lace sleeves covering hands", "lower_garment": "Matching blue plaid schoolgirl-style skirt", "hosiery": "Denim-blue tinted tights with heart embroidery", "footwear": "Red strappy high heels worn over black ankle socks", "jewelry": "Thick blue velvet choker" } }, "environment_metadata": { "location_type": "Modern Minimalist Interior", "lighting": "Soft natural side-lighting", "background_elements": [ "Beige/Neutral matte walls", "Light-colored wooden floor planks", "White fluffy sheepskin-style seating", "Clean, uncluttered architectural line's }, "biographical_info": { "full_name": "Sydney Bernice Sweeney", "profession": "American Actress & Producer", "notable_works": ["Euphoria (Cassie Howard)", "The White Lotus", "Anyone But You"] }, "visual_analysis": { "physical_traits": { "hair_style": "Blonde hair tied in high pigtails" "makeup": "Soft pink blush with a small heart sticker on the cheek", "pose": "Sitting on a bed, holding a strand of hair" }, "wardrobe_details": { "upper_garment": "Teal green sleeveless crop top featuring 'Hello Kitty' graphic", "lower_garment": "Mint green checkered high-waisted shorts", "accessories": [ "Knitted teal arm warmers", "Multiple pastel-colored star and rectangular hair clips", "Yellow-toned translucent tights" ] } "environment_metadata": { "theme": "Coquette Soft Aesthetic", "color_scheme": ["Mint Green", "Teal", "Pastel Pink"], "background_elements": [ "Sheer mint green window curtains", "Matching plush mint bedding", "Bright, airy, and youthful atmosphere" ] }, "biographical_info": { "full_name": "Anya-Josephine Marie Taylor-Joy" } } ]
-```
-
-## Vintage 1970s Fashion Editorial
-
-> Sinematik, retro moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A cinematic, vintage-inspired fashion editorial photograph of a stylish {argument name="couple" default="blonde couple"} leaning against a {argument name="car" default="classic mahogany-red convertible"} on a sun-drenched European street. The man is wearing a tan linen shirt and gold-rimmed sunglasses, looking intently at the woman. The woman is sitting on the car's hood, wearing an oversized olive green shirt over a beige silk camisole, white trousers, a black patterned headband, and layered gold bohemian jewelry. The lighting is warm and hazy, reminiscent of 1970s Kodachrome film with soft grain and a shallow depth of field. The background features blurred Mediterranean architecture under a golden hour glow, creating a romantic, high-fashion travel atmosphere.
-```
-
-## 3D Tiger Street Art Illusion
-
-> Fotogerçekçi, sinematik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A hyper-realistic 3D street art illusion featuring a roaring tiger emerging from a cracked hole in the pavement, interacting with a confident young woman. The tiger is positioned in the center with ultra-realistic orange fur, bold black stripes, white accents, and an aggressive open-mouth roar showing sharp teeth. The girl is wearing a stylish {argument name="hoodie color" default="MAROON"} oversized hoodie with “{argument name="name on hoodie" default="Kinza"}” printed on it, black cargo pants, white sneakers, and a silver smartwatch, standing with her arms slightly raised in surprise and excitement. The environment is an outdoor plaza with a concrete surface and brick borders, while the illusion creates the effect of the tiger breaking through the ground into a {argument name="water color" default="glowing teal-blue"} water pool for cinematic depth. Perspective is from a slightly elevated angle, with natural daylight, soft shadows, photorealistic textures, and dynamic interaction between the girl and the street art, ultra detailed, cinematic 8K.
-```
-
-## Luxury Cinematic Birthday Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_prompt_data": {
-    "subject": {
-      "demographics": "Beautiful glamorous woman with soft feminine features",
-      "hair": {
-        "style": "Short sleek bob haircut with soft natural shine and smooth texture"
-      },
-      "appearance": {
-        "skin_tone": "Warm porcelain skin with golden undertones",
-        "skin_detail": "Ultra-realistic skin texture with visible pores, soft peach fuzz, natural glow, cinematic highlights and realistic shadow transitions",
-        "makeup": "Luxury soft glam makeup with glowing skin, glossy peach lips, warm blush, subtle eyeliner and radiant highlighter"
-      },
-      "facial_expression": {
-        "eyes": "Soft dreamy half-closed eyes",
-        "lips": "Glossy lips gently holding a pink birthday candle",
-        "overall_expression": "Romantic feminine birthday mood"
-      }
-    },
-    "attire": {
-      "outfit": {
-        "corset": "Elegant blush pink satin corset with delicate structured seams and silky reflective fabric",
-        "skirt": "Soft layered blush tulle fabric with dreamy airy texture"
-      },
-      "fabric_details": {
-        "material": "Glossy satin and fluffy tulle textures",
-        "movement": "Natural fabric folds and realistic reflections"
-      }
-    },
-    "environment": {
-      "location": "Dark intimate luxury indoor setting",
-      "details": {
-        "background": "Soft blurred warm-toned interior with cinematic darkness",
-        "atmosphere": "Romantic luxury birthday ambiance"
-      }
-    },
-    "composition": {
-      "type": "Luxury cinematic birthday editorial photography",
-      "camera_angle": "Close-up portrait perspective",
-      "framing": "Face, upper body and birthday cake centered in frame",
-      "pose": {
-        "body_position": "Leaning slightly forward toward birthday cake",
-        "hands": "Holding small pink birthday cake gently near face",
-        "head": "Soft downward tilt toward candle flame",
-        "posture": "Elegant intimate feminine pose"
-      }
-    },
-    "lighting": {
-      "type": "Ultra-realistic cinematic candle lighting",
-      "primary_source": "Warm candle flame illuminating face and lips",
-      "secondary_source": "Soft ambient warm studio fill light",
-      "shadow_behavior": {
-        "style": "Soft cinematic shadows with deep warm contrast",
-        "contrast": "Luxury editorial cinematic contrast"
-      },
-      "highlights": "Natural glossy highlights on skin, satin corset, lips and cake frosting",
-      "realism_notes": "Preserve realistic candle glow, authentic skin reflections and warm cinematic atmosphere"
-    },
-    "camera_settings": {
-      "camera_type": "Full-frame cinematic portrait camera",
-      "lens": "85mm portrait lens",
-      "aperture": "f/1.4",
-      "shutter_speed": "1/125 sec",
-      "iso": "400",
-      "focus": "Sharp focus on face, lips and candle flame with creamy background blur"
-    },
-    "realism_filter": {
-      "type": "Ultra photorealistic cinem
-```
-
-## Tennis Court Top-Down Flat Lay
-
-> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic top-down flat lay fashion sports photography of a young woman with {argument name="hair style" default="voluminous curly brown hair"} lying on a vibrant blue tennis court surface, holding a black tennis racket beside her head, wearing a {argument name="outfit color" default="white"} mesh crop sports t-shirt tied at the waist, white pleated tennis skirt, white socks, and white sneakers. Multiple neon yellow tennis balls scattered artistically around her body, with a black tennis duffle bag and an open tennis ball can placed beside her. Bright harsh sunlight creating strong cinematic shadows, editorial Nike-style campaign aesthetic, luxury sportswear vibe, symmetrical composition, crisp details, glossy skin highlights, vibrant colors, minimal background, high contrast, professional commercial photography, shot from directly above, 35mm lens look, ultra detailed, magazine cover quality, clean modern sporty aesthetic.
-```
-
-## Tokyo Drift JDM Fashion Photoshoot
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Cinematic Tokyo drift fashion photoshoot, glamorous woman standing between modified {argument name="car type" default="JDM cars"} under neon lights, {argument name="jacket style" default="black leather racing jacket"} off one shoulder, fitted corset-style crop top, low-rise wide cargo pants, chrome belt, glossy makeup, windblown hair, wet asphalt, headlight flare, tire smoke, gritty Y2K luxury streetwear energy, 35mm flash photography, ultra-realistic, sharp face, perfect hands, flawless car proportions
-```
-
-## Cinematic Candlelight Birthday Editorial
-
-> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_prompt_data": {
-    "subject": {
-      "demographics": "Beautiful glamorous woman with soft feminine features",
-      "hair": {
-        "style": "Short sleek bob haircut with soft natural shine and smooth texture"
-      },
-      "appearance": {
-        "skin_tone": "Warm porcelain skin with golden undertones",
-        "skin_detail": "Ultra-realistic skin texture with visible pores, soft peach fuzz, natural glow, cinematic highlights and realistic shadow transitions",
-        "makeup": "Luxury soft glam makeup with glowing skin, glossy peach lips, warm blush, subtle eyeliner and radiant highlighter"
-      },
-      "facial_expression": {
-        "eyes": "Soft dreamy half-closed eyes",
-        "lips": "{argument name=\"lips\" default=\"Glossy lips gently holding a pink birthday candle\"}",
-        "overall_expression": "Romantic feminine birthday mood"
-      }
-    },
-    "attire": {
-      "outfit": {
-        "corset": "{argument name=\"outfit\" default=\"Elegant blush pink satin corset with delicate structured seams and silky reflective fabric\"}",
-        "skirt": "Soft layered blush tulle fabric with dreamy airy texture"
-      },
-      "fabric_details": {
-        "material": "Glossy satin and fluffy tulle textures",
-        "movement": "Natural fabric folds and realistic reflections"
-      }
-    },
-    "environment": {
-      "location": "Dark intimate luxury indoor setting",
-      "details": {
-        "background": "{argument name=\"background\" default=\"Soft blurred warm-toned interior with cinematic darkness\"}",
-        "atmosphere": "Romantic luxury birthday ambiance"
-      }
-    },
-    "composition": {
-      "type": "Luxury cinematic birthday editorial photography",
-      "camera_angle": "Close-up portrait perspective",
-      "framing": "Face, upper body and birthday cake centered in frame",
-      "pose": {
-        "body_position": "Leaning slightly forward toward birthday cake",
-        "hands": "Holding small pink birthday cake gently near face",
-        "head": "Soft downward tilt toward candle flame",
-        "posture": "Elegant intimate feminine pose"
-      }
-    },
-    "lighting": {
-      "type": "Ultra-realistic cinematic candle lighting",
-      "primary_source": "Warm candle flame illuminating face and lips",
-      "secondary_source": "Soft ambient warm studio fill light",
-      "shadow_behavior": {
-        "style": "Soft cinematic shadows with deep warm contrast",
-        "contrast": "Luxury editorial cinematic contrast"
-      },
-      "highlights": "Natural glossy highlights on skin, satin corset, lips and cake frosting",
-      "realism_notes": "Preserve realistic candle glow, authentic skin reflections and warm cinematic atmosphere"
-    },
-    "camera_settings": {
-      "camera_type": "Full-frame cinematic portrait camera",
-      "lens": "85mm portrait lens",
-      "aperture": "f/1.4",
-      "shutter_speed": "1/125 sec",
-      "iso": "400",
-      "focus": "Sharp focus on face, lips and candle flame"
-    }
-  }
-}
-```
-
-## Mediterranean Riviera Editorial Portrait
-
-> Sinematik, retro portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A confident young adult {argument name="subject" default="male with wavy dark hair"} is deliberately posed in a structured, layered composition, wearing a {argument name="outfit" default="light beige linen suit paired with a light blue unbuttoned dress shirt, a brown leather belt, brown loafers, and dark sunglasses"}. His relaxed expression features a neutral mouth and uncreased eyebrows as he looks thoughtfully away, his body turned at a 45-degree angle with a tilted shoulder line, leaning his weight to the right. His relaxed left hand rests naturally on the thicker top bar of a worn white metal railing, fingers lightly draped over the edge, while his right hand is casually tucked into his front right trouser pocket with only the thumb and wrist visible. He stands on an {argument name="location" default="outdoor Mediterranean cliffside terrace"} grounded by a checkered dark gray slate tile floor accented with blue and yellow decorative inserts, bordered by slightly textured, matte white plaster structural columns. In the foreground, an ornate vintage dark metal hanging lantern frames the top left, while the thin vertical bars of the white railing cross the midground. Beside him sits a dominant, weathered terracotta ornamental pot detailed with carved bands and handles, surrounded by subtle dry plant branches and green foliage, overlooking a lower weathered white corrugated roof. The deep spatial depth resolves into a softly blurred background showcasing a pristine deep ocean blue sea dotted with small white boats. The sun-drenched, sophisticated Old Hollywood Riviera atmosphere is shaped by bright, highly directional hard golden sunlight striking from the top left at a 45-degree angle. This single illumination source casts deep black, elongated, harsh-edged shadows onto the tiled floor and plaster walls from the subject, the railing, and the pot, while preserving crisp specular highlights on the subject's left shoulder, the edge of his face, and the white metal railing. Captured straight-on using realistic digital photography with a 50mm lens at f/5.6, ISO 100, and a 1/1000s shutter speed, the editorial image boasts a tack-sharp texture, medium depth of field, and cinematic film grain, enhanced by post-processing that applies warm highlights, cool crushed shadows, and a striking teal and orange complementary color contrast, elegantly framed in a 4:5 aspect ratio.
-```
-
-## Underground Paparazzi Fighter Jet Pizza
-
-> Kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A grainy nighttime candid photo prompt featuring a woman eating pizza at a gas station with a military fighter jet in the background.
-```
-
-## Cinematic Motion Blur Fashion Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a cinematic high-fashion portrait of the subject standing perfectly still in the center while {argument name="motion effect" default="blurred silhouettes of people"} move around her in motion blur. She wears a sleek all-black minimalist outfit with narrow black sunglasses, calm and confident expression, soft natural makeup, clean editorial styling. Bright soft background with dreamy depth, shallow focus,subtle film grain, luxury fashion magazine aesthetic, ultra-realistic skin texture, sharp facial details, atmospheric lighting, Vogue-style composition, high-end photography, 8K ultra-detailed.
-```
-
-## Flat Lay Tennis Fashion Editorial
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic top-down flat lay fashion sports photography of a young woman with voluminous curly brown hair lying on a vibrant {argument name="court color" default="blue"} tennis court surface, holding a black tennis racket beside her head, wearing a white mesh crop sports t-shirt tied at the waist, white pleated tennis skirt, white socks, and white sneakers. Multiple neon yellow tennis balls scattered artistically around her body, with a black tennis duffle bag and an open tennis ball can placed beside her. Bright harsh sunlight creating strong cinematic shadows, editorial Nike-style campaign aesthetic, luxury sportswear vibe, symmetrical composition, crisp details, glossy skin highlights, vibrant colors, minimal background, high contrast, professional commercial photography, shot from directly above, 35mm lens look, ultra detailed, magazine cover quality, clean modern sporty aesthetic.
-```
-
-## Summer Lifestyle Editorial Portrait
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "A photorealistic lifestyle portrait of a smiling {argument name="hair color" default="red"}-haired young woman with wet hair sitting casually on a {argument name="furniture" default="red-and-white striped lounge chair"}, wearing a {argument name="outfit" default="sporty white sleeveless outfit with red trim"}. A translucent red inflatable swim ring in the foreground, bright soft studio lighting, clean minimal background, fresh summer aesthetic, natural skin texture, warm cheerful expression, vertical composition.",
-  "style": "photorealistic, lifestyle editorial, summer campaign",
-  "lighting": "bright soft diffused lighting",
-  "camera": "portrait orientation, medium close-up, shallow depth of field",
-  "mood": "fresh, playful, summery, relaxed",
-  "quality": "high detail, realistic textures"
-}
-```
-
-## Luxury Bathroom Fashion Editorial
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "A realistic fashion editorial photo of a {argument name="subject" default="blonde-haired woman"} posing in a modern luxury bathroom, leaning against a stone vanity. She wears a {argument name="outfit" default="fitted black halter-style outfit with a front zipper and tailored pants"}. Warm wall lighting, beige stone tiles, large mirror reflections, soft cinematic shadows, high-end hotel interior, confident elegant mood, natural skin texture, shallow depth of field, vertical composition.",
-  "style": "photorealistic, cinematic, editorial fashion",
-  "lighting": "warm ambient bathroom lighting",
-  "camera": "portrait orientation, medium-full shot, 35mm lens look",
-  "quality": "high detail, realistic textures"
-}
-```
-
-## Retro Americana Gas Station Editorial
-
-> Fotogerçekçi, retro fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A photorealistic full-body shot of a woman in vintage ringer tee and flag shorts at a retro gas station under harsh midday sunlight.
-```
-
-## Minimalist McDonald's Fashion Ad
-
-> Minimal, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A minimalist ad featuring a large {argument name="brand element" default="McDonald's bucket"}, with an ultra-clean design. A young woman in white is casually leaning against the giant burger, posing relaxed and confidently, her eyes open, while holding the burger. A soft blue gradient background with large, bold white "{argument name="brand name" default="mcdonald's"}" text behind her. A glossy, reflective floor, soft studio lighting, and high-end modern product/fashion photography. Small text in the top right "AI BELLA". 9:16 aspect ratio.
-```
-
-## Vogue Style Editorial Transformation
-
-> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Convert the woman in the reference image into a {argument name="style" default="high-contrast, black-and-white, Vogue-style editorial portrait"}. She is wearing a soft, luxurious, textured black turtleneck, a {argument name="jacket" default="leather jacket"} over it and a {argument name="accessory" default="white wool scarf"}.
-```
-
-## Male Fashion Editorial Portrait
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-end fashion editorial full-body shot of a male model leaning against a minimalist dark matte grey cabinet in a luxury studio. The model is wearing a {argument name="shirt" default="premium deep red button-down linen shirt"} with sleeves slightly rolled up, tucked into {argument name="trousers" default="tailored high-waisted beige pleated trousers"} with a sharp crease, held by a sleek black leather belt. He is wearing black leather dress boots and subtle silver bracelets. The lighting is soft, cinematic, and professional, creating a clean, aesthetic look with neutral tones. The model's head features thick, dark styled hair and a sharp jawline, but with simplified facial features to allow for a custom face replacement. 16k resolution, hyper-realistic, DSLR quality.
-```
-
-## Tesla Cybertruck Tropical Car Wash
-
-> Fotogerçekçi, sinematik araç görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic cinematic photo of a cheerful young woman washing a glossy red Tesla Cybertruck outdoors on a sunny tropical afternoon. She is standing barefoot on a wet concrete driveway covered with soap foam and water reflections. The woman has long wavy dark brown hair, glowing tan skin, and a bright natural smile while looking back toward the camera and waving with one hand. She is wearing a vibrant red high-cut one-piece swimsuit with a deep open back and retro-inspired styling. The shiny red Tesla Cybertruck is covered in soap suds across the hood, windshield, and side panels, creating a luxury car-wash aesthetic. She is leaning slightly against the front side of the truck while holding a purple microfiber cloth in the other hand. The environment features bright natural sunlight, tropical greenery and palm trees in the background, clean modern white villa walls, and realistic reflections on the wet ground. Shot in portrait orientation with shallow depth of field, 85mm lens look, soft natural daylight, realistic skin texture, cinematic color grading, ultra-detailed facial features, glossy metallic reflections, subtle shadows, realistic proportions, candid lifestyle photography vibe, summer luxury atmosphere, photorealistic composition, HDR, ultra HD 8k quality, editorial-style framing, premium automotive photography aesthetic. Negative Prompt: low quality, blurry face, distorted anatomy, extra fingers, unrealistic body proportions, cartoon style, CGI look, duplicate limbs, bad hands, watermark, text, logo, cropped feet, noisy image, oversaturated skin, plastic texture, motion blur, deformed vehicle, messy background Suggested Settings: Aspect Ratio: 2:3 Style: Photorealistic / Cinematic Camera: 85mm lens, f/1.8 Lighting: Natural midday sunlight Quality: Ultra HD / 8K CFG Scale: 7–9 Steps: 30–40 Prompt 2. Ultra-realistic cinematic photo of a beautiful young woman washing a glossy red Tesla Cybertruck outdoors on a sunny afternoon. She is kneeling barefoot on the wet surface of the Tesla covered in soap foam and water reflections, cleaning the windshield with a purple sponge. The woman has long wavy dark brown hair, soft glowing tan skin, and a calm focused expression while looking downward. She is wearing a vibrant red high-cut one-piece swimsuit with retro lifeguard-inspired styling and a white digital wristwatch. The scene is set in front of a weathered industrial garage door with soft natural sunlight creating warm highlights and realistic shadows. Water droplets, soap bubbles, glossy reflections, and wet textures are highly detailed. Shot with an 85mm lens, shallow depth of field, photorealistic skin texture, cinematic composition, ultra-detailed, realistic lighting, vibrant summer atmosphere, 8K editorial fashion photography style.
-```
-
-## Satin Slip Dress Portrait
-
-> Retro, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "type": "image_prompt",
-  "version": "1.0",
-  "description": {
-    "subject": {
-      "identity": "Use uploaded reference image, keep identity exact",
-      "appearance": {
-        "face": "Use uploaded reference image, keep identity exact, soft feminine facial structure, glossy pink lips, subtle blush makeup, naturally defined eyes, smooth glowing skin, elegant dreamy expression",
-        "hair": "Medium-length soft wavy hair with natural volume and loose curls framing the face",
-        "expression": "Soft confident expression with relaxed eyes and slightly lifted glossy lips"
-      },
-      "body": {
-        "type": "Slim feminine figure"
-      }
-    },
-    "clothing": {
-      "outfit": {
-        "details": [
-          "{argument name="dress color" default="Deep rich orange"} satin slip dress",
-          "Delicate lace trim around neckline",
-          "Silky reflective fabric",
-          "Thin shoulder straps",
-          "Elegant fitted waist",
-          "Soft flowing lower fabric with natural folds",
-          "Romantic feminine aesthetic"
-        ]
-      }
-    },
-    "pose": {
-      "details": [
-        "Sitting elegantly on {argument name="furniture" default="vintage velvet chair"}",
-        "Body angled slightly toward camera",
-        "One arm resting naturally on knee",
-        "Other arm relaxed beside body",
-        "Relaxed shoulders and graceful posture",
-        "Head tilted slightly upward toward camera"
-      ]
-    },
-    "environment": {
-      "location": "Soft dreamy pastel studio setup",
-      "background": [
-        "Pink and lavender pastel tulle fabric draped around chair",
-        "Soft curtain backdrop",
-        "Romantic feminine atmosphere",
-        "Luxury editorial aesthetic",
-        "Warm soft pastel tones throughout scene"
-      ]
-    },
-    "lighting": {
-      "type": "Soft studio lighting",
-      "style": "Dreamy beauty editorial lighting",
-      "effects": [
-        "Soft glow on skin",
-        "Gentle satin reflections",
-        "Balanced warm highlights",
-        "Smooth shadows",
-        "Glossy cinematic finish"
-      ]
-    },
-    "camera": {
-      "angle": "Eye-level portrait angle",
-      "framing": "Medium portrait composition",
-      "focus": "Sharp focus on face and upper body",
-      "style": "Ultra realistic high-fashion beauty photography"
-    },
-    "mood": [
-      "Elegant",
-      "Romantic",
-      "Dreamy",
-      "Soft",
-      "Luxurious"
-    ],
-    "quality": {
-      "render": "Photorealistic",
-      "details": [
-        "Natural skin texture",
-        "Detailed satin fabric reflections",
-        "Professional beauty retouching",
-        "Soft pastel cinematic color grading",
-        "Luxury editorial magazine aesthetic"
-      ]
-    }
-  }
-}
-```
-
-## Surreal Fashion Editorial Portrait
-
-> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-fashion editorial prompt for creating surreal, melancholic portraits with intense eye contact and striking geometric elements, mimicking professional Hasselblad film photography.
-```
-
-## Origami Manga Paper Craft Style
-
-> Minimal, stüdyo ışıklı çizgi roman karesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[scene_material_translation_engine]
-vector_g (scene geometry) = "{argument name="scene" default="[insert any scene here]"}"
-matrix_m (material world) = "paper craft materials: origami paper, folded cardstock, vellum, paper fibers, layered paper cutouts"
-equation: vector_g ⊗ matrix_m = render_target
-[scene_decomposition_rules]
-the ai must infer all structural elements of {argument name="scene" default="[insert any scene here]"} and translate them into a pure paper-engineering system.
-[mapping_constraints]
-- replace 100% of the scene materials with paper-based materials only.
-- every form must feel folded, creased, cut, layered, rolled, slotted, or assembled from paper.
-[composition]
-macro paper-sculpture photography. the entire scene appears as a miniature paper diorama on a matte black tabletop.
-[visual_execution]
-render the render_target. lighting: clean directional studio light. texture: visible paper grain, sharp creases, soft vellum translucency, layered cut-paper edges.
-```
-
-## Cosmic Nebula Lipstick Beauty Campaign
-
-> Lüks fantastik sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "generation_request": {
-    "meta_data": {
-      "task_type": "cosmic_luxury_lipstick_campaign",
-      "style": "spectral_surrealism_nebula_lip_pigment",
-      "version": "v8.1_NEBULA_LIPS"
-    },
-    "input": {
-      "mode": "image_to_image",
-      "reference_image_usage": "maximum",
-      "preserve_identity": "strict_lock",
-      "notes": "Same woman, same exact face structure and lip shape. Lipstick pigment becomes a living nebula, deep space cloud with pink-magenta-violet color flow inside the lip surface."
-    },
-    "scene": {
-      "environment": "deep cosmic black void with subtle distant star field, no horizon, infinite space depth",
-      "lighting": "soft cool starlight key from upper left, warm magenta nebula self-glow from lips acting as practical light source on chin and philtrum, subtle violet rim light",
-      "mood": "Spectral Surrealism beauty, James Webb telescope luxury, cosmic editorial campaign"
-    },
-    "subject": {
-      "pose": "extreme close-up direct front, lips slightly parted, slight chin lift, contemplative cosmic stance",
-      "expression": "transcendent calm, lashes lowered, almost meditative",
-      "lips": "lipstick surface contains a real nebula structure with hot pink core, magenta clouds, violet edges, deep blue shadow regions, micro star pinpoints scattered across pigment, hyper glossy wet finish that shows nebula depth like looking into space, lip texture preserved underneath cosmic pattern",
-      "skin": "warm honey undertone catching magenta nebula spill light, faint stardust freckles across cheekbones",
-      "eyes": "softly visible upper frame, lashes catching star pinpoints"
-    },
-    "product_focus": {
-      "lipstick_finish": "cosmic dimensional gloss with infinite depth illusion",
-      "texture": "wet glass-shine top layer, nebula gas cloud pigment beneath, micro stars suspended in product",
-      "narrative_concept": "wear the universe on your lips"
-    },
-    "camera": {
-      "camera_type": "Phase One XF IQ4 150MP",
-      "lens": "120mm macro f/4",
-      "aperture": "f/3.2",
-      "framing": "tight macro from nose tip to chin, lips dominant in lower-center",
-      "depth_of_field": "razor thin, lips and nebula detail in focus, soft falloff to skin"
-    },
-    "rendering": {
-      "quality": "8K cosmic art beauty",
-      "details": "real nebula gas physics on lip surface, individual star pinpoints with diffraction spikes, gloss meniscus catching cosmic light, lip texture readable through cosmic layer",
-      "color_grade": "deep magenta-violet-cyan cosmic palette, Hubble deep field grading, Spectral Surrealism signature",
-      "effects": "subtle lens flare from brightest stars on lip, controlled magenta glow halo around lips",
-      "negative_prompt": "no flat painted look, no stickers on lips, no identity change, no distorted lip shape, no text, no watermark, no AI artifacts"
-    }
-  }
-}
-```
-
-## Platinum Blonde Fur Coat Editorial
-
-> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Photorealistic editorial portrait of a young woman reclining on a softly rumpled white bed in a bright minimalist bedroom, soft natural daylight streaming through large windows, long wavy platinum blonde hair with soft curtain bangs, fair skin with subtle freckles and rosy blush, light hazel-green eyes, soft glam natural makeup, neutral matte lips, direct gaze toward camera, wearing a cream knit halter top, silver ribbon pendant necklace, draped in a luxurious spotted faux fur coat around shoulders and arms, elegant cozy high-fashion aesthetic, intimate lifestyle editorial composition, shallow depth of field, ultra-detailed skin texture, realistic hair strands, soft highlights, warm neutral tones, premium fashion photography, cinematic realism, 85mm portrait lens, soft diffused daylight, high resolution
-```
-
-## Luxury Car Fashion Portrait with Monogram Blazer
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_description": "A highly detailed, photorealistic image of a stunning young woman with sleek platinum blonde hair styled in a chic side-parted bob with a long ponytail. She has fair skin, striking dark eyes with bold makeup, and full lips. She is posing confidently on the hood of a luxurious golden car outdoors under bright natural sunlight. She wears an oversized white blazer with a prominent abstract monogram pattern, open at the front, paired with red short skirt as bottom. Her legs are elegantly crossed, wearing glossy black high-heeled stilettos. One hand rests under her chin while the other supports her on the car, with a direct, confident gaze toward the viewer. The background features lush green trees and a sunny, high-end outdoor setting.",
-  "composition": "Medium full-body fashion shot from a low angle, emphasizing her pose, figure, and the luxurious ferrari car. Bright golden-hour sunlight with strong highlights and soft shadows, creating a cinematic and glamorous atmosphere.",
-  "details": {
-    "woman": "Beautiful woman in her early-to-mid 20s, slim and toned physique, platinum blonde hair, confident expression, polished makeup.",
-    "clothing": "{argument name="clothing" default="Open dark monogram-patterned blazer, black bottoms, glossy black strappy high heels"}",
-    "environment": "Luxury outdoor setting with {argument name="car" default="vintage or classic golden car"}, trees, and bright daylight.",
-    "props": "Luxury car as seating surface."
-  },
-  "modifications": {
-    "additions": "{argument name="custom text" default="Add a small, elegant embroidered sign reading 'Keor' in delicate cursive script"} on the visible border or edge of the blazer."
-  },
-  "style": "Photorealistic, ultra-high resolution luxury fashion photography, sharp focus on the subject, cinematic natural lighting with golden tones, realistic fabric textures, skin glow, and glossy reflections on the car and heels.",
-  "technical": {
-    "resolution": "8K",
-    "aspect_ratio": "portrait",
-    "full_prompt": "Photorealistic portrait of a beautiful platinum blonde woman posing on a luxury golden car, wearing an open dark monogram blazer with black bottoms and black high heels, hand on chin, sunny outdoor setting, add subtle embroidered 'Keor' on the border of the blazer --ar 2:3 --v 6 --q 2 --stylize 250"
-  }
-}
-```
-
-## Editorial Fashion Crayon Illustration
-
-> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-stylized editorial fashion photo mixed with {argument name="art style" default="hand-drawn crayon illustration art"}, minimalist white studio background, a {argument name="subject" default="chic French woman sitting at a tiny Parisian café table drinking espresso"}, yellow sleeveless dress, green neck scarf, vintage brown heels, croissant and newspaper on the table, pink luxury handbag beside the chair, giant childlike crayon drawing of the Eiffel Tower behind her in red blue and yellow, colorful “BONJOUR” handwritten text at top, smiling sun doodle, fluffy clouds, playful bird sketch, whimsical French postcard aesthetic, luxury fashion campaign vibe, clean composition, vibrant GPT colors, soft studio lighting, highly detailed, photorealistic woman blended with sketchbook illustration environment, Pinterest editorial style.
-```
-
-## Ethereal Garden Portrait with Blue Butterfly
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-An ethereal, high-detail outdoor portrait of a {argument name="subject" default="young woman"} seated on a {argument name="furniture" default="moss-covered, ornate wrought-iron garden bench"} in a dreamy forest setting. She has long, braided, wavy brown hair and a soft, curious expression as she gazes at a delicate, {argument name="creature" default="glowing blue butterfly"} resting on her outstretched left index finger. She wears a cottagecore-inspired dress in light blue and white, featuring wide satin straps, a sweetheart neckline, and a structured white bust panel adorned with intricate blue floral embroidery, ribbon details, central flower appliqués, and small black bow accents. The skirt includes a sheer white tulle overlay decorated with tiny blue floral sprigs. Her right arm rests gently by her side, while her left arm is raised toward the butterfly. She accessorizes with a light-blue beaded headpiece with a soft veil and small pearl floral earrings. The environment is lush and magical, with soft, dappled natural light filtering through trees. Fine details are visible in the embroidery, moss texture, and the butterfly’s wings. Shot with a shallow depth of field, creating a soft, dreamy bokeh background of blurred foliage. Ultra-realistic, cinematic, 8K resolution.
-```
-
-## Lifestyle Bedroom Portrait Photography
-
-> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "type": "image_prompt",
-  "description": {
-    "subject": {
-      "identity": "{argument name="character name" default="Sabrina Carpenter"}",
-      "appearance": "Shoulder-length hair parted in the middle with soft face-framing layers, gentle natural smile, relaxed expression, looking at the camera",
-      "details": "Minimal natural makeup, glossy pink lips"
-    },
-    "clothing": "{argument name="dress style" default="Short light blue dress with soft pink rose floral pattern"}, sweetheart ruffled neckline, short ruffled sleeves, delicate bow at the bust, lightly gathered hem, pink semi-transparent lace thigh-high stockings",
-    "body_type": "Curvy, soft and feminine body with harmonious proportions",
-    "pose": "Sitting comfortably on a bed, leaning slightly backward with arms extended behind for support, hands on the bed, bent legs facing the camera, one leg lightly crossed over the other",
-    "setting": "Indoor bedroom with plain white walls, closed brown door, made bed with neutral plaid comforter and wrinkled bedding",
-    "props": [
-      "Plaid comforter",
-      "White pillows",
-      "Brown interior door"
-    ],
-    "lighting": "Strong direct frontal flash-style lighting, bright crisp illumination on the subject, sharp hard shadows on wall and door behind, strong contrast with darker environment",
-    "mood": "Casual, relaxed, intimate, spontaneous, domestic portrait",
-    "technical": {
-      "camera": "Medium shot, modern smartphone, eye-level angle, framed from mid-calf upward",
-      "style": "Photorealistic lifestyle photography with flash aesthetic",
-      "quality": "Highly detailed, sharp focus, realistic lighting and shadows, professional high resolution",
-      "aspect_ratio": "9:16"
-    }
-  }
-}
-```
-
-## Sporty Football Net Editorial
-
-> Fotogerçekçi, minimal fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_prompt_data": {
-    "subject": {
-      "demographics": "{argument name="subject" default="Young athletic woman"}",
-      "hair": {
-        "style": "Hair tied back naturally with soft loose strands around face"
-      },
-      "appearance": {
-        "skin_tone": "Natural warm fair skin with sunlit athletic glow",
-        "skin_detail": "Ultra-realistic skin texture with visible pores, subtle sweat sheen, natural outdoor highlights and realistic facial shadows",
-        "makeup": "Minimal sporty makeup with soft matte skin, lightly flushed cheeks and natural lips"
-      },
-      "facial_expression": {
-        "eyes": "Direct confident gaze toward camera",
-        "eyebrows": "Relaxed athletic expression",
-        "lips": "Soft neutral lips",
-        "overall_expression": "Confident sporty editorial mood with calm feminine energy"
-      }
-    },
-    "attire": {
-      "outfit": {
-        "top": "{argument name="top" default="Red and white striped football jersey"}",
-        "bottom": "{argument name="bottom" default="Black sporty mini skirt"}",
-        "style": "Modern sporty streetwear aesthetic",
-        "details": "Realistic breathable fabric texture with natural folds and outdoor movement"
-      }
-    },
-    "environment": {
-      "location": "Outdoor football court surrounded by fencing",
-      "details": {
-        "net": "Large rope goal net in foreground framing subject",
-        "background": "Blue sky with metal court fencing",
-        "atmosphere": "Warm sunny afternoon sports editorial vibe"
-      }
-    },
-    "composition": {
-      "type": "Sport fashion editorial photography",
-      "camera_angle": "Low-angle perspective shot through goal net",
-      "framing": "Vertical composition with dynamic net framing",
-      "pose": {
-        "body_position": "Standing close behind football net",
-        "arms": "Hands gripping net naturally above and beside body",
-        "head": "Slightly tilted downward toward camera",
-        "posture": "Confident athletic pose with natural body tension"
-      }
-    },
-    "lighting": {
-      "type": "Natural golden outdoor sunlight",
-      "primary_source": "Warm direct sunlight from upper side",
-      "shadow_behavior": {
-        "style": "Sharp realistic outdoor shadows",
-        "contrast": "Balanced cinematic contrast with realistic depth"
-      },
-      "highlights": "Sunlit highlights on skin, jersey texture and net ropes",
-      "environmental_light": "Natural sky bounce light softening facial shadows",
-      "realism_notes": "Preserve authentic outdoor sunlight behavior, realistic skin reflections and natural sports editorial atmosphere"
-    },
-    "camera_settings": {
-      "camera_type": "Full-frame mirrorless camera",
-      "lens": "35mm wide-angle lens",
-      "aperture": "f/2.8",
-      "shutter_speed": "1/1000 sec",
-      "iso": "100",
-      "focus": "Sharp focus on subject with slight background softness"
-    },
-    "realism_filter": {
-      "type": "Sport cinematic realism"
-    }
-  }
-}
-```
-
-## Flour Explosion Action Photography
-
-> Stüdyo ışıklı fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-atmospheric studio action shot, dark solid background, harsh high-contrast flash, frozen motion, {argument name="lens" default="SUPER wide-angle 16mm lens"}, {argument name="subject" default="beautiful young brunette in a black top"} clapping her hands, a {argument name="effect" default="cloud of flour"} explodes around her, creating a textured haze, flour particles flying toward the camera, very large and close-up, some motion blur
-```
-
-## Silver Hair Woman in Lime Green Blazer
-
-> Minimal kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-resolution, close-up portrait of a woman with sleek, {argument name="hair tone" default="silver-toned"} hair parted down the middle and pulled back. She features a soft, natural makeup look with prominent pink lipstick and light blue eyes, gazing directly at the camera with a serene expression. Her hand is gracefully positioned near her neck, and she is wearing a textured, {argument name="clothing" default="lime green blazer"} that matches the {argument name="background" default="solid green background"}, creating a clean and modern monochromatic aesthetic.
-```
-
-## Realistic Sports Photography Archer
-
-> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra realistic sports photography, {argument name="subject" default="young East Asian female archer"} standing in a crowded indoor arena during a live competition, slim toned body, pale porcelain skin, delicate Korean visual beauty, soft oval face, straight black hair tied in a low ponytail with loose face-framing strands, calm confident expression, slight smile, focused elegant gaze. Natural Korean glass-skin makeup, smooth dewy skin, soft peach blush, subtle eyeliner, long lashes, gradient coral-red lips. Wearing a fitted cropped royal-blue archery jersey with white trim, short sleeves, white athletic chest guard strapped diagonally across the torso, exposed waistline with toned abs, matching blue athletic skirt/pants with thin white stripe details, black waist belt, sporty professional archery styling. Holding a modern {argument name="bow type" default="black-and-red recurve bow"} vertically in the right hand with visible stabilizer and sight details, arrows gathered in left hand, relaxed elegant posture, body slightly angled, shoulders relaxed, standing confidently after a shot. Background filled with blurred audience, photographers, colorful arena bokeh lights, {argument name="atmosphere" default="live sports event atmosphere"}, teammates in matching blue uniforms softly out of focus. Cinematic indoor stadium lighting, soft spotlight on subject, realistic shadows, high contrast between subject and dark crowd, shallow depth of field, telephoto lens compression, natural motion blur in background, premium broadcast photography look, ultra detailed skin texture, realistic fabric folds, glossy lighting reflections, 85mm sports portrait lens, f/1.8, HDR, 8K, candid professional competition moment.
-```
-
-## Pink Y2K Bodycon Nightlife Editorial
-
-> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject": {
-      "description": "Young woman",
-      "hair": "Extremely long, voluminous straight hair with loose waves at the ends, flowing freely past the waist, draped over one shoulder and cascading down, silky high-shine texture.",
-      "face": "Looking back over the shoulder toward camera with a smoldering intense gaze, soft parted lips, defined sculpted brows, sultry smoky eye makeup, contoured cheekbones, luminous skin.",
-      "body": "Slender athletic hourglass physique, toned and curvaceous, long legs, defined waist, fully showcased by the form-fitting outfit."
-    },
-    "attire": {
-      "clothing": "{argument name="outfit color" default="Bubblegum pink"} skintight bandage-style mini dress — ultra form-fitting stretch fabric hugging every curve, sleeveless with a modest crew neckline, hem ending at mid-thigh. Matching bubblegum pink platform stiletto heels with multiple ankle and shin strap cutout details, extremely high platform sole, strappy and architectural.",
-      "style": "Y2K Bodycon, Maximalist Monochrome, Club Fashion, Bold Feminine."
-    },
-    "styling_and_accessories": {
-      "jewelry": [
-        "Small cross pendant necklace",
-        "Chain bracelet on wrist",
-        "Small delicate earrings",
-        "Fresh flower bouquet — daisies held loosely near the sofa and a pink Louis Vuitton bag"
-      ]
-    },
-    "environment": {
-      "setting": "Dimly lit lounge or bar interior, posed on a dark leather sofa.",
-      "background": "Dark charcoal grey wall with a large framed oil painting of the man uploaded hanging above — depicting a futuristic scene\
-A. Wooden golden frame border around the artwork. Dark moody bar atmosphere."
-    },
-    "pose": {
-      "posture": "Kneeling on the leather sofa in a relaxed reclined position, torso upright, looking back over the shoulder toward camera."
-    },
-    "lighting_and_mood": {
-      "lighting": "Moody low-key bar lighting, warm amber and dim atmospheric light, subtle rim light catching the hair and shoulders, dark shadows filling the background.",
-      "mood": "Sultry, bold, darkly glamorous — confident and magnetic nightlife energy."
-    }
-  }
-}
-```
-
-## Traditional Indian Outfit Portrait
-
-> Sinematik, stüdyo ışıklı portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A highly detailed portrait of a beautiful young woman with fair freckled skin, striking {argument name="eye color" default="green eyes"}, and long voluminous wavy red hair cascading over her shoulders, wearing a traditional outfit consisting of a vibrant {argument name="outfit color" default="orange"} sleeveless choli blouse with intricate gold embroidery and small decorative studs, paired with green fabric accents on the shoulders and a matching green choker necklace. She has a small green bindi on her forehead, subtle makeup, and is adorned with elaborate gold and green bangles on both wrists, along with a delicate thin waist chain and an ornate embroidered belt featuring green, orange, and gold floral patterns around her waist. She stands confidently in front of a rich dark green draped curtain backdrop, with one hand placed on her thigh and the other near her waist, gazing directly at the viewer with a gentle expression. Soft studio lighting highlights the textures of the fabrics, jewelry, and her hair. Cinematic realistic photography style, sharp focus, high resolution.
-```
-
-## Noir Man with Burning Card
-
-> Fotogerçekçi, sinematik erkek figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A cinematic ultra-realistic noir portrait of a {argument name="subject" default="stylish, charismatic man"} wearing a tailored dark brown high-neck suit and sleek oval sunglasses. He stands with calm authority and a mysterious, unreadable expression, exuding confidence and danger. Between his fingers, he holds a {argument name="object" default="burning 'King of Hearts' playing card"}, its edges curling and glowing as vivid flames rise intensely from the card. In his other hand or between his lips, he {argument name="action" default="smokes a thin medium cigar"}, with thick swirling smoke drifting upward and blending dramatically with the firelight. The flames cast a warm orange and amber glow across one side of his face, creating a striking contrast against the cool shadows on the other side. His skin texture is hyper-detailed, with subtle pores, realistic facial contours, and refined masculine features. The background is dark, blurred, and atmospheric, with a moody low-key cinematic setup that enhances the mysterious noir tone. Shot with a 35mm lens look, shallow depth of field, soft bokeh, razor-sharp focus on the face, hand, cigar, and burning card. High contrast, rich shadow detail, professional cinematic lighting, editorial fashion-film quality, dark luxurious mood, intense smoke layering, dramatic composition, polished noir aesthetic, visually unforgettable.
-```
-
-## Stroboscopic Action Artist Shot
-
-> Stüdyo ışıklı moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-fashion magazine shoot, studio action shot, dark seamless background (charcoal gray), harsh stroboscopic flash, frozen motion, SUPER wide-angle {argument name="lens focal length" default="12mm"} lens, low-angle shot, beautiful young brunette artist stumbling forward toward the camera, paint cans ({argument name="paint color 1" default="turquoise"}, {argument name="paint color 2" default="fuchsia"}) flying, cloud of splashes and droplets exploding in the air, flying toward the camera, some drops large and close to the camera, some motion blur, the floor already covered in paint splatters, dark background as in previous photos, hair loose and flowing
-```
-
-## Puffy Chibi Sticker Sheet
-
-> Karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a design for puffy stickers of a chibi character from the chest up.
-
-A collection of expressions for the chibi character (normal, smiling, angry, sad, happy, surprised) should be gathered into a single image, with individual stickers separated and placed randomly.
-
-Font: A rounded, pop, and cute design
-Font Gradient: "Any color"
-Text: Place only one instance of "{argument name="text" default="any word"}"
-Motif: Place "{argument name="motif" default="any motif"}" as separate stickers, arranged randomly
-Background Color: "{argument name="background color" default="any color"}"
-Size: 9:16
-```
-
-## Golden Hour Cinematic Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Cinematic close-up portrait of a {argument name="subject" default="young Asian woman with short messy bob hair"}, soft natural makeup, wearing an {argument name="outfit" default="oversized blue sweatshirt"}, standing outdoors under a clear blue sky during {argument name="lighting" default="golden hour"}. Wind blowing through her hair, moody expression, dreamy atmosphere, soft sunlight casting delicate shadows across her face, shallow depth of field, ultra realistic skin texture, warm cinematic tones, minimal aesthetic, fashion editorial photography, 85mm lens, bokeh background, high detail, soft contrast, natural lighting, emotional portrait composition, indie film still vibe, photorealistic, 4k.
-```
-
-## Stormy Beach Emerald Dress
-
-> Fotogerçekçi, sinematik sahil sahnesi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Surreal cinematic portrait of a mysterious young woman using the uploaded face reference, facing the camera on a stormy beach with glowing phone in hand, wearing a flowing {argument name="dress color" default="emerald green"} satin dress, wild windblown hair, dark teal clouds, glowing fire embers, moody blue-orange cinematic lighting, ultra realistic luxury fashion photography, emotional atmosphere, volumetric fog, Hasselblad X2D, shallow depth of field, masterpiece composition, 8K --ar 4:5 --stylize 500 --chaos 18 --quality 2 --v 7
-```
-
-## Traditional Desi Anarkali Garden
-
-> Fotogerçekçi kadın figürlü görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_request": {
-    "subject": {
-      "identity": "female",
-      "features": ["creamy face", "glowing skin", "long dark wavy hair"],
-      "expression": "serene",
-      "pose": "walking forward",
-      "attire": {
-        "style": "Traditional Desi / South Asian",
-        "piece": "Anarkali suit with dupatta and churidar",
-        "color_palette": ["{argument name="primary color" default="olive green"}", "{argument name="accent color" default="deep maroon"}", "gold embroidery"],
-        "footwear": "matching jutti/khussa"
-      }
-    },
-    "environment": {
-      "setting": "lush fruit garden",
-      "elements": ["fig trees", "pomegranate trees", "stone path"],
-      "fauna": ["small morning birds on branches"],
-      "lighting": "soft morning light",
-      "atmosphere": "misty",
-      "exclusions": ["direct sunlight", "urban background", "modern buildings"]
-    },
-    "technical_specs": {
-      "resolution": "8k",
-      "quality": "high-definition (HD)",
-      "style": "photorealistic",
-      "lens_effect": "soft bokeh background",
-      "aspect_ratio": "4:5"
-    }
-  }
-}
-```
-
-## Cinematic Night Portrait with Burning Social Page
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A cinematic night portrait of a {argument name="subject" default="stylish young man"} holding a large printed social media profile page that is partially burning with intense flames, fire forming a glowing V-shape across the paper, realistic fire and smoke, warm orange flames lighting his face, soft shadows, dark background with subtle bokeh lights, the paper clearly showing a modern social media profile layout with username “{argument name="username" default="ErtanLabs"}” and bio text, handsome young man with messy textured hair, sharp jawline, confident calm expression, wearing a {argument name="outfit" default="black turtleneck and beige overcoat"}, ultra-realistic, high detail, dramatic lighting, shallow depth of field, editorial fashion photography, 4K, moody cinematic atmosphere, realistic skin texture, premium aesthetic.
-```
-
-## Dual-frame fashion editorial layout
-
-> Fotogerçekçi moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create an ultra realistic high resolution dual-frame fashion editorial image featuring the same woman presented in two complementary angles within a single composition, emphasizing pose variation, garment tension, and fabric behavior. The subject’s face, facial structure, skin tone, and body proportions must be strictly taken from the FIRST REFERENCE IMAGE with complete identity consistency and zero drift. COMPOSITION: The image is divided into two vertical sections:LEFT FRAME (Primary Full Body Shot): - full body view from head to knees - camera positioned at mid-torso height - slight three-quarter front angle - subject standing with weight shifted to one leg, creating a natural hip pop - legs close together with a subtle bend in one knee - torso upright but relaxed - one hand holding a phone in a mirror-style pose - other hand holding a small handbag RIGHT FRAME (Secondary Close-Up): - waist-up crop - side-back angle (approximately 60–75 degrees) shoulder rotated away from camera - back exposed - head turned back toward camera with direct eye contact OUTFIT DETAILS: The subject is wearing a {argument name="dress color" default="red"} {argument name="fabric" default="velvet"} halter mini dress. Top section: - deep plunging neckline - halter straps pulling upward creating visible vertical tension - bust area slightly compressed and lifted - subtle stretch lines radiating from neckline Waist: - tightly cinched - strong inward compression - slight fabric gathering along side seams Skirt: - short flared mini skirt- lightweight structured fabric - natural outward flare from waistline - radial folds forming from waistband - hemline slightly lifted due to posture - soft movement, not stiff Back (visible in right frame): - fully backless design - fabric pulled taut across lower back - subtle horizontal tension lines FOOTWEAR: - knee-high boots - matte finish - snug fit around calves - slight creasing at ankle due to stance HAIR: - long sleek high ponytail - falling straight down the back- smooth texture with clean edges LIGHTING: - soft indoor lighting - evenly distributed illumination - minimal harsh shadows - natural skin tone rendering CAMERA SETTINGS: - 50mm lens look - sharp focus on subject - clean neutral background The final image must feel like a polished fashion lookbook layout, with strong emphasis on dual-angle presentation, realistic fabric tension, and accurate garment structure.
-```
-
-## Majestic mountain deer photoshoot
-
-> Manzara üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Majestic landscape fashion photoshoot in the mountains. Shot from an extremely low angle (worm’s-eye view). A stunning {argument name="subject" default="brunette"} in a {argument name="coat style" default="snow-white cashmere coat"} stands between the front legs of a {argument name="deer scale" default="hyper-massive"} red deer. The deer has a deep ruby-red coat, and its gigantic branching antlers look like they are made of black crystal, occupying half the frame and covering the overcast dramatic sky. The wind blows the girl’s hair. 8k, hyperrealism, incredible sense of scale and power, shot on a 24mm wide-angle lens.
-```
-
-## Lava Drinking Volcano Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Surreal cinematic photorealistic portrait of a young woman using the attached reference face with 100% facial accuracy, keeping all facial features unchanged, gently lowering her head with a calm mysterious expression while {argument name="action" default="drinking molten lava from a massive volcanic crater"} through a {argument name="straw" default="thin glowing straw"}, set in a {argument name="landscape" default="dramatic volcanic landscape"} with glowing lava rivers, black volcanic rocks, thick smoke, and giant atmospheric clouds, centered volcano crater with eye-level cinematic composition, strong focus on face, hands, and lava details, muted dark cinematic tones with glowing orange-red highlights, high contrast surreal mood, soft cinematic lighting with dramatic shadows, realistic lava glow reflecting on skin, volumetric smoke and haze, ultra photorealistic skin and fabric textures, fine-art surreal editorial photography style, masterpiece quality, vertical composition, 9:16 aspect ratio.
-```
-
-## Joyful Running in Countryside Garden
-
-> Sinematik, minimal fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "type": "image_prompt",
-  "version": "1.0",
-  "description": {
-    "subject": {
-      "identity": "Use uploaded reference image, keep identity exact",
-      "appearance": {
-        "expression": "Joyful candid smile with bright happy eyes, natural laughing expression while looking back toward camera over shoulder, authentic carefree emotion",
-        "hair": "Use uploaded reference image, keep identity exact, long hair flowing dynamically in the wind with realistic movement and sunlit highlights",
-        "accessories": [
-          "Minimal natural makeup",
-          "Soft glossy lips",
-          "No heavy accessories"
-        ],
-        "details": [
-          "Natural skin texture with realistic imperfections",
-          "Warm sunlight glow on face and hair",
-          "Slight motion blur from movement",
-          "No heavy retouching",
-          "Authentic cinematic film aesthetic"
-        ]
-      },
-      "body": {
-        "type": "Slim feminine figure",
-        "features": [
-          "Natural feminine silhouette",
-          "Relaxed body posture",
-          "Soft elegant movement"
-        ]
-      }
-    },
-    "clothing": {
-      "dress": {
-        "type": "{argument name="dress style" default="Vintage floral summer dress"}",
-        "color": "{argument name="color" default="soft cream with delicate pastel floral print"}",
-        "design": [
-          "Lightweight flowing fabric",
-          "Short puff sleeves",
-          "Fitted waist",
-          "Soft romantic cottagecore styling",
-          "Natural movement in fabric while running"
-        ],
-        "fit": "Soft feminine fit with flowing relaxed movement"
-      },
-      "footwear": {
-        "type": "Barefoot",
-        "details": [
-          "Natural bare feet running through garden path",
-          "Relaxed carefree summer aesthetic"
-        ]
-      }
-    },
-    "pose": {
-      "stance": "Running playfully through a flower garden while looking back toward camera",
-      "body_position": "Body moving forward naturally with slight motion blur, shoulders turned back toward camera while dress and hair flow dynamically from movement",
-      "hands": "One hand slightly extended backward toward camera naturally while running",
-      "head_direction": "Head turned over shoulder toward camera",
-      "gaze": "Bright joyful eye contact toward viewer",
-      "details": [
-        "Authentic candid movement",
-        "Natural running posture",
-        "Carefree romantic energy",
-        "Dynamic cinematic composition"
-      ]
-    },
-    "environment": {
-      "location": "{argument name="location" default="Luxury countryside flower garden"}",
-      "background": [
-        "Large blooming garden filled with colorful flowers",
-        "Elegant countryside estate house in distance",
-        "Green trees and warm summer atmosphere",
-        "Bright natural outdoor scenery"
-      ],
-      "atmosphere": "Romantic cinematic summer mood with nostalgic emotional energy"
-    }
-  }
-}
 ```
 
