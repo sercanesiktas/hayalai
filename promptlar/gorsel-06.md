@@ -4,6 +4,396 @@
 
 ---
 
+## Using Nano Banana Pro as a Shading Tool for MMD Output
+
+> Görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I used nanobanana pro as a shading tool to add texture, decals, and glow to MMD output. I wanted to emphasize the edges, so I added lines with a croquis effect.
+```
+
+## Complex Image Generation Test Prompt for Model Coherence
+
+> Fotogerçekçi bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A large, highly detailed, photorealistic image of a spacious, crowded house party room with dozens of diverse people mingling naturally. In the foreground, a table holds: a nearly finished jigsaw puzzle of a medieval castle with exactly three missing pieces placed next to it (holes clearly visible in the puzzle), exactly 23 randomly arranged rocks scattered nearby, a very wide glass and a very thin tall glass each filled with exactly the same volume of red wine (correct liquid levels accounting for glass shapes), a split before-and-after view of a Lego sunflower (left half showing all individual disassembled pieces, right half fully assembled with matching parts), an accurate standard DVORAK keyboard but with the V and K keys precisely swapped, and a 5-panel instructional diagram on how to make toast (exactly 5 panels, consistent toaster). On a central chess table, a top-down view of a full chessboard in a legal midgame position where a white bishop is directly checking the black king (all pieces positioned validly). In the background: a group of about a dozen people lying on the floor forming the letters 'OPEC' clearly with their bodies, five people standing on the ground each holding one correctly colored and interlocked hula hoop to precisely form the Olympic rings symbol, a man sitting on a woman's shoulders while both expertly spin glowing sock poi in circular motion (poi extended straight by centrifugal force), a detailed Where's Wally-style crowded scene on one wall with Wally hidden, a Secret Service agent mid-backflip off a presidential podium (with accurate presidential seal and text), and a man performing poi spins. Dramatic natural lighting, sharp focus everywhere, no artifacts, perfect anatomy and physics, all text and labels fully legible and accurate, highly coherent composition.
+```
+
+## Live-action Lara Croft fantasy casting prompt
+
+> Fotogerçekçi, sinematik fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Live-action fantasy casting of Lara Croft, starring {argument name="actress name" default="Ana de Armas"}, in a jungle temple, cinematic lighting, ultra-realistic, photorealistic, 8k, high detail, high quality, professional photography, action pose, full body shot, wide shot
+```
+
+## 2D Vector Character Illustration from Reference Image
+
+> Minimal karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a full-body 2D vector-style character illustration with clean lines and smooth flat shading. Accurately study and replicate the original person’s facial structure, body proportions, skin tone, hairstyle, and expression from the uploaded reference image.
+Match the exact {argument name="outfit details" default="outfit, colors, fabric feel, and accessories"}, keeping the same pose and posture.
+Style should be {argument name="style" default="modern, minimal, and polished"} with crisp outlines.
+Output as a high-quality transparent PNG, showing only the character with no background.
+```
+
+## Sci-Fi Cinematic Image: Man in Cryo-Chamber
+
+> Fotogerçekçi, sinematik erkek figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "Objective": "Generate a high-quality cinematic image of a young man preserved inside a futuristic glass ice box or cryo-chamber.",
+  "Subject": {
+    "Gender": "Male",
+    "Age_Group": "Young Adult",
+    "Appearance": {
+      "Eyes": "Closed, peaceful",
+      "Skin": {
+        "Texture": "Smooth, pale",
+        "Details": "Subtle frost on the skin and eyebrows",
+        "Makeup": "None"
+      },
+      "Hair": {
+        "Style": "Short, modern cut",
+        "Details": "Slightly frosted and damp"
+      },
+      "Expression": "Serene, in deep sleep"
+    }
+  },
+  "Wardrobe": {
+    "Clothing": "Futuristic minimal bodysuit",
+    "Style": "Sleek and tech-oriented"
+  },
+  "Lighting": {
+    "Type": "Cold neon and ambient technological glow",
+    "Quality": [
+      "Soft blue light from within the ice",
+      "Cinematic highlights on the glass edges"
+    ]
+  },
+  "Camera_and_Technical": {
+    "Camera_Style": "Cinematic Film",
+    "Lens": "35mm",
+    "Aperture": "f/2.8",
+    "Focus": "Sharp on the subject through the cracked ice",
+    "Depth_of_Field": "Medium, showing a futuristic laboratory background"
+  },
+  "Visual_Style": {
+    "Aesthetic": "Sci-fi, Cyberpunk, Cold",
+    "Resolution": "8K Ultra-HD",
+    "Color_Grading": {
+      "Palette": [
+        "Deep Cyan",
+        "Electric Blue"
+      ],
+      "Style": "High contrast, cold atmosphere"
+    }
+  },
+  "Text_Instruction": "A metallic nameplate at the base of the chamber clearly displays the single letter '{argument name="nameplate letter" default="A"}'."
+ }
+```
+
+## Freepik prompt for a futuristic nano banana
+
+> Fotogerçekçi, sinematik görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A hyper-realistic, futuristic nano banana, metallic texture, neon light, dark background, sci-fi, cinematic, 8k, extremely detailed, photorealistic, high quality, {argument name="style" default="cyberpunk"}
+```
+
+## Character Sheet for Deep-Sea Creature with Bioluminescent Skeleton
+
+> Stüdyo ışıklı fantastik yaratık üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Character sheet showing Front, Back, and Side views of a deep-sea creature. The surface is a swirling, iridescent oil-slick with rainbow fuel-tints. Underneath the oily surface, a pulsing bioluminescent skeletal structure glows {argument name="skeleton color" default="soft blue"}. Wet, viscous texture, dark underwater studio lighting.
+```
+
+## 3D Isometric Atlas Scene in Firefly Style
+
+> Sinematik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Epic 3D isometric atlas scene: a massive ancient map of {argument name="subject" default="[SUBJECT]"} erupts from an unfurled parchment scroll, filling nearly the entire frame. Ink lines ignite into living terrain: mountain ranges push upward, cities rise in vertical layers, rivers glow and flow, borders burn softly in gold. Multiple civilizations {argument name="civilization layers" default="[CIVILIZATION LAYERS]"} coexist in stacked time, their architectures phasing through one another as if time is folding. A carved timeline spirals across the map with engraved dates. All text in {argument name="language" default="[LANGUAGE]"}. Extreme scale contrast, dense micro-detail everywhere, dramatic golden-hour light, volumetric dust, cinematic depth, 8K, UE5.
+```
+
+## Zootopia Style Snowman Building Scene
+
+> Mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": "{argument name="characters" default="Animated rabbit and fox"} building a snowman (Zootopia style)",
+  "clothing": "Rabbit in blue vest and red scarf; Fox in green sweater and tie",
+  "action": "Rabbit rolling snow, Fox placing carrot nose",
+  "accessories": "Snowman with stick arms and coal buttons",
+  "environment": "Winter holiday scene, decorated Christmas tree, colorful string lights, falling snowflakes",
+  "lighting": "Magical twilight blue background with warm holiday light glow",
+  "camera": "Medium shot, eye-level, central composition",
+  "style": "3D animation style, Disney/Pixar aesthetic, festive, vibrant colors, high detail"
+}
+```
+
+## Glitch Storm Dragon Prompt
+
+> Sinematik fantastik yaratık üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+legendary dragon emerging from glitch storm, pixel sorting distortion, RGB color split, fragmented wings, epic cinematic atmosphere, highly detailed
+```
+
+## Nano Banana Prompt for Heroic Low-Angle Pose with Beam Weapon
+
+> Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Key Pose: Heroic stance from an extreme low angle, legs spread wide, feet strongly foreshortened towards the camera, torso slightly tilted back, one arm fully extended pointing a weapon towards the sky, the other arm down by the side (relaxed but ready), powerful silhouette.
+
+I want to emphasize the beam weapon feel more.
+```
+
+## Post-Apocalyptic Survivor Cinematic Realism
+
+> Sinematik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "model": "Nano Banana Pro",
+  "subject": "Masked survivor wearing a gas mask and tactical clothing",
+  "scene": "Burning battlefield surrounded by flames and smoke",
+  "pose": "Crouched low, gripping a metal crowbar",
+  "environment": {
+    "weather": "Ash-filled air, drifting embers",
+    "lighting": "Harsh firelight with deep shadows",
+    "ground": "Scorched earth and debris"
+  },
+  "mood": "Intense, dangerous, post-apocalyptic",
+  "style": "Cinematic realism",
+  "camera": "Low-angle close shot, dramatic depth of field",
+  "details": "Fire sparks, soot-covered fabric, reflections in gas mask lenses",
+  "quality": "Ultra-detailed, high contrast, gritty texture"
+}
+```
+
+## Photorealistic Fantasy Scene: Fairy and Muscular Bear in Cavern
+
+> Fotogerçekçi, sinematik hayvan görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "scene_type": "photorealistic fantasy",
+  "setting": {
+    "location": "vast ancient cavern",
+    "floor": "rugged stone floor",
+    "lighting": {
+      "primary": "dim",
+      "ambient": "soft pink light",
+      "source": "distant stone archway",
+      "additional": "natural shadows, lifelike lighting, soft light refraction"
+    },
+    "atmosphere": [
+      "scattered flowers",
+      "broken stone",
+      "drifting dust particles",
+      "cinematic depth of field"
+    ]
+  },
+  "main_character": {
+    "type": "fairy woman",
+    "skin_tone": "fair-skinned",
+    "hair": {
+      "color": "white",
+      "style": "long, flowing"
+    },
+    "facial_features": {
+      "freckles": "subtle",
+      "ears": "pointed"
+    },
+    "wings": {
+      "type": "large butterfly wings",
+      "properties": [
+        "translucent",
+        "iridescent",
+        "shimmering blue-green hues",
+        "visible veins",
+        "soft light refraction"
+      ]
+    },
+    "clothing": {
+      "style": "emerald medieval-inspired",
+      "pieces": [
+        {
+          "type": "cropped top",
+          "material": "richly textured fabric"
+        },
+        {
+          "type": "high-waisted bottoms",
+          "material": "richly textured fabric"
+        }
+      ],
+      "details": [
+        "realistic gold filigree",
+        "engraved ornaments",
+        "worn metallic highlights"
+      ]
+    },
+    "pose": "seated on the stone floor",
+    "expression": "calm"
+  },
+  "companion": {
+    "type": "massive muscular bear",
+    "fur": {
+      "description": "dense, coarse",
+      "detail_level": "ultra-sharp"
+    },
+    "eyes": "striking icy blue",
+    "armor": {
+      "type": "{argument name=\"bear armor type\" default=\"faint green rune-like markings\"}",
+      "location": ["head", "shoulders"],
+      "effect": "glowing softly"
+    },
+    "pose": "leaning calmly beside the fairy",
+    "relationship": "conveying trust and companionship"
+  },
+  "interaction": {
+    "description": "Her arm rests gently over the bear’s head"
+  },
+  "technical": [
+    "ultra-realistic textures",
+    "photorealistic rendering",
+    "cinematic depth of field",
+    "natural shadows",
+    "lifelike lighting"
+  ]
+}
+```
+
+## Social Game Special Move Production Prompt for Nano Banana Pro
+
+> Arayüz tasarımı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Quality: Ultra High Quality / 4K equivalent / High definition / High contrast
+Format: Special move activation scene UI for the latest smartphone games
+Usage: Official game-level screenshots shared on social media
+
+────────────────────
+[Most Important: Complete Fixation of Character Art Style]
+・Do not change the facial features, eye shape, pupil texture, contour, hairstyle, coloring, color usage, or atmosphere of the character in the input illustration at all.
+・Prohibit changing the character into a different person, a different artist's style, or changing the art style.
+・Treat the character as an “extension of the original illustration.”
+・Prohibit redrawing, redesigning, or reinterpretation.
+
+[Scope of Inference Allowed]
+・Inference is limited only to the following:
+  UI / Text / Effects / Damage numerical value / Direction
+・The character's appearance, perceived age, and impression are completely fixed.
+────────────────────
+
+[Composition/Camera]
+・Bust-up to waist-up composition.
+・The character occupies 60-70% of the screen.
+・The face, especially the “eyes,” should be positioned toward the top or sides of the screen.
+・Do not place any text, UI, or effects around the eyes.
+・Full-body composition is prohibited.
+
+────────────────────
+[Special Move Name (Main Subject, Maximum Display)]
+・Fixed display in the center of the screen.
+・Extra-thick, extra-large Japanese brush script.
+・The maximum size currently possible.
+・Part of the text extends off-screen.
+・Absolutely do not overlap the character's face, especially the eyes.
+
+[Gold Border of Move Name (Fine Adjustment, Important)]
+・Adjust the gold border to be “slightly thin.”
+・Tighten the border to increase text density.
+・Keep the gold glow subdued, prioritizing contrast with black solid color.
+・Prioritize logo feel and weight, reducing flashiness by one level.
+
+[Rule for Generating Special Move Name]
+・Generate a completely original Japanese move name each time, based on the world view, attribute, and atmosphere of the input illustration.
+・Chuunibyou-style and profound.
+・Include elements such as mythology, judgment, azure ice, crimson lotus, demise, machine, and divinity.
+・Prohibit existing work names, proper nouns, examples, or samples.
+・Do not display “Example,” “Sample,” or “placeholder” at all.
+────────────────────
+
+[Move Power (Variable, Optimized)]
+・The power of the special move displays a different numerical value each time.
+・Damage numerical values are randomly generated within the following range:
+
+  12,000,000 ～ 98,000,000
+
+・Fixed maximum value is prohibited.
+・Prohibit repeating digits, maxed-out values, or exact matches.
+・Prioritize natural, strong-looking, non-uniform numerical values.
+
+[Damage Numerical Font (Weight Enhancement)]
+・The font is thick, angular, and has a low center of gravity.
+・Slightly wider horizontally, not overly compressed vertically.
+・Metallic/rock-like massiveness.
+・Subdued glow, using shadow and three-dimensionality to convey weight.
+・Gives the impression that the “numbers themselves are heavy.”
+
+[Power Display Composition]
+・CRITICAL!! must be displayed.
+・Damage numerical value has the maximum presence in the center of the screen.
+・Visual flow: CRITICAL → Numerical Value → Move Name.
+────────────────────
+
+[OVERKILL Display Rule (Most Important)]
+・Do not display OVERKILL text at all.
+・Do not use it anywhere in the text, UI, or effects.
+────────────────────
+
+[Character Information UI]
+・Rarity (UR / LR)
+・Lv.MAX
+・Small and consolidated at the top of the screen.
+・Does not assert itself more than the character.
+
+[HP/Gauge]
+・HP bar is thinly placed at the bottom.
+・Convey that HP is 0 or less only through the gauge representation.
+・Prohibit emphasis via text.
+
+[Other UI]
+・AUTO / SPEED / MENU are placed minimally at the edge of the screen.
+・Semi-transparent design, not information-overloaded.
+────────────────────
+
+[Direction Policy]
+・Only the center (Move Name + Damage) moves intensely.
+・The character's face, eyes, and expression remain calm.
+・“Art style is static, text and numbers are heavy, effects are minimal but strong.”
+
+[Color Design]
+・Black × Gold × Attribute Color
+・Calm tones around the face.
+・Maximum contrast in the center.
+────────────────────
+
+[Strict Compliance Items]
+・Absolutely do not change the character's art style.
+・Do not overlap text or UI on the eyes.
+・Move name is centered and maximum size.
+・Do not display OVERKILL.
+・Do not fix the damage numerical value.
+・Do not display explanatory text, examples, or supplementary text.
+```
+
+## Image-to-Image Workflow for RPG Maker Pixel Maps using Nano Banana
+
+> Fantastik sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Please use Image 1 as the base map to generate a pixel map for RPG Maker production. Embellish the image details and replace the forest tile materials and overall style with a more dark fantasy style (art style reference: "{argument name="reference game" default="Elden Ring"}" / "{argument name="reference game 2" default="Dark Souls"}"). Do not enlarge, shrink, or stretch the generated map; please leave any extra areas blank.
+```
+
 ## 2D Pixel Art Village Map Prompt (ChatGPT)
 
 > Oyun görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -666,39 +1056,7 @@ Example: <<{argument name="Devil Fruit Name" default="Mera Mera no Mi"}>>
     {
       "name": "DEVIL_FRUIT_ABILITY_EDIT",
       "goal": "Apply a dynamic One Piece-style pose, dramatic camera angle, ability-specific manga SFX, and a photorealistic manifestation of the specified Devil Fruit’s ability.",
-      "instructions": "Use the uploaded photo as the base.\
-\
-Keep the person photorealistic (eyes, face, skin texture, hair, makeup). Do NOT convert the scene into manga. Do NOT replace the background.\
-\
-=====================================\
-DEVIL FRUIT ABILITY TRANSFORMATION\
-=====================================\
-Insert your Devil Fruit name here: {argument name="Devil Fruit Name" default="[DEVIL_FRUIT_NAME]"}\
-\
-Interpret the canon ability of [DEVIL_FRUIT_NAME] realistically and apply it to the body or surrounding environment. The effect must look like a live-action One Piece movie.\
-\
-Examples:\
-- Gum-Gum Fruit: stretched limbs, elastic skin, tension folds, rubber reflection\
-- Flame-Flame Fruit: realistic flames, heat distortion, warm illumination\
-- Ice-Ice Fruit: frost buildup, ice crystals, cold vapor\
-- Rumble-Rumble Fruit: lightning arcs, photoreal sparks\
-- Sand-Sand Fruit: sand disintegration, sandstorm motion\
-- Flower-Flower Fruit: photoreal arms blooming from surfaces\
-- Paw-Paw Fruit: shockwave compression ripples\
-- Dark-Dark Fruit: gravitational distortion, dark smoke tendrils\
-\
-Rules:\
-- The face must remain recognizable.\
-- Effects must integrate into real lighting and shadows.\
-- No cartoon filters — supernatural physics must look real.\
-\
-=====================================\
-ONE PIECE-STYLE POSE TRANSFORMATION\
-=====================================\
-Repose the body into a dramatic battle pose:\
-- wide stance, strong dynamic gestures\
-- stretched arm for Gum-Gum, open palm for shockwave, ignition stance for flame, elemental charge-up for logias, etc.\
-- clothing should deform."
+      "instructions": "Use the uploaded photo as the base.\n\nKeep the person photorealistic (eyes, face, skin texture, hair, makeup). Do NOT convert the scene into manga. Do NOT replace the background.\n\n=====================================\nDEVIL FRUIT ABILITY TRANSFORMATION\n=====================================\nInsert your Devil Fruit name here: {argument name="Devil Fruit Name" default="[DEVIL_FRUIT_NAME]"}\n\nInterpret the canon ability of [DEVIL_FRUIT_NAME] realistically and apply it to the body or surrounding environment. The effect must look like a live-action One Piece movie.\n\nExamples:\n- Gum-Gum Fruit: stretched limbs, elastic skin, tension folds, rubber reflection\n- Flame-Flame Fruit: realistic flames, heat distortion, warm illumination\n- Ice-Ice Fruit: frost buildup, ice crystals, cold vapor\n- Rumble-Rumble Fruit: lightning arcs, photoreal sparks\n- Sand-Sand Fruit: sand disintegration, sandstorm motion\n- Flower-Flower Fruit: photoreal arms blooming from surfaces\n- Paw-Paw Fruit: shockwave compression ripples\n- Dark-Dark Fruit: gravitational distortion, dark smoke tendrils\n\nRules:\n- The face must remain recognizable.\n- Effects must integrate into real lighting and shadows.\n- No cartoon filters — supernatural physics must look real.\n\n=====================================\nONE PIECE-STYLE POSE TRANSFORMATION\n=====================================\nRepose the body into a dramatic battle pose:\n- wide stance, strong dynamic gestures\n- stretched arm for Gum-Gum, open palm for shockwave, ignition stance for flame, elemental charge-up for logias, etc.\n- clothing should deform."
 ```
 
 ## Pokémon Style Fusion Promo
@@ -1412,6 +1770,47 @@ Using the following content, summarize the news in a chalkboard-style, hand‑wr
 Search results from Grok
 ```
 
+## Taj Mahal Construction Cinematic Documentary Scenes
+
+> Sinematik görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{argument name="number of scenes" default="12"} scenes. The Taj Mahal rising, {argument name="time period" default="1632-1653"}. Style: {argument name="style" default="cinematic documentary"}, {argument name="lighting" default="warm light"}, {argument name="material focus" default="white marble"}.
+```
+
+## Object-to-Building Transformation Prompt
+
+> Sinematik mimari görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Turning random objects into buildings.
+
+2x2 grid, do this for 4 different random objects. Concept: Turn objects into a landmark building that could exist.
+
+1. ANALYZE INPUT (Massing & Structure):
+
+Mass: (Monolithic/Fragmented/Stacked/Spindly)
+
+Surface: (Reflective/Porous/Layered/Patterned)
+
+Mechanism: (Static/Kinetic/Modular)
+
+2. AUTO-SELECT BUILDING TYPE:
+
+IF Monolithic + Stone-like → Museum
+
+IF Reflective + Aerodynamic → Skyscraper
+
+IF Modular + Stacked → Housing complex
+
+IF Porous + Organic → Botanical conservatory
+
+IF Kinetic + Mechanical → Transit hub
+
+3. EXECUTE:
+Golden-hour exterior render, people for scale, plausible materials, cinematic wide lens.
+```
+
 ## Handwritten Memo Recipe Illustration
 
 > Minimal illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -1733,22 +2132,7 @@ A ultra-detailed, hyper-realistic 3D rendering of {argument name="subject" defau
         },
         {
           "position": "Bottom-Right (Formatted JSON Block)",
-          "content": "{\
-  \"model\": {\
-    \"name\": \"Woman_Model_A\",\
-    \"pose\": \"Seated_left_looking_side\"\
-  },\
-  \"apparel\": {\
-    \"garment\": \"Pleated_Silk_Green_Dress\",\
-    \"style\": \"One-Shoulder_Draped\"\
-  },\
-  \"bag\": {\
-    \"type\": \"Two-Tone_Leather_Gold-Buckle\",\
-    \"brand\": \"Luxury_Accessory\"\
-  },\
-  \"location\": \"Nusa_Penida_Cliffside\",\
-  \"terrain\": \"Rocky_Path\"\
-}"
+          "content": "{\n  \"model\": {\n    \"name\": \"Woman_Model_A\",\n    \"pose\": \"Seated_left_looking_side\"\n  },\n  \"apparel\": {\n    \"garment\": \"Pleated_Silk_Green_Dress\",\n    \"style\": \"One-Shoulder_Draped\"\n  },\n  \"bag\": {\n    \"type\": \"Two-Tone_Leather_Gold-Buckle\",\n    \"brand\": \"Luxury_Accessory\"\n  },\n  \"location\": \"Nusa_Penida_Cliffside\",\n  \"terrain\": \"Rocky_Path\"\n}"
         }
       ]
     }
@@ -7526,433 +7910,5 @@ Nano BananaPro prompt in the style of a game strategy guide.
 },
 "negative_prompt": "Clutter, warm tones (except for gentle accents), retro style, handwriting, low resolution, blur, distorted text, noise, dark background, unsanitary, oversaturated, watermark, food texture, overly cold clinical feel, panic-inducing warning icons"
 }
-```
-
-## Book Promotion: AI Utilization for Diagrams Prompt Guide
-
-> Bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[Nano Banana Pro Compatible] AI Utilization Techniques to Turn Anything into a Diagram: Convert to a 'Diagram that Conveys in 2 Seconds'! Complete Guide to Image Generation Prompts for Business
-```
-
-## Annual Music Report Vinyl Record Infographic Prompt
-
-> Fotogerçekçi, retro bilgi grafiği üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Hyper-realistic professional photography, a high-end transparent acrylic vinyl record placed on a classic turntable, slowly rotating and playing. The overall scene is set on a warm wooden turntable stand, with a dark, dreamy starry sky mixed with gradient neon lights in the background, creating a retro yet modern atmosphere. Subject - Transparent Acrylic Vinyl Record and Turntable: Record Material: Crystal clear transparent acrylic, with realistic reflections, glowing edges, and refraction effects. Classic vinyl groove textures are visible on the surface, but the whole is crystal clear. The record is rotating, with a slight motion blur.
-Turntable: Retro style wooden or metal platter base, the tonearm gently rests on the record, the stylus touches the grooves, details are realistic, including the spindle and speed adjustment knob.
-Content Style: Elegant modern typography combined with a slight hand-drawn feel. Text is directly “engraved” or projected onto the transparent record surface, with slightly imperfect lines.
-Record Center Label Area: Circular label printed with NetEase Cloud Music's red LOGO, surrounded by the words "{argument name="report year" default="2025"} Annual Listening Report." The label rotates with the record.
-
-Content Layout (Text and elements cleverly integrated into the record surface and grooves): Top Area (Upper outer edge of the record): Large title: "Your {argument name="report year" default="2025"} Annual Listening Report" using bold modern font, with purple-blue gradient and neon purple edge glow.
-
-Center Area - Favorite Artist Ranking (occupying about 40% of the center): Central illustration: Hand-drawn style reinforcement of the center label with the iconic pattern of #1 {argument name="artist 1" default="HuiChunDan"} (rainbow gradient circle), surrounded by small avatar icons of artists like Taylor Swift and Li Ronghao, slightly dynamic with rotation. Avatar icons are sourced from the reference image.
-Art Style: Simple line art with slight hand-drawn imperfections, full of personality.
-Colors: Main fill in deep purple and blue tones, white outline, neon purple and orange highlights.
-Artist ranking text arranged along the record grooves: #1 {argument name="artist 1" default="HuiChunDan"} 497 times, #2 Taylor Swift 493 times, #3 Li Ronghao 420 times, #4 Ma Yuan Shi Ren 327 times (Top 4), elegant glowing font, curved along the groove lines.
-
-Surrounding Information Display (Circular layout, text and icons distributed on the outer ring of the record and the turntable panel): Left Side (Left panel of the turntable) - Total Listening Volume and Style: Icons: Music note and heart.
-“You listened to 2839 songs this year”
-“New exploration songs accounted for 68%”
-“Cyan is the average color of the music world this year”
-Hand-drawn small arrow pointing to the center of the record.
-
-Top Right (Space above the record) - Annual Genre TOP 5: Icon: Flowing waveform.
-“Your {argument name="report year" default="2025"} Annual Genre TOP 5”
-European/American Pop 49%, Cantonese Pop 15%, Pop Rock 15%, Indie Rock 12%, Alternative/Indie 9%
-Displayed using percentage circles or sector diagrams surrounding the outer edge of the record, slightly glowing.
-
-Bottom (Turntable base panel) - Listening Duration: Icons: Hourglass and play button.
-“Your listening duration this year is 695 hours and 25 minutes”
-“Exceeding 95.2% of users”
-“Your listening duration is the absolute authority”
-
-Connecting Elements: Hand-drawn arrows and dashed lines connecting various parts of the turntable to the rotating record.
-Small Decorative Elements: Scattered music notes, stars, light spots, NetEase Cloud red small clouds, slightly floating with rotation.
-All text is in Chinese, elegant modern font with a slight handwritten feel.
-
-Color Scheme: Baseline: Cream white texture (#F5F5DC)
-Main Illustration: Deep purple-blue gradient fill, white outline
-Highlights: Neon purple (#A100FF) and orange used for emphasis and decoration
-Icons and Charts: Light grey (#B0B0B0) line art
-Brand Color: NetEase Cloud red (#E60026) used for LOGO and key emphasis
-
-Bottom Area (Front edge of the turntable): Dark gradient horizontal bar background
-Left: NetEase Cloud Music Red LOGO (metallic glow)
-Center: “NetEase Cloud Music” standard text
-Right: Small text “Open NetEase Cloud Music Search 【Annual Report】”
-
-Environment and Photography: Background: Dark dreamy starry sky with purple-blue neon gradient, extremely heavy blur.
-Depth of Field: f/1.4 large aperture simulation - background is almost completely abstract.
-Only soft purple, blue, and pink bokeh light spots are visible, with no discernible shapes.
-Perspective: Slightly overhead 45-degree frontal view, record and turntable perfectly centered, capturing rotational dynamics.
-Lighting: Warm side light and professional spotlight creating strong reflections on the acrylic surface, dramatic neon purple glowing edge, subtle highlights captured on the tonearm and stylus.
-Atmosphere: Nighttime retro dreamy atmosphere, transparent acrylic record glowing while spinning on the turntable, heavy background blur highlighting the main subject.
-
-Technical Specifications: 8K ultra-high resolution, cinematic color grading high contrast, realistic acrylic material physics (edge glow, reflection, refraction, slight rotational blur), exquisite modern text details, high-end music photography quality, extreme background bokeh making the record and turntable content the absolute focal point. Key requirement: Background must be extremely blurred (almost abstract bokeh), the central transparent vinyl record must have a realistic sense of rotation, elegant modern text integrated into the record surface, all elements incorporating the user-provided 2025 NetEase Cloud annual summary data, strong overall retro turntable atmosphere.
-```
-
-## Macro Diorama Historical Rivalry (Science Wars)
-
-> Fotogerçekçi, fütüristik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-<instructions> 
-Input: Invention/Rivalry = {argument name="invention/rivalry" default="[User Choice]"}
-
-Phase 1: Chronological Profiling
-Ancient (Pre-500 AD): Stone/Papyrus, Oil Lamps. Labeling = Carved symbols or scroll signatures.
-Renaissance (1400-1600): Parchment, Candlelight. Labeling = Wax seals, hand-lettered envelopes, book spines.
-Industrial (1800-1940): Blueprints, Gaslight. Labeling = Typed Patent headers, Business Cards, Newspaper Headlines.
-Modern (1950-Present): Circuit diagrams, Neon. Labeling = ID Badges, Magazine covers, Computer login screens.
-
-Phase 2:
-Goal: A hyper-detailed Macro Diorama where the environment identifies the rivals.
-
-1. The Stage (The Document):
- The ground is the primary design medium of the era (Clay Tablet, Parchment, Blueprint, or CAD Printout).
-The Invention:A 3D Prototype is rising from the center, separating the two figures.
-
-2. The Living Miniatures: Two tiny, hyper-realistic figurines (The Rivals) interact with the invention.
-  They are dressed strictly in period-accurate clothing.
-
-3. The Identity Anchors (CRITICAL - Labeling):
-Instruction: You must seamlessly integrate readable text into the "Giant" props near each figure to identify them to the viewer.
-Prop A (Near Rival 1): Place a "Giant" personal item with their name visible. (e.g., A letter addressed to "Mr. T. Edison", a book titled "By C. Darwin", or a security badge reading "S. Jobs").
-Prop B (Near Rival 2):Do the same for the second figure. (e.g., A Patent application signed "Nikola Tesla", or a court summons for "Mark Zuckerberg").
-Context: These items must look like they were carelessly left on the desk, not floating labels.
-
-4. The "Giant" Atmosphere:
-The Tools: Giant-scale era-appropriate tools (Chisels, Quills, Soldering Irons) tower over the figures.
-The Clutter: Period-specific debris (Marble dust, Ink spills, Burnt fuses, Empty soda cans).
-
-5. Technical Specs:
-Lighting: Era-appropriate source (Fire vs. Filament vs. LED).
-Perspective:Tilt-shift macro photography (45-degree angle). focus on the miniatures.
-
-Output: ONE image, 4:5 aspect ratio, photorealistic historical macro photography with legible environmental text. </instructions>
-```
-
-## Medical Infographic Poster Prompt using Bento Grid Layout
-
-> Fotogerçekçi, minimal bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_analysis": {
-    "subject": "{argument name="drug name" default="Oseltamivir Capsule"} Science Infographic, 9:16",
-    "style": "Modular Bento Grid Design / Minimalist Medical UI Design",
-    "tone": "Professional, Clinical, Rigorous, Scientific, Trustworthy",
-    "primary_colors": ["Clinical White", "Medical Blue", "Slate Grey", "Mint Green"]
-  },
-  "prompt_elements": {
-    "subject_description": "A high-quality science infographic poster about {argument name="drug name" default="Oseltamivir Capsule"}.",
-    "layout": "Bento box style modular grid layout, clean medical UI/UX interface design, divided into clear rectangular cards.",
-    "visual_details": [
-      "Top header with striking modern sans-serif font title 'Chinese Drug Name' and its chemical/generic name",
-      "Center top features an ultra-realistic macro photograph of the [Drug Form/Packaging] (e.g., tablet, capsule, or bottle)",
-      "A minimalist line drawing of the [Chemical Structure] in the corner",
-      "Section 1: Analysis of active ingredients and pharmacology with circular and bar charts, data visualization",
-      "Section 2: Indications with minimalist line icons",
-      "Section 3: Dosage and Administration matrix with minimalist line icons ([Oral/Injection], [Frequency], [Dose])",
-      "Section 4: Pharmacokinetics or onset time axis with line charts",
-      "Section 5: Precautions grid with simple warning icons ([Drug Interactions], [Contraindications], [Side Effects]), drug interactions, contraindications, side effects require online search",
-      "Section 6: Applicable population profile icons (e.g., suitability markers for elderly, children, pregnant women)",
-      "Section 7: Drug storage guidelines with thermometer and humidity icons"
-    ],
-    "art_style": "Minimalist scientific visualization design, combining detailed medical illustrations with product photography, flat medical icons, Swiss-style typography.",
-    "lighting": "Bright laboratory shadowless lighting, clean and clear, emphasizing sterility and clarity.",
-    "color_palette": "Monochromatic clinical white or light grey background, translucent frosted glass cards, dark grey and navy blue text, accented with medical blue or cyan to highlight key points."
-  },
-  "negative_prompt": "Clutter, warm tones, vintage style, handwriting, low resolution, blur, distorted text, noise, dark background, unsanitary, oversaturated, watermark, food texture"
-```
-
-## LEGO History Retelling Template
-
-> Karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-<instructions> Retelling history through plastic construction blocks. Input Variable: {argument name="inventor" default="[INSERT INVENTOR]"} Workflow: 1. Medium Shift: The subject and their laboratory are constructed entirely of high-gloss plastic interlocking bricks (LEGO-style). 2. Context: A "Master Builder" set depicting a famous laboratory relevant to the inventor. 3. Action: The minifigure version of [INSERT INVENTOR] is holding a tiny plastic tool, standing next to a brick-built version of his greatest invention, building, or lab environment. Style: Macro Toy Photography (Tilt-Shift). </instructions>
-```
-
-## Bento Grid Infographic Prompt for Food Science
-
-> Fotogerçekçi, minimal bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_analysis": {
-    "subject": "Infographic about {argument name="ingredient name" default="Goji Berry"}, 9:16",
-    "style": "Modular Bento Grid Design / Minimalist UI Design",
-    "tone": "Professional, warm, high-end, educational",
-    "primary_colors": ["Beige", "Cream", "Dark Brown", "Warm Earth Tones"]
-  },
-  "prompt_elements": {
-    "subject_description": "A high-quality educational infographic poster about {argument name="ingredient name" default="Goji Berry"}.",
-    "layout": "Bento box style modular grid layout, clean UI/UX interface design, divided into clear rectangular cards.",
-    "visual_details": [
-      "Top header with a striking, elegant Chinese calligraphy title 'Ingredient Chinese Name' and its scientific name",
-      "Center top features a hyper-realistic photographic image of [visual description of fresh ingredient]",
-      "A small outline map of [origin/country] in the corner",
-      "Section 1: Nutritional analysis with donut charts and bar charts, percentages indicating proportions",
-      "Section 2: Human silhouette diagram showing health benefits with connecting lines",
-      "Section 3: Cooking method matrix with minimalist line icons ([Cooking Method 1], [Cooking Method 2], [Cooking Method 3])",
-      "Section 4: Seasonal consumption guide with circular charts",
-      "Section 5: Food pairing grid with simple icons ([Pairing 1], [Pairing 2], [Pairing 3])",
-      "Section 6: Target audience profile icon",
-      "Section 7: Storage and selection guide with temperature and weather icons"
-    ],
-    "art_style": "Minimalist graphic design, soft vector illustrations combined with product photography, flat design icons, clean typography.",
-    "lighting": "Soft diffused studio lighting, shadowless and flat lay aesthetic.",
-    "color_palette": "Monochromatic warm beige background, off-white cards, dark brown and charcoal grey text, soft accents."
-  "negative_prompt": "Cluttered, neon colors, messy layout, low resolution, blurry, distorted text, 3D rendering, dark background, chaos, oversaturated, watermark"
-}
-```
-
-## Infographic Generation Request
-
-> Bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I've asked Nano Banana PRO to generate an infographic of your career. Does that sound good?
-```
-
-## Historical Macro Diorama: Culinary Atlas Grid
-
-> Fotogerçekçi, elle çizilmiş 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Role:Historical Art Director & Macro Photographer.
-Input: Invention or Rivalry = [{argument name="user choice" default="User Choice"}]
-
-Phase 1: Chronological Profiling
-Before rendering, analyze the Year of the invention to determine the "Era Texture":
-If Ancient (e.g., 200 BC): Surface = Rough Stone or Papyrus. Light = Oil Lamp/Torch. Clutter = Clay shards, bronze chisels, scrolls, figs/grapes.
-If Renaissance (e.g., 1500): Surface = Dark Oak & Vellum. Light = Candle. Clutter = Quill feathers, wax seals, brass astrolabes, leather binding.
-If Industrial (e.g., 1890): Surface = Green Felt or Mahogany. Light = Gas/Filament. Clutter = Newsprint, pocket watches, copper wire, soot.
-If Modern (e.g., 1980): Surface = Formica or Metal. Light = Fluorescent/Neon. Clutter = Circuit boards, Polaroid photos, soda cans, plastic casings.
-
-Phase 2: Visual Execution
-Goal: A hyper-detailed "Macro Diorama" where the environment tells the story of the time period.
-Subject: A messy, chaotic workspace viewed through a macro lens.
-
-1. The Stage (The Document):
-The "ground" is the primary design medium of that era 
-The surface is filled with era-specific sketches/carvings of the invention.
-
-2. The Living Miniatures:
-Two tiny, hyper-realistic figurines (The Inventor & The Rival) stand on this surface.
-They are dressed strictly in period-accurate clothing (Togas vs. Frock Coats vs. Turtlenecks).
-Action: They are interacting with a 3D Prototype of the invention that is rising physically out of the document/tablet.
-
-3. The "Giant" Atmosphere (Dynamic Enrichment):
-The Wall: A massive background object establishing context (e.g., a carved stone stele, a tapestried wall, a vintage newspaper, or a stack of VHS tapes).
-The Tools: Giant-scale tools used to make the invention loom over the figures like trees (e.g., a giant chisel, a massive quill dipped in ink, or a soldering iron).
-The Debris: The mess of the creative process (e.g., stone dust, spilled ink, burnt fuses, or crumpled layout paper).
-The Comforts: Food/Drink of the era (e.g., an earthen jug of wine, a porcelain tea cup, or a can of cola).
-
-4. Technical Specs:
-Lighting: Must match the "Era Light" determined in Phase 1 (Flickering warm fire vs. cold electric buzz).
-Perspective: Tilt-shift macro photography (45-degree angle).
-Texture: Extreme focus on material weathering (rust, dust, parchment cracks, or plastic sheen).
-
-Output: ONE image, 4:5 aspect ratio, "Historical Macro Realism."
-```
-
-## Culinary Atlas Grid: 3D Pop-up Recipe Dioramas
-
-> Sinematik, retro 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-<instruction>
-Inputs: Ingredients = [{argument name="ingredient 1" default="Chicken"}, {argument name="ingredient 2" default="Bacon"}]
-
-Step 1: Global Analysis
-Analyze the ingredients.
-Select 4 Distinct Countries with a famous dish using these ingredients  
-
-Goal: A "Culinary Atlas" Grid showing 4 different cultural variations of the ingredients.
-
-Layout Rule:
-Output Format: A 2x2 Grid.
-Content per Panel: Each of the 4 panels must show a Single Open Book Spread for that specific country.
-
-Inside Each Panel (The Book Spread Rule):
-Left Page (The History): 2D Vintage Sepia Sketches. A visual timeline or illustrated recipe of the dish (e.g., "1850 -> 1920 -> Today"). Flat, ink-drawn style.
-Right Page (The Reality): 3D Pop-up Diorama. The finished, steaming meal emerges physically from the page. A tiny miniature chef from that country is standing on the page next to the massive food.
-Consistency: All 4 books should look like part of the same series, but with different cultural contents.
-
-Lighting: Cinematic top-down lighting, highlighting the depth difference between the flat left page and the 3D right page.
-Output: 2x2 Grid, High Definition, Macro Detail.
-</instruction>
-```
-
-## Nano Banana Pro Diagram Generation Prompts (15 Templates)
-
-> Minimal bilgi grafiği üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-01. Create a clean presentation-style overview diagram that shows the entire structure at a glance with labeled sections.
-
-02. Create a dynamic flow diagram with arrows that visually guide the viewer from start to finish.
-
-03. Create a bold side-by-side comparison slide with clear visual separation and minimal text.
-
-04. Create a before-and-after presentation slide with strong visual contrast and clear labels.
-
-05. Create a three-step breakdown slide that visually explains the process in simple stages.
-
-06. Create a pyramid-style diagram that visually shows hierarchy from bottom to top.
-
-07. Create a diagram that shows the big picture with a highlighted zoom-in detail section.
-
-08. Create a clean timeline slide showing progression from past to future.
-
-09. Create a presentation diagram that highlights the most important points using visual emphasis.
-
-10. Create a four-quadrant presentation slide that organizes information into clear sections.
-
-11. Create a roadmap-style slide showing a clear path from start to goal.
-
-12. Create a layered diagram that visually stacks concepts in an easy-to-understand way.
-
-13. Create a relationship diagram showing how key elements connect to each other.
-
-14. Create a presentation slide that emphasizes key numbers with bold visual design.
-
-15. Create a final summary slide that cleanly wraps up all key points in one visual.
-```
-
-## Food Recommendation System Prompt for Cookbook Generation
-
-> Fotogerçekçi, retro yemek görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-do this for {argument name="ingredient one" default="bacon"} and {argument name="ingredient two" default="chicken"}: <instructions> step 1. user enters one or more ingredients. step 2. analyze the ingredients, their taste and delicious meals that can be made with all of them. step 3. pick 4 random countries and their popular food that maybe be less known that use all these ingredients (if given one, only that, if given 2, the meal should have both those). Goal: A cookbook where ingredients and dishes emerge in delicious detail Rules: Base: A vintage cookbook with stained pages and fabric cover, historical timeline of food Scene: 3D Miniature kitchen or market scene with 3D chef & ingredients Details: Detailed and accurate food textures, steam effects, cooking implements Lighting: Warm kitchen lighting with golden hour quality Output: a 2x2 grid, each with a Single 1:1 image of the meals  with appetizing details </instructions>
-```
-
-## Historical Scientist Rivalry Macro Diorama Prompt
-
-> Fotogerçekçi, sinematik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Do this for {argument name="scientist 1" default="Einstein"} and a competitor of his 
-
-<instructions>
- Invention = [{argument name="invention" default="Electricity"}]
-
-Phase 1: Historical Conflict Analysis
-1.  Identify Rivals: Determine the two main historical figures associated with this invention (e.g., Tesla vs. Edison, Wright Bros vs. Curtiss).
-2.  Identify The Tech: Distinguish their competing methods (e.g., AC Coils vs. DC Bulbs).
-3.  Identify The Era: Select appropriate "Giant" background clutter (e.g., Victorian newspapers, 1920s fountain pens).
-
-Phase 2: Visual Execution
-Goal: A "Macro Diorama" of a Rivalry. A messy, highly detailed flat-lay of a shared historical workspace where the two rivals exist as tiny living figurines battling over their creation.
-
-Rules:
-The Stage: A large, yellowed Patent Diagram or Blueprint lies flat on a wooden desk. The paper is wrinkled and covered in scribbled corrections.
-
-The Tiny Rivals: Two hyper-realistic miniature figurines (Inventor A and Rival B) are standing on opposite sides of the document. They are positioned at their own tiny wooden desks or workstations on top of the paper.
-
-The Conflict: They are gesturing aggressively at each other. The Invention itself is physically emerging from the center of the paper between them (e.g., a glowing 3D lightbulb or a spinning biplane propeller), acting as the barrier or prize they are fighting over.
-
-The "Giant" Terrain (Surroundings): The scene is surrounded by massive, period-accurate objects acting as a landscape:
-
-A "Giant" wall of newspapers with headlines about their legal battles.
- Massive burnt fuses or broken prototypes scattered like boulders.
- A spilled cup of coffee creating a "lake" near one of the figures.
-  Giant tools (calipers, screwdrivers) casting long shadows.
-Perspective: Slightly angled 45-degree macro shot looking down at the patent.
-Texture: Dust motes, scratched mahogany wood, paper grain, metallic reflections.
-Lighting: Cinematic Macro Lighting. A warm desk lamp illuminates the scene, but the Invention in the center emits its own light (e.g., blue electrical arcs vs. yellow filament glow), lighting the faces of the tiny figures.
-
-Output: ONE image, 4:5 aspect ratio, photorealistic historical macro photography, tilt-shift effect.
-</instructions>
-```
-
-## Molecular Gastronomy Display Box for Food Visualization
-
-> 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Do this for [your meal]
-Do this for {argument name="food item" default="pineapple pizza"}
-<instruction>
-Input A is a complex food item.
-Analyze: Break the item down into raw ingredients and assign each a "Periodic Table" style abbreviation (e.g., To, Li, On).
-Goal: A "Molecular Gastronomy" acrylic display box set against a void black background.
-Rules:
-Layout: determine layout based on # of ingredients, always round up to square or rectangle, clear acrylic grid box.
-Center Slot: The center square is NOT clear; it is a matte black card featuring a white technical exploded view blueprint/wireframe of Input A labeled "[{argument name="food name" default="food name"}] Assembly Molecule."
-Surrounding Slots: The outer slots contain the fresh, raw ingredients (tortillas, lime wedges, chopped onions, meat).
-Typography: Large white "Periodic Table" style lettering (Symbol + Name) printed on the front glass of each compartment, floating over the ingredients.
-Figure: A 1:12 scale miniature scientist in a lab coat standing on the table surface in front of the box, interacting with a miniature version of Input A.
-Lighting & Atmosphere: Dark Mode aesthetic. Stark contrast lighting, pure black background, sharp reflections on the acrylic edges.
-Output: ONE image, 1:1, macro photography, 8k resolution.
-</instruction>
-```
-
-## Storybook Typography Diorama Prompt (Dune)
-
-> Fotogerçekçi 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Do this for {argument name="book title" default="Dune"} 
-
-<instructions>
-Concept: A storybook where the text creates the environment. Input: [Input: Moby Dick / Alice in Wonderland / {argument name="book title 2" default="Dune"}] 
-
-Analysis: Extract key settings, protagonists, sensory details, and dominant color palette. 
-
-Goal: An open book where the typography collapses into the physical world. 
-
-Rules: Base: An antique leather-bound book lying open on a dark mahogany desk. 
-
-Transformation: The ink text creates the terrain—words pile up to form mountains, sentences flow like rivers, letters twist into trees or creatures. 
-
-Scale: Isometric miniature world emerging from the page. 
-
-Details: Paper texture, embossed letters, ink splatter turning into birds or debris. 
-
-Lighting:  
-
- Candlelight flickering, casting dynamic shadows that seem alive. Output: Hyper-realistic fantasy realism, Octane render style.
-</instructions>
-```
-
-## Historical Ingredient Journey Diorama
-
-> Retro 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-<instructions>Input Variable: {argument name="ingredient" default="INSERT INGREDIENT"}
-
- Logic 1. Analyze the Era: Before generating, determine the Golden Age of trade for the [Input]. (Example: Beef = 1880s Industrial Rail; Spices = 1500s Silk Road; Bananas = 1920s Steamships). 
-
-2. The Container: The chest material must match the Era. If Industrial: Rusted steel, riveted iron, or branded shipping crate wood. If Ancient: Carved sandalwood, brass-bound oak, or woven reed. If Modern: Polymer, aluminum, or sterile medical glass. 
-
-3. The Map (Inner Lid): Style must match the Era. (Blueprints for industrial, parchment for ancient, nautical charts for maritime). Route must be accurate. (Rail lines for beef, trade winds for fruit, caravan trails for spices). 
-
-4. The Diorama (Base): Transport: Use only the historically correct vehicle. (Steam train, Cargo ship, Camel, Truck, Ox-cart). Figures: Dress figurines in period-correct attire. (Cowboys/Butchers, Sailors/Dockworkers, Nomads/Merchants). Setting: The background of the box interior must match the source origin. (Stockyards, Tropical Port, Desert Oasis).
-
- 5. The Specimen (Center): The ingredient is the "Jewel." Encased in a preservation method distinct to the item. (Block of unmelting ice for meat, vacuum tube for delicate organics, crystal phial for powders, wax seal for liquids). Visual Output Rules: Macro lens, shallow depth of field. Volumetric lighting appropriate to the setting (e.g. sunlight, Lantern). No text overlays. Aspect Ratio 1:1.</instructions>
-```
-
-## Generate documentation from source code
-
-> Minimal görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Feed source code and generate with Nano Banana Pro
-```
-
-## Topographic Relief Diorama of Classic Books
-
-> Sinematik, fütüristik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-2x2 grid; each panel is a classic book turned into a topographic relief diorama where landscapes/cities are driven by hidden gears (plates rise, rivers “flow” via moving bands, lights pulse subtly). Panel A: {argument name="Panel A Book" default="The Lord of the Rings"} — mountain relief map with a slow-rotating ring pedestal and tiny marching-path bands. Panel B: {argument name="Panel B Book" default="Dune"} — dune relief with shifting sand-ripple plates and a worm above the surface. Panel C: 1984 — city-block relief where streets illuminate in scanning patterns from a central watchtower. Panel D: Brave New World — factory-campus relief where conveyor paths light up and vial towers rise/fall on cams. Style: Premium cinematic sci-fi museum look, cool silver-blue lighting with gentle volumetric beams, seamless background in graphite-to-black gradient, crisp micro-detail, shallow depth of field, 45mm perspective, materials echo the book bindings (cloth, leather, foil stamping).
 ```
 

@@ -4,6 +4,33 @@
 
 ---
 
+## Daily Nano: Playing with Shadows 4-Panel Comic
+
+> Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+[Today's Nano]
+
+Today's theme is {argument name="theme" default="Playing with Shadows"}
+
+I'd be happy if the last panel makes you chuckle a little 😊
+
+👉This 4-panel comic was also created with nano banana pro
+```
+
+## 16:9 Contact Sheet Generation from Reference Image
+
+> Kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I want a stacked contact sheet of 16:9 aspect ratio images that respect the details of the character and setting details and well as the lighting of the original picture. 
+
+Top panel: Original uploaded image 
+Next panel: Medium close up of her
+Next panel: Medium close up of him
+Bottom panel: close up of the phone screen with a graphic showing it is recording audio
+```
+
 ## Cinematic Storyboard of Woman and Bear in Forest
 
 > Sinematik çizgi roman karesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -1042,7 +1069,7 @@ Show me 5 minutes earlier so I can see why he’s upset.
 
 ## Split-Screen Cinematic Time Travel Prompt
 
-> Sinematik, retro sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, sinematik sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 A realistic split-screen cinematic shot of {argument name="Scene" default="Scene"}, showing the same {argument name="Gender" default="Gender"} appearing in two different eras: {argument name="Era A" default="Era_A"} on the left and {argument name="Era B" default="Era_B"} on the right.
@@ -2405,14 +2432,6 @@ Do not output analysis, directly output the paneled manga images, and use Chines
 Create a cinematic sequence using multiple widescreen panel grids to tell the story of an imaginative script from the book "{argument name="book_title_en" default="IT"}."
 ```
 
-## Fairy on Robotic Vacuum Ink Painting
-
-> Minimal illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A traditional Chinese Gongbi ink and color painting on aged, textured rice paper. A {argument name="character" default="fairy"} in elaborate Tang dynasty robes of red, beige, and teal ribbons, with a peony flower in her high hair bun, is standing on a {argument name="modern item" default="circular black robotic vacuum cleaner"}
-```
-
 ## Realistic character design sheet from a photo
 
 > Sinematik karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
@@ -2882,6 +2901,103 @@ take the {argument name="characters" default="anime man and woman"} in the first
 
 ```
 create a {argument name="layout" default="4-panel montage"} showing {argument name="subject" default="sporting moments"}. use the style of the reference image
+```
+
+## Creative Product Photography for Protein Drink
+
+> Fotogerçekçi, sinematik ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an ultra-realistic, premium commercial product advertisement featuring a deep navy-blue matte plastic protein drink bottle. Use a vertical 3:4 composition with exceptionally fine details and an 8K-quality finish.
+
+Product Appearance:
+A sleek, slightly tilted blue bottle captured from a three-quarter angle.
+Realistic condensation covering the entire bottle, with tiny water droplets catching the studio light.
+The label should clearly display: "milk & yogurt", "mock up", "protein", and "SEPARATED SHADOWS".
+
+Dynamic Liquid Effects:
+Surround the bottle with a dramatic swirl of creamy white milk mixed with subtle beige tones. Create an energetic splash that flows upward from the bottom and curls around the sides of the packaging. Freeze individual droplets in mid-air for a high-speed photography effect.
+Decorative Elements:
+
+Fresh blueberries, including whole and sliced pieces, floating at different distances.
+Delicate green mint leaves with clearly visible natural textures.
+Suspended milk droplets and tiny liquid spheres adding depth and movement.
+Scene & Lighting:
+Use a sophisticated gradient background transitioning from midnight blue into warm amber. Add subtle, softly blurred light particles for an atmospheric cinematic effect. Place the bottle above a matte surface with a small amount of pooled milk and a naturally separated soft shadow.
+
+Final Quality:
+Premium advertising photography, realistic materials, crisp typography, accurate product proportions, cinematic highlights, controlled shadows, detailed liquid physics, and flawless image clarity. Avoid unwanted visual distortions, random text, noise, and artificial-looking details.
+```
+
+## Coffee Bag Product Shot Comparison
+
+> Minimal, lüks ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Premium coffee bag on a warm stone counter, soft morning window light, clean empty space top-left for a headline.
+```
+
+## Unpainted Resin Garage Kit of Street Racer Girl
+
+> Fotogerçekçi şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Unpainted grey resin garage kit of {argument name="character type" default="a street racer girl"}, {argument name="scale" default="1/7 scale"}, round base, loose parts laid out beside it, hard top light
+```
+
+## Transparent Materials Still Life Comparison
+
+> Fotogerçekçi, minimal şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Still life test of transparent materials under afternoon sunlight: On a wooden table sit three transparent objects—a stemmed glass filled with sparkling water and floating ice cubes; a thick-walled glass vase holding a single white flower, refracting distorted light patterns; a crystal ball standing by the window, reflecting an inverted street scene outside. Sunlight passes through the glass, casting bright caustic light patterns on the table surface. Bubbles rise densely along the cup walls, and ice cube edges show fine cracks and bubbles. Lighting: Afternoon natural light slants in from the left window, color temperature approx 4500K, creating realistic refraction and highlights through the glass. Camera: 50mm prime lens, f/2.8, shallow depth of field, focus on the bubbles in the glass, soft background blur, natural bokeh. Color grading: Clean, bright natural colors, slight film grain. Ultra detailed, photorealistic product photography. No oil painting, No anime, No 3D render, No deformed glass, No extra objects, No text, No watermark.
+```
+
+## Liquid Metal Gown Portrait Prompt
+
+> Minimal, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the master reference image for face identity only. Create the same woman wearing a sculptural silver metallic gown that looks like flowing liquid metal, with realistic reflective folds and a fitted silhouette. She poses against a simple light-gray studio background, one hand resting at her waist, chin slightly raised, confident expression. Natural facial details, visible pores, accurate hands, realistic metallic reflections, luxury magazine photography, head-to-toe composition, both feet visible
+
+Negative prompt: no CGI appearance, no plastic skin, different face, identity drift, face morphing, altered facial structure, asymmetrical eyes caused by errors, plastic skin, excessive retouching, doll-like face, blurry face, unnatural body proportions, extra fingers, missing fingers, fused hands, deformed feet, missing shoes, cropped legs, cropped head, floating accessories, unrealistic fabric, oversaturated colors, CGI, cartoon, artificial skin, duplicate person, text, logo, watermark, low resolution, motion blur.
+```
+
+## Nano Banana Pro Edit Tutorial
+
+> Ürün fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Keep the pastry exactly as it is. Replace the background with a warm wooden bakery counter by a sunny window, soft morning light. No text, no people, no hands.
+```
+
+## Full Armor Mecha Girl Concept Art
+
+> Kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Full Armor Mecha Girl FAMG-001 Aurelith 1/7 scale plastic model, slim torso with high-heeled shaped legs, highly detailed concept art, realistic materials and lighting, white background, product photography style
+```
+
+## Nano Banana Pro Studio Portrait Prompt
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the facial features from the uploaded reference image. A full-body portrait of a young woman ({argument name="age_range" default="23–27 years old"}, European appearance, lightly tanned skin with soft bronze undertones, expressive eyes, natural facial expression), sitting in a minimalist photo studio with a seamless light gray cyclorama background. Soft, even lighting from a large softbox upper-left (45°) with fill light lower-right, creating gentle shadows under the chin and legs. Medium-full framing (from knees to top of head), slightly low eye-level perspective (~100 cm), 85 mm lens at f/2.0, shallow depth of field — face and body in sharp focus, softly blurred background. Camera angle 30° to the left-front, chair turned sideways toward the camera. Pose: sitting on a metallic folding chair with red seat and backrest, torso slightly leaning forward, left hip on chair edge, right leg extended forward, left knee bent, right hand raised to touch hair near temple, left hand resting naturally on thigh, head turned toward camera, calm confident look, faint natural smile. Wardrobe: glossy red cropped leather bomber jacket with white sporty appliqués (including “3”), unzipped, worn loosely; white cotton bodysuit with bold red DIESEL logo band at waist; white mid-calf socks with red stripe; red high-heeled sandals with thin ankle straps (~12 cm). Fashion editorial style, confident and modern. Ultra-realistic studio photo, 8K RAW quality, sharp focus on eyes and skin texture, natural pores and micro-details, subtle highlights on skin from studio lights, metallic reflections on chair and jacket, warm skin tone, high-contrast red accents.
+```
+
+## Product Reference Sheet Workflow
+
+> Fotogerçekçi, minimal logo üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Analyze the product and create a high-resolution, photorealistic, professional advertising reference sheet containing these four sections, on a clean white/neutral studio background, premium commercial product photography, soft controlled lighting, realistic materials, sharp details, subtle shadows, and a professional editorial grid.
+1. PRODUCT OVERVIEW; name, category, materials, dimensions/size, key features, and brand colors.
+2. PRODUCT USAGE/HERO VIEWS - front, back, side, 3/4, and functional/use view where relevant.
+3. PRODUCT CLOSE-UPS - logo/label, texture/material, key components, packaging details, and other important identifying features.
+4. PACKAGING / CONSTRUCTION - relevant packaging or structural views where applicable. 
+The entire sheet must function as a visual continuity bible for AI image/video production. Every product view must depict the exact same physical product with absolute consistency. Do not redesign, add variants, alter branding, or change proportions. Use cean typography, clear section labels, thin dividers, balanced spacing, sophisticated production-design aesthetic.
 ```
 
 ## Editorial Fashion Portrait of a Young Man
@@ -4860,7 +4976,7 @@ Ultra-realistic beverage product photography of a slim aluminum can with condens
 
 ## Luxury Skincare Product Photography Prompt
 
-> Fotogerçekçi, sinematik ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, minimal ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Ultra-realistic luxury skincare product advertising photography featuring a frosted {argument name="bottle color" default="red"} glass bottle labeled “Glow Recipe – Strawberry BHA Pore-Smooth Blur Drops – Serum (30 ml / 1 fl oz)” floating slightly tilted in mid-air. The bottle has a smooth matte-frosted finish with a soft rounded cap integrated into the base. A dynamic splash of crystal-clear water flows across and behind the bottle, frozen mid-motion with suspended droplets and fluid curves wrapping around the product. Fresh whole strawberries with vibrant red skin, visible seeds, and green leaves float around the bottle, partially intersecting the water splash to emphasize freshness and ingredient inspiration. The background is a clean soft pastel {argument name="background color" default="pink"} studio backdrop that enhances the red tones of the bottle and fruit. Lighting is bright studio lighting with crisp highlights on the water surface and subtle reflections on the frosted glass texture. 
@@ -7362,254 +7478,5 @@ Luxury skincare commercial style, hyper-detailed, photorealistic, global illumin
 
 ```
 Make the model wear the VR Headset (do not change the style of the VR Headset) https://t.co/C0Gd0pGg5T
-```
-
-## Luxury Reed Diffuser Product Photography Prompt
-
-> Fotogerçekçi, sinematik ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic premium product photography of a deep obsidian glass reed diffuser bottle labeled “MIDNIGHT OUD – Signature Reserve – NOIRÉ” in refined metallic gold serif lettering. The bottle features a tall, softly rounded square silhouette with beveled edges and a high-gloss mirror finish. A subtle embossed gold crest logo is positioned near the upper center, adding an understated luxury detail. Slim matte charcoal diffuser reeds rise elegantly from the neck.
-The glass surface is coated with lifelike condensation and scattered water droplets, as though captured moments after a cool mist. The diffuser is nestled among dark crimson roses and scattered plum-toned petals, layered with lush emerald foliage that glistens with moisture. The setting feels rich and atmospheric, with a shadowy botanical backdrop softly fading into blur (shallow depth of field with creamy bokeh).
-Lighting is dramatic and cinematic, featuring low-key illumination with gentle rim lighting to accentuate the curves of the bottle. Subtle cool hues, deep forest greens and midnight navy tones, create a mysterious, high-end ambiance. Metallic typography and the embossed crest catch delicate highlights for a sophisticated, luxury fragrance campaign feel.
-Composition: Vertical 4:5 portrait ratio, hero product centered and slightly angled for dimension. Foreground florals subtly frame the base of the bottle, while background foliage dissolves into darkness.
-Texture focus: Ultra-detailed condensation beads, reflective lacquered glass, velvety rose textures, and soft matte reeds.
-Style: Luxury home fragrance advertising, macro photography aesthetic, 85mm lens, f/2 aperture, razor-sharp focus on product, dramatic contrast, rich shadows, ultra-photorealistic 8K detail, premium editorial finish.
-```
-
-## Ultra-Hyper-Detailed Origami Sculpture Prompt
-
-> Fotogerçekçi, sinematik ürün fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-hyper-detailed origami sculpture of a human character, meticulously hand-folded from premium artisan paper with ultra-crisp razor-sharp creases and visible fiber grain texture. Every fold forms precise geometric planes that sculpt the facial structure, posture, and emotional expression with mathematical symmetry. Complex layered tessellations and micro-fold patterns subtly define contours and depth.
-Paper surface features soft matte finish with delicate light diffusion — no black tones, strictly using the exact color palette of the reference photo, translated into layered paper gradients. Edges are clean and sharply defined, with subtle paper thickness visible along folds.
-Placed on a minimalist high-end studio pedestal with a smooth neutral surface. Soft directional daylight from one side creates realistic falloff shadows and gentle ambient bounce light. Slight depth of field for premium product photography feel.
-Luxury designer collectible aesthetic — museum display quality, conceptual paper art installation, ultra-photorealistic macro detail, sharp focus, 8K resolution, 1080×1080 square composition, high dynamic range, cinematic lighting, global illumination, professional studio render.
-```
-
-## Retro-Futuristic Product Photography Prompt
-
-> Fotogerçekçi, retro ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Highly detailed retro-futurism {argument name="object name" default="[OBJECT NAME]"}, inspired by 1950s–1960s space-age design, aerodynamic silhouette, polished chrome elements, bold geometric accents, pastel tones, analog gauges and mechanical detailing, light surface aging for authenticity, positioned on an old wooden block with textured wood grain, isolated against a plain light {argument name="background color" default="[BACKGROUND COLOR]"} background, soft natural studio lighting, gentle shadows, shallow depth of field, professional product photography, ultra-realistic, 4k detail.
-```
-
-## Dual Valentine's Day Fashion and Product Prompts
-
-> Minimal, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Fashion editorial shoot of a woman in an elegant long red satin gown holding a bouquet of deep burgundy roses, minimal ivory studio background, wind effect in hair and fabric, high-fashion lighting, luxury magazine aesthetic.
-
-High-end Valentine’s Day perfume advertisement, crystal perfume bottle placed on a velvet red pedestal, surrounded by scattered rose petals and golden heart charms, soft pink mist swirling around the bottle, glossy reflective surface, dramatic spotlight, luxury editorial photography, rich red and gold palette, 1080x1080.
-```
-
-## Corrugated Cardboard Fruit Packaging Concept Prompt
-
-> Fotogerçekçi, sinematik ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-quality professional product photography of a creative structural packaging design for {argument name="fruit name" default="[Fruit Name]"}. The packaging is made of premium corrugated cardboard, intricately crafted into the literal shape of a giant stylized {argument name="shape" default="[Shape e.g. spherical, curved, elongated]"} {argument name="fruit name 2" default="[Fruit Name]"}.
-
-The exterior surface features a vibrant and sophisticated printed pattern of minimalist {argument name="pattern description" default="[Pattern Description e.g. geometric hexagons, organic wavy lines, dotted stippling, botanical line-art, or horizontal ridges]"}, mimicking the Natural Skin of the Fruit in a duo-tone palette of [Color 1] and [Color 2].
-
-Features clever die-cut windows that reveal the actual [Actual Product Inside] stored inside. Minimalist modern typography on the side saying "[NAME]". Includes eco-friendly details like a small recycling logo and a [3D Corrugated Cardboard Detail: Stem/green Leaf/Crown] on top. Soft studio lighting with gentle shadows, placed on a clean solid pastel [Background Color] background. 8k resolution, photorealistic, cinematic composition, industrial design aesthetic.
-```
-
-## Chrome Ripple Flow Product Photography Prompt
-
-> Ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_request": {
-    "subject": "{argument name="product name" default="PRODUCT"}",
-    "product_finish": {
-      "primary": "matte black with subtle light absorption",
-      "secondary": "polished metallic silver with mirror-like reflections",
-      "treatment": "duotone — matte black body with metallic silver accents, trim, edges, or panel insets"
-    },
-    "composition": {
-      "placement": "dead center, full view, floating suspended within the folded surface environment",
-      "scale": "product occupies roughly 30-40% of the frame",
-      "constraints": [
-        "product must be entirely visible with no cropping",
-        "no pedestals, stands, platforms, or ground planes",
-        "the surface folds frame the product but never obscure more than 10% of it",
-        "product is the sharpest element in the scene"
-      ]
-    },
-    "background_environment": {
-      "description": "A single continuous undulating surface that fills the entire frame, folding over and around itself in large voluminous waves — like a massive sheet of pleated metallic silk or a single machined metal panel that has been softly twisted and draped. This is NOT multiple separate ribbons or strands. It is ONE connected surface.",
-      "base_color": "{argument name="deep background color" default="INSERT DEEP BACKGROUND COLOR visible in crevices — e.g. pure black, midnight navy"}",
-      "surface_color_1": "{argument name="gradient color A" default="INSERT GRADIENT COLOR A — e.g. soft lavender, warm copper, pearl rose"}",
-      "surface_color_2": "[INSERT GRADIENT COLOR B — e.g. deep indigo, cobalt blue, violet]",
-      "color_behavior": "The two colors blend in a smooth continuous gradient across the single surface, shifting based on the surface's curvature and light angle. Where the surface faces the light it shows color_1, where it curves away it transitions to color_2. The transition is seamless with no hard edges or stripes.",
-      "surface_texture": {
-        "type": "fine parallel ribs embossed into the surface — like the grooves on a vinyl record or finely pleated accordion fabric",
-        "rib_description": "extremely fine, uniform, tightly spaced parallel lines that follow the flow direction of the surface. The ribs are a TEXTURE on the surface, not separate objects. They create a subtle corrugated micro-relief that catches light along each tiny ridge.",
-        "rib_density": "very high — approximately 50-100 visible lines per inch of surface, creating a dense linear grain",
-        "rib_depth": "shallow — the ribs are subtle surface detail, not deep cuts. They create gentle highlight-shadow alternation across the surface"
-      },
-      "surface_form": {
-        "fold_style": "large, smooth, voluminous folds like draped heavy silk — broad sweeping curves with gentle twists",
-        "fold_count": "3-5 major folds visible, each one wide and generous, NOT many small tangled ribbons",
-        "fold_behavior": "folds overlap softly, tucking under and over each other with smooth transitions. Where folds meet they create dee"
-```
-
-## Luxury Bucket Hat Product Editorial
-
-> Sinematik, minimal fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Premium fictional bucket hat with a softly structured crown.
-Balanced crown height, neither too tall nor too shallow.
-Brim has a gentle downward slope with a rounded edge.
-Fabric is premium brushed cotton in deep espresso brown.
-Front embroidery is a small star symbol stitched in warm amber thread.
-No other branding.
-
-Cinematic portrait lighting with a single soft side light.
-Deep shadows and warm highlights.
-Background is an amber-to-dark-brown gradient.
-Analog film grain, luxury editorial photography.
-```
-
-## Luxury Product Photography: Black Oudh Diffuser
-
-> Fotogerçekçi, sinematik ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic luxury product photography of a black glass reed diffuser bottle labeled “{argument name="product name" default="BLACK OUDH – Private Collection – RITUALS"}” in elegant gold serif typography. The bottle has a curved rectangular shape with soft edges, a glossy reflective surface, and a gold wax-seal style emblem centered near the top. Thin black diffuser reeds extend upward from the bottle neck.
-
-The bottle is covered in realistic water droplets and condensation, as if freshly misted after rain. It is placed among deep black roses and dark burgundy petals with visible water droplets, surrounded by rich green leaves. The scene is moody and dramatic with a dark botanical background, softly blurred (shallow depth of field, bokeh effect).
-
-Lighting is cinematic and low-key, with soft diffused highlights reflecting off the wet glass surface. Cool-toned lighting (deep greens and midnight blues) enhances the dark, luxurious atmosphere. The gold emblem and lettering subtly catch the light, creating a premium, high-end aesthetic.
-
-Composition: vertical portrait orientation (4:5 ratio), centered product placement, slightly angled bottle resting naturally among roses. Foreground roses partially frame the bottom of the bottle. Background is dark foliage fading into shadow.
-
-Texture emphasis: hyper-detailed water droplets, glossy glass reflections, velvety rose petals, matte black reeds.
-
-Style: high-end commercial fragrance advertising, macro lens, 85mm, f/2.0, shallow depth of field, photorealistic, 8K resolution, sharp focus on bottle, dramatic contrast, rich blacks, luxury perfume campaign aesthetic.
-```
-
-## Summer Skincare Product Photography on Beach
-
-> Fotogerçekçi ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "resolution": "8K UHD",
-  "image_type": "AI-edited photorealistic product photography",
-  "aspect_ratio": "portrait (approximately 3:4)",
-  "scene_environment": {
-    "location": "sandy beach shoreline",
-    "ground": {
-      "material": "fine golden-brown sand",
-      "texture": "wet, compacted sand with visible grains",
-      "surface_details": [
-        "small water-filled depressions",
-        "natural uneven sand patterns",
-        "subtle ripples caused by receding water"
-      ]
-    },
-    "water": {
-      "type": "sea water",
-      "state": "shallow, moving",
-      "foam": {
-        "color": "white",
-        "texture": "fine bubbles of varying sizes",
-        "distribution": "partially surrounding and flowing around the product"
-      },
-      "motion": "gentle wave wash with visible flow direction"
-    }
-  },
-  "primary_subject": {
-    "object_type": "cosmetic serum dropper bottle",
-    "position": "lying flat on sand",
-    "orientation": {
-      "angle": "slightly diagonal",
-      "dropper_direction": "top angled toward upper-left of frame"
-    },
-    "material": {
-      "bottle": "transparent glass",
-      "finish": "glossy",
-      "cap": "matte white plastic dropper cap"
-    },
-    "color": {
-      "liquid_inside": "deep translucent red",
-      "bottle_tint": "red glass",
-      "cap_color": "white"
-    },
-    "surface_details": [
-      "multiple visible water droplets on glass",
-      "light reflections on curved edges",
-      "subtle refraction through liquid"
-    ],
-    "shadow": {
-      "presence": true,
-      "direction": "extends diagonally downward",
-      "edge": "soft but clearly defined"
-    }
-  },
-  "branding_and_text": {
-    "label_style": {
-      "shape": "rectangular",
-      "border": "thin gold outline",
-      "finish": "flat, clean"
-    },
-    "text_color": "gold",
-    "readable_text": [
-      "RED GLOW",
-      "US WIETOLY",
-      "RED GLOW",
-      "BRONZING ELIXIR",
-      "30 ml"
-    ],
-    "typography": {
-      "style": "modern sans-serif",
-      "alignment": "centered",
-      "case": "uppercase"
-    }
-  },
-  "lighting": {
-    "type": "natural sunlight",
-    "direction": "from upper side of frame",
-    "intensity": "bright but soft",
-    "effects": [
-      "specular highlights on glass",
-      "sparkle on water surface",
-      "clear shadow definition"
-    ]
-  },
-  "color_palette": {
-    "dominant_colors": [
-      "deep red",
-      "golden sand",
-      "white foam"
-    ],
-    "contrast": "high contrast between red bottle and neutral background",
-    "tone": "warm"
-  },
-  "camera_and_composition": {
-    "camera_angle": "top-down with slight perspective",
-    "focus": "sharp focus on bottle and nearby sand",
-    "depth_of_field": "moderate, background remains detailed",
-    "framing": "subject centered slightly lower in frame"
-  },
-  "post_processing_style": {
-    "look": "AI-enhanced realism",
-    "clarity": "high micro-detail",
-    "noise": "none visi
-```
-
-## Ultra-Realistic Skincare Product Photography on Wet Beach Sand
-
-> Fotogerçekçi, sinematik ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic summer skincare product photography of a bronzing drop bottle named "{argument name="product name" default="Golden Glow - Bronzing Elixir"}", rectangular matte bottle in warm sun-kissed bronze tone with a clean white cap, placed diagonally on wet beach sand as a gentle ocean wave washes over it, delicate sea foam and tiny bubbles surrounding the base, water partially flowing across the label, fine sand texture visible beneath shallow clear water, golden sunlight casting natural highlights and soft shadows, high-detail water ripples and realistic foam patterns, fresh summer aesthetic, minimal clean branding centered and sharp, warm golden-hour beach lighting, cinematic top-down flat lay composition, natural reflections on wet surface, editorial beauty campaign style, ultra-detailed, photorealistic 8K, soft warm color grading, luxury skincare advertisement Aspect ratio 4.5
 ```
 

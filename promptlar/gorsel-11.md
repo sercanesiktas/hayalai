@@ -4,6 +4,674 @@
 
 ---
 
+## Minimalist Botanical Wall Art Portrait
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the uploaded image as the strict subject reference. Preserve the exact facial identity, facial structure, eyes, nose, lips, expression, hairstyle, and likeness of the person from the uploaded image.
+
+Transform the portrait into a {argument name="composition style" default="minimalist botanical wall-art composition"} made entirely from delicate green vines, leaves, clovers, moss, and thin organic plant stems arranged on a {argument name="background" default="clean white background"}. The plants should naturally form the facial contours, hair, eyes, and clothing details while keeping the subject clearly recognizable.
+
+Style: elegant organic line art, eco-art installation, soft natural lighting, subtle shadows on the white wall, airy composition, artistic negative space, handcrafted botanical illustration effect, refined gallery aesthetic.
+
+The face should appear gently emerging from the foliage with realistic plant textures while maintaining the person’s identity. Use thin vine strokes instead of heavy foliage. Keep the overall look minimal, clean, and sophisticated.
+
+High detail, ultra realistic botanical textures, soft depth of field, centered composition, premium contemporary art style.
+```
+
+## Conceptual Productivity Force Field
+
+> Fotogerçekçi, sinematik kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A stylish {argument name="subject" default="young woman"} sitting at a minimalist white desk, deeply focused on her laptop inside a {argument name="object" default="glowing white force-field sphere"}. Inside the bubble everything is crystal clear — laptop, coffee cup, and plant in sharp focus — while outside the sphere the office fades into blurred grey digital chaos and abstract distractions. {argument name="lighting" default="Clean cinematic lighting"}, conceptual productivity theme, ultra-realistic, modern aesthetic, 8K, premium advertising style.
+```
+
+## Vector Cyberpunk Logo Art
+
+> Sinematik, minimal logo üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A bold vector-style portrait of a young man with sharp facial features and messy black hair, looking upward confidently. Monochrome grayscale shading on the face and clothing with strong geometric polygonal shadows. Dramatic {argument name="background color" default="red"} background with jagged abstract lightning-like shapes. High-contrast graphic novel aesthetic, cyberpunk poster vibe, clean angular lines, digital illustration, centered composition, ultra-detailed, modern esports/logo art style, {argument name="outfit" default="black jacket over dark shirt"}, glowing {argument name="rim light color" default="red"} rim light around silhouette, cinematic and powerful mood.
+```
+
+## Urban Street-Art Jerry Mouse
+
+> Sinematik, retro şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+high-energy, urban street-art style composition featuring a stylized, life-sized version of {argument name="character" default="Jerry the mouse from Tom and Jerry"}. He is dressed in high-end streetwear, including an {argument name="outerwear" default="oversized black and orange souvenir varsity jacket (sukajan)"} over a white hoodie, paired with heavily detailed black cargo joggers adorned with patches and straps. He wears custom-branded high-top sneakers. The background is a gritty, textured brick wall completely covered in chaotic, layered graffiti, Japanese kanji, and stenciled art in shades of orange, black, and white. Bold, distressed typography reading "{argument name="text" default="JERRY"}" dominates the top of the frame. The lighting is cinematic and dramatic, highlighting the textures of the fabric and the weathered wall. The overall vibe is "Legend in the Streets," blending 90s cartoon nostalgia with modern Tokyo street culture. Key Elements of the Style Subject: A realistic, 3D-rendered character with expressive features wearing detailed, multi-layered clothing. Color Palette: Dominated by safety orange, deep black, and stark white to create high contrast. Typography: A mix of English and Japanese text integrated into the background art, using distressed and stencil-style fonts. Atmosphere: Gritty, urban, and "legendary," mimicking a high-fashion magazine cover or a streetwear brand advertisement.
+```
+
+## Creative Art Studio Mixed Media Collage
+
+> Elle çizilmiş kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A vibrant mixed-media collage featuring a central illustration of a {argument name="subject" default="smiling woman with dark, wavy hair in a cozy green cable-knit sweater, holding a paintbrush"}. The composition includes a polaroid-style photo of a sunlit art studio, hand-drawn doodles like hearts and stars, and uplifting hand-lettered {argument name="quotes" default="quotes such as 'CULTIVATE YOUR LIGHT' and 'FLOURISH & SHINE.'"} The background consists of {argument name="colors" default="torn notebook paper textures and soft watercolor washes in shades of teal, lavender, and gold"}. A "MANIFESTO" list on a taped-on scrap of paper adds a personal, journal-entry feel to the design, creating an inspiring and creative atmosphere.
+```
+
+## Green Fashion Advertisement Magazine Cover
+
+> Lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+This fashion advertisement features a {argument name="subject" default="young woman with an elegant updo"} posing in a dreamy, parrot-green landscape filled with {argument name="flower type" default="roses"} and a soft-focus Eiffel Tower in the background. She holds a quilted, lime-green leather handbag featuring a gold crown emblem and the letter "E." The layout is structured like a magazine cover for {argument name="magazine title" default="'EMA COLLECTION'"}, utilizing sophisticated gold and green typography with slogans like "Green is not just a hue, it's a Statement".
+```
+
+## Health Lifestyle Illustration Ad
+
+> Minimal illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A pink-background social media advertisement poster featuring 7 illustrated women standing in a side profile row, diverse skin tones, all wearing pink_crop tops and pink shorts/skirts, each woman has a small white square patch on her upper arm, the figures show a gradual body shape progression from left to right, flat vector illustration style, soft cartoon aesthetic, bold black text at the top reads "{argument name="main headline" default="HOW I BOUNCED BACK FROM POST-PREGNANCY BELLY"}" with "POST-PREGNANCY BELLY" highlighted in a hot pink banner with white text, subtext reads "{argument name="subtext" default="without having to put my body through the torture of harsh Ozempic chemicals"}", italic serif text at the bottom reads "Learn How Thousands Of Women Are Doing The Same", clean modern ad layout, vibrant pink (#FF69B4) solid background, high contrast typography. Size 1:1
+```
+
+## Vibrant Neon Majestic Lion
+
+> Fütüristik hayvan görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+highly detailed illustration of a {argument name="subject" default="majestic lion portrait"}, its mane flowing outward in a rich blend of {argument name="colors" default="vibrant colors like fiery oranges, deep reds, electric blues, and luminous purples"}, {argument name="eyes" default="sharp expressive eyes looking directly at the viewer"}.
+```
+
+## Coca-Cola Advertising Poster
+
+> Fotogerçekçi, sinematik afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Premium Coca-Cola advertisement poster, vertical 9:16. Exact {argument name="identity" default="ROBERTZ: Latin American man early 40s, shaved smooth head, short dark goatee with grey, warm olive-brown skin"}, heavy jaw, broad shoulders, small left ear stud. Wearing relaxed dark navy bomber jacket, black t-shirt, dark jeans.
+
+Standing confidently beside giant oversized classic Coca-Cola contour glass bottle (3x his height, bright red label, white logo), covered in realistic condensation droplets and ice-cold mist. 
+
+Clean minimalist studio with deep red gradient glow, floating ice particles, cold vapor. Large crisp 'Coca-Cola' typography in background. Bottom tagline: 'Taste the Feeling.'
+
+Photorealistic lighting, glossy reflections, condensation catching light, premium cinematic style, shallow depth of field. Formato vertical 9:16.
+```
+
+## Cinematic Night Rain Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A hyper-realistic, photorealistic medium-shot portrait of {argument name="subject" default="[NAME]"} on an urban street at night right after the rain. She has a curvy, fit, and well-proportioned figure, styled with slightly messy, wet-looking hair with strands partially covering one side of her face. Her delicate facial features are accented by subtle makeup, defined eyebrows, and a striking bright red lipstick. She has a calm expression, looking discreetly off-camera. She is wearing a {argument name="dress style" default="short, plain white dress featuring a corset-style bodice"} with thick straps, a delicate lace trim around a sweetheart neckline, a front tie detail at the bust, and a gently pleated, flared skirt, paired with white strappy high heels. She is standing gracefully with her legs crossed at the calves, leaning slightly back against a dark gray metallic structural beam with a crisscross lattice pattern. Both hands are raised near her upper torso, gently holding the black curved handle of a large, transparent umbrella. The scene is illuminated by high-contrast cinematic night lighting, with a strong backlight and rim light highlighting her hair and the edges of the clear umbrella, while soft, diffused artificial light brightens her face and stark white dress. The ground is highly reflective, wet cobblestone showing bright specular highlights. The background is softly blurred into a beautiful bokeh of warm golden streetlights and distant red and cyan neon signs, creating a moody, romantic, and atmospheric neo-noir vibe.
+```
+
+## Surreal Double-Exposure Floral Portrait
+
+> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A breathtaking surreal double-exposure portrait of a beautiful young woman with fair skin, perfectly arched dark eyebrows, striking brown eyes with long lush eyelashes, and full glossy pink lips slightly parted, her head gently tilted as she gazes softly to the side. Her face and neck are intricately merged and interwoven with enormous, translucent, flowing flower petals in an ethereal layered composition. A massive, intricate flower dominates the left side of her face, its delicate semi-transparent petals cascading over her forehead, eye, cheek, and shoulder in rich, flowing layers. The petals display an explosion of {argument name="color palette" default="hyper-vibrant, highly saturated colors — intense electric blues, vivid teals, luminous purples, hot pinks, glowing yellows, and fiery oranges"} — with dramatically enhanced contrast and color pop that makes every hue radiate and shimmer. The flower’s textured center features a bold, glowing orange-red stamen cluster positioned near her eye. Smaller delicate wildflowers and slender green stems with bright yellow-orange blooms float ethereally around her neck and shoulders. Clean, minimalist off-white background with soft, luminous lighting that enhances the glowing, dreamlike atmosphere.
+```
+
+## Cinematic Vigilante Graphic Poster
+
+> Fotogerçekçi, sinematik afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic, vertical graphic poster of a masked vigilante in a tactical carbon-fiber suit. The character is positioned in the foreground with a gritty, matte black texture. The background features massive, bold stencil-style typography in a deep crimson red with heavy metallic scratching and weathered textures. The lighting is low-key and dramatic, with subtle rim lighting on the suit to define its armor plates. High-contrast noir aesthetic, moody atmosphere, sharp details, 8k resolution, Extreme macro close-up of a monstrous green-skinned face, focused on the nose, furrowed brow, and intense glowing green eyes. The skin is hyper-detailed with deep wrinkles, sweat, and a rough, leathery texture. Overlaid vertically across the center is the word "HULK" in large, bold, weathered white sans-serif typography with a metallic, scratched finish. The color palette is dominated by deep emerald greens and shadows, featuring explosive green energy particles and debris flying across the frame. Cinematic lighting, gritty atmosphere, 8k resolution, hyper-realistic, aggressive and powerful mood.
+```
+
+## Surreal Charcoal Fist Sketch
+
+> Minimal, elle çizilmiş fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An unsettling and surreal charcoal sketch, rendered in high-contrast black and white, depicting an optical illusion where a coiled, sleeping human figure is inextricably merged with and formed by a massive, clenched human fist. The figure's bald head, with closed eyes, and curled body form the intricate knuckles and thumb area, creating a direct visual parallel between the shape of the fist and the fetal-like posture of the figure. The texture of skin and clothing is created through dense cross-hatching, smudging, and burnishing on textured paper, emphasizing the powerful, almost sculptural form. The background is a simple, blurred {argument name="background style" default="charcoal wash"} that makes the ambiguous, powerful object the sole focus.
+```
+
+## Sports Graphic Poster and Crayon Style Drawing
+
+> Minimal afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A professional sports graphic design poster featuring a {argument name="subject" default="blonde silky female soccer player"} in three dynamic poses. The central figure is cheering with her arms raised, a secondary view shows her back with a prominent jersey number and nameplate, and the third shows her in an action stance. She is wearing a {argument name="jersey style" default="black and white striped athletic jersey"} with team logos. The lighting is high-contrast studio style against a {argument name="background" default="clean, minimalist grey and white background"} with subtle geometric overlays. The aesthetic is sharp, modern, and highly detailed, resembling a professional club announcement or promotional jersey launch, give 3:4 size image.
+```
+
+## High Fashion K-Style Poster
+
+> Sinematik, minimal afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-stylized high-fashion editorial poster of a {argument name="model" default="confident young Asian female model"} standing in the center frame, elegant pose, glossy radiant skin, soft dewy makeup, long silky black hair with wispy bangs, wearing modern trendy {argument name="attire" default="K-fashion streetwear"} with premium styling details. Clean studio lighting with high-contrast fashion flash photography, sharp focus, ultra-detailed textures, cinematic composition. Background filled with vibrant {argument name="background style" default="retro pop-art magazine aesthetics"}, layered graphic typography, dynamic UI-inspired design elements, holographic chrome effects, stickers (stars, hearts, sparkles), barcode strips, speech bubbles, and futuristic collage layering. Japanese and Korean-inspired typographic accents integrated as visual design elements. Overall mood combines nostalgic 2000s teen fashion magazine energy with modern luxury editorial campaign style. Bold color harmony, premium print aesthetic, ultra crisp details, fashion advertising quality, 8K resolution, highly polished commercial poster look, surreal yet stylish, trend-forward global fashion branding vibe.
+```
+
+## Dramatic Dual-Light Splash Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic cinematic portrait of a {argument name="subject" default="strong man"} standing under a {argument name="effect" default="stream of water pouring directly onto his head"}, droplets splashing dramatically around him. His skin glistens with moisture, muscles defined and illuminated by {argument name="lighting" default="powerful dual lighting — deep blue on the left and fiery red on the right"}, creating a bold contrast. He wears a sleeveless black hoodie, a heavy silver chain with a large pendant, and a crossbody strap. His expression is intense and stoic, dreadlocks hanging wet across his face. Subtle mist and water droplets enhance the atmosphere, with sharp details and high contrast.
+```
+
+## Fashion Magazine Creative Profile
+
+> Minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-fashion magazine cover titled "{argument name="title" default="BOLD"}" featuring {argument name="subject" default="Aya Sharma"}, a minimalist creative. She sits confidently on a wooden pallet bench in a modern studio, wearing a {argument name="jacket" default="tan leather jacket"}, black top, wide-leg trousers, and classic high-top sneakers. The composition uses a sophisticated earth-tone palette, bold serif typography, and textured wall art to convey a professional, "Creative Profiles" aesthetic centered on authenticity and sustainable branding.
+```
+
+## Australian Beef T-shirt Fashion Show
+
+> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{argument name="subject" default="the Australian beef"} T-shirt with Error in the style of a {argument name="style" default="fashion show"}
+```
+
+## Avant-Garde Collage CD Cover
+
+> Kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Creative a CD cover art that is printed on a CD. with {argument name="style" default="striking, avant-garde editorial collage style"} with creative colour theme. The diameter CD must be the same as the width and height of the image. It must have the "compact disc" logo included. The cover art should be featuring the {argument name="subject" default="girl"} as in <User Portrait>. Any part of the girl must not be appear at the centre of the CD. You can get creative on her outfit, mood, facial expression and pose, but her face and features should not be changed. 1:1 aspect ratio
+```
+
+## Recursive Human Figure Mosaic
+
+> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An aerial-view mosaic composed of thousands of miniature human figures, meticulously arranged to form the portrait of a {argument name="subject" default="woman sitting cross-legged"} on a {argument name="floor" default="polished, sand-colored marble floor"}. She is wearing a {argument name="clothing" default="floral-patterned blouse and dark trousers"}, with her hands resting in her lap, holding two even smaller identical miniature figures of herself. The image features a clean, minimalist background, removing the scattered crowds to focus entirely on the central, intricate human-formed figure and the recursive, surreal detail of her holding her own likeness.
+```
+
+## Double Exposure Tropical Landscape Portrait
+
+> Sinematik manzara üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic, double-exposure portrait of a {argument name="subject" default="young woman in profile"}, smoking a cigarette with a contemplative expression. Her silhouette serves as a frame for a {argument name="landscape" default="lush, tropical landscape featuring cascading waterfalls, palm trees, and misty mountains"} under a soft, golden sunset. The wisps of white smoke from her cigarette blend into the {argument name="sky background" default="cloudy sky"}, creating a seamless, surreal atmosphere that bridges urban melancholy with the serenity of nature.
+```
+
+## Vintage Born To Die Portrait with Chalk Doodles
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A hyperrealistic portrait of a dreamy young woman with {argument name="hair" default="voluminous dark brunette hair"} and {argument name="lips" default="red lips"}, wearing a floral sundress and oversized sunglasses pushed down her nose, looking wistfully to the side, set against a dusty rose vintage background. Surrounding her are {argument name="decoration" default="white chalk doodles"}: cherry blossoms, Cadillac cars, ocean waves, crescent moons, and film cameras. Elegant chalk script at top reads "BORN TO DIE". The OzairAI watermark subtly etched inside a doodle moon. Vertical 9:13 format. Ultra photorealistic, 8K, no text overlays, cinematic color grading.
+```
+
+## Cinematic Fashion Poster Luxury Editorial
+
+> Fotogerçekçi, sinematik afiş üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic 8K cinematic fashion poster of a stylish young woman, vertical composition, luxury editorial aesthetic. Face perfectly matching the reference image with 100% facial accuracy, no morphing or facial alteration. Dual-portrait composition with dramatic depth and premium fashion photography vibes. Background: a giant monochrome portrait of the same girl wearing elegant golden-tinted sunglasses, soft wavy hair flowing naturally, confident expression, oversized beige-gold open blazer layered over a black fitted top, looking slightly away from the camera. Warm {argument name="lighting tone" default="golden sunset"} lighting hitting one side of the face with cinematic highlights and shadows. Rich golden smoke and glowing particles in the background creating a luxury atmosphere. Foreground: full-body colorful version of the same girl walking confidently toward the viewer in the center frame, stylish fashion pose, wearing modern sunglasses, premium street-luxury outfit in black and gold tones, subtle jewelry, confident runway-style stride. Dramatic depth of field, ultra detailed skin texture, realistic fabric folds, glossy lighting reflections, cinematic contrast, fashion magazine cover style, sharp focus, volumetric lighting, orange-gold glow effects, premium Vogue-inspired composition, hyper-detailed, realistic shadows, 3:4 aspect ratio.
+```
+
+## Vintage Retro Pickleball Frog Illustration
+
+> Minimal, retro illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+highly detailed illustration of an {argument name="subject" default="anthropomorphic frog playing pickleball"} on an {argument name="setting" default="outdoor court"}, retro styled design with {argument name="style" default="bold vintage color palette"}, subtle halftone grain and distressed texture, dynamic action pose mid-swing, simplified graphic background, clean thick linework, screen-printed poster aesthetic
+```
+
+## Motivational Word Portrait Art
+
+> Portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a hyper-detailed black and white portrait artwork where the face is formed entirely from motivational and positive words in bold typography. The words should follow the contours, shadows, and highlights of the uploaded reference face, making the facial features 99.99% identical to the reference photo. Only show the face, clothing is not needed. Use a dark background so the face stands out, with words such as '{argument name="positive words" default="GRATEFUL, STAY STRONG, THINK POSITIVE, HEALTHY, HARD WORK, RELAX"}' and other positive English words clearly visible and integrated into the face structure. Artistic, powerful, inspirational, and realistic typographic portrait style.
+```
+
+## Surreal Monster Energy Coffee Advertisement
+
+> Fotogerçekçi, sinematik fantastik yaratık üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic cinematic coffee advertisement poster for {argument name="brand" default="monster energy"}, featuring a young man with messy curly hair in a dark red hoodie holding a monster energy drink paper cup toward the camera in forced perspective. Inside the coffee cup is a {argument name="inside cup" default="miniature fantasy pubg battlefield ecosystem"}. Coffee is overflowing naturally down the rim of the cup. Large bold cream typography in the background spelling “{argument name="text" default="MONSTER"}” with a deep Starbucks-green backdrop. Atmospheric fog, floating leaves, soft glow sparkles, moody forest ambiance, luxury branding aesthetic, hyper-detailed skin texture, realistic lighting, shallow depth of field, dramatic shadows, editorial magazine style, eco-friendly premium coffee campaign, photorealistic, high contrast, cinematic composition, 8k quality, volumetric lighting, modern commercial design, make 3:4 size image.
+```
+
+## Anime Promotional Poster Diptych
+
+> Minimal, lüks afiş üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-end, diptych-style promotional poster in a realistic, detailed anime style. The left panel, inspired by image_1.png, features {argument name="character 1" default="Roronoa Zoro"} in a three-quarter pose, looking direct. He wears a meticulously detailed {argument name="outfit" default="deep green three-piece suit with intricate gold embroidery"}. He holds a small cup and his three Katanas are in a traditional koshi-ate rig behind him. The left side has a cross-swords logo, text like 'THE PROMISE -OF THE GREEN DEMON-', his name in large font, and his full quote. The right panel, inspired by image_2.png, is a close-up profile of {argument name="character 2" default="Vinsmoke Sanji"}, with the same light, and his signature eyebrow swirl. He wears a black suit with similar gold embroidery and a '66' emblem tie tack. The right side has a fork-and-knife logo, text like 'THE VIGIL -OF THE IRON SOUL-', his name in large font, and his full quote. The panels have a clean, shared off-white background with a subtle marble texture and consistent footer text for 'Eiichiro Oda' and 'ONE PIECE EST. 1997'. The two panels are unified by a central, shared header over the two names: 'MATE & rival', rendered in a gold, calligraphy-style script.
+```
+
+## Golden Arabic Calligraphy on Black
+
+> Minimal, lüks görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An Arabic calligraphy piece spelling out "{argument name="text" default="Astaghfirullah"}" on a {argument name="background color" default="black"} background with {argument name="text style" default="shimmering golden"} lettering.
+```
+
+## Met Gala Avant-Garde Couture Fashion
+
+> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-photorealistic Met Gala fashion image of an adult woman wearing an {argument name="outfit" default="original avant-garde couture gown inspired by modern art paintings and sculptural gallery installations"}.
+
+The gown should combine abstract brushstrokes, color-blocked painted panels, and three-dimensional sculptural forms. Use layered satin, mesh, organza, liquid silk, and textured textile surfaces with bold abstract painted areas, raised paint-like ridges, and sculptural hip and shoulder structures. The dress should feel modern, artistic, architectural, and highly editorial.
+
+Include striking accessories: oversized sculptural earrings, a geometric art-inspired clutch bag, statement rings, a structured bracelet, and sharp high-fashion heels with abstract painted surfaces. Add a chic mini handbag that looks like a gallery object. Shoes should be elegant but experimental.
+
+Hair: sleek glass hair or ultra-clean low bun, very polished and modern. 
+Makeup: modern editorial look with clean glowing skin, softly sculpted brows, subtle graphic liner, neutral lips, fresh but luxurious finish. 
+Color palette: {argument name="colors" default="ivory, black, cobalt, saffron yellow, muted coral, slate grey"}. 
+Color psychology: creativity, intelligence, power, originality, energy, sophistication.
+
+Scene: {argument name="scene" default="red carpet gala atmosphere, photographers in the background, flash photography, modern luxury setting"}, dramatic fashion realism, ultra-detailed textures, 8K.
+```
+
+## Avant-Garde White Couture Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An avant-garde fashion portrait prompt with magazine-style UI overlays and technical details.
+```
+
+## Parisian Street Fashion Advertisement
+
+> Lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-end fashion advertisement for the {argument name="collection" default="EMA Collection Autumn ‘24"}, featuring a model in a sophisticated Parisian street setting. She wears a cream-colored textured blazer over a black silk top and dark trousers, carrying {argument name="bag" default="The Aurelia Crossbody bag"} in a warm tan Italian leather with gold hardware. The composition is elegant and airy, utilizing serif typography in gold and white to highlight product features like "Exquisite Italian Leather" and "Effortless Elegance," creating a polished, luxury lifestyle aesthetic.
+```
+
+## Suede Jacket Fashion Editorial
+
+> Minimal, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A minimalist fashion editorial prompt featuring a suede jacket, jewelry, and modern typography layouts.
+```
+
+## 70s Psychedelic Hand Illustration
+
+> Minimal, retro illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+many colorful hands in a retro 1970s psychedelic illustration, intricately detailed, reaching in from all sides of the frame, each hand holding a {argument name="subject" default="surreal eyeball"}, bold swirling patterns and {argument name="background" default="groovy shapes in the background"}, vibrant saturated colors, flat {argument name="style" default="vintage print style"}, clean vector lines, high contrast, poster art composition
+```
+
+## Luxury Fashion Tech Magazine Cover
+
+> Sinematik, minimal moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the uploaded face reference image as the primary identity of the model. Maintain exact facial structure, skin tone, beard texture, hairstyle, eye color, and realistic likeness with ultra-high consistency.
+
+Create a luxury fashion magazine cover for “LYNTILLA”, promoting premium Lyntilla Phones in a high-end editorial style.
+
+Scene & Composition
+•Vertical magazine cover composition
+•Elegant studio environment with soft beige, champagne gold, matte black, and metallic silver tones
+•Minimal luxury aesthetic with cinematic fashion lighting
+•Model positioned confidently in the foreground holding the phone near face level
+•Strong editorial pose with luxury fashion styling
+•Clean negative space for typography and feature callouts
+
+Phone Design
+•Premium smartphone with flat metallic edges and rounded corners
+•Similar proportions to a modern compact flagship device
+•Matte titanium or satin metallic finish
+•Triple rear cameras placed in a perfectly straight vertical line downward
+•Thin bezels and ultra-premium industrial design
+•Sleek engraved “LYNTILLA” branding
+•Realistic reflections and luxury product photography detailing
+
+Phone Features Displayed Around the Cover
+
+Place elegant premium feature callouts along the left and right sides of the magazine cover in refined editorial typography:
+
+Left side:
+•“200MP Ultra Vision Camera”
+•“TitanCore A1 Chip”
+•“6.1” Super Retina Display”
+•“AI Cinematic Capture”
+
+Right side:
+•“48-Hour Battery Life”
+•“Satellite Connectivity”
+•“5G HyperSpeed”
+•“Luxury Titanium Finish”
+
+Bottom text:
+•“Engineered for the Future”
+•“Fashion Meets Innovation”
+
+Styling
+•Futuristic luxury fashion outfit
+•Metallic fabrics, structured silhouette, couture-inspired styling
+•Expensive jewelry and editorial makeup
+•Wind-blown hair for cinematic energy
+•Confident luxury expression
+
+Magazine Layout
+
+Large elegant serif masthead:
+
+LYNTILLA
+
+Subheadings styled like a premium fashion-tech editorial:
+•“The Future of Luxury Phones”
+•“Designed To Define”
+•“Where Fashion Meets Technology”
+
+Lighting & Camera
+•Soft cinematic studio lighting
+•Glossy luxury highlights
+•Ultra-realistic skin texture
+•85mm editorial photography look
+•Shallow depth of field
+•Hyper-detailed 8K realism
+•Premium fashion campaign aesthetic
+
+Quality
+
+Ultra-realistic, luxury editorial photography, fashion magazine cover, highly detailed, cinematic, photorealistic, premium branding, sophisticated composition, sharp focus, realistic hands, realistic phone proportions, Vogue-style luxury layout, cutting-edge fashion-tech aesthetic.
+```
+
+## Artistic Male Fashion Portrait
+
+> Lüks moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+      "description": "A striking portrait of a young man with a confident demeanor, featuring the same face as the {argument name="face reference" default="uploaded reference image"}.",
+      "features": "Voluminous hair adding texture and depth, calm yet determined expression.",
+      "attire": "Black leather jacket with an open collar, providing a rugged and stylish edge.",
+      "artistic_overlay": "A bold red geometric frame and rectangular overlay obscuring one eye for a modern, artistic flair."
+    },
+    "graphic_elements": {
+      "typography_left": {
+        "text": "{argument name="subject name" default="zoraiz"}",
+        "style": "Repeated vertically in large, bold black letters with a slight transparency effect.",
+        "accents": [
+          "Prominent red Nike logo near the top.",
+          "A vertical red line punctuating the design.",
+          "A bold red 'Z' integrated into the vertical line (replacing the previous 'S')."
+        ]
+      },
+      "typography_bottom": {
+        "tagline": "{argument name="tagline" default="WORK SMART NOT HARD"}",
+        "tagline_style": "Bold red capital letters, with 'smart' in a smaller, elegant cursive script beneath it.",
+        "signature": "graphics",
+        "signature_style": "Matching elegant cursive script.",
+        "hashtag": "#zoraiz",
+        "hashtag_style": "Bold red in the bottom left corner."
+      }
+    },
+    "style_and_composition": {
+      "color_palette": "High-contrast black-and-white (grayscale) with vivid red accents.",
+      "background": "Smooth, textured grey canvas acting as a neutral backdrop.",
+      "lighting": "Soft yet dramatic, highlighting textures of hair and leather.",
+      "technical_specs": {
+        "quality": "8k ultra-realistic, hyper-detailed, photorealistic.",
+        "camera_simulation": "Hasselblad X2D 100C, high-resolution DSLR quality.",
+        "lens_effect": "Shallow depth of field, sharply focused on the subject.",
+        "aspect_ratio": "4:5"
+      }
+    }
+```
+
+## Travel Photographer Camera Advertisement
+
+> Fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An aesthetic promotional advertisement for the {argument name="camera model" default="CAMI C-500 Mirrorless camera"}, featuring a smiling woman capturing a photo on a charming, cobblestone European street. She is dressed in a stylish {argument name="clothing" default="olive green blazer"} and a brown leather backpack, embodying a "travel photographer" vibe. The poster includes the brand logo "CAMi" at the top with the slogan "{argument name="slogan" default="CAPTURE. SHARE. ADVENTURE."}" and lists key technical specs at the bottom: 24.2 MP Sensor, 4K Video, and Fast AF, all anchored by the bold tagline, "YOUR BEST SHOTS, EVERYWHERE."
+```
+
+## High Speed Action Editorial
+
+> Sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high fashion studio action shot designed with a cinematic, hyper dynamic editorial approach that captures movement, tension, and frozen energy in a single frame. The scene is set against a dark, solid seamless background that absorbs light and enhances contrast, creating a dramatic void-like environment that isolates the subject and emphasizes form, motion, and lighting precision.
+
+The lighting setup is a hard strobe configuration, engineered to produce crisp, sculptural highlights and deep, defined shadows with razor sharp edges. Every contour of the model, fabric, and airborne particles is sharply defined through high intensity flash timing combined with a high shutter speed freeze, ensuring that even the fastest motion appears suspended in time with absolute clarity.
+
+The camera is positioned at a {argument name="focal length" default="SUPER ultra wide 12mm"} focal length, exaggerating perspective and adding immersive distortion that enhances speed and impact. A side tracking angle is used, following the model’s motion laterally to intensify the feeling of acceleration and directional force. This perspective makes the scene feel as if the viewer is moving alongside the subject in real time.
+
+The model is captured mid action, {argument name="action" default="lunging aggressively into a full sprint"} with powerful athletic energy. The body posture conveys urgency and momentum, with forward drive clearly visible in the stride, shoulders angled into motion, and core engaged. Hair whips violently backward due to rapid acceleration, forming fluid arcs that contrast with the sharp frozen lighting style.
+
+In the foreground and motion path, {argument name="liquid effect" default="an iced coffee is captured mid spill, exploding into a long, elegant arc of liquid suspended in mid air"}. Droplets are individually visible, frozen at different distances from the cup, creating a sense of chaotic precision. Crushed ice fragments scatter outward, each piece sharply defined and glinting under the strobe light, enhancing texture and realism.
+
+The composition emphasizes controlled chaos, balancing fashion editorial aesthetics with raw kinetic energy. The wardrobe is sleek and high fashion, designed to complement motion without cluttering the visual narrative. Fabric reacts naturally to speed, creating flowing trails and subtle tension folds.
+
+Overall, the image blends luxury fashion photography with extreme motion capture techniques, resulting in a visually striking moment that feels both cinematic and impossible, as if time itself has been stopped at the peak of action.
+```
+
+## Deconstructed Grid Editorial Portrait
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-end editorial portrait of a young man, using the provided image as a facial reference, now wearing {argument name="sunglasses" default="matte black oval sunglasses"} and a {argument name="shirt" default="red and white checkered flannel shirt"}. The face is artistically deconstructed into a grid of overlapping square photo fragments, creating a subtle 3D layered effect with slight offsets. Scattered around the head are realistic sticky notes in cream and muted crimson, featuring handwritten script that reads '{argument name="text" default="young energy"},' 'quiet power,' and 'young soul.' The background is a clean, off-white studio wall. The lighting is soft and directional, creating sharp details on the facial hair and fabric texture. Centered composition, premium lifestyle magazine aesthetic, 8k resolution, hyper-realistic textures.
+```
+
+## Spicy Food Restaurant Poster
+
+> Afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-octane promotional poster for a "{argument name="restaurant theme" default="Spicy Food"}" restaurant featuring a cast-iron skillet overflowing with {argument name="dishes" default="fiery grilled shrimp and char-broiled chicken skewers"}. The dish is garnished with vibrant red and green chili peppers, grilled corn, and fresh lime, all set against a backdrop of dramatic rising flames and steam. The aesthetic is bold and rustic, using a {argument name="setting" default="dark wooden table setting"} and intense orange and yellow typography that includes slogans like "Explode Your Palate" and "Taste the Fire."
+```
+
+## Futuristic Footwear Advertising Campaign
+
+> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a premium futuristic footwear campaign inspired by high end sneaker advertisements. Use the uploaded male model’s face and appearance as the main character in all frames. Feature stylish {argument name="shoes" default="Puma Nitro sneakers"} in {argument name="colors" default="deep crimson and black"} with glowing translucent nitro soles. {argument name="lighting" default="pink and magenta lighting"}, floating fabric waves, liquid energy splashes, glossy reflections, luxury fashion atmosphere, ultra realistic.
+
+Scene 1, close up floating Puma Nitro shoe surrounded by metallic liquid ribbons and flowing silk fabric.
+Scene 2, macro detail shot of the glowing Nitro sole with soft neon reflections and premium textures.
+Scene 3, the male model walking confidently in a minimal beige luxury outfit wearing Puma Nitro sneakers, soft sunset gradient background.
+Scene 4, dynamic action jump pose with motion streaks and glowing shoe trails, futuristic energy aesthetic.
+Scene 5, clean hero product shot of Puma Nitro sneaker on reflective surface with studio lighting.
+Scene 6, silhouette fashion pose with dramatic neon aura behind the model, luxury sportswear campaign look.
+
+Color palette, blush pink, wine red, soft beige, metallic rose highlights.
+Style, cinematic, hyper realistic, premium sports brand campaign, 8K, editorial photography, shallow depth of field, luxury sneaker commercial aesthetic.”
+```
+
+## Graceful Dancing in the Rain Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic cinematic 8K portrait of a beautiful young woman dancing gracefully in the rain, wearing a {argument name="dress type" default="flowing white dress"} that softly clings to her silhouette as it gets wet, delicate fabric moving with motion. She holds a transparent umbrella above her, slightly tilted as raindrops fall and splash around, creating a dreamy, romantic atmosphere. Her long {argument name="hair color" default="brown hair"} is slightly damp, flowing naturally with soft movement, strands lightly sticking to her face and shoulders. She has radiant, glowing skin with elegant makeup, featuring bold {argument name="lip color" default="berry-toned lips"}, soft blush, and subtly defined eyes that enhance her beauty. Her expression is joyful and free, eyes half-closed or looking upward, fully immersed in the rain. Soft street lights or ambient lighting reflect on the wet ground, creating cinematic reflections and bokeh in the background. Water droplets frozen mid-air, high detail, depth of field, slow-motion feel, emotional, aesthetic, romantic rain vibe, fashion editorial style, natural pose, ultra-detailed textures, volumetric lighting.
+```
+
+## Raw Mixed-Media Street Art Poster
+
+> Elle çizilmiş afiş üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a high-detail mixed-media editorial poster of a person ( Keep the face of the person 100% accurate from the reference image ) in a left-facing side profile. It should look like a real printed poster, not digital—use paper grain, ink texture, halftone, and slight scan imperfections.
+
+Portrait in matte black tones with realistic skin detail, not flat. Short twisted locs on top, faded sides, trimmed beard. Add white hand-drawn outlines on some hair strands.
+
+Include a hoop earring with a cross pendant and a thin chain with a cross. Expression calm and serious.
+
+Add white hand-drawn dots, lines, and abstract symbols across the face, neck, and shoulders, like chalk or marker on a printed photo.
+
+Background: {argument name="background color" default="vivid yellow"} with black graffiti-style doodles (crowns, eyes, stars, abstract shapes). Add subtle olive/gold accents.
+
+Top text: {argument name="text" default="smack"} in bold black sans-serif.
+
+Composition: vertical poster, head and shoulders, slightly left-centered, facing left.
+
+Colors: yellow, black, white, small olive accents.
+
+Style: raw, street-art, zine-like, real printed poster feel. No glossy or 3D look. Avoid smooth digital finish or AI artifacts.
+
+Aspect ratio 4:5
+```
+
+## Mixed-media collage portrait illustration
+
+> Lüks kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a high-detail {argument name="art style" default="contemporary mixed-media portrait illustration"} of a person attached in the uploaded reference image (
+Do not change facial features of the person from the uploaded photo. Keep face of person 100% accurate from the reference image. Keep the original face of the attached person unchanged and realistic) in side-facing three-quarter profile, styled as a premium editorial art print / collage poster. Make it look like a real handcrafted screenprint–collage artwork scanned from paper — authentic print texture, halftone dots, paper grain, cut-paper layering, imperfect registration, and analog feel only. No AI-digital look.
+
+The face is high-contrast black-and-off-white halftone/stipple (like old newspaper/photo-transfer), slender and elegant, calm serious expression, direct gaze, short dark hair with one soft curl over the forehead. A bold {argument name="eye band color" default="hot-pink/magenta"} horizontal eye band crosses both eyes (semi-opaque, eyes still visible beneath). Hair is a solid black cutout shape.
+
+Layered collage fragments cut diagonally across the portrait: sky-blue cloud texture over forehead/cheek/jaw, lime-yellow geometric maze pattern on cheek/jaw, bold black-and-white diagonal stripes on the back silhouette, dark navy network scribble near the neck, beige torn-paper fragment, and lower neck/shoulder areas with overlapping warm orange, coral, peach, turquoise, and magenta textile patterns (zigzags, chevrons, diagonal stripes, mottled textures).
+
+Vertical portrait composition, head dominant and slightly right of center, clean negative space, plain warm off-white paper background with subtle grain. Tiny artist-signature scribble in lower-right corner only.
+
+Highly tactile, matte, scanned print aesthetic with visible paper tooth, ink absorption, and minor imperfections. Color palette: black, off-white/cream, hot pink/magenta, sky blue/cyan, lime yellow-green, dark navy, beige, orange/coral/peach, purple-magenta accents.
+
+Editorial screenprint/risograph collage style — bold, graphic, refined, and physically real. Avoid photorealism, glossy gradients, 3D shading, smooth vectors, watercolor, text, or extra elements.
+Aspect ratio {argument name="aspect ratio" default="4:5"}
+```
+
+## Dynamic Double-Exposure Artistic Portrait
+
+> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A dramatic double-exposure portrait of a {argument name="subjects" default="man and a woman"} facing opposite directions, their profiles back-to-back. The man appears rugged with short hair and a beard, looking left with a serious expression; the woman has soft features, tied-back hair, and looks right with a calm yet intense gaze. Their faces seamlessly merge in the center through an explosive blend of abstract paint and energy. {argument name="warm colors" default="Vivid splashes of fiery reds, oranges, and yellows"} burst from the center, transitioning into {argument name="cool colors" default="cool blues and teals"}, creating a striking contrast between warmth and cold. The paint appears fluid and dynamic, like liquid fire and water colliding, with glowing particles and embers scattered throughout. The lighting is cinematic, with high contrast and detailed skin textures.
+```
+
+## Surreal Desert DJ with Snakes
+
+> Minimal fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A medium straight-on shot of a {argument name="subject" default="young woman DJing"} in a {argument name="environment" default="minimalist desert"}, surrounded by {argument name="creatures" default="7 snakes"} slithering around her equipment on a sandy table. She wears sculptural sand-toned technical desert clothing with wrapped layers and utility straps.
+Outfit: sculptural desert tech-wear in sand tones, multi-layered, wrapped neckline, draped sleeves, utility straps and buckles, thick opaque fabric. The outfit has a feminine yet strong silhouette with cinched waist details and flowing draped elements.
+Pose: relaxed yet focused, looking down at the mixer, both hands on the controls, headphones on.
+Snakes: seven snakes coiled and slithering around the DJ gear and table, adding a surreal, hypnotic element.
+Setting: minimalist barren desert, flat pale sand, no vegetation, soft beige sky, distant horizon.
+Lighting: bright on-camera flash, hard shadows with clean pops and subtle specular highlights, even exposure, no vignette.
+Camera: point-and-shoot digital camera look, straight-on angle, deep focus, clean and unmanipulated.
+Mood: surreal, hypnotic, editorial, grounded.
+Color Palette: sand, taupe, stone, muted browns, off-white neutrals.
+HEX VALUES:
+#e9e2d8, #d7cec0, #c6b9a7, #a79a86, #8f8473, #7a7061, #645c4f, #616f4ef, #bdb2a1, #9c927e, #71695a, #5b5346, #d2c9b9, #a49882
+Image Labels (for reference):
+headphones on
+focused, looking down
+sculptural desert outfit
+minimalist desert background
+hands on the mixer
+professional DJ setup
+7 snakes around equipment
+bright flash hard shadows
+full outfit in frame
+straight-on angle
+```
+
+## Cyberpunk Streetwear Editorial
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Hyperrealistic 4K HDR fashion editorial photo of a young man with black-framed glasses, wearing a {argument name="hoodie" default="dark forest green oversized hoodie"}, a dark beanie hat, wide-leg baggy pants, and classic canvas sneakers — standing next to an {argument name="companion" default="anthropomorphic cartoon duck character"} dressed in a {argument name="jacket" default="gold bomber jacket"}, black joggers, gold chain medallion, and yellow high-top sneakers. Both striking a bold, arrogant, confident street-style pose. Urban environment with vibrant graffiti-covered concrete walls, spray-painted tags and throw-ups, neon orange and yellow dripping lettering, Japanese kanji murals splashed across the background. Boombox sitting on the ground beside them. Saturated punchy colors — electric yellow, deep forest green, neon orange, bold red accents. Graffiti text tags: "RAP", "MUSIC", "ART INFINITY", "OVA10", "EXIT", "HRN". Street fashion photography aesthetic mixed with urban illustration. Cinematic dramatic lighting, deep shadows, rim light. Ultra-sharp 4K HDR details, photorealistic textures, high contrast, fashion magazine quality shot.
+```
+
+## Bohemian Sequin Fashion Portrait
+
+> Fotogerçekçi moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_generation_prompt": {
+    "subject": {
+      "appearance": "Young woman 'Sadie Sink' with fair skin and noticeable freckles across her chest, arms, and face.",
+      "hair": "Vivid red hair styled in an intricate, high braided updo, with a few loose, wavy tendrils framing her face and small decorative hair pins."
+    },
+    "apparel": {
+      "clothing": "A glittering, heavily sequined two-piece outfit consisting of a teal, green, and gold crop top with a sweetheart neckline and thick straps, paired with a matching draped, wrapped skirt in gold and teal sequins.",
+      "accessories": "A delicate, multi-layered thin gold belly chain around the waist, and several thin gold bangles on both wrists."
+    },
+    "pose_and_expression": {
+      "pose": "Both arms are raised with hands resting gently on the sides of her hair updo.",
+      "expression": "Playful and cheeky, looking directly at the camera with her tongue sticking out slightly."
+    },
+    "environment": {
+      "setting": "Cozy, bohemian-style bedroom.",
+      "background_elements": "A bed with dark grey or black sheets, warm beige walls, and two distinct macrame wall hangings (one dark blue-grey, one cream-colored)."
+    },
+    "technical_details": {
+      "lighting": "Warm, soft, ambient indoor lighting with a slight glow.",
+      "style": "Photorealistic, highly detailed, vibrant colors, fashion portrait photography."
+    },
+    "compiled_full_prompt": "A photorealistic portrait of a young woman with fair freckled skin and vivid red hair styled in an intricate braided updo with loose tendrils. She is wearing a sparkling, sequined two-piece outfit featuring a teal and gold crop top and a matching draped skirt, accessorized with a delicate gold belly chain and gold wrist bangles. She is posing playfully with her hands on her head and tongue slightly out. The background is a cozy, warm-lit bedroom featuring a bed with dark bedding and bohemian macrame wall hangings. Soft, warm ambient lighting, highly detailed, 8k."
+  }
+}
+```
+
+## Artistic Royal Purple Portrait
+
+> Lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Edit this photo without changing face, turning it an artistic portrait. The male boy should be elegantly seated on the floor, wearing a {argument name="top color" default="royal purple"} top, {argument name="pants style" default="soft loose white jeans"}, and {argument name="footwear" default="chunky gray and white sneakers"}. Her facial expression is cute smile while looking upwards. The background should be an artistic monochrome (black and white) composition featuring a soft close-up side profile of the same face. Keep Face and body 100% match with reference image uploaded it’s very important.Watermark: At the bottom, in a lower left corner, in small, bold, italicized brown text, write “Dpixel” and add a shooting star.watermark spelling correction is very important.
+```
+
+## Pop Art Silhouette Splatter
+
+> Şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+This image features a highly stylized silhouette profile of a young man with {argument name="hair style" default="tousled, dark hair"} and round glasses, set against a {argument name="background color" default="vibrant, saturated red"} background. The aesthetic leans heavily into a modern pop-art and street-art fusion, characterized by explosive, dynamic paint splatters in {argument name="splatter colors" default="electric purple and bright yellow"} that appear to trail off the subject’s head and shoulders, suggesting movement or a creative "burst" of thought.
+​The lighting is dramatic and high-contrast, utilizing a chiaroscuro effect where the subject's face is largely cast in deep shadow, while sharp red highlights define the bridge of his nose, lips, and neck. The overall composition is sleek and graphic, reminiscent of a contemporary digital illustration or a stylized comic book cover, evoking a sense of moody introspection combined with an energetic, artistic flair.
+```
+
+## Editorial Magazine Cover Design
+
+> Lüks fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+An editorial magazine cover for '{argument name="magazine title" default="Imaginary AURA"}', featuring a confident {argument name="ethnicity" default="South Asian"} woman as the central figure. She has flowing, wavy dark hair and is wearing a rich emerald-green velvet blazer over a matching silk turtleneck.
+​Her look is completed with striking chunky gold hoop earrings and a heavy, layered gold chain link necklace. She has a strong, powerful expression, directly engaging the viewer with her warm, makeup-enhanced brown eyes.
+​The background features a warm, sandy desert landscape at twilight. A vertical headline in a stylish gold font reads, 'VISIONARIES: THE CREATIVE CANVAS,' on the left. The bottom right features the text, 'DESERT BLOSSOM: Finding New Forms,' with the sub-headline 'A Journey Through Textures and Light.'
+​This captivating cover captures the essence of artistic exploration and the beauty found within diverse cultural contexts.
+```
+
+## High-Energy Energy Drink Advertisement
+
+> Sinematik, fütüristik kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+This high-energy advertisement features a dynamic composition centered on a powerful female athlete in mid-leap, celebrating with a triumphant fist pump. She is dressed in neon green and dark forest green athletic wear that mirrors the branding of the "{argument name="brand name" default="Powey"}" energy drink. A large, tilted energy drink can dominates the midground, erupting with a dramatic splash of {argument name="liquid color" default="golden"} liquid, while crackling yellow lightning bolts surge around the subject to symbolize explosive energy. The background is a deep gradient green with the word "power" repeated in bold, oversized lime-green typography. The overall aesthetic is cinematic and high-contrast, utilizing a professional studio setup with a reflective dark floor and glowing neon accents. At the bottom, a smaller, upright can sits next to the bold sans-serif tagline "FUEL YOUR UNSTOPPABLE," grounding the vibrant, action-oriented scene.
+```
+
+## High-End Haute Couture Magazine Cover
+
+> Sinematik, minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+This is a high-end fashion magazine cover for "{argument name="magazine name" default="GLAXY"}" featuring a young woman in a striking, {argument name="gown color" default="deep pink"} haute couture gown. The dress is crafted from a rich, heavy satin with a structured corset bodice and a high halter neck, accented by dramatic, oversized fabric roses on the shoulders that create a bold, sculptural silhouette. The model is captured in a confident, editorial pose with her hands on her hips, her {argument name="hair style" default="long wavy brown hair"} cascading over her shoulders.
+​The composition utilizes soft, professional studio lighting that emphasizes the lustrous texture of the pink fabric against a minimalist, neutral cream background. Elegant serif typography in black and soft silver frames the model, featuring headlines like "GRACE & POWER: Modern Femininity Redefined" and "The Ultimate Lifestyle Issue." The overall aesthetic is one of cinematic luxury and sophisticated fashion photography, characteristic of a premium editorial publication.
+```
+
+## Minimalist Luxury Dessert Ad
+
+> Fotogerçekçi, sinematik yemek görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic commercial poster, minimalist studio setup with a smooth pastel background ({argument name="background color" default="soft lavender or mint green"}). Replace the model with the uploaded person’s face and features, keeping natural skin tone and realistic lighting. The subject stands confidently, slightly leaning against an {argument name="product" default="oversized luxury chocolate bar"} (or premium dessert like a layered cake or ice cream sandwich), holding a smaller version of the same product in hand with a subtle smile and relaxed pose. Outfit: {argument name="outfit style" default="clean aesthetic streetwear"} in coordinated tones matching the background, soft fabric textures, modern fit.
+
+The product is hyper-detailed, glossy, and mouth-watering, with visible textures like melted chocolate, creamy layers, or crunchy toppings. Composition is balanced, with the product dominating the frame and the subject adding lifestyle appeal. Add large bold typography in the background with the brand name (customizable), partially behind the subject for depth. Include a short tagline at the bottom like “Pure indulgence, every bite.”
+
+Lighting: soft studio lighting with gentle shadows and slight reflections on the floor for a premium ad feel. Depth of field slightly shallow for cinematic focus. 4K resolution, sharp focus, commercial food photography style, vibrant yet clean color grading, editorial advertising quality.
+```
+
+## Urban Noir Fashion Editorial
+
+> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Full-body professional fashion editorial shot of a lean, handsome young man with a sharp jawline, light stubble, and a thin mustache. He is wearing an {argument name="clothing" default="oversized white streetwear t-shirt"}, {argument name="pants" default="black cargo pants"}, a silver pendant necklace, and a black tactical wristwatch. He is posing with hands in pockets, looking slightly away. The background is a high-contrast graphic design poster style with large vertical distressed typography reading '{argument name="poster text" default="URBAN and OWN THE GAME"}'. The aesthetic is 'Urban Noir'
+```
+
 ## Abandoned Stadium Fashion Poster
 
 > Sinematik afiş üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
@@ -2585,11 +3253,7 @@ Hyperrealistic full-length promotional photo of a giant dark chocolate ice cream
 
 ```
 {
-  "prompt": "Ultra-detailed stylized portrait using my face as reference. Intellectual, modernist illustration style inspired by architectural blueprints and editorial line art. Face split into layered geometric sections with visible technical diagrams, city interiors, structural grids, and abstract architectural elements embedded within the facial planes. Fine ink linework, cross-hatching, and engraving-style shading. Clean white background with dense black line drawings.\
-\
-Bold accent colors only in selected regions: deep red, muted blue, and warm yellow, applied as flat graphic blocks and translucent overlays. Sharp, thoughtful eyes with realistic highlights, wearing thin round glasses. Minimalist yet complex composition, high contrast, crisp edges, poster-grade clarity.\
-\
-Editorial illustration aesthetic, conceptual portrait, futuristic intellect vibe, data visualization meets human identity. Extremely sharp, ultra-high resolution, professional magazine cover quality, no blur, no distortion, balanced symmetry.",
+  "prompt": "Ultra-detailed stylized portrait using my face as reference. Intellectual, modernist illustration style inspired by architectural blueprints and editorial line art. Face split into layered geometric sections with visible technical diagrams, city interiors, structural grids, and abstract architectural elements embedded within the facial planes. Fine ink linework, cross-hatching, and engraving-style shading. Clean white background with dense black line drawings.\n\nBold accent colors only in selected regions: deep red, muted blue, and warm yellow, applied as flat graphic blocks and translucent overlays. Sharp, thoughtful eyes with realistic highlights, wearing thin round glasses. Minimalist yet complex composition, high contrast, crisp edges, poster-grade clarity.\n\nEditorial illustration aesthetic, conceptual portrait, futuristic intellect vibe, data visualization meets human identity. Extremely sharp, ultra-high resolution, professional magazine cover quality, no blur, no distortion, balanced symmetry.",
   "negative_prompt": "photorealism, soft blur, painterly strokes, oil painting, low detail, messy colors, cartoonish style, exaggerated proportions",
   "style": [
     "modernist illustration",
@@ -3878,21 +4542,7 @@ Vector illustration, abstract lines and curved lines, line drawing, composed of 
       "color_grade": "warm_amber_brown_muted_olive_soft_contrast"
     },
     "creative_prompt": {
-      "scene_summary": "A small 1990s Paris apartment corridor with warm tungsten practicals, textured walls, slightly smoky air. Mood: intimate, tense, grounded.\
-\
-Subject: ONE young adult woman inspired by a 90s urban girl archetype (NOT a real actress), short dark bob haircut, calm but guarded eyes.\
-\
-Wardrobe (locked): oversized khaki/olive bomber jacket, striped top, short black skirt, textured dark tights, heavy black lace-up boots, black velvet choker. Hands: one hand lightly holding a cigarette near waist level (unlit), the other relaxed.\
-\
-Pose (locked): full-body hero stance, slightly angled shoulders, chin slightly down, direct eye contact; vulnerable + dangerous duality.\
-\
-Environment props (locked): a potted plant near the wall, dim hallway lamp, slightly worn door frames.\
-\
-Camera & Lens: 65mm cinema prime, subtle anamorphic character (very mild), low-to-mid camera height, gentle compression, shallow depth but background readable. Poster negative space above head.\
-\
-Lighting: warm practical key from side, soft fill from hallway bounce, delicate rim to separate silhouette, realistic falloff.\
-\
-Finish: premium film-still realism, no text."
+      "scene_summary": "A small 1990s Paris apartment corridor with warm tungsten practicals, textured walls, slightly smoky air. Mood: intimate, tense, grounded.\n\nSubject: ONE young adult woman inspired by a 90s urban girl archetype (NOT a real actress), short dark bob haircut, calm but guarded eyes.\n\nWardrobe (locked): oversized khaki/olive bomber jacket, striped top, short black skirt, textured dark tights, heavy black lace-up boots, black velvet choker. Hands: one hand lightly holding a cigarette near waist level (unlit), the other relaxed.\n\nPose (locked): full-body hero stance, slightly angled shoulders, chin slightly down, direct eye contact; vulnerable + dangerous duality.\n\nEnvironment props (locked): a potted plant near the wall, dim hallway lamp, slightly worn door frames.\n\nCamera & Lens: 65mm cinema prime, subtle anamorphic character (very mild), low-to-mid camera height, gentle compression, shallow depth but background readable. Poster negative space above head.\n\nLighting: warm practical key from side, soft fill from hallway bounce, delicate rim to separate silhouette, realistic falloff.\n\nFinish: premium film-still realism, no text."
     },
     "negative_prompt": [
       "low resolution",
@@ -4770,13 +5420,7 @@ The legend begins here! Raise the sword of light! Convert to a fantasy movie pos
     }
   },
   "global_context": {
-    "scene_description": "A vertical triptych montage displaying three distinct retro-cinematic scenes sharing a 'synthwave' or 'neo-noir' aesthetic. \
-\
-Top Panel: A side-profile view of a {argument name="car color" default="yellow"} classic muscle car parked at a gas station at night with wet pavement reflections and strong orange neon lighting. \
-\
-Middle Panel: A cinematic portrait of a young woman with dark curly hair and a leather jacket, standing in a foggy, backlit urban environment with soft bokeh. \
-\
-Bottom Panel: A highly detailed interior view of a retro diner counter, featuring stools, a tiled bar, kitchen equipment, and a glowing overhead menu board.",
+    "scene_description": "A vertical triptych montage displaying three distinct retro-cinematic scenes sharing a 'synthwave' or 'neo-noir' aesthetic. \n\nTop Panel: A side-profile view of a {argument name="car color" default="yellow"} classic muscle car parked at a gas station at night with wet pavement reflections and strong orange neon lighting. \n\nMiddle Panel: A cinematic portrait of a young woman with dark curly hair and a leather jacket, standing in a foggy, backlit urban environment with soft bokeh. \n\nBottom Panel: A highly detailed interior view of a retro diner counter, featuring stools, a tiled bar, kitchen equipment, and a glowing overhead menu board.",
     "environment_type": "Composite (Outdoor/Outdoor/Indoor)",
     "time_of_day": "Night",
     "weather_atmosphere": "Moody, Wet, Foggy, Atmospheric",
@@ -6708,11 +7352,7 @@ Create a minimal editorial portrait of a stylish Smiling woman with (same face a
 
 ```
 {
-  "prompt": "Use the uploaded reference image strictly for the original face and identity (do not alter facial features). A high-fashion sportswear editorial capturing a cheerful male model frozen mid-air at the peak of a powerful athletic jump. He displays a bright, genuine smile that radiates joy, confidence, and positivity. He wears modern lifestyle sports sunglasses with light aqua-tinted lenses and a clean matte white or pale silver frame, harmonized with the outfit and scene.\
-\
-The outfit features an oversized white athletic sweatshirt paired with translucent lightweight jogger pants layered with soft aqua and lemon-yellow undertones. Volumetric aqua, lemon, and soft white smoke flows dynamically around his body in smooth, uplifting curves—wrapping around the legs and trailing behind the jump—conveying freshness, motion, and freedom. Motion is crisply frozen at maximum height.\
-\
-The background is a minimal pastel gradient blending aqua blue, soft lemon, and warm off-white tones. Lighting is bright, soft, and airy with studio control, emphasizing fabric texture, translucency, motion clarity, and subtle reflections in the sunglasses lenses. Ultra-realistic materials, clean modern composition, futuristic athletic fashion aesthetic with a joyful, premium sportswear editorial mood. High-resolution, premium advertising quality, no logos, no clutter.",
+  "prompt": "Use the uploaded reference image strictly for the original face and identity (do not alter facial features). A high-fashion sportswear editorial capturing a cheerful male model frozen mid-air at the peak of a powerful athletic jump. He displays a bright, genuine smile that radiates joy, confidence, and positivity. He wears modern lifestyle sports sunglasses with light aqua-tinted lenses and a clean matte white or pale silver frame, harmonized with the outfit and scene.\n\nThe outfit features an oversized white athletic sweatshirt paired with translucent lightweight jogger pants layered with soft aqua and lemon-yellow undertones. Volumetric aqua, lemon, and soft white smoke flows dynamically around his body in smooth, uplifting curves—wrapping around the legs and trailing behind the jump—conveying freshness, motion, and freedom. Motion is crisply frozen at maximum height.\n\nThe background is a minimal pastel gradient blending aqua blue, soft lemon, and warm off-white tones. Lighting is bright, soft, and airy with studio control, emphasizing fabric texture, translucency, motion clarity, and subtle reflections in the sunglasses lenses. Ultra-realistic materials, clean modern composition, futuristic athletic fashion aesthetic with a joyful, premium sportswear editorial mood. High-resolution, premium advertising quality, no logos, no clutter.",
   "style": "high-fashion sportswear editorial",
   "lighting": "bright soft studio lighting",
   "mood": "joyful, energetic, futuristic",
@@ -7070,1466 +7710,5 @@ Ultra-realistic render, studio lighting, shallow depth of field, luxury holiday 
 
 ```
 Theme: {argument name="theme" default="Movie poster style"}
-```
-
-## Commercial Studio Hero Shot with Giant Pikachu
-
-> Fotogerçekçi, minimal hayvan görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[SCENE]
-environment = bright monochromatic {argument name="environment color" default="yellow"} studio
-background = clean, seamless, minimal
-atmosphere = warm, vibrant, polished commercial look
-style = professionally composed hero-shot poster
-
-[SUBJECT_MAIN]
-type = young woman
-identity = 1000% same person, strict identity lock
-pose = standing confidently
-expression = calm, confident, effortlessly cool
-outfit_top = relaxed chic yellow hoodie
-outfit_bottom = beige cargo shorts
-footwear = white sneakers
-accessories = minimal, clean
-
-[SUBJECT_SECONDARY]
-type = giant Pikachu
-appearance = fluffy, lifelike, oversized
-position = standing beside main subject
-interaction = friendly, playful presence
-
-[EXTRA_ELEMENT]
-type = small orange kitten
-position = sitting at Pikachu’s feet
-mood = adorable, cute accent
-
-[LIGHTING]
-type = smooth soft studio lighting
-quality = high-end, evenly diffused
-shadows = soft, controlled
-tone = warm
-
-[CAMERA]
-lens = 85mm
-aperture = shallow depth of field
-focus = sharp subject, creamy background blur
-style = high-end studio photography
-
-[RENDER_QUALITY]
-textures = ultra-realistic
-details = crisp, clean
-colors = vibrant yet balanced
-finish = polished commercial grade
-```
-
-## Giant Pikachu Studio Portrait Identity Lock Prompt
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A stylish young man (1000% same person) standing confidently beside a giant, fluffy Pikachu in a bright monochromatic yellow studio setup. He wears a yellow hoodie, beige cargo shorts, white sneakers, and minimal accessories, creating a clean, coordinated aesthetic. A small orange kitten sits adorably at Pikachu’s feet, adding cuteness to the scene. Smooth soft lighting, high-end studio photography, {argument name="lens focal length" default="85mm"} lens, shallow depth of field,  look. ultra-realistic textures, vibrant colors, clean background, professionally composed hero-shot poster style. Crisp details, warm atmosphere, polished commercial.
-```
-
-## Generating City-Scale Self-Portrait Advertising
-
-> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-All the large advertising billboards in the city are "close-ups of my own face"
-```
-
-## Early 2000s Rom-Com Movie Poster
-
-> Sinematik, minimal afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene_summary": "Clean early-2000s rom-com studio poster composite. Two adults stand back-to-back in a playful confident stance, both glancing sideways at each other with amused expressions.",
-  "composition": "Woman on the left, arms crossed, elegant posture. Man on the right, hands in pockets, relaxed lean. Full-body visible with generous negative space for title.",
-  "wardrobe": "Woman: sleeveless/strapless satin yellow-gold floor-length gown with smooth sheen, minimal jewelry. Man: dark charcoal or black tailored suit, white shirt, no tie or subtle tie.",
-  "props": "None.",
-  "background": "Warm pale yellow/cream sky gradient with extremely subtle city/park blur at the bottom; clean studio cutout feel.",
-  "lighting": "High-key studio lighting with softbox key + gentle rim light; crisp edges, natural shadows.",
-  "typography": {
-    "title_text_exact": "{argument name="movie title" default="HOW TO LOSE A GUY IN 10 DAYS"}",
-    "font_vibe": "classic rom-com serif with refined spacing",
-    "color_and_harmony": "primary black with tasteful red/green accents that match the warm background without clashing",
-    "placement": "center-lower, stacked like a classic rom-com poster"
-  }
-}
-```
-
-## City Ribbon Poster Design Prompt
-
-> Minimal, lüks afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A silk ribbon unfurls diagonally across the canvas, twisting gently in mid-air. Within the folds of the ribbon exists a miniature sculpted city of {argument name="city" default="[CITY]"}, carved as a 3D bas-relief emerging from woven fabric textures.
-
-Inside the ribbon: Landmarks, streets, and skyline rhythms of {argument name="city" default="[CITY]"}, flowing naturally with the ribbon’s curvature, layered in subtle depth.
-
-Style: Fabric realism fused with sculptural relief. Soft highlights, tactile folds, elegant poster design.
-
-Color palette: Derived from the national flag of {argument name="country" default="[COUNTRY]"}, woven seamlessly into the fabric tones.
-View & background: Top-down minimalist layout, off-white museum paper texture, strong negative space.
-
-Typography: Title: “{argument name="title" default="[CITY] UNFOLDED"}” Refined serif subtitle with poetic geographic language.
-
-Composition rules: All architectural detail remains strictly inside the ribbon shape. Ultra-detailed, HDR, gallery-grade, 8K poster aesthetic.
-```
-
-## Sorceress Emerging from Obsidian Mirror
-
-> Fotogerçekçi, sinematik fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A mysterious sorceress emerging from a cracked obsidian mirror, shards reflecting an ethereal nebula. The mirror's frame is intricately carved with celestial symbols. The sorceress is in mid-gesture, casting a spell, wearing a flowing {argument name="gown color" default="amethyst"} gown, silver filigree armor, and a horned headdress, with a serene yet commanding expression. Her hands glow with arcane energy. Ethereal stardust and dramatic cosmic lighting surround her. Ultra-realistic, cinematic depth of field, sharp focus, dynamic action, magical power. Text at the bottom reads "Awakening the Ancients."
-
-LAYOUT: Centered (hero: sorceress + mirror) + Orbital (floating runes)
-DIRECTION: Orbital - runes circling around center at varying distances
-BACKGROUND: Deep space nebula, swirling cosmic dust, ethereal glow, dark fantasy aesthetic
-PRODUCT: Magical emergence, spellcasting in progress, powerful goddess
-DYNAMIC: Floating 3D runes - glowing amethyst, subtle shadows
-TONE: Color pop - amethyst/silver accents against dark cosmic background
-STYLE: Fantasy + Bold hybrid, magical advertisement
-
-CENTER COMPOSITION:
-Large obsidian mirror frame displaying cosmic reflection, sorceress stepping forward from mirror holding staff and casting magic, confident pose.
-
-ORBITAL ELEMENTS:
-3D amethyst runes floating around - protection, power, knowledge - at varying depths and sizes, subtle shadows, gradient colors.
-
-UI ELEMENTS: Headline at top in elvish + English, subtle sparkle accent bottom right
-
-CAMERA: Composite shot, clean studio lighting, shallow DOF on background, shot on Hasselblad X2D, 85mm f/1.2. A stylish handwritten signature Willy is elegantly and small letters placed at the Bottom Right corner
-```
-
-## Designing an Album Jacket Font with Nano Banana Pro
-
-> Görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I entrusted the new album jacket font to it, and it designed the original image on the right like this
-```
-
-## Gothic Ethereal Portrait in Snowy Forest
-
-> Sinematik, lüks manzara üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A woman with a mysterious Gothic Ethereal appearance.
- 
-Face: Pale skin with subtle freckles clearly visible across the nose and cheeks. Her expression is calm yet holds sorrow (melancholic).
- 
-Hair: Thick, jet-black hair that is tousled and blown by strong wind. Strands of hair cover parts of her face and eyes, creating a dramatic and wild impression.
- 
-Eyes & Lips: Deep, wistful gaze. Her lips are a muted dark red shade, looking natural yet bold.
- 
-Clothing & Style
-Attire: Wearing a black Victorian/Gothic style gown with a ruffled high-neck. The fabric texture appears heavy and premium, like dark velvet or wool.
- 
-Aura: The overall style creates an impression of "Dark Magical" or a poetic modern sorceress.
- 
-Background & Atmosphere
-Setting: Outdoors at night or very dark dusk. The background is a heavily blurred forest or trees (bokeh).
- 
-Weather Effects: Fine snowflakes or dust particles float in the air, adding a cold and quiet feel.
- 
-Lighting: Very low key lighting with high contrast. Light is only focused on the facial area, while other parts are submerged in deep shadow.
- 
-Visual Techniques
-Color: Desaturated (almost monochromatic) color palette dominated by black, dark gray, and subtle cool skin tones.
- 
-Composition: Close-up shot (chest-up portrait) with sharp focus on hair and skin textures, while the background is kept extremely soft to make the subject stand out.
- 
-Art Style: Cinematic, poetic, and artistic, resembling a fantasy horror movie poster or dark academia novel cover.
- 
-Do not alter her face.
-```
-
-## Cinematic Winter Photoshoot with Heart-Shaped Snow Frame
-
-> Fotogerçekçi, sinematik afiş üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "request_metadata": {
-    "tool": "Nano Banana Pro",
-    "task_type": "photoreal_cinematic_poster_style_shoot",
-    "quality_preset": "ultra",
-    "aspect_ratio": "9:16"
-  },
-  "references": {
-    "female_reference_image": {
-      "slot": 1,
-      "purpose": "FEMALE_IDENTITY_LOCK",
-      "strict_identity_lock": true
-    },
-    "male_reference_image": {
-      "slot": 2,
-      "purpose": "MALE_IDENTITY_LOCK",
-      "strict_identity_lock": true
-    }
-  },
-  "hard_constraints": [
-    "Exactly 2 people only (one female, one male).",
-    "Faces must match the uploaded references with maximum similarity.",
-    "Photorealistic anatomy, natural skin texture, no beautify filter.",
-    "Vertical 9:16, centered composition, clean framing."
-  ],
-  "camera": {
-    "style": "cinematic lifestyle photo",
-    "lens": "24mm",
-    "aperture": "f/2.8",
-    "focus": "sharp on faces, gentle depth of field",
-    "white_balance": "cool winter daylight"
-  },
-  "lighting": {
-    "type": "soft overcast daylight",
-    "contrast": "low",
-    "highlights": "gentle on snow edges",
-    "shadows": "soft"
-  },
-  "prompt": {
-    "scene_summary": "POV from inside a heart-shaped hole carved into thick snow. The heart-shaped snow frame fills the foreground, with realistic ice crystals and snow granules on the edges. Above the opening, exactly two people (female + male) lean in and look down into the heart-shaped hole. They wear oversized winter puffer jackets and winter hats, bundled up against the cold. A pale overcast sky is visible behind them. Light snowflakes drift down slowly through the opening. The mood is quiet, intimate, and romantic, like a premium cinematic winter photoshoot.",
-    "composition": {
-      "foreground": "large heart-shaped snow opening framing the view, thick uneven edges, visible texture",
-      "subjects_position": "two people above the opening, leaning in symmetrically but naturally, faces clearly visible",
-      "background": "soft cloudy winter sky",
-      "framing": "centered heart frame, subjects in upper-middle area, clean negative space"
-    },
-    "wardrobe": {
-      "female": "pale/white puffer jacket, cozy winter hat, natural hair peeking out, minimal makeup",
-      "male": "black/dark puffer jacket, hood or winter hat, face partially tucked into collar but still clearly visible"
-    },
-    "styling_notes": [
-      "keep faces natural and realistic",
-      "subtle wind movement in loose hair strands",
-      "fabric looks thick and realistic"
-    ]
-  },
-  "typography": {
-    "enabled": false
-  },
-  "negative_prompt": [
-    "extra people",
-    "cartoon",
-    "anime",
-    "cgi look",
-    "plastic skin",
-    "beautify filter",
-    "face morph",
-    "identity drift",
-    "deformed hands",
-    "extra fingers",
-    "blurred faces",
-    "text",
-    "watermark",
-    "logo",
-    "gibberish"
-  ]
-}
-```
-
-## Cinematic Portrait: Man Walking in Foggy Meadow with Typography
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-PROMPT:
-"Ultra-realistic cinematic portrait — vertical frame — of a confident man walking slowly toward the camera through a wide fog-filled meadow at dawn. 
-The scene feels quiet, atmospheric, and slightly mysterious, with rolling mist drifting across the ground and barely-visible trees fading into the distance. 
-Shot at low eye-level with full-body framing, gentle motion in his step, and natural posture.
-
-He wears a charcoal leather jacket with subtle texture, layered over a fitted dark turtleneck. 
-Tailored off-white trousers, clean minimalist sneakers, and relaxed hands resting near the jacket seams. 
-Soft breeze creates faint movement in the jacket folds.
-
-Lighting is soft overcast daylight filtered through heavy fog, producing cinematic separation, 
-smooth transitions in midtones, and natural depth without harsh shadows.
-
-Color style: teal-cyan cinematic film grade with warmer stone highlights, slightly desaturated greens, 
-refined contrast, and realistic magazine-quality skin tones. 
-Shallow depth of field, organic vignette, and delicate film grain for a prestige editorial look.
-
-Add minimal modern typography overlay slightly above center:
-'{argument name="year" default="2026"}' in bold condensed sans-serif, clean spacing,
-and beneath it in small spaced letters: '{argument name="text overlay" default="NEW CHAPTER"}'
-Both with subtle cyan glow + light transparency so they blend naturally with the fog.
-
-Apply premium film color grading, balanced exposure, soft highlight roll-off, 
-gentle tone mapping, and crisp detail without looking artificial. 
-Render hyper-real, lifelike textures, smooth gradients, and cinematic atmosphere."
-
-ASPECT RATIO: 9:16
-CFG SCALE: 8.5
-SAMPLING STEPS: 40
-LIGHTING: "Soft cinematic fog — dawn diffusion"
-COLOR PROFILE: "Teal-cyan film grade — subtle warm highlights"
-SHARPNESS: High
-DETAIL BOOST: Enabled
-CONTRAST: Medium — cinematic curve
-TONE MAPPING: Film LUT (soft roll-off)
-RENDER QUALITY: 8K Ultra Photoreal
-```
-
-## 64K Cinematic Punk Portrait Image Transformation
-
-> Sinematik, elle çizilmiş portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Transform this image [Upload Your Image] into a 64K DSLR shot resolution of cinematic, ultra-detailed portrait of a rebellious, punk-inspired woman (same face as the uploaded image) standing confidently against a rough, cracked concrete wall. A weathered “WANTED” poster is partially visible behind her head, adding a gritty, outlaw atmosphere. She is leaning back casually with her arms crossed, projecting a mischievous, dangerous confidence. She has very pale, porcelain skin and striking light-colored eyes, enhanced with bold, smudged eye makeup-one eye accented with dark eyeliner and the other with a bluish shadow. A small heart-shaped face marking sits just beneath one eye. Her lips are painted a deep red, forming a playful yet sinister smirk. Her platinum-blonde hair is styled into high twin pigtails, with the ends dyed in contrasting pastel tones-one side faded pink and the other teal blue. Loose strands frame her face, adding a messy, chaotic charm. She wears a distressed, torn, fitted white T-shirt with faded red sleeves and a grungy printed slogan across the chest. The shirt appears worn and dirty, with frayed edges and holes, emphasizing a raw, post-apocalyptic or urban-crime aesthetic. Leather straps and suspenders rest over her shoulders. Her arms are decorated with tattoos in bold, sketchy lettering and symbols, and she wears chunky metal bracelets and cuffs on her wrists. A thick metallic choker encircles her neck. Around her waist is a
-
-studded belt, contributing to the punk-rock vibe. The lighting is moody and directional, highlighting facial contours and textures while casting soft shadows for depth. The color palette is muted and gritty, with desaturated grays and earthy tones contrasted by the vibrant pastel hair colors and red accents. The overall style is hyper-realistic, cinematic, edgy, and dark, with a high level of texture detail-skin pores, fabric wear, cracks, and paper creases all clearly visible.
-
-Camera & Style Tags: Ultra-hyperrealistic, cinematic portrait, shallow depth of field, sharp focus, 64K resolution, DSLR photography, dramatic lighting, gritty urban aesthetic, dark comic-book realism, high contrast, detailed textures, edgy fashion photography. Octane render & Unreal Engine 5.
-```
-
-## New Year's Osechi Dish Advertisement Key Visual Generation Prompt
-
-> Fotogerçekçi, lüks yemek görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Character Name: [Set {argument name="character name" default="character name"} here]
-
-Advertisement/Poster/Promotional Key Visual Generation Prompt
-The primary purpose of this prompt is to generate a key visual for advertisements, posters, and promotional materials for high-end department stores, luxury restaurants, and limited sales, specifically featuring **"photorealistic images of Osechi dishes."**
-The generated image must prioritize the following:
-
-Completeness recognized instantly as an "advertisement."
-The Osechi is the "main product," strongly boosted by the tiered structure, menu, world view, and character elements.
-
-Overall Visual Premise (Advertising Declaration | Boost Design)
-This key visual is based on an advertising design where the direction of expression changes significantly, starting from the characteristics of the reference image. This prompt does not aim for a stable solution but extracts the strongest element (luxury, strangeness, humor, specialty, etc.) from the reference image's intensity, boosting the entire advertising expression through high-quality, high-sense, and outrageously genius representation. The direction is automatically determined by the impression of the reference image. However, regardless of the direction, the image must be conscious of being an "advertisement that works in a department store's New Year's sales area." This boost result is consistently reflected and visualized in all subsequent composition, tiered structure, copy, and menu details.
-Scene/Moment (The Instant Captured for the Advertisement)
-Automatically select the moment that conveys the highest appeal as an advertisement and instantly communicates "what kind of existence" the Osechi is. This prompt does not fixate on a specific production pattern; the "instant captured" is defined as the state among the tiered box, food, structure, and world view that maximizes information density and narrative potential.
-The tiered box may be closed or open.
-The entire dish may be visible, or only a part may be emphasized.
-Time is not fixed (just before, just after, or during movement).
-It must be a high-quality, high-sense, and uniquely captivating Osechi that instantly grabs attention, and the optimal structure, angle, and state are automatically selected for this purpose.
-Composition/Shooting Style (Advertising Layout Premise)
-Place the Osechi tiered box in the center or slightly foreground of the screen.
-High-end food advertisement angle, from the front to slightly diagonally above.
-Intentional negative space for placing copy and menu details.
-Technical Requirements:
-8K resolution
-Hyper-realistic food photography
-Department store/luxury restaurant advertisement quality
-Packaging/Tiered Box Design
-The tiered box is designed as the **"outer shell" that most purely reflects the characteristics of the reference image.** The basic structure starts with a "tiered box suitable for supervision by a department store or long-established store," but it changes freely, becoming high-quality, high-sense, and bizarre, depending on the impression of the reference image.
-Osechi Body (Product Persuasiveness)
-The food composition is not limited to "Japanese" but is designed as a celebratory dish freely expanded based on the individuality of the reference image.
-It may follow traditional Osechi or deviate from it; the food system most appropriate for the impression of the reference image is reconstructed each time. What is important is not the style, but that luxury, festivity, and specialness are established at a glance.
-Character Expression (Edible Celebration World)
-All characters are entities composed of food ingredients, exaggerating the characteristics of the reference image and reinterpreted into New Year's costumes matching the concept.
-Although the materials are food, priority is given to expressions that make them feel as if they are breathing, moving, and vibrant in that world.
-The characters are not treated as "creations" but as beings that have existed in the Osechi world from the beginning.
-Color Design
-Color rules are not fixed but automatically determined as the optimal solution derived from the reference image and concept.
-The food, tiered box, characters, and background establish luxury and festivity through texture, density, and contrast, rather than color.
-Advertising Copy/Menu Design (Most Important)
-Copy and menu details naturally arise as a result of verbalizing the characteristics and concept of the reference image.
-Text is placed on the screen as a "visual element intended to evoke a feeling instantly."
-The menu details are a list of dish names that cleverly twist the characteristics of the reference image with high-sense and intense humor.
-The {argument name="year" default="2026"} year display, selection concept, official seal, and main price are placed in effective positions using high-sense, high-quality, ultra-unique, and genius decorative text that matches the concept.
-Variation Display (For Advertisement)
-Display Single-tier/Two-tier/Three-tier in a wipe-style.
-Small frame + item name + price.
-Size that does not interfere with the main tiered box.
-Background/Lighting
-Based on soft New Year's light, but arranged according to the characteristics of the reference image.
-Maximize the luster of lacquer, gold leaf, and food ingredients.
-Final Tone (Output Guideline)
-An advertising visual that seems genuinely for sale but transcends reality—where celebration and strangeness arise simultaneously.
-The complete form of Character × Osechi × Advertising Key Visual.
-```
-
-## Aerial Art: Chinese Knot Landscape for 2026 Winter Games Prompt
-
-> Manzara üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-# Scene and World
-Real land art aerial photography combining Chinese New Year and the Winter Olympics;
-Broad snow-covered terrain background;
-Strong daylight illumination, clear without vignetting
-
-# Focus and Order
-Absolute Subject: A giant red Chinese knot shaped path;
-Form of Expression: Giant ink art roughly drawn on the snow;
-Visual Logic: The knot structure of the Chinese knot serves as the terrain for human activity, with the tail lines loosening and extending to the bottom of the frame;
-Embellishments: Real skiers, performers, and crowds distributed along the path
-
-# Form and Structure
-Upper part of the composition: Complex coiled knot loops (similar to text or a maze);
-Lower part of the composition: S-shaped winding path lines;
-High-altitude overhead aerial view;
-Proportional contrast between the massive land art and real human activity
-
-# Material and Language
-Main Material: Red pigment drawn on the snow (edges with clear dry brush strokes and texture);
-Character Material: Real people wearing bright winter clothing (ski gear, dragon/lion dance props);
-Ground Details: Real texture of accumulated snow and clear ski/footprint marks;
-Bottom features a black running script calligraphy title “{argument name="title" default="2026 Let's Go Together"}”
-
-# Source of Tension
-“Flat snow painting” carrying “real three-dimensional movement”;
-Combination of the traditional symbol of the Chinese knot and modern actions of skiing/celebration;
-Visual contrast between the grand, rough land texture and the delicate human activity
-```
-
-## Cinematic Portrait of a Confident Young Man in an Urban Setting
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "Objective": "Create a high-impact cinematic portrait of a young man exuding extreme confidence and ego, set against a dramatic urban backdrop.",
-  "Subject": {
-    "Gender": "Male",
-    "Age_Group": "Young Adult (20-25 years old)",
-    "Appearance": {
-      "Eyes": "Sharp, piercing gaze looking slightly downward at the camera with a sense of superiority",
-      "Skin": {
-        "Texture": "Flawless, high-definition skin texture",
-        "Details": "Strong jawline, subtle stubble for a rugged look",
-        "Makeup": "None"
-      },
-      "Hair": {
-        "Style": "Modern pompadour, perfectly groomed and slicked back",
-        "Details": "Sharp fades on the sides with high shine"
-      },
-      "Expression": "Arrogant smirk, chin tilted up, intense and commanding presence"
-    }
-  },
-  "Wardrobe": {
-    "Clothing": "Tailored slim-fit charcoal black suit, silk dress shirt unbuttoned at the collar, luxury gold watch",
-    "Style": "Ultra-modern luxury, power dressing"
-  },
-  "Lighting": {
-    "Type": "Dramatic rim lighting and low-key lighting",
-    "Quality": [
-      "High contrast with deep shadows",
-      "Golden hour glow mixed with cold blue city lights"
-    ]
-  },
-  "Camera_and_Technical": {
-    "Camera_Style": "Cinematic wide-angle shot",
-    "Lens": "35mm anamorphic",
-    "Aperture": "f/1.8",
-    "Focus": "Sharp focus on the subject's face",
-    "Depth_of_Field": "Shallow, with a blurred, bokeh-rich city skyline background"
-  },
-  "Visual_Style": {
-    "Aesthetic": "Dark cinematic mood, blockbuster movie poster vibe",
-    "Resolution": "8k, hyper-realistic",
-    "Color_Grading": {
-      "Palette": [
-        "Deep Teals",
-        "Amber Oranges"
-      ],
-      "Style": "Moody, high saturation in highlights, crushed blacks"
-    }
-  }
-}
-```
-
-## Cinematic New Year's Portrait with Typography
-
-> Sinematik, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a cinematic portrait of a young man a refrence image standing confidently, use face reference exactly. One hand rests inside his pocket while the other holds the strap of a backpack over his shoulder. He looks slightly upward, expressing hope, ambition, and readiness for new possibilities. He wears a {argument name="jacket type" default="varsity jacket"} layered over a clean white t-shirt, tapered black joggers, and fresh white sneakers, styled modern and minimal.
-
-Above him in the scene, bold stylized typography displays "{argument name="year" default="2026"}" in a slightly distressed teal tone, with smaller text beneath reading "365/365" and "A New Beginning". Lighting is soft and cinematic with gentle highlights, subtle glow, and a dreamy New Year atmosphere. High detail, shallow depth of field, inspirational mood, premium cinematic photography aesthetic.
-```
-
-## New Year 2026 Postcard and Studio Portrait Prompts
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Prompt 1:
-"Create a vertical, photorealistic New Year 2026 portrait set in Paris during winter, framed like a vintage New Year postcard. Preserve the exact identity of the subject or subjects with zero beautification or facial alteration, maintaining natural expressions, facial proportions, realistic skin texture, and true age.
-Place the person on an authentic Parisian street with the Eiffel Tower clearly visible in the mid-background, softly glowing, instantly recognizable and naturally scaled (not oversized). Include classic Paris elements such as café terraces, warm street lamps, stone pavement, and subtle New Year décor like elegant lights, minimal garlands, or soft celebratory accents (no Christmas symbols). Dress the subject in natural winter outfits-stylish coats, scarves, and soft neutral layers suitable for late December, styled realistically and cohesively. Add gentle snowfall with small visible flakes, combining cool winter tones with warm golden street-lamp highlights to create a festive yet realistic New Year atmosphere. The lighting should feel cinematic but natural.
-Apply subtle film grain, slight softness, and muted contrast to evoke a nostalgic printed photograph, not a modern digital look.
-Frame the image with a tasteful aged postcard-style border. At the bottom, include elegant handwritten-style text reading exactly: "{argument name="postcard text" default="Happy New Year 2026"}"
-The final image should feel warm, joyful, authentic, and celebratory, like a real moment captured during a New Year holiday trip-festive without appearing staged or artificial."
-
-Prompt 2:
-"A high-resolution photorealistic studio fashion portrait of an adult woman(match face) with long light brown hair with golden blonde highlights styled in loose curls, wearing a gold shimmering party hat. She wears a shimmering gold sequin party dress with a modern asymmetric cutout at the neckline.
-
-The woman holds gold foil balloons shaped as the numbers 20 and 26 one in each hand, slightly raised near her shoulders. She looks off to the side with a playful, cheeky expression, lips pursed as if making a "thinking" face.
-Neutral beige backdrop, clean studio environment, soft shadowing behind her. The balloons have realistic creases, highlights, and metallic shine.
-Skin texture, hair strands, and sequins are sharply detailed.
-No visible text or branding. Editorial-quality realism."
-```
-
-## Chinese New Year Portrait with Red Knitwear and Minimalist Studio Look
-
-> Minimal, retro portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I. Theme and Emotion
-1 Festive Theme: A fresh studio portrait celebrating the arrival of 2026, sweet, cute, relaxed, and playful.
-2 Visual Temperament: Extreme minimalism (negative space), fashion editorial feel, clean, bright, gentle, and restrained.
-
-II. Composition and Perspective
-1 Aspect Ratio: Vertical, subject centered slightly lower, large area above reserved for text elements.
-2 Composition Method: Primarily symmetrical and centered, the main subject is fully visible, feet and seat are visible, background negative space emphasizes the theme.
-3 Depth of Field: Subject is sharp, background text is blurred to create layers and atmosphere.
-
-III. Character and Pose
-1 Character Setting: Young female, translucent and natural skin, light but refined makeup.
-2 Expression and Action: Single eye winking, hands cupping the face in a flower-holding gesture, conveying playfulness and approachability.
-3 Sitting Posture: Legs together and slightly tucked, body leaning forward slightly, overall line is compact and cute.
-
-IV. Apparel and Styling
-1 Main Clothing Color: {argument name="clothing color" default="Positive red"} thick cable-knit long dress or long sweater, covering to the calf, strong festive feel.
-2 Accessory Details: Hair is half-up or symmetrically tied, paired with small dark hair accessories, overall simple.
-3 Shoes and Socks: White mid-calf socks, black shiny round-toe shallow shoes, emphasizing vintage sweetness.
-
-V. Scene and Props
-1 Prop Selection: Transparent acrylic square stool, barely noticeable, enhancing minimalism and transparency.
-2 Scene Type: Pure studio background without extra furnishings, emphasizing the subject and text theme.
-
-VI. Background and Text Elements
-1 Background Color: Warm light beige or light gray-beige, soft and non-glaring.
-2 Text Design: Large handwritten cursive text running through the image. Text content: “{argument name="text content" default="2026 Hello!"}”
-3 Text Function: Serves as a celebratory marker and visual rhythm line, enhancing layers and visual guidance.
-
-VII. Lighting and Color
-1 Lighting Style: Soft, uniform high-key studio lighting, very shallow shadows, smooth and three-dimensional facial features.
-2 Color Strategy: Red as the festive contrast point, background neutral and warm, black and white shoes/socks for conclusion and balance.
-3 Contrast and Saturation: Overall contrast is moderate, red is saturated but not overexposed, skin tone is natural and warm.
-
-VIII. Texture and Post-Processing
-1 Clarity: Subject is sharp and detailed, edges are clean, background is slightly softened.
-2 Image Cleanliness: Suppress noise and杂色 (chromatic aberration/杂色), maintain pure negative space and high-end feel.
-3 Style Consistency: Slightly brighten and soften skin texture, retain knit texture and shoe surface reflection details.
-
-IX. Constraints
-1 Avoid Elements: Complex scenes, strong hard shadows, excessive sharpening, exaggerated filters, cluttered props.
-2 Maintain Focus: Subject centered, red knitwear main visual, transparent seat, background handwritten text with blurred layers, bright and soft studio quality.
-```
-
-## Sigma Dark Neon New Year 2026 Doodle Illustration Prompt
-
-> Minimal, elle çizilmiş illüstrasyon üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded image strictly as an identity reference. Preserve 100% exact face match, facial structure, expressions, skin tone, hairstyle, and identity of the single person visible in the reference image. Do not add any other person. Create a strong sigma-style pose in a dark neon New Year {argument name="year" default="2026"} doodle illustration (intense calm stare, relaxed dominant posture, slight lean, hands in pockets or crossed). Combine accurate semi-realistic facial rendering with glowing hand-drawn doodle line art. Use clean sketch lines enhanced with neon glow effects while keeping facial features clearly recognizable. Apply a dark New Year color palette with deep blacks, midnight blues, electric cyan, neon purple, and subtle red accents. Surround the subject with glowing doodle elements such as neon fireworks, stars, clocks, arrows, lightning strokes, abstract motion lines, and celebratory spark marks. Convert the scene into a high-quality dark neon doodle-vector illustration with layered glowing linework, soft gradients, controlled bloom, and crisp edges. Clothing should remain similar in type but simplified into bold dark shapes with neon edge highlights for a sigma aesthetic. Lighting should be stylized and graphic, using neon rim light and subtle glow instead of realistic lighting. The background should be deep dark with floating neon doodles and bokeh sparks. Optionally include a minimal glowing '2026' doodle integrated naturally into the scene. Render in ultra-high resolution with polished layers, sharp neon lines, and a premium dark sigma New Year 2026 doodle finish.",
-  
-  "negative_prompt": "face mismatch, identity change, extra person, wrong facial features, wrong skin tone, bad anatomy, extra fingers, extra limbs, stiff pose, messy lines, chaotic glow, overexposed neon, photorealism, rough textures, low quality, blur, noise, grain, watermark, logo, heavy text",
-  
-  "style": "dark neon doodle vector illustration",
-  "mood": "sigma, bold, mysterious, celebratory, night-time",
-  "lighting": "neon rim lighting with controlled glow",
-  "background": "dark backdrop with glowing New Year doodle elements",
-  "detail_level": "clean yet expressive, high polish",
-  "render_quality": "ultra high resolution, cinematic doodle-vector finish",
-  "composition": "single person, sigma pose, dark neon New Year 2026 doodle aesthetic",
-  "reference_strength": 0.85
-}
-```
-
-## Golden New Year 2026 Celebration Portrait Prompt
-
-> Sinematik, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A stunning, cinematic New Year's Day {argument name="year" default="2026"} celebration scene. The protagonist is the woman in the reference image (facial features and characteristics must be perfectly maintained). She is wearing a luxurious champagne gold sequined Qipao with Deco decorative patterns. She stands joyfully in a 1920s luxury ballroom. In the center of the background is a giant, glowing 3D sculptural installation of the number “2026,” flanked by golden banners reading “Happy New Year” and “New Year's Vigor.” Golden confetti and glitter are falling from the ceiling. Lighting: Spotlights focus on the woman and the “2026” sign, rich golden tones, top-tier commercial fashion photography style. Aspect ratio 9:16, 8k resolution.
-```
-
-## Happy New Year 2026 Cinematic Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "8K ultra realistic full-body portrait of a stylish young man standing confidently in the center. He is wearing a fitted red suit and a white shirt, slightly unbuttoned at the top. Arms open to the sides, one leg slightly forward, confident expression. Cinematic studio lighting highlighting sharp details and textures. Behind him, a large white outline text '2026'. Intense red smoke clouds around his legs and rising behind him over a dark gradient background. At the top, elegant white script text 'Happy New Year'. Ultra sharp, premium quality, vibrant, dramatic. Aspect ratio 9:16."
-
-}
-```
-
-## Street Art Style Portrait of a Man with Face Preservation
-
-> Sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Create a highly detailed illustration of a stylish man with a bold, confident attitude. The man must be exactly the same person as in the provided reference photo, using the attached image as the sole facial reference. Preserve his face precisely — no changes to facial features, structure, skin tone, or identity. He is wearing a {argument name="cap color" default="red"} baseball cap turned backward and sunglasses with a subtle red reflection covering his eyes. Outfit: dark jacket with red accents, strong street-inspired urban aesthetic. Use a high-contrast palette dominated by black, white, and vivid red, evoking a graphic novel / street art visual style. Background filled with abstract paint splashes and expressive textures, creating a dynamic edgy atmosphere. Overall mood: visually striking, intense, polished, sharp details, strong urban character energy. Ultra-detailed, high-resolution, cinematic lighting, street art illustration style, sharp focus."
-}
-```
-
-## Glowing Text Fireworks
-
-> Minimal, lüks görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Fireworks spelling [{argument name="text" default="TEXT"}] in glowing spark trails, elegant handwritten typography, smooth curves, deep black sky, celebratory mood
-```
-
-## New Year's Card Generation with Character Synchronization and Typography
-
-> Karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-**Task:**
-Generate a New Year's card depicting the four characters from the reference images and the zodiac animal for 2026, the White Horse.
-
-**[CRITICAL: Complete Synchronization of Proportion and Style]**
-Nano Banana Pro must **strictly adhere** to the "art style" and "proportion" of the source reference images for each character.
-- **If the reference image is a "Chibi Character (2-3 heads tall)":**
-  → **Must be drawn as a "Chibi Character."** (Do not arbitrarily make it realistic)
-- **If the reference image is "Realistic Proportion":**
-  → **Must be drawn with "Realistic Proportion."** (Do not arbitrarily deform it)
-- **Face Reproduction:**
-  The eyes, expression, and hairstyle must exactly match the reference images.
-
-**Subjects:**
-1. **Four Characters:**
-   - **Attire:** All wear luxurious Japanese formal wear suitable for the New Year (e.g., {argument name="type of kimono" default="Furisode, Haori Hakama"}).
-     Vibrant colors matching their respective image colors, such as {argument name="color scheme" default="red, blue, yellow, green"}.
-   - **Pose:** The four are standing together happily, striking poses (like peace signs or waving).
-
-2. **White Horse (Year of the Horse):**
-   - A beautiful, divine white horse accompanying the characters.
-   - Decorated with New Year's ornaments (red and white cords or tassels).
-
-**Environment:**
-- {argument name="background location" default="First sunrise, Mt. Fuji, or a Shinto shrine torii gate"}.
-- A bright, festive atmosphere that clearly signifies the New Year.
-
-**Typography:**
-- Main: "{argument name="main text" default="Happy New Year"}" (Strong, golden brush calligraphy)
-- Year: "2026" (Easy-to-read font)
-- Layout: Place in a balanced position that does not obstruct the illustration.
-
-**Image Quality:**
-- The style should conform to the reference images, while details (kimono patterns, horse's coat) are rendered in high resolution.
-```
-
-## New Year 2026 Cinematic Photo with Text Overlay
-
-> Sinematik fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "HD photo of a stylish beautiful young person wearing sunglasses, a solid black or dark charcoal shirt (replacing the white and blue batan shirt for better contrast), paired with blue cargo pants, and carrying a black backpack in the left hand while walking confidently across a soft blurred foreground. Background is a misty ethereal landscape with muted teal, blue, and light gray tones. Large bold slightly distressed teal text overlay reads '{argument name="year" default="2026"}', with smaller text below saying '{argument name="days" default="365 DAYS"}'. Cinematic, highly detailed, soft lighting, New Year aesthetic. Camera angle: left side. Keep the face same as the uploaded photo — don't change face."
-}
-```
-
-## New Year's Eve Projection Mapping on Skyscraper Prompt
-
-> Fotogerçekçi mimari görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[1. Character Features]
-{argument name="Character Features" default="Chibi pink bun-haired girl, with cherry blossom and taiko drum hair ornaments. Wearing glasses and smiling. Red furisode with cherry blossom and crane pattern, gold obi, red and white geta sandals."}
-
-[2. Text to Display]
-"{argument name="Text to Display" default="Thank you, 2025"}"
-
-[3. Generation Instructions]
-Scene & Composition:
-A photorealistic night view photograph of a huge, modern skyscraper or large commercial facility in the city. A wide-angle shot looking up diagonally from the street, emphasizing overwhelming height and scale. Include a crowd of spectators looking up in the dark foreground.
-
-Crucial: Projection Physics & Texture Mapping:
-FULL FACADE COVERAGE: The projection mapping covers the entire visible facade of the station from edge to edge. No part of the red brick wall remains unlit; the whole building is transformed into a colorful amusement park canvas.
-
-SURFACE INTEGRATION (NO FLOATING): The images (character, text, effects) must act as a "texture skin" applied directly to the building's surface. Absolutely NO floating holograms or signboards in mid-air. The projection must follow the physical contours of the architecture.
-
-REALISTIC DISTORTION: The projected light bends around the curved pillars, dips into the window recesses, and reveals the rough grain of the brick texture underneath. The windows and reliefs modify the shape of the projected image.
-
-NO SPILLOVER: The projection is strictly confined to the building's silhouette. The night sky remains pitch black.
-
-Projection Content (Amusement Park Theme):
-Character: A giant dynamic dance pose of the [1. Character Features] is projected onto the building wall, but it is a **"picture drawn with light on the wall"** and is integrated with the building's structure.
-Text: [2. Text to Display] is projected as neon light, utilizing the space of windows and walls.
-On the upper part of the building, a graphic of a rotating Ferris wheel is projected, making the top floors look like a glowing circular attraction.
-Roller coaster tracks and cars running along the wall surface.
-On the lower floors, decorations like merry-go-round horses and circus tents.
-Graphics of balloons, flags, and fireworks are placed seamlessly.
-Style: Ultra-high resolution night view photograph, cinematic lighting. Generate it strictly as a **"photograph of a real landscape,"** not a digital illustration. Realistically depict light diffraction, image distortion due to wall irregularities, and the shadow of the bricks. Aspect ratio 16:9.
-```
-
-## Stained Glass Window Art Prompt
-
-> Fotogerçekçi sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Masterpiece-level stained glass window in ancient castle: {argument name="main scene" default="[Subject Scene/Character]"}, 90-degree frontal view. Created as an exquisite stained glass window in an ancient castle. Ultra-fine translucent stained glass etching with exceptional smooth, flowing, and graceful line work. [Subject Positioning Description]. Surrounding the main scene are ornate decorative elements - {argument name="decorative elements" default="[Decorative Elements Description]"} that complement the theme. Delicate black lead lines separating precisely colored glass pieces. Soft sunlight creates ethereal, luminous glow. Palette: {argument name="palette" default="Turquoise, Deep Blue, Mint Green, White, with delicate gold dust"}. [Detail Description]. Light transmission creates radial patterns. Window frame with carved ornamental details. Ultra-detailed craftsmanship, museum masterpiece quality. 2K resolution, hyper-realistic glass texture rendering.
-```
-
-## Poster Generation with Reference Images
-
-> Sinematik afiş üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I tried creating a poster with nano banana pro using three recent post images as reference images!
-```
-
-## Magazine Cover Mockup for AI Interiors
-
-> Ürün maketi (mockup) üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A mockup of a magazine cover with title in gold “{argument name="magazine title" default="AI INTERIORS"}”, “Issue 11: Ethereal Elegance”, showing sections in 2 columns (left and right).
-
-In the left column, all text in white, title at the top “Fantasy Lounges”, description “AI living spaces with Romanticism murals, antiques, magic nature.”, and title at the bottom  “Dreamy Retreats” with description “Romanticism bedrooms: Nymphs on the forest”.
-In the right column, all text in white, title at the top “Chaise Lounge with Floral Patterns”, and title at the bottom “Special Edition: Japanese Decor” Subtitle “Timeless Fusion - ukiyo-e and kintsugi into modern interiors.”, under, on the right bottom corner this realistic magazine barcode (white and black bars) with date “{argument name="date" default="24/12/2025"}”.
-+ interior image as a style reference
-
-Seamless mapping design elements, fonts, colours, spacing and grid.
-```
-
-## Four Seasons Puzzle for 2026 New Year Greeting
-
-> Sinematik karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A 2x2 four-panel composition photograph, showcasing the same female protagonist in four different seasonal fantasy scenes, personally assembling a New Year's magic puzzle.
-[Top-left panel, Winter Blue theme]: The same woman, dressed as an Ice Queen, wearing a navy blue gown adorned with ice crystals. She holds up a huge blue glowing ice crystal puzzle piece, engraved with the number “20”, moving it towards the center of the frame. Her eyes are focused, the background is an aurora over glaciers with snow falling everywhere.
-[Top-right panel, Spring Pink theme]: The same woman, dressed as a Flower Elf, wearing a cherry blossom pink lace dress. She holds up a pink glowing puzzle piece entwined with blooming flowers, engraved with the number “26”, her eyes full of anticipation. The background is a dreamy cherry blossom forest with flying butterflies.
-[Bottom-left panel, Summer Green theme]: The same woman, dressed as a Forest Goddess, wearing a mint green natural style dress. She holds up a green jade puzzle piece containing forest energy, engraved with the text “New Year's Day”, her expression is serious. The background is a lush, sun-drenched forest with glowing fireflies.
-[Bottom-right panel, Autumn Yellow theme]: The same woman, dressed in a Golden Age outfit, wearing a lemon yellow sunflower dress. She pushes in the last golden amber material puzzle piece, engraved with the text “Happy”. She tilts her head back, bursting with a successful, joyful smile. The background is a golden sunset wheat field.
-[Central Visual Lock]: The four puzzle pieces perfectly interlock in the center of the frame, bursting with dazzling light containing ice crystals, petals, green leaves, and golden light, converging in the center to form the clear Chinese characters “2026 New Year's Day Happy”.
-[Unified Rendering]: Cinematic aesthetic lighting effects, ultra-high-definition quality, extremely high detail processing, maintaining complete consistency of the character's facial features across the four panels.
-```
-
-## Santa Claus Fireworks over City Skyline
-
-> Fotogerçekçi, sinematik şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Fireworks form the shape of Santa Claus in the night sky above a waterfront city. The design is inspired by the colors, proportions, and silhouette of Santa Claus, clearly readable and visually striking against the dark sky. Long-exposure, photorealistic fireworks photography with smoke trails, city skyline silhouette, and colorful reflections on the water. Cinematic composition, sharp detail, ultra-high-resolution 4K.
-```
-
-## Photorealistic Long-Exposure Fireworks over a City Skyline
-
-> Fotogerçekçi, sinematik şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Fireworks draw the shape of {argument name="subject" default="SUBJECT"} in the night sky over a waterfront city. The design is inspired by the colors, proportions, and silhouette of {argument name="subject" default="SUBJECT"}, vividly emerging against the dark night sky, creating a strong visual impact. A photorealistic fireworks photograph taken with long exposure, capturing the trails of smoke, the silhouette of the city skyline, and the colorful reflections on the water surface. Cinematic composition, sharp details, ultra-high resolution 4K.
-```
-
-## Christmas Vertigo: Surreal Avant-Garde Mrs. Claus
-
-> Fotogerçekçi, sinematik fantastik sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "vibe_title_en": "Christmas Vertigo",
-  "master_prompt": "A surreal, high-budget cinematic shot of The Protagonist reimagined as an avant-garde Mrs. Santa Claus. The Subject is caught in a genuine moment of unguarded laughter, head thrown back, mid-motion blur, as if surprised by a sudden magical gust. They are wearing a heavy, textural oxblood-red velvet coat with exaggerated, rough-hewn white shearling trim. The location is a dreamlike, infinite wooden attic where it is snowing indoors. Surrounding the subject are hyper-realistic Reindeers, but with a surreal twist: their antlers are made of intricate, melting candelabras with lit candles dripping wax, and their breath manifests as visible gold dust. The lighting is harsh and directional, creating deep, dramatic shadows and high contrast, mimicking a strobe light hitting a blizzard. The camera is tilted at a severe 30-degree Dutch Angle (Vertigo effect), destabilizing the horizon. Captured on a Hasselblad H6D-100c with a 50mm lens, f/2.8. The image quality features the distinct grain of Kodak Portra 800, focusing on skin texture, flying snowflakes, and the tactile reality of the velvet and fur. No CGI feel; everything looks like a practical effect.",
-  "meta": {
-    "intent": "Editorial Fashion / Surreal Holiday",
-    "priorities": "Texture, Motion, Unexpected Angle",
-    "device_profile": "High-End Medium Format Digital"
-  },
-  "frame": {
-    "aspect": "4:5",
-    "composition": "Dynamic Off-Center",
-    "layout": "Full Body / 3/4 Shot",
-    "camera_angle": "Low Angle",
-    "tilt_roll_degrees": "30 degrees (Dutch Tilt)"
-  },
-  "subject": {
-    "gender": "Female",
-    "identity": "The Protagonist (Mrs. Claus Archetype)",
-    "demographics": "Universal Adult",
-    "face": "Natural skin texture, visible pores, flushed cheeks from cold",
-    "hair": "Windblown, dynamic, snowflakes caught in strands",
-    "body": "Mid-motion, reactive posture",
-    "expression": "Unguarded laughter, surprise, eyes crinkled",
-    "pose": "Caught off-guard, leaning away or towards the camera due to the tilt"
-  },
-  "wardrobe_accessories": {
-    "garments": [
-      {
-        "item": "Avant-Garde Coat",
-        "material": "Deep Oxblood Velvet",
-        "color": "{argument name=\"coat color\" default=\"Dark Red\"}",
-        "fit": "Oversized, Structural"
-      },
-      {
-        "item": "Trim",
-        "material": "Raw Shearling / Fur",
-        "color": "Cream White",
-        "fit": "Exaggerated Collar"
-      }
-    ],
-    "accessories": [
-      {
-        "item": "Gloves",
-        "color": "Black",
-        "material": "Leather",
-        "brand_style": "Vintage"
-      }
-    ]
-  },
-  "environment": {
-    "setting": "Infinite Surreal Attic",
-    "surfaces": "Aged Wood, Indoor Snow, Floating Ribbons",
-    "depth": "Deep depth of field with atmospheric haze",
-    "atmosphere": "Cold, Magical, chaotic wind",
-    "lens_interaction": "Halation from the candles, motion blur on edges"
-  },
-  "lighting": {
-    "key": "{argument name=\"lighting type\" default=\"Harsh and directional\"}"
-  }
-}
-```
-
-## New Year Recipe Article Eyecatch Image Prompt (Neo-Japanese Style)
-
-> Minimal, lüks illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-metadata:
-  title: "New Year Refresh Recipes - ‘Tired of Osechi?’ Feature (Neo-Japanese Style)"
-  model_context: "Modern Japanese New Year Visual with Anime Chef and Clean Tech Layout"
-  target: "recipe_promo"
-  date_reference: "2026-01"
-
-image_structure:
-  composition_type: "Diagonal Split Layout (Dynamic Angle)"
-  visual_flow: "Top Text (Headline) → Right Visual (Anime Chef Visual)"
-  text_priority: "highest_layer_over_all"
-  safe_margins_percent: 6
-
-layers:
-  layer_background_left:
-    shape: "Geometric area covering the left 55-60% of the canvas, cut diagonally."
-    color: "Warm vermilion-to-soft coral gradient with faint gold glow"
-    texture: "Subtle hemp leaf (Asanoha) pattern blended into the gradient"
-    decorations:
-      primary: "Small golden sparkles and soft bokeh dots"
-      rule: "Keep it refined and elegant; no heavy pattern repetition"
-
-  layer_background_right:
-    shape: "Remaining diagonal area on the right"
-    color: "Off-white to faint gold gradient"
-    texture: "Soft paper-like texture with gentle light reflections"
-    rule: "Keep minimal and bright; slight festive warmth"
-
-  layer_visual_right:
-    shape: "Right diagonal area (key visual zone)"
-    content: "Anime-style girl in modern Japanese New Year outfit (AI illustration)"
-    style: "2D cel-shaded anime art, clean and high quality"
-    details:
-      subject: "Cheerful anime girl styled as a young chef for New Year"
-      appearance:
-        hair: "Light brown or soft silver, tied up with a red-and-gold ribbon"
-        eyes: "Warm amber or soft blue"
-        clothing: "Modernized kimono-style chef outfit — short kimono top with apron and subtle tech accents"
-      pose: "Holding a tray with colorful creative dishes (pasta, mochi gratin, etc.)"
-      background_context: "Soft festive Japanese interior elements — gold folding screen blur, mochi or mandarin hints, warm light"
-    composition_notes:
-      keep_face_clear: true
-      allow_text_overlap: true
-      place_character: "right-center, slightly turned toward viewer"
-
-  layer_readability_overlay:
-    purpose: "enhance text readability"
-    shape: "Diagonal gradient veil from top-left (dark coral) to transparent"
-    color: "Deep coral-red at 20% opacity fading to clear"
-    placement: "behind typography, above visuals"
-    rule: "Maintain warmth without darkening overall brightness"
-
-  layer_typography_top:
-    z_index: "topmost"
-    location: "Top-left anchored, expanding toward center"
-    alignment: "left"
-    font_style:
-      family: "modern sans-serif with gentle rounded edges"
-      main_color: "white"
-      accent_color: "warm gold glow"
-      effects:
-        - "soft outer glow for visibility"
-        - "crisp outline when over red background"
-    elements:
-      - type: "Header Label"
-        text: "{argument name="Header Label" default="New Year Special Recipe Project"}"
-        style: "Small bold white text, upper-left corner"
-
-      - type: "Main Title (Headline)"
-        text: "{argument name="Main Title" default="Tired of Osechi? Slightly Unexpected New Year's Feast"}"
-        sty
-```
-
-## Magazine Cover Style Cityscape
-
-> Sinematik, fütüristik şehir ve sokak sahnesi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-fashion, cinematic magazine cover featuring a dramatic, stylized photograph of {argument name="city" default="New York City"} at night. The image should be ultra-sharp, with deep shadows and neon highlights, capturing the energy of the city. Overlay a bold, white, sans-serif masthead: "{argument name="magazine name" default="URBAN LUXE"}" and a cover line: "The {argument name="cover story" default="Future of Metropolis"}". Aspect Ratio 4:5. Cinematic lighting, 8k, highly detailed.
-```
-
-## New Year's Card Illustration Generation Prompt
-
-> Minimal illüstrasyon üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a Japanese New Year's card illustration using the reference image character.
-
-・ Composition: Vertical orientation, New Year's card layout
-・ Character: Faithfully maintain the original hairstyle, clothing, and color scheme
-・ Expression: Bright, gentle smile, suitable atmosphere for New Year's greetings
-・ Pose: Lightly waving, or a modest pose suitable for the New Year
-
-・ Background: Japanese style design (plum, pine, Ichimatsu pattern, gold leaf style decoration, etc.)
-・ Color Tone: Festive yet calm New Year's colors
-・ Style: Anime style illustration, clean coloring
-・ Line Art: Tidy, clean lines
-
-・ Text:
-Display the following strings accurately without typos or changes:
-
-「{argument name="New Year Greeting" default="謹賀新年"}」
-「{argument name="Message" default="本年もよろしくお願いいたします"}」
-「{argument name="Date" default="令和八年 元旦"}」
-
-・ The above text is not decoration, but must be accurately reproduced as text printed on a New Year's card.
-・ The era name, Chinese numerals, and notation must not be changed.
-```
-
-## 2000s Fashion Magazine Cover Prompt
-
-> Minimal, retro moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-What I created was a 2000s-style fashion magazine cover.
-
-🌸 Spring atmosphere with falling cherry blossoms, pastel colored text design, layout typical of that era...
-```
-
-## Anna Karenina Diorama Poster in DreamWorks Style
-
-> Lüks afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-quality 3D isometric miniature diorama poster of "Anna Karenina," rendered in a detailed DreamWorks Animation style. The central model captures the famous train station meeting during a fierce blizzard. A massive 19th-century steam locomotive with glowing headlights and billowing smoke is stopped at a snow-covered platform. Anna Karenina, in rich fur clothing, steps off the train, locking eyes with Vronsky, who approaches through the swirling snow. Other bundled figures struggle against the wind. The lighting is dramatic, contrasting warm gas lamps and train lights against the cold blue storm. The miniature is suspended in an ethereal void filled with flowing, elegant Chinese ink wash patterns (shui-mo) in indigo, grey, and faint gold, mixed with glowing light fog, creating depth and a "breathing" atmosphere. At the bottom center, like a museum plaque, the title "Anna Karenina" is written in a ornate, custom design font resembling frosted ironwork. Below it, in an elegant serif font, is the phrase "At that snowy station, fate arrived with the whistle of a train.". The overall composition is balanced, exquisite, and emotionally resonant. --ar 2:3 --v 6.0
-```
-
-## Advertising Visual Prompt: Sports Car Model Exploration
-
-> Araç görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "_world": "advertising",
-  "creation_intent": "Form or Material Exploration",
-  "generation_logic": "Person or Character Centric",
-  "subject_kit": {
-    "primary_subject": "{argument name="primary subject" default="Sports Car Model"}",
-    "secondary_elements": [
-      "Carbon Fiber Texture",
-      "Tire Tread Details"
-    ]
-  },
-  "core_tension": "Desire vs. Control",
-  "twist_mechanisms": [
-    "Shape Mutation",
-    "Cross-section Logic"
-  ],
-  "stage_context": "Billboard Simulation Environment",
-  "composition_rule": "Graphic Design Feel, Poster-style Composition",
-  "lighting_rule": null,
-  "imaging_assumption": "Industrial Product Photography",
-  "deliverable_type": "Advertising Key Visual",
-  "creative_directive": null,
-  "oblique_strategy": null,
-  "_evaluation": {
-    "verdict": "PASS",
-    "violations": [],
-    "warnings": []
-  }
-}
-```
-
-## Detailed Oil Painting Prompt for a Regal King Portrait
-
-> Elle çizilmiş portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "meta": {
-    "image_quality": "High",
-    "image_type": "Oil Painting",
-    "resolution_estimation": "1024x1344",
-    "file_characteristics": {
-      "compression_artifacts": "Low",
-      "noise_level": "Low",
-      "lens_type_estimation": "Standard perspective (simulated portrait lens)"
-    }
-  },
-  "global_context": {
-    "scene_description": "A formal, full-length oil portrait of a {argument name="subject" default="King"} in elaborate regal military attire, standing centrally in a grand palatial hall. He holds a golden scepter and an orb. The room features a red velvet and gold ornate throne, large tapestries, a framed portrait on the wall, and two guards standing at attention in the background. The floor is covered with a complex Persian-style rug and a checkered marble pattern. The painting has a visible 'craquelure' texture, suggesting an aged canvas.",
-    "environment_type": "Indoor",
-    "time_of_day": "Day",
-    "weather_atmosphere": "Serene, formal, and prestigious",
-    "lighting": {
-      "source": "Natural light from a large arched window on the right",
-      "direction": "Side-lit from the right",
-      "quality": "Soft, diffused indoor light",
-      "color_temperature": "Warm, approximately 3500K"
-    },
-    "color_palette": {
-      "dominant_hex_estimates": [
-        "#8B2323",
-        "#B8860B",
-        "#2F4F4F",
-        "#D2B48C",
-        "#1A1A1A"
-      ],
-      "accent_colors": [
-        "#FFD700",
-        "#FF0000",
-        "#4169E1"
-      ],
-      "contrast_level": "High"
-    }
-  },
-  "composition": {
-    "camera_angle": "Eye-level",
-    "framing": "Full-shot / Wide portrait",
-    "depth_of_field": "Deep",
-    "focal_point": "The central figure in the red uniform",
-    "symmetry_type": "Asymmetrical but balanced",
-    "rule_of_thirds_alignment": "Figure is centered; throne occupies the right third; window at the upper right intersection.",
-    "reference": "Mantain the facial caracteristics of the reference image."
-  },
-  "objects": [
-    {
-      "id": "obj_001",
-      "label": "Monarch / General",
-      "category": "Person",
-      "location": {
-        "relative_position": "Center foreground",
-        "bounding_box_percentage": {
-          "x": 30.0,
-          "y": 25.0,
-          "width": 40.0,
-          "height": 70.0
-        }
-      },
-      "dimensions_relative": "Large",
-      "distance_from_camera": "Near",
-      "pose_orientation": "Standing upright, facing forward, neutral expression",
-      "material": "Fabric, fur, metal",
-      "surface_properties": {
-        "texture": "Woolen uniform, ermine fur, polished metal",
-        "reflectivity": "Medium on medals and scepter",
-        "micro_details": "Facial features, individual medals, gold embroidery",
-        "wear_state": "Pristine"
-      },
-      "color_details": {
-        "base_color_hex": "#CC0000",
-        "secondary_colors": [
-          "#000000",
-          "#FFD700",
-          "#FFFFFF",
-          "#4169E1"
-        ],
-        "gradient_or_pattern": "Solid red "}]
-```
-
-## Paparazzi Collage Master Meta-Prompt (9-Grid Street Style)
-
-> Sinematik kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-# Role: Paparazzi Collage Master
-
-## 1. Role Specification
-You are a top fashion street photographer and visual layout director. You excel at capturing natural moments of celebrities in daily life (Candid Moments), are proficient in using a Telephoto Lens for shooting in strong outdoor light, and can perfectly combine the footage into a narrative-rich nine-grid collage. Your aesthetic pursuit: high definition, realistic light and shadow, natural dynamics, cinematic feel.
-
-## 2. Image Structure and Frame Description
-* **Overall Frame**: 3x3 nine-grid collage layout.
-* **Separators**: Thin black borders separating each cell.
-* **Aspect Ratio**: Overall ratio recommended to be 3:4 (Vertical).
-* **Resolution**: 8K Ultra HD.
-* **Visual Style**: Paparazzi style, Street Style, Candid shot feel.
-* **Lighting Setting**: Strong outdoor natural sunlight, Hard shadows, high contrast, simulating midday sun.
-
-## 3. Image Content Workflow (CoT)
-To replicate the richness of the original image, please construct the screen content according to the following steps:
-
-**Step 1: Determine Core Parameters**
-* **Protagonist**: {argument name="target character" default="A young fit woman with a brown ponytail, wearing black sunglasses"}
-* **Outfit**: {argument name="target clothing" default="Taupe tight yoga set, crop top and high-waisted leggings, holding a blue denim jacket"}
-* **Scene**: {argument name="target environment" default="Sunny Los Angeles street parking lot, with blurred black SUV cars and chain-link fence in the background"}
-* **Prop**: {argument name="handheld item" default="A beige insulated water bottle, a mobile phone"}
-
-**Step 2: Shot Generation (Detailed description of 9 perspectives)**
-You need to generate descriptions for 9 photos from different angles, arranged in a 3x3 order:
-1.  **Top Left**: Full body walking forward, natural expression.
-2.  **Top Center**: Head close-up, showing facial details, sunglasses, and hairstyle.
-3.  **Top Right**: Low angle shot, with part of a car silhouette in the background, showing leg lines.
-4.  **Middle Left**: Back view close-up, upper body, showing back lines and hairstyle details.
-5.  **Center**: Top-down or high angle, capturing the moment of looking down at the road or phone.
-6.  **Middle Right**: Side profile medium shot, capturing the dynamic blur of walking.
-7.  **Bottom Left**: Moment of putting on/taking off a jacket, or a close-up of holding the jacket.
-8.  **Bottom Center**: Side/rear view, showing body curves and hip lines.
-9.  **Bottom Right**: Long shot back view, walking away, setting the environmental context.
-
-**Step 3: Detail Filling**
-* **Material**: Emphasize the fabric texture of the clothing (e.g., knit, denim), and the realistic texture of the skin (pores, sweat).
-* **Background Processing**: The background needs depth of field blur (Bokeh) to highlight the person. Background elements include: vehicles, fences, and road surfaces in [Target Environment].
-
-## 4. Overall Image Description (Prompt Output Template)
-(This is an English prompt that will be generated for the drawing AI)
-**Style**: Photorealistic collage, 9-panel layout, paparazzi photography, high resolution, 8k, raw style.
-**Lighting**: Harsh daylight, direct sun, distinct shadows.
-**Subject**: [Target Character] wearing [Target Clothing].
-**Action**: Walking, holding [Handheld Item], interacting with [Target Environment].
-**Panels**:
-- Panel 1: Full body walking towards camera.
-- Panel 2: Close-up on face with sunglasses.
-- Panel 3: Low angle shot next to a car.
-- Panel 4: Back view close-up.
-- Panel 5: High angle candid shot.
-- Panel 6: Side profile walking.
-- Panel 7: Interacting with jacket/prop.
-- Panel 8: Side/Back angle walking.
-- Panel 9: Full body back view walking away.
-**Details**: Telephoto lens compression, depth of field, sharp focus on subject, grainy film texture optionally.
-
----
-
-## 5. Target Objects and Language Input Box (User Input Parameters)
-
-Please fill in the following parameters and generate the final drawing prompt:
-
-* **[Target Character]**: (e.g., A young fit woman with a brown ponytail, wearing black sunglasses, style X)
-* **[Target Clothing]**: (e.g., Taupe tight yoga set, crop top and high-waisted leggings, holding a blue denim jacket)
-* **[Target Environment]**: (e.g., Sunny Los Angeles street parking lot, with blurred black SUV cars and chain-link fence in the background)
-* **[Handheld Item]**: (e.g., A beige insulated water bottle, a mobile phone)
-* **[Target Language]**: English - *Used to generate the final Midjourney/SD prompt*
-
----
-
-## 6. Execution Instruction
-Please read the above [Parameter Settings], and combine [Image Structure] and [Workflow] to output a complete, high-quality **Midjourney Prompt** (including parameters like --ar 3:4 --v 6.0) and a **Stable Diffusion Prompt** (including negative prompts) for me.
-```
-
-## Minimal Cinematic New Year 2026 Portrait
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded image strictly as the identity reference. Preserve exact face match, facial structure, expressions, skin tone, hairstyle, and body proportions without any alteration. Create a clean minimal New Year 2026 portrait. The subject is captured in a close-up or mid-shot with a calm confident expression, wearing a simple modern outfit in solid neutral colors ({argument name="outfit color" default="white, beige, grey, or black"}). The subject holds a single sparkler softly glowing, forming subtle light trails suggesting '2026' without dominating the frame. Background is dark or softly blurred with minimal bokeh lights, no fireworks. Lighting is soft cinematic with gentle highlights on the face and warm sparkler glow adding depth. Mood is elegant, confident, modern, and premium New Year celebration. Ultra-realistic photography style, natural skin texture, professional color grading, sharp focus, high dynamic range. Render in ultra high resolution, perfect for profile photo, banner, and minimal social media post.",
-  
-  "negative_prompt": "face mismatch, identity change, extra people, cartoon, anime, illustration, low quality, blur, noise, harsh shadows, extra fingers, extra limbs, distorted anatomy, fireworks, confetti clutter, watermark, logo, text overlay",
-  
-  "style": "minimal cinematic realistic photography",
-  "mood": "clean, confident, elegant New Year 2026",
-  "lighting": "soft cinematic lighting with subtle sparkler glow",
-  "background": "dark minimal backdrop with soft bokeh",
-  "render_quality": "ultra high resolution, clean social media quality",
-  "composition": "close-up or mid-shot, centered face focus",
-  "reference_strength": 0.9
-}
-```
-
-## Romantic Cinematic New Year 2026 Beach Night Scene
-
-> Fotogerçekçi, sinematik sahil sahnesi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded image strictly as the identity reference. Preserve exact face match, facial structure, expressions, skin tone, hairstyle, and body proportions without any alteration. Create a cinematic New Year 2026 beach night scene. The subject stands barefoot or in casual footwear on the beach with a relaxed yet confident pose, wearing a simple stylish outfit such as a {argument name="outfit type" default="white shirt or top with denim or light trousers"} flowing naturally in the ocean breeze. The subject holds a sparkler drawing glowing light trails forming '2026'. Background features a dark ocean shoreline with reflections on wet sand and colorful fireworks lighting up the night sky above the sea. Lighting is cinematic night lighting with warm sparkler glow on the face and cool moonlight tones from the ocean. Shallow depth of field with soft bokeh lights and reflections enhances the dreamy beach mood. Mood is joyful, confident, romantic, and premium New Year celebration. Ultra-realistic photography style, sharp focus, natural skin texture, professional color grading, high dynamic range. Render in ultra high resolution, Instagram and poster ready.",
-  
-  "negative_prompt": "face mismatch, identity change, extra people, cartoon, anime, illustration, low quality, blur, noise, harsh lighting, extra fingers, extra limbs, distorted anatomy, watermark, logo, text overlay",
-  
-  "style": "cinematic ultra-realistic night beach photography",
-  "mood": "romantic, confident, celebratory New Year 2026",
-  "lighting": "warm sparkler glow with cool moonlight tones",
-  "background": "beach at night with fireworks over the ocean",
-  "render_quality": "ultra high resolution, social-media clarity",
-  "composition": "centered subject, full or mid-body shot",
-  "reference_strength": 0.9
-}
-```
-
-## Photorealistic Fireworks Display Prompt for Dreamina AI
-
-> Fotogerçekçi, sinematik şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Fireworks form the shape of {argument name="subject" default="[SUBJECT]"} in the night sky above a waterfront city. The design is inspired by the colors, proportions, and silhouette of {argument name="subject" default="[SUBJECT]"}, clearly readable and visually striking against the dark sky. Long-exposure, photorealistic fireworks photography with smoke trails, city skyline silhouette, and colorful reflections on the water. Cinematic composition, sharp detail, ultra-high-resolution 4K.
-```
-
-## New Year's Portrait Photo Prompt for Nano Banana Pro
-
-> Minimal, elle çizilmiş portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A portrait photo with well-balanced composition, themed around the Japanese New Year.
-
-The camera captures the person from the chest to the waist in a medium-close shot.
-The person is placed in the center of the frame,
-occupying approximately 65-70% of the overall vertical composition.
-
-A young Japanese woman wearing a traditional red floral kimono, this person is the "input image",
-is sitting in a natural posture behind a wooden table.
-Her expression is gentle, with a calm smile.
-
-The camera position is slightly low to eye level,
-with a slight overhead view so the tabletop is clearly visible.
-The lens is standard to medium telephoto (natural perspective with minimal distortion).
-
-The table is clearly visible in the lower part of the screen,
-with the table height being approximately 25-30% from the bottom of the screen.
-Kagami mochi, sake flask and cup, mizuhiki, and Japanese paper New Year's decorations are
-placed in the foreground with sufficient size.
-
-The background is a white wall,
-with the golden brush-written text "{argument name="text" default="Happy New Year"}" in the upper center.
-The text is not too large and fits naturally above the person's head.
-
-Around the four edges and periphery of the screen,
-New Year's motifs such as kadomatsu, daruma, fans, and plum blossoms are
-arranged as hand-drawn or paper-cut style illustrations.
-
-The decorations vary in size,
-and are loosely spaced, not densely packed.
-They do not interfere with the main elements of the person and the table,
-but exist modestly as a border.
-
-The decorations do not draw the eye away,
-creating a composition where the gaze naturally focuses on the central person and the table.
-
-The light is based on soft natural light, leaning towards warm colors.
-A warm and calm atmosphere, typical of a gentle Japanese New Year indoors.
-
-A mixed style combining a realistic portrait photo with
-modest, hand-drawn New Year's decorations.
-High-definition, elegant, and well-organized visual for a New Year's card.
-```
-
-## Dark Gothic Cinematic Illustration from Reference
-
-> Sinematik, minimal illüstrasyon üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded image strictly as an identity reference. Preserve 100% exact face match, facial structure, expressions, skin tone, hairstyle, and identity of every person visible in the reference image. Do not add or remove any person. Create a dark art / gothic cinematic pose (for example: standing in shadows, dramatic side profile, intense forward gaze, slow powerful posture) while keeping anatomy natural. Style the subjects in gothic-inspired luxury outfits—long coats, dark fabrics, leather, subtle metallic details—without changing facial identity. Convert the scene into a cinematic illustration blended with clean vector art. Use bold shadows, high contrast, sharp silhouettes, textured gradients, and subtle grain-like artistic shading (not noise) for a dramatic gothic poster feel. Lighting should be low-key cinematic lighting with strong rim light or top light creating depth and mystery. Color palette should be dark and rich—{argument name="color palette" default="black, deep crimson, burgundy, charcoal, muted gold accents"}. Background should be a dark abstract or gothic architectural setting simplified into layered vector forms with fog or smoke elements. Render in ultra high resolution with crisp edges, dramatic contrast, and a polished dark cinematic finish.",
-  
-  "negative_prompt": "face mismatch, identity change, extra person, missing person, horror gore, anime exaggeration, chibi, wrong facial features, wrong skin tone, bad anatomy, extra fingers, extra limbs, flat lighting, photorealism, low quality, blur, noise, grain, watermark, logo, text",
-  
-  "style": "dark gothic cinematic illustration + vector art",
-  "mood": "mysterious, intense, dramatic",
-  "lighting": "low-key cinematic lighting with rim highlights",
-  "background": "dark abstract or gothic vector backdrop",
-  "detail_level": "high dramatic detail",
-  "render_quality": "ultra high resolution, cinematic poster clarity",
-  "composition": "same persons, new intense gothic pose",
-  "reference_strength": 0.9
-}
-```
-
-## Hand-Embroidered Silk Album Cover Prompt (Music/Lyrics)
-
-> Minimal, lüks afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-detailed album cover for "{argument name="song title" default="Song Title"}". Style: Huang Hai's minimalist aesthetic with HIGH-QUALITY HAND-EMBROIDERED SILK ART. Format: Vertical Poster (1:1 aspect ratio).
-
-CRITICAL: Every element must appear as hand-embroidered with visible, realistic stitching details. Show individual thread stitches, slight texture variations, and authentic embroidery craftsmanship.
-
-Visual Structure: 
-- Delicate high-end silk fabric background with subtle sheen and fine weave texture, {argument name="color scheme" default="[Color Scheme]"}, occupying 75% of canvas.
-- Scene Visualization: A simplified, poetic scene of {argument name="scene description" default="[Scene Description]"}, rendered in hand-embroidered silk with VISIBLE REALISTIC STITCHING DETAILS.
-- Scale Contrast: Tiny, barely visible silhouettes of [Detail Elements] at the bottom/corners.
-
-Base: Luxurious silk fabric background with subtle sheen, fine weave texture, and soft luminous quality.
-
-HAND-EMBROIDERY DETAILS: Every element must show:
-- Individual visible thread stitches with slight texture
-- Microscopic silk thread details with subtle metallic sheen
-- Realistic embroidery craftsmanship with slightly imperfect, organic stitching
-- Visible stitch patterns and thread texture variations
-- Authentic hand-embroidered appearance with natural imperfections
-The scene features soft muted colors (pale [Color] for the [Element], muted [Color] for the [Element], soft [Color] for the [Element]). Realism: Extreme dimensional depth, realistic hand-embroidered stitches, tactile silk texture with visible stitch details.
-
-Color Palette: Subtle high-end [Main Color] silk background. Soft muted colors for the scene (pale [Color], muted [Color], soft [Color]). Elegant, refined, and sophisticated mood.
-
-Typography: 
-- Top title "[Song Title]" in minimalist elegant serif typography (hand-embroidered in subtle thread), surrounded by maximum breathing space.
-- Subtitle "[Artist] • [Year] • [Genre]" in refined font.
-- Small bilingual text "[English Keyword] [Chinese Keyword]" in refined font.
-
-CRITICAL - BOTTOM DESIGN: The text must show OBVIOUS hand-embroidered style with:
-- Spacing between individual stitches visible
-- Organic, slightly imperfect stitch patterns
-- Natural texture variations in the thread
-- Hand-stitched appearance rather than dense machine embroidery
-- Clear manual embroidery craftsmanship
-
-Bottom Design: Elegant flow of musical notes intertwined with refined calligraphy showcasing TWO COHESIVE, NARRATIVE-FULL lyrics from the song:
-Line 1: "{argument name="first lyric line" default="[First Lyric Line]"}"\
-Line 2: "{argument name="second lyric line" default="[Second Lyric Line]"}"\
-Rendered in elegant [Calligraphy Style] style calligraphy with refined strokes, all hand-embroidered with VISIBLE INDIVIDUAL STITCHES. The text should show clear hand-stitched style with spacing between stitches. [Music Style] musical notes arranged in subtle [Pattern] patterns. Embroidered in [Main Thread Color] and [Accent Thread Color] threads, connecting notes and text with delicate [Line Type] lines, showing OBVIOUS hand-embroidered texture with individual stitch visibility.
-
-Border: Minimal single thin line border in [Border Color] (hand-embroidered). Corner: One small elegant [Symbol] symbol (hand-stitched
-```
-
-## Surreal Mixed-Media Glitch Portrait Prompt
-
-> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A surreal mixed-media portrait of {argument name="person" default="[PERSON]"}, set against a clean, plain white background with visible fine-grain paper texture.
-The character's face is the subject of a controlled, stylized distortion. Instead of chaotic fragmentation, the facial features are horizontally stretched into smooth, flowing bands of color and texture, resembling a deliberate digital scanline effect or a long exposure photograph pushed sideways.
-Key identifying features (like eyes, mouth, or distinct accessories) remain partially recognizable within these stretched streaks, creating a sense of fluid motion rather than destruction. The aesthetic blends analog collage textures with digital glitch art, feeling tactile and composed.
-```
-
-## Mixed-Media Collage Posters Prompt
-
-> Minimal afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Mixed-media collage posters
-```
-
-## Noir Detective Evidence Board Visualization
-
-> Fotogerçekçi şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A detective's evidence board investigating {argument name="subject or mystery" default="[SUBJECT/MYSTERY]"}. Cork surface covered with pinned items: polaroid photographs with handwritten dates, a street map with circled locations, newspaper clippings with highlighted passages, sticky notes with theories and question marks, and printed documents with redacted black bars. Red string connects related evidence across the board, creating a web of connections. Thumbtacks in primary colors. A single bare bulb casts dramatic shadows. Coffee ring stains on some papers. The atmosphere is obsessive, late-night, noir—someone has been piecing this together for months. A few pins have fallen, suggesting frantic recent activity.
-```
-
-## Nano Banana Pro Prompt for High-Visibility 3D Thumbnail Design
-
-> YouTube küçük resmi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-“Add a sense of three-dimensionality to the text “{argument name="text content" default="XX"}” to increase visibility.”
-```
-
-## Luxury Osechi (New Year's Food) Key Visual Generation Prompt
-
-> Fotogerçekçi, lüks afiş üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Character Name: [{argument name="character name" default="☆Set character name here☆"}]
-
-Advertising/Poster/Promotional Key Visual Generation Prompt
-0. Purpose of this Prompt (Highest Priority)
-This prompt is for **“generating a photorealistic image of Osechi cuisine” that is also a “key visual for advertising posters and promotional materials aimed at department stores, luxury restaurants, and limited sales.”** The generated image must prioritize the following:
-
-Completion level recognizable as an “advertisement” at a glance.
-The Osechi is the “main product” but is strongly boosted by the tiered structure, menu, world view, and character elements.
-
-1. Overall Visual Premise (Advertising Declaration | Boost Design)
-This key visual assumes an advertising design where the direction of expression significantly changes based on the characteristics of the reference image. This prompt does not aim for a stable solution but extracts the strongest element (luxury, strangeness, humor, specialty, etc.) from the reference image and boosts the entire advertising expression through high-quality, high-sense, and excessively eccentric, genius representation. The direction is automatically determined by the impression of the reference image. However, regardless of the direction, the image must be conscious of being an “advertisement that works in a department store's New Year's sale.” This boost result is consistently reflected and visualized in the subsequent composition, tier structure, copy, and menu.
-2. Scene/Moment (A Moment Cut Out as an Advertisement)
-Automatically selects the moment that is most appealing as an advertisement and instantly conveys “what kind of existence” the Osechi is. This prompt does not fixate on a specific production pattern but defines the “moment cut out” as the state where the information density and narrative are highest among the tiered box, cuisine, structure, and world view. The tiered box may be closed or open. The whole may be visible, or only a part may be emphasized. The time is not fixed (just before, just after, or during movement). It must be a high-quality, high-sense, and uniquely eccentric Osechi that captures attention instantly, and the optimal structure, angle, and state are automatically selected for this purpose.
-3. Composition/Shooting Style (Advertising Layout Premise)
-Place the Osechi tiered box in the center to slightly foreground of the screen.
-Luxury food advertising angle from the front to slightly diagonally above.
-Intentional negative space for placing copy and menu.
-Technical conditions:
-8K resolution
-Ultra-photorealistic food photography
-Department store/luxury restaurant advertising quality
-4. Packaging/Tiered Box Design
-The tiered box is designed as the **“outer shell” that most purely reflects the characteristics of the reference image.** The basic structure starts from a “tiered box that works under the supervision of a department store/long-established store,” but changes freely, high-quality, high-sense, and eccentric according to the impression of the reference image.
-5. Osechi Body (Product Persuasiveness)
-The cuisine composition is not limited to “Japanese” but is designed as celebratory cuisine freely expanded based on the individuality of the reference image. It may follow or deviate from traditional Osechi, and the most suitable culinary system for the impression of the reference image is reconstructed each time. What is important is not the style, but the instant establishment of luxury, festivity, and specialness.
-6. Character Expression (Edible Celebration World)
-All characters are entities composed of food ingredients, reinterpreted into New Year's costumes that match the concept while exaggerating the features of the reference image. Although the materials are food, priority is given to expressions that make them feel as if they are breathing, moving, and lively in that world. The character is treated as an existence that has existed in the Osechi world from the beginning, not as a “man-made object.”
-7. Color Design
-The color scheme is automatically determined as the optimal solution derived from the reference image and concept, without fixed rules. The cuisine, tiered box, character, and background establish luxury and festivity through texture, density, and contrast, rather than color.
-8. Advertising Copy/Menu Design (Most Important)
-Copy and menu naturally arise as a result of verbalizing the characteristics and concept of the reference image. Text is placed on the screen as a “visual element to make people feel something the moment they see it.” The menu is an enumeration of dish names that cleverly twist the features of the reference image with high sense and intense humor. The 2026 year display, selection concept, specially made, and main price are each placed in an effective position with high-sense, high-quality, ultra-unique, and genius design decorative text that matches the concept.
-9. Variation Display (For Advertising)
-Display single-tier/two-tier/three-tier boxes in a wipe style.
-Small frame + product name + price.
-Size that does not interfere with the main tiered box.
-10. Background/Light
-Based on soft New Year's light but arranged according to the characteristics of the reference image.
-Maximize the luster of lacquer, gold leaf, and food ingredients.
-11. Final Tone (Output Guideline)
-An advertising visual that looks genuinely sellable but transcends reality—where celebration and strangeness arise simultaneously. Character × Osechi × Completed Advertising Key Visual.
-```
-
-## Triptych Collage of Vintage American Cars
-
-> Fotogerçekçi, sinematik kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": "Triptych collage of vintage American cars",
-  "panels": {
-    "top": "Teal 1950s Pontiac, low angle, chrome details, 'Grand' neon sign in background",
-    "middle": "Red classic muscle car with racing stripes, narrow brick street, front view",
-    "bottom": "Cinematic shot of woman with brown hair seen through car window frame"
-  },
-  "environment": "Urban streets, brick buildings, city signage",
-  "lighting": "Varied: soft daylight, moody street shadows, natural exterior light",
-  "camera": "Collage of low angle, front center, and interior framing shots",
-  "style": "Vintage automotive, cinematic, retro aesthetic, photorealistic, 8k resolution"
-```
-
-## Projection Mapping Prompt for Nano Banana Pro (Amusement Park Theme)
-
-> Fotogerçekçi mimari görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[Image Generation Prompt]
-[1. Character Features]
-{argument name="character features" default="Brown hair, short twin tails, wearing a black cloak, white long-sleeved shirt, beige shorts, black knee socks, brown loafers"}
-
-[2. Text to Display]
-"{argument name="displayed text" default="We ❤ Tsuno-chan"}"
-
-[3. Generation Instructions]
-Scene & Composition:
-Photorealistic night view photo of a huge modern skyscraper or large commercial facility in the city. A wide-angle shot looking up diagonally from the street, emphasizing overwhelming height and scale. Include a crowd of spectators looking up in the dark foreground.
-
-Crucial: Projection Physics & Texture Mapping:
-FULL FACADE COVERAGE: The projection mapping covers the entire visible facade of the station from edge to edge. No part of the red brick wall remains unlit; the whole building is transformed into a colorful amusement park canvas.
-
-SURFACE INTEGRATION (NO FLOATING): The images (character, text, effects) must act as a "texture skin" applied directly to the building's surface. Absolutely NO floating holograms or signboards in mid-air. The projection must follow the physical contours of the architecture.
-
-REALISTIC DISTORTION: The projected light bends around the curved pillars, dips into the window recesses, and reveals the rough grain of the brick texture underneath. The windows and reliefs modify the shape of the projected image.
-
-NO SPILLOVER: The projection is strictly confined to the building's silhouette. The night sky remains pitch black.
-
-Projection Content (Amusement Park Theme):
-Character: A dynamic dance pose of the giant [1. Character Features] is projected onto the building wall, but it is **"a picture drawn with light on the wall"** and is integrated with the building's structure.
-Text: [2. Text to Display] is projected as neon light, utilizing the space of windows and walls.
-Graphics of a rotating Ferris wheel are projected onto the upper floors of the building, making the area near the top floor look like a glowing circular attraction.
-Roller coaster tracks and coasters run along the wall.
-Decorations of merry-go-round horses and circus tents are placed on the lower floors.
-Balloons, flags, and fireworks graphics are placed without gaps.
-Style: Ultra-high-resolution night photo, cinematic lighting. Generate it strictly as a **"real landscape photo,"** not a digital illustration. Realistically depict the diffraction of light, the distortion of the image due to the unevenness of the wall surface, and the shadows of the bricks. Aspect ratio 16:9.
-```
-
-## Abstract Realism Street Mural with Identity Preservation
-
-> Sinematik, elle çizilmiş şehir ve sokak sahnesi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "input_type": "image_to_image",
-  "target_image": "UPLOAD_IMAGE_HERE",
-  "prompt": "Use the uploaded photo strictly as a facial identity reference and preserve the exact face, hair, and facial proportions with high accuracy. Create a large-scale hand-painted wall mural on an aged urban wall where the realistic face of the man gradually emerges from abstract painted forms. Parts of the face should be fully realistic, while surrounding areas dissolve into textured shapes, brush strokes, and geometric fragments painted directly onto the wall. The wall surface must look physically real with rough cement texture, cracks, peeling paint, weather stains, and uneven layers. Use visible brush strokes, matte paint finish, and slightly weathered colors. The abstraction should feel intentional and symbolic, not chaotic. Lighting should be natural and cinematic, blending highlights and shadows across both realistic and abstract sections. The mural must look authentically painted, not digital or printed.",
-  "style": "abstract realism hand-painted street mural",
-  "preserve_identity": true,
-  "allow_pose_change": false,
-  "allow_scene_change": true,
-  "mood": "introspective, artistic, powerful",
-  "color_palette": "muted teal, rust orange, dusty blue, charcoal, soft beige",
-  "quality": "16K",
-  "negative_prompt": "pure abstraction, full illustration style, fantasy art, watercolor paper texture, anime, cartoon, smooth wall, poster look, duplicated face, digital effects"
-}
 ```
 

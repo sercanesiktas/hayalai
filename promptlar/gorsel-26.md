@@ -4,6 +4,5728 @@
 
 ---
 
+## Sydney Sweeney Spiderman Bodysuit Mirror Selfie
+
+> Fütüristik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "identity": {
+      "biometric_reference": "{argument name="celebrity name" default="Sydney Sweeney"}",
+      "analysis": "Exact digital twin reconstruction, focusing on signature heavy-lidded blue eyes, soft facial contours, and specific philtrum shape."
+    },
+    "facial_details": {
+      "eyes": "Large, slightly heavy-lidded (doe-eyed aesthetic), iris color hex #A4C3D2 (clear sky blue), direct gaze into the mirror reflection.",
+      "mouth": "Naturally plump lips, closed mouth, neutral expression, strictly no smiling, hex #EBC2AF natural tones without cosmetics.",
+      "skin": "Fitzpatrick Scale Type II, luminous porcelain texture with visible fine pores, no makeup, no lipstick, subsurface scattering depth 2.0mm.",
+      "hair": "Natural golden blonde, hex #EEDC82, styled in a voluminous high messy ponytail with face-framing soft strands, mirroring the established pose."
+    },
+    "body": {
+      "morphology": "Hourglass somatotype with significantly exaggerated mammary and gluteal volume, waist-to-hip ratio 0.65.",
+      "anatomy": "Defined clavicles, toned abdominal wall with natural soft curves, seated posture showing realistic skin-to-fabric interaction.",
+      "limbs": "Right hand holding the smartphone for a mirror selfie, left hand resting for stability on the sofa, anatomical precision in finger joints."
+    }
+  },
+  "wardrobe": {
+    "main_garment": "High-neck sleeveless Spiderman-themed bodysuit, extremely high-leg cut, matte finish.",
+    "material_science": "Stretch spandex, hex #C62828 (primary red) and #1565C0 (secondary blue), detailed black web-line print following body contours.",
+    "hosiery": "Sheer black thigh-high stockings, 15 denier, matte finish, hex #1A1A1A, visible on upper thighs while seated.",
+    "accessories": "No necklace, no jewelry, no rings."
+  },
+  "pose_action": {
+    "stance": "Seated on the edge of a dark grey fabric sofa, knees together, slight forward lean for the mirror selfie perspective.",
+    "expression": "Neutral, analytical gaze, non-smiling, mouth closed."
+  },
+  "scene": {
+    "environment": "Domestic living room, mirror selfie viewpoint.",
+    "elements": {
+      "furniture": "Dark grey fabric sofa with a sunflower-shaped accent pillow.",
+      "phone_case": "Smartphone case in dark matte red (hex #8B0000) with a tactile black spiderweb texture.",
+      "neon_sign": "Small-scale custom neon sign 'Pinodi' in an elegant cursive font, emitting a soft cyan-blue glow (hex #00E5FF).",
+      "background": "White matte walls with secondary purple ambient light (hex #9D50BB) at the frame edges."
+    },
+    "composition": "9:16 vertical format, medium-close shot."
+  },
+  "lighting": {
+    "setup": "Soft diffused natural window light mixed with the cyan neon glow and purple rim lighting for depth.",
+    "physics": "Accurate specular highlights on the fabric and granite-like reflections, 1:1 mirror reflection integrity."
+  },
+  "camera": {
+    "technical_specs": "Smartphone foc
+```
+
+## Late Night Bedroom Selfie AI Photo Series
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I. Subject Setting
+1 Character Description: Based on the reference image, a young woman with delicate features, a small and soft face shape, overall makeup referencing the style of a Korean actress. The image should present a natural and playful feeling of a casual late-night bedroom selfie.
+2 Age Status: Young adult.
+
+II. Expression and Face
+1 Eye State: Soft and focused eyes, with a slight smile, gentle, calm, slightly playful temperament, gaze directed towards the phone screen and lens area.
+2 Mouth State: Mouth closed, with a slight arc of a smile, feeling sweet yet restrained, relaxed and natural.
+3 Overall Expression: Presenting an intimate, soft, and slightly playful expression, with a subtle and attractive temperament.
+4 Facial Retention: Face remains small and natural, cheeks have a soft fleshy feel, jawline is soft, retaining natural asymmetry and realistic proportions.
+5 Makeup Characteristics: Korean actress-style makeup, clear and clean base makeup, smooth skin texture, straight and soft eyebrows, light brown eyeliner, natural eyelashes, slight aegyo-sal (under-eye bags), soft blush, delicate nose highlight, low-saturation rose glossy lip color.
+
+III. Hairstyle Setting
+1 Hair Color: Deep black.
+2 Hair State: Long hair naturally draped, with soft layers and light, airy bangs covering the forehead.
+3 Hair Effect: Smooth hair texture, slightly messy, naturally falling around the cheeks and pillow.
+
+IV. Body and Skin Texture
+1 Body Characteristics: Slender, compact figure, soft and feminine temperament.
+2 Waist State: Waist is slender, but mostly obscured by the curled posture.
+3 Chest State: Minimal expression, mostly covered by the posture and phone position.
+4 Leg State: The legs are the main subject of the picture, significantly affected by the close-up phone perspective. One knee is close to the lens, and the feet are raised upwards, forming an asymmetrical yet playful arrangement.
+5 Exposed Areas: Face, arms, thighs, knees, calves, feet.
+6 Skin Tone Characteristics: Fair skin tone, with a soft neutral-to-warm undertone.
+7 Skin Texture: Smooth skin, realistically tactile, appearing soft under the flash, avoid plastic smoothing, retain realistic skin details.
+8 Light Effect: Direct flash causes bright highlights on the knees, feet, cheeks, and forehead, while shadows naturally transition to the darker areas of the room.
+
+V. Pose and Composition Action
+1 Basic Pose: The person is lying on the bed against the wall, upper body slightly propped up, holding a phone in one hand, close to the face.
+2 Core Posture: Overall is a natural, curled, casual lying posture.
+3 Action Feeling: Legs are raised high, forming a deliberately unbalanced but playful composition, like a casual private snapshot.
+
+VI. Clothing and Accessories
+1 Top Setting: Simple black home wear top or dress, black color, minimalist and form-fitting style, mostly obscured due to posture and legs.
+2 Top Function: Visual focus is concentrated on the face, legs, and skin illuminated by the flash.
+3 Bottom Setting: Bottoms are not clearly visible, dark color or obscured, mostly covered by body posture, bedding, and framing.
+4 Phone Setting: Light gold phone, rear flash directly hitting the lens, forming obvious starburst flares.
+5 Other Accessories: Beige ribbed knit leg warmers, loosely piled around the calves and ankles.
+
+VII. Shooting Method
+1 Overall Style: Realistic phone snapshot texture, close to daily social media photos, with a natural bedroom selfie atmosphere.
+2 Camera Angle: Low angle, close to the bed surface, using a wide-angle phone perspective.
+3 Image Type: Vertical composition, full-body casual selfie, foreground bedding takes up a significant proportion, exaggerated leg perspective.
+4 Aspect Ratio: Vertical long aspect ratio.
+5 Image Texture: Phone imaging details are clear, with slight natural noise, flash has realistic bloom, skin is clean but not overly retouched.
+6 Lighting Setting: Main light source is direct front flash from the phone, a hard front light. The room is generally dark, and shadows decay quickly.
+7 Focus Performance: The phone's depth of field is relatively deep, and most areas of the subject are clearly readable.
+
+VIII. Background Environment
+1 Scene Location: A corner of a quiet bedroom at night.
+2 Wall Color: Pure, low-saturation gray wall.
+3 Background Elements: Foreground has checkered quilt and messy bedding, dark pillow behind the person, white door edge on the left, wooden drawer cabinet on the right.
+4 Environment Atmosphere: Private, quiet, slightly lived-in, not overly tidy.
+5 Background Lighting: The environment itself is dark, mostly suppressed by the phone flash.
+
+IX. Overall Atmosphere
+1 Temperament Keywords: Soft, playful, low-key, unintentional.
+2 Emotional State: Intimacy in the deep night, with a slight, gentle smile.
+3 Aesthetic Direction: Korean female celebrity aesthetic combined with a realistic bedroom snapshot feel.
+4 Realism Requirements: Retain imperfect composition, messy bedding, wide-angle distortion, and harshness of the flash, making the image look more like a real photo rather than a deliberate pose.
+5 Atmosphere Expression: Like the room has quieted down, captured in a moment of pause before sleep, with only the phone flash breaking the darkness.
+6 Image Story: Not a studio shoot, not a deliberate performance, but capturing a brief and beautiful moment on the bed, where comfort, youth, and natural charm accidentally bring out a cinematic feel.
+7 Image Feeling: Must be casual enough to seem real, yet beautiful enough to maintain a sense of distance.
+```
+
+## Hyper-Photorealistic Car Selfie Prompt for Nano Banana 2
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "aspect_ratio": "9:16",
+  "prompt": "A realistic front-facing smartphone selfie of the same woman (use uploaded photo as exact face reference, preserve every facial feature, skin detail and expression without alteration or beautification) taken inside a modern car during daytime. Framed from upper chest to top of head, she's sitting in the driver's seat, holding a dark gray iPhone (visible triple-camera module) in her right hand extended at classic selfie distance (~arm's length), looking directly into the phone screen with a relaxed, subtle closed-mouth smile and natural eye contact. Slight 5-10° head tilt to her left for candid feel. Shot simulation: smartphone front camera ~24-28mm equivalent, natural wide-angle perspective with very mild edge distortion typical of phone selfies, eye-level framing. Bright natural daylight streaming through windshield and side windows (mid-morning to early afternoon, clear weather), creating soft even illumination on face with gentle highlights on cheekbones/nose/forehead, subtle catchlights in eyes, realistic soft shadows under chin and from dashboard below. Preserve authentic skin: visible pores, natural texture, light imperfections, subtle oil sheen if present, no smoothing or filters. Medium-length dark brown hair with soft loose waves, slightly tousled from driving, a few strands across forehead. Wearing casual everyday outfit: fitted white cotton t-shirt or simple crew-neck tee, light denim jacket or open cardigan, small gold necklace and stud earrings. Delicate fine-line tattoo visible on inner right forearm if in reference. Background: clean modern car interior — black or gray leather seats, visible steering wheel on left, dashboard with subtle reflections, side window showing blurred outdoor street/parking lot scene (trees, buildings or road softly out of focus with natural bokeh), everything believable and non-distracting. Ultra-sharp focus on face and phone hand, photorealistic color grading with natural contrast, high dynamic range, candid everyday smartphone selfie aesthetic, authentic lens character, no artificial glow, no over-sharpening, no beauty edits.",
+  "negative_prompt": "blurry, deformed face, changed facial features, plastic skin, beauty filter, airbrushed, doll-like, heavy makeup, exaggerated symmetry, bad hands, extra fingers, warped reflection, text, watermark, logo, oversaturated, cartoonish, 3D render, low quality, jpeg artifacts, noise, night time, dim lighting, suggestive pose, exposed skin beyond normal casual",
+  "style": "hyper-photorealistic, candid smartphone car selfie",
+  "quality": "high-resolution, ultra-detailed skin pores/hair/texture"
+}
+```
+
+## Photorealistic Portrait in a Warm Recording Studio
+
+> Fotogerçekçi, stüdyo ışıklı portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A person seated at a wooden table with long wavy hair (no hat), with an empty hand near a studio microphone. Preserve exact facial identity from the reference. Photorealistic skin texture. Expression: Calm and focused, making direct eye contact with the camera, with a slightly relaxed mouth. Outfit: Black oversized T-shirt and black slim-fit pants. Action: Sitting and leaning slightly forward, one hand resting empty near the studio microphone (no phone), the other resting near a dark glass on the tabletop. Environment: Warm recording studio with dark curtains, wooden shelving with plants, a wall clock, and a wooden table. Lighting: Soft, warm studio lighting with natural shadows and a cozy atmosphere. Art Style: High-resolution photorealism matching the original studio look. Details: Retain original composition, camera angle, studio microphone, chair, and background props.
+```
+
+## Caricature Style Portrait
+
+> Portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Stylized, close-up character portrait of a character ( image Uploaded), (caricature style). The character has large, expressive eyes, large ears with gauges/plugs. spikey dreadlocks or twists and shaved sides featuring a detailed geometric or tribal pattern design. Wearing funky Y2K outfit, dark-rimmed, square glasses
+```
+
+## Pixar-Style 3D Avatar Prompt for Nano Banana
+
+> Minimal, stüdyo ışıklı profil görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Pixar-style 3D avatar of [ reference person ], confident, warm smile. Tailored outfit, subtle catchlights in eyes, soft corporate studio lighting, clean white background, executive headshot
+```
+
+## Cinematic Studio Portrait with Precise Facial Matching
+
+> Sinematik, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "scene": "cinematic studio portrait",
+  "reference": {
+    "identity_match": "match the uploaded reference face precisely",
+    "facial_accuracy": [
+      "bone structure",
+      "eye shape",
+      "nose proportions",
+      "jawline",
+      "facial symmetry",
+      "hairline"
+    ],
+    "skin_texture": "natural pores and realistic skin detail"
+  },
+  "subject": {
+    "type": "man",
+    "age": "around 25–30",
+    "expression": "calm, confident, relaxed",
+    "gaze": "direct eye contact with camera"
+  },
+  "pose": {
+    "style": "relaxed studio pose",
+    "description": "leaning slightly forward with one elbow resting on a wooden table, one hand gently touching the side of the head"
+  },
+  "hair": {
+    "style": "short natural hairstyle with soft volume and visible strands"
+  },
+  "clothing": {
+    "outfit": "soft neutral button-up shirt or lightweight sweater",
+    "style": "clean, modern, minimal"
+  },
+  "lighting": {
+    "style": "soft cinematic studio lighting",
+    "key_light": "above eye level from viewer's left",
+    "effect": "soft highlights
+```
+
+## Detailed Texture and Accessory Generation
+
+> Karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I focused entirely on texture, material feel, and fine details 🥳
+I kept the usual Roxy feel by retaining the hair quality and makeup.
+I carefully considered the prompt, focusing on accessories and small item accents ✨
+```
+
+## Film Noir Cinematic Black and White Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic black and white cinematic portrait of a handsome young man, moody lighting, dramatic shadows across the face from window blinds, deep contrast, looking down thoughtfully, textured hair falling slightly over forehead, short beard, wearing a dark knit sweater, studio photography, dark background, high detail skin texture, soft rim lighting, shallow depth of field, 85mm lens, f/1.8, professional fashion editorial style, film noir atmosphere, ultra sharp focus, 8k
+```
+
+## Black and White Photobooth Expression Grid (4x4)
+
+> Sinematik, minimal erkek figürlü görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "task_type": "black_and_white_photobooth_expression_grid_4x4",
+      "language": "en",
+      "priority": "highest",
+      "version": "v1.0_BW_PHOTOBOOTH_EXPRESSIONS_4x4"
+    },
+    "input": {
+      "mode": "image_to_image",
+      "reference_image_usage": "very_high",
+      "preserve_identity": true,
+      "preserve_facial_features": true,
+      "preserve_hairstyle": true,
+      "notes": "Use the reference as the primary anchor. Create a black-and-white photobooth-style expression grid. Keep the same young man identity and hair. Each panel should show a different facial expression. Minimal background, direct photobooth flash look, natural skin texture."
+    },
+    "output": {
+      "aspect_ratio": "1:1",
+      "resolution": "ultra_high",
+      "num_images": 1,
+      "layout": {
+        "type": "grid",
+        "rows": 4,
+        "cols": 4,
+        "gutter": "thin",
+        "panel_consistency": "high"
+      },
+      "sharpness": "crisp_photobooth",
+      "grain": "subtle_analog_bw"
+    },
+    "scene": {
+      "concept": "classic photobooth contact sheet with expressive faces",
+      "environment": "plain neutral backdrop, no props",
+      "lighting": {
+        "style": "direct photobooth flash",
+        "key_light": "front flash, slightly hard but flattering",
+        "shadows": "soft short shadows behind subject",
+        "avoid": "cinematic side light, dramatic backgrounds"
+      },
+      "camera": {
+        "lens": "50mm",
+        "distance": "tight head-and-shoulders framing",
+        "focus": "eyes sharp in every panel"
+      }
+    },
+    "subject": {
+      "type": "young man",
+      "wardrobe": "simple casual photobooth look, plain t shirt or hoodie with no logos",
+      "hair": "keep same hairstyle across all panels",
+      "facial_hair": "natural if present, keep consistent",
+      "anatomy_rules": "correct facial proportions, no warped eyes or mouth"
+    },
+    "expression_set": {
+      "panel_01": "scrunched smile, eyes squeezed slightly",
+      "panel_02": "intense stare with fingers framing eyes",
+      "panel_03": "big laugh, mouth open, joyful",
+      "panel_04": "bored unimpressed face, chin resting in hands",
+      "panel_05": "sad pout, emotional expression",
+      "panel_06": "goofy face with both hands making small horns above head",
+      "panel_07": "playful tongue out with cheeky grin",
+      "panel_08": "angry glare with eyebrows down",
+      "panel_09": "confident playful look, hand touching cheek",
+      "panel_10": "surprised wide eyes, mouth slightly open",
+      "panel_11": "fake scream excited shout, hands near face",
+      "panel_12": "mischievous grin with claw-like hand pose",
+      "panel_13": "confused frown with lips pressed",
+      "panel_14": "dramatic frustrated expression, hands on head",
+      "panel_15": "tongue out with eyes closed, playful mood",
+      "panel_16": "duck face with small devil horns gesture"
+    },
+    "styl"
+```
+
+## Hyper-Realistic Portrait with Reference Image
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create image: Use the attached reference image as a visual guide for the character’s appearance, maintaining strong resemblance to the person in the reference. Preserve key visual traits such as facial structure and overall proportions, while allowing small natural variations typical of real photography. The generated subject should clearly resemble the reference while remaining a natural photographic interpretation.
+A hyper-realistic, ultra-sharp photograph taken on an iPhone 15 Pro, characterized by its digital clarity, capturing a person in a straight-on, head-and-shoulders portrait. The subject has long, dark, straight hair with a full, blunt fringe covering the forehead, and the hair flows over the shoulders. They wear noticeable makeup, including sharply defined black winged eyeliner with a subtle upward flick, a bright white inner corner highlight, a gentle dusting of pink blush and subtle freckle-like details across the bridge of the nose and cheeks, and soft, natural pink lips. The person is dressed in a vibrant lime green strapless tube top adorned with a detailed, colorful graphic print depicting red, purple, and white tulips. A layered collection of bohemian-style necklaces featuring various beads, intricate chains, and a prominent brass-toned butterfly pendant drapes around their neck, complemented by dainty dangling pearl-like earrings. The background features a clean, light-colored wall, showcasing a modern abstract artwork with a textured, metallic blue butterfly on the right side. A soft teal-green blanket or fabric is partially visible in the bottom right, and a subtle white door frame is on the left. The entire scene is rendered in exceptionally sharp focus from foreground to background, demonstrating no bokeh effect, and the digital textures are highly realistic, showcasing visible skin pores, fabric weaves, and intricate details without any film grain. The lighting is bright and evenly distributed, consistent with modern smartphone HDR, resulting in lifted shadows and natural, true-to-life colors, with creamy and dewy skin tones, all contributing to a contemporary digital aesthetic with a touch of subtle digital noise.
+```
+
+## Black and White Photobooth Expression Grid Prompt
+
+> Minimal kadın figürlü görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a black-and-white photobooth 4×4 expression grid using the reference image as the main anchor. The same woman’s identity, facial features, and hairstyle must be preserved with very high similarity across all panels.
+The final image should be square (1:1), ultra-high resolution, arranged as a 16-panel grid with thin spacing. Each panel is a tight head-and-shoulders shot (50mm look) with sharp eyes. Use a plain gray background, direct front photobooth flash, soft short shadows, and subtle analog black-and-white grain with medium-high contrast.
+She should wear a simple modest top (no logos) with natural makeup and consistent hairstyle.
+Each panel shows a different expression: {argument name="expression 1" default="scrunched smile"}, {argument name="expression 2" default="intense stare with fingers framing eyes"}, {argument name="expression 3" default="big laugh"}, bored face with chin in hands, sad pout, goofy horns gesture, tongue-out grin, angry glare, flirty cheek touch, surprised wide eyes, excited shout with hands near face, mischievous claw pose, confused frown, dramatic crying with hands on head, playful eyes-closed tongue out, duck face with small devil horns gesture.
+Avoid distorted anatomy, extra fingers, plastic skin, blur, text, logos, or color.
+```
+
+## Olivia Rodrigo Gamer-Chic Mirror Selfie
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  “meta”: {
+    “quality”: “ultra_photorealistic, raw style, 8k”,
+    “camera”: “iPhone 15 Pro Max”,
+    “lighting”: “bright, soft ambient daylight, coming from the side”,
+    “style”: “modern gamer-chic aesthetic, intimate mirror selfie, single-person focus”,
+    “aspect_ratio”: “9:16”
+  },
+  “scene”: {
+    “location”: “A modern, highly-detailed gamer/e-girl bedroom. The background includes a white desk with a custom gaming PC in a clear case with internal lighting, a white chest of drawers with gaming figures, two specific Sanrio-themed posters (Kuromi and My Melody), a white ergonomic gaming chair with a prominent fluffy white stuffed animal backrest, a light wooden plank floor with a textured round white rug, and a rectangular white rug, with shoes visible to the left.”,
+“atmosphere”: “Personal, playful, cozy.”
+  },
+  “subject”: {
+    “gender”: “female”,
+    “name”: “Olivia Rodrigo”,
+    “body”: {
+      “type”: “Naturally slender, well-proportioned figure to Olivia Rodrigo.”
+    },
+    “face”: {
+      “features”: “The distinctive facial structure of Olivia Rodrigo, with her striking dark brown eyes and long center-parted wavy dark brown hair flowing down, looking towards the mirror.”,
+      “expression”: “A calm, poised, and confident gaze directed at the phone in the mirror.”
+    },
+    “outfit”: {
+      “description”: “An intricately detailed layered outfit featuring a delicate cream-colored lace and crochet-knit long-sleeved top with a squared neckline and complex central ribbon lacing. Underneath, a matching cream-colored short A-line mini-skirt with a subtle yellow floral print and a ruffled hem, ending comfortably at mid-thigh length. She wears white, sheer thigh-high stockings on her bare feet.”,
+“fit”: “Feminine with detailed lace textures.”,
+      “accessory”: “A delicate white lace choker with a bow around her neck. In her hand, she holds a modern smartphone (e.g., iPhone 15 Pro Max) to take the selfie.”
+    },
+    “pose”: “Standing full-body mirror selfie pose. Right arm is raised holding the phone. Left hand rests naturally at her side. Her feet are bare, with the right foot pointed and the left foot flat on the wooden floor.”,
+    “action”: “Taking a mirror selfie.”
+  },
+  “composition”: “Full-body mirror selfie shot. Olivia Rodrigo is centered and in sharp focus, while the background elements (PC, chair, posters, rugs) are rendered with clear detail to create depth. The wood grain of the floor and texture of the rugs are detailed. The skirt length is clearly and naturally depicted as ending at mid-thigh.”
+}
+```
+
+## Steamy Mirror Selfie Prompt
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "camera": "iPhone 17 Pro Max",
+    "lens": "24mm wide",
+    "aspect_ratio": "9:16",
+    "style": "raw mirror iphone snap, steamy bathroom",
+    "quality": "ultra photorealistic",
+    "time_of_day": "12:18 AM",
+    "lighting_temperature": "warm vanity bulbs 3000K",
+    "natural_mobile_hdr": true,
+    "slight_handheld_motion": true,
+    "realistic_depth_of_field": true,
+    "authentic_iphone_color_science": true
+  },
+
+  "character_lock": {
+    "ethnicity": "{argument name="ethnicity" default="Asian (Korean/Japanese mix)"}",
+    "face": "sharp jawline, glossy lips, intense dark brown eyes",
+    "body": "slim thick, tight waist, round hips, toned thighs",
+    "hair": "jet black, damp, pulled into loose low ponytail"
+  },
+
+  "scene": {
+    "location": "steamy bathroom mirror",
+    "background": "fogged glass, towel hanging, warm reflections"
+  },
+
+  "pose": {
+    "position": "mirror selfie, one shoulder angled toward mirror",
+    "expression": "half-lidded teasing gaze",
+    "camera_angle": "slightly tilted, imperfect framing"
+  },
+
+  "outfit": {
+    "top": "oversized black hoodie, worn without bra, slightly damp at neckline",
+    "bottom": "bare legs visible, hoodie long enough to barely cover hips"
+  },
+
+  "details": {
+    "lighting_effect": "warm highlights on collarbones and thighs",
+    "skin_texture": "natural shine from shower, visible pores",
+    "imperfections": "mirror steam streaks, flash glare on edge"
+  }
+}
+```
+
+## Ultra-realistic Portrait of a Young Man
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic portrait of a young man with curly dark brown hair and light stubble beard, warm hazel/green eyes, natural freckles, wearing a white ribbed tank top and a thin silver chain necklace. Soft natural window light coming from the side, relaxed friendly smile, looking directly at the camera. Cozy modern apartment background with bookshelves and plants, shallow depth of field, cinematic lighting, highly detailed skin texture, photorealistic, 85mm lens, f1.8, professional portrait photography, high resolution.
+```
+
+## Mirror Selfie in Ornate Lounge
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{   "subject": {     "description": "a young adult woman taking a mirror selfie in an ornate lantern-lit lounge, with a calm and self-possessed presence, wearing a minimal white cutout halter monokini",     "mirror_rules": [       "mirror selfie composition",       "keep only one reflected subject",       "phone visible in one hand near the face",       "any visible graphics or text should appear forward-readable",       "no mirrored text artifacts",       "no duplicate limbs, no extra fingers, no broken reflection geometry"     ],     "age": "young adult",     "expression": {       "eyes": {         "look": "calm, focused, slightly inward",         "energy": "quiet and observant",         "direction": "toward the phone screen and mirror reflection"       },       "mouth": {         "position": "closed, relaxed",         "energy": "softly composed"       },       "overall": "poised, reserved, self-aware"     },     "face": {       "makeup": "clean base makeup, subtle eyeliner, defined lashes, softly shaped brows, muted rose-red lips"     }   },   "hair": {     "color": "deep black",     "style": "long straight hair with full blunt bangs",     "effect": "sleek, smooth, framing the face and falling over the shoulders and torso"   },   "body": {     "frame": "petite to slim with soft natural curves",     "waist": "defined and narrow",     "chest": "softly framed by the draped halter cut, natural proportion",     "legs": "curvy upper thighs, one leg slightly advanced",     "skin": {       "visible_areas": "arms, shoulders, upper chest, midriff, hips, upper thighs, legs",       "tone": "fair with warm peach undertones",       "texture": "soft, smooth, lightly luminous, realistic skin softness",       "lighting_effect": "warm amber highlights from perforated lantern light with gentle shadow falloff"     }   },   "pose": {     "position": "standing slightly off-center in front of a large mirror",     "base": "one hand holding a pink smartphone near the cheek, the other hand lifting or touching the hair",     "overall": "torso angled three-quarters toward the mirror, subtle hip shift, relaxed but intentional mirror-selfie posture"   },   "clothing": {     "top": {       "type": "white halter monokini upper drape",       "color": "soft white",       "details": "minimal draped fabric panels crossing at the neck, clean high-contrast lines against warm skin tones",       "effect": "graphic, minimal, sculptural"     },     "bottom": {       "type": "matching high-cut monokini bottom",       "color": "soft white",       "details": "very minimal front coverage with thin side straps, continuous with the halter design"     }   },   "accessories": {     "device": {       "type": "smartphone",       "color": "light pink",       "details": "cute character phone case, held vertically for a mirror selfie"     }   },   "photography": {     "camera_style": "realistic smartphone mirror selfie, social media photo realism",     "angle": "eye-level r
+```
+
+## Candid Mirror Selfie with Visible Thong Waistband Prompt
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A candid, realistic mirror selfie photograph taken in a brightly lit bedroom during daytime. The image captures a young adult woman from the waist up looking directly at her reflection while taking the photo with her phone. The mood is casual and confident.
+
+She has long blonde hair with a natural wavy texture, parted slightly to the left and falling over her shoulders. She has fair skin with natural texture and a subtle flush on the cheeks. Her blue-green eyes look directly at the camera with a natural expression. She has naturally shaped filled blonde eyebrows, a straight well-proportioned nose, and full naturally pink lips with a subtle clear gloss or balm. Her facial expression is confident and neutral. She is making a thumbs-up gesture with her right hand.
+
+She is standing slightly angled toward the mirror, holding her phone in her left hand to take the selfie, while her right arm is raised with the thumb extended in a thumbs-up gesture.
+
+She is wearing a pastel yellow strapless bandeau-style tube top made of soft stretchy cotton fabric. She is wearing light beige or khaki denim jeans that are loose, unbuttoned and slightly unzipped at the waist. A plain white thong waistband is clearly visible above the unbuttoned jeans.
+
+She is holding an iPhone with three camera lenses in a pink and white gingham plaid patterned phone case. She is wearing a delicate gold chain necklace with a small pendant, layered bracelets on her left wrist including a red beaded bracelet and other small charm bracelets, small stud earrings, and short fingernails with a light pink gel manicure.
+
+The mirror reflection shows a well-lit bedroom. On the left side a white wardrobe cabinet is partially visible. In the background there is a bed with white linens and a pale pink throw blanket. Behind the bed is a window with partially closed white horizontal blinds. On the windowsill there are small decorative items including a small pink flower pot and some seashells. A white radiator is visible below the window. The flooring is light wood laminate. The edge of a white framed mirror is visible on the left side of the image.
+
+Photography style: candid mirror selfie, natural daylight from the window evenly lighting the room, sharp focus on the subject’s face and reflection, medium close-up composition, vertical 4:5 aspect ratio, realistic unaltered phone camera aesthetic with natural film grain.
+```
+
+## Cinematic Portrait Prompt with Neon Lighting
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "model": "text-to-image",
+  "input": {
+    "prompt": "Ultra-realistic cinematic portrait of a confident man with wavy dark brown hair, light stubble beard, blue eyes, wearing a black coat and hoodie, dramatic red and orange neon lighting at night, urban street bokeh background, shallow depth of field, cinematic lighting, professional photography, 85mm lens, HDR, volumetric lighting, film still look, ultra realistic, 8k",
+    "negative_prompt": "blurry, cartoon, oversaturated, deformed, extra limbs, bad lighting, artifacts, watermark"
+  },
+  "parameters": {
+    "width": 1024,
+    "height": 1536,
+    "steps": 30,
+    "cfg_scale": 7
+  }
+}
+```
+
+## Amateur Beach Selfie Prompt with Detailed Subject Description
+
+> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Amateur handheld smartphone selfie, casual beach snapshot",
+  "subject": {
+    "age": "Early 20s",
+    "body_type": "Young Australian Woman, round breast shape, prominent projected profile, fuller bust measurement, large-breasted proportions, fuller chest frame, shapely upper silhouette, top-heavy silhouette, buxom figure, high waist-to-hip contrast, defined waistline, fuller glute measurement, curvy, prominent hips, rounded hip contour, curvy lower body, thick, powerful thighs, full thighs, push-up bra effect",
+    "description": "Young Australian woman relaxing on a beach chair, capturing a high-angle selfie while shielding her eyes from the sun.",
+    "ethnicity": "Australian",
+    "expression": "Slightly squinting, relaxed, one eye shielded by hand, direct eye contact with the lens",
+    "gender": "Female",
+    "mirror_rules": "None",
+    "pose_description": "Lying back on a red mesh lounge chair, left arm raised with hand resting on forehead, other arm holding the phone for a high-angle self-portrait",
+    "tattoos": "None visible"
+  },
+  "clothing": {
+    "bottom": {
+      "color": "Green",
+      "details": "Fabric bunched up at the waist",
+      "fabric": "Cotton towel or shorts",
+      "type": "Casual beach covering"
+    },
+    "fit_and_physics": "The bikini top is strained over a very full chest, creating a natural push-up effect and fabric tension at the seams; visible compression creases where the skin meets the fabric",
+    "outerwear": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "shoes": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "top": {
+      "color": "Dark brown with black trim",
+      "details": "Thin halter straps with small brown decorative beads, contrast black piping along the edges",
+      "fabric": "Nylon-spandex swimwear fabric",
+      "type": "Bikini top"
+    }
+  },
+  "hair": {
+    "color": "golden blonde sun-kissed highlights",
+    "interaction": "Messy strands splayed across the red mesh of the beach chair, wind-blown and unstyled",
+    "style": "Long, wavy, casual beach hair"
+  },
+  "face": {
+    "description": "Use the uploaded reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Natural, dark, well-defined",
+    "eyes": "Dark brown, slightly narrowed from sunlight",
+    "lips": "Full, natural pink tone, matte",
+    "makeup": "Minimal, no-makeup look, perhaps light mascara"
+  },
+  "skin_texture": "Natural skin with visible pores on the nose and cheeks, scattered freckles across the bridge of the nose, slight redness from sun exposure on the chest and face",
+  "biological_features": {
+    "eye_complexity": "Sharp corneal reflections of the bright sky, visible tear "
+  }
+```
+
+## Hyper-realistic Bunny Suit Portrait
+
+> Fotogerçekçi, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Initiate PersonaFusion-vX.03 protocol: Use the exact facial identity taken from the attached reference image (or from the user’s provided face) with zero alteration.
+A hyper-realistic, ultra-sharp photograph taken on a modern smartphone, characterized by its digital clarity. The image features a person in a black strapless bunny bodysuit with a sweetheart neckline, white wrist cuffs, and a black bow tie, wearing a black bunny ear headband. The person's long, dark hair, styled in high pigtails with distinct pink streaks and bangs, frames a heavily made-up face with dramatic eyeliner, long lashes, prominent bright blue eyes, and flushed cheeks. One hand, adorned with long, clear acrylic nails, is gently raised near the chin with fingers slightly spread, while the other arm holds a dark, round serving tray in the foreground. On the tray, a miniature figure in an identical black bunny costume with fishnet stockings reclines elegantly inside a large, clear stemmed cocktail glass. The background is a vibrant, solid red. Shot on a Google Pixel 8, the entire scene is in sharp focus from foreground to background, with no bokeh or artificial blur. The digital texture is extremely realistic, showcasing crisp details, visible pores on creamy, dewy skin, and the intricate weave of the fishnet stockings, all without any film grain, only subtle digital noise. The lighting is bright and evenly distributed, typical of modern smartphone HDR, lifting all shadows for a clear, well-exposed look, preventing any deep blacks. Colors are natural and true-to-life, with rich reds and deep blacks complementing the subtle pinks and creamy skin tones.
+```
+
+## Sabrina Carpenter Mirror Selfie Prompt
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "identity": {
+      "biometric_reference": "{argument name="subject name" default="Sabrina Carpenter"}",
+      "facial_structure": "Heart-shaped face morphology, prominent zygomatic arches, defined jawline, specific philtrum depth, and characteristic Cupid's bow",
+      "dentition": "Natural dental alignment, upper central incisors slightly visible, realistic enamel gloss",
+      "iris_pattern": "Highly detailed blue irises, #73C2FB, with distinct radial furrows and a dark pupillary border",
+      "skin_texture": "Pore-level detail, natural epidermal imperfections, subsurface scattering, #F5E1D2 base tone"
+    },
+    "body": {
+      "somatotype": "Petite ecto-mesomorph, 152cm height reference",
+      "morphology": "Natural waist-to-hip ratio, defined clavicles, realistic muscle tone in thighs and midriff",
+      "anatomical_integrity": "Correct five-finger hand structure, anatomical joint placement, zero-deviation limb proportions"
+    }
+  },
+  "wardrobe": {
+    "upper_body": "Ornate pink damask corset, #F4C2C2, with vertical boning, front hook-and-eye closures, and lace-up ribbon detail",
+    "lower_body": "Tiered pink and white gingham ruffled miniskirt, #FFB7C5, featuring delicate white floral lace trim on each layer",
+    "accessories": [
+      "Plush white feline ear headband with pink inner lining",
+      "Pink leather choker, #FFC0CB, with a small silver bell pendant",
+      "White and pink horizontal striped thigh-high stockings",
+      "Gold minimalist bracelets on both wrists, #D4AF37"
+    ]
+  },
+  "pose_action": {
+    "description": "Mirror selfie, subject holding a modern smartphone in a vertical grip, gentle and refined facial expression with the mouth closed and a slight smile, head tilted at a 15-degree angle",
+    "reflection_mechanics": "Two-point perspective with identical spatial consistency between subject and mirror reflection"
+  },
+  "scene": {
+    "environment": "Modern luxury high-rise, floor-to-ceiling panoramic windows, urban cityscape view",
+    "background_elements": [
+      "Large tan plush teddy bear on floor, #D2B48C",
+      "Minimalist white armchair",
+      "Wood-grain shelving with trailing green ivy vines",
+      "Grey slate-textured accent wall"
+    ],
+    "surface_physics": "Highly reflective mirror, realistic floor tile specularity"
+  },
+  "lighting": {
+    "primary_source": "Natural diffused daylight, 5500K color temperature",
+    "secondary_lighting": "Soft interior overhead fill",
+    "effects": "Specular highlights on corset silk, realistic micro-shadows in fabric and hair"
+  },
+  "camera": {
+    "specification": "Professional full-frame DSLR, 35mm prime lens",
+    "settings": "f/2.8, ISO 100, 8k resolution, RAW format",
+    "aspect_ratio": "9:16"
+  },
+  "negative_constraints": {
+    "prohibited_elements": [
+      "no logos",
+      "no text",
+      "no watermarks",
+      "no brand names on phone or clothing",
+      "no extra limbs",
+```
+
+## Chibi Loft Portrait JSON Prompt for Nano Banana Pro
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "render_project": {
+    "title": "Chibi Loft Portrait",
+    "style": "Pixar-inspired ultra-realistic 3D CGI",
+    "resolution": "8K",
+    "engine": ["Unreal Engine 5", "Octane Render"],
+    "camera": {
+      "lens": "35mm",
+      "angle": "slightly low cinematic angle",
+      "composition": "centered",
+      "depth_of_field": "shallow",
+      "background": "soft bokeh lights"
+    },
+    "character": {
+      "type": "Chibi-style boy",
+      "facial_design": {
+        "inspiration": "{argument name="facial inspiration" default="reference face"}",
+        "eyes": "large expressive",
+        "skin": "soft realistic texture with subsurface scattering",
+        "facial_hair": "subtle",
+        "hair": "slightly curly"
+      },
+      "pose": {
+        "stance": "confident standing",
+        "right_hand": "inside pocket",
+        "left_hand": "adjusting glasses",
+        "expression": "relaxed confident smile"
+      },
+      "outfit": {
+        "top_layer": "{argument name="top layer" default="beige oversized sweater"}",
+        "inner_layer": "white shirt",
+        "pants": "slim dark denim jeans",
+        "shoes": "clean white sneakers"
+      }
+    },
+    "environment": {
+      "location": "luxurious modern loft hallway",
+      "floor": "polished reflective surface",
+      "walls": "elegant textured panels",
+      "lighting": {
+        "ambient": "warm golden tones",
+        "natural": "cinematic light rays from large windows",
+        "volumetric": true
+      },
+      "depth_elements": "soft golden hallway lights fading into distance"
+    },
+    "render_features": {
+      "global_illumination": true,
+      "ambient_occlusion": true,
+      "ray_traced_reflections": true,
+      "volumetric_lighting": true,
+      "materials": "photorealistic",
+      "fabric_detail": "highly detailed folds",
+      "focus": "ultra-sharp subject focus",
+      "color_grading": "aesthetic cinematic tones"
+    }
+  }
+}
+```
+
+## Close-up Portrait with Reference Prompt
+
+> Portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Close-up portrait of a young woman with a natural smile, looking at the camera. She has long dark hair, parted in the middle. Her striking green eyes have long lashes and dark, full eyebrows. She wears a silver crescent nose ring and multiple ear piercings on her right ear, including a silver dangle earring with a dark square stone. Her lips are glossy pink, showing white teeth. Her fingers with light pink nails gently touch the hair on the right. She wears a delicate silver chain necklace. Soft, natural lighting against a blurred dark grey background. Realistic photography, natural aesthetic.
+```
+
+## Photo restoration prompt for Nano Banana Pro
+
+> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"Restore this old photo into professional portrait of DLSR - quality colour and detail, using an advanced upscaling algorithm comparable to the results from canon EOS R6 II. Ensure the restored the image looks natural, retains exact facial features, has great clarity......"
+```
+
+## Hyper-realistic cinematic close-up portrait with dramatic lighting
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A hyper-realistic cinematic close-up portrait (use uploaded face as reference).
+The subject looks upward with chin slightly raised and eyes half-open, as if drawn to a light above. A cool white overhead spotlight creates dramatic top-down lighting, sculpting the face while the background stays black. Soft volumetric mist forms a subtile light beam. Wearing a matte black high-collar jacket.
+Shot on an 85mm lens with shallow depth of field, high contrast, and a spiritual, transcendental mood. Portrait Mode.
+```
+
+## Futuristic Neon Portrait Prompt
+
+> Minimal, fütüristik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A close-up portrait framed from the shoulders up, captured in a dark studio environment with a strong minimalist and futuristic aesthetic. The subject is posed in three-quarter profile, wearing dark clothing such as a black turtleneck and metallic accessories, with reflective sunglasses that catch the ambient light. A circular neon light positioned directly behind the subject creates a luminous halo effect, producing precise rim highlights along the head and shoulders. The lighting is cool and monochromatic, primarily in icy blue tones (-6500K), casting subtle reflections and soft gradients across the matte tex-tures. The background is a deep black (approx. HEX #020509), allowing the neon ring's cyan glow (approx.
+```
+
+## Intimate Mirror Selfie in Bodysuit
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+   "subject": {     "description": "A young adult woman taking a realistic full-body mirror selfie while sitting on a wooden bedroom floor, with soft refined features, subtle freckles, and a calm intimate presence.",     "mirror_rules": [       "mirror selfie reflection",       "keep only one phone in one visible hand",       "no extra limbs or duplicated body parts",       "maintain accurate reflection geometry",       "do not add text or logos unless clearly visible",       "preserve the natural mirror-frame composition"     ],     "age": "young adult, mid-20s",     "expression": {       "eyes": {         "look": "soft attentive gaze focused on the phone screen through the mirror",         "energy": "calm, alert, slightly curious",         "direction": "slightly sideways toward the phone"       },       "mouth": {         "position": "gently parted, relaxed",         "energy": "subtle softness, not smiling"       },       "overall": "quiet, composed, mildly intimate, effortless"     },     "face": {       "preserve_original": true,       "makeup": "soft glam with defined eyeliner, long lashes, natural brows, soft blush, nude pink lips, and faint freckle detail"     }   },   "hair": {     "color": "dark brown",     "style": "long loose hair with a soft natural wave and a slightly off-center part",     "effect": "lightly tousled, airy around the face, naturally imperfect"   },   "body": {     "frame": "slim, softly curvy",     "waist": "defined but natural",     "chest": "moderately full, naturally shaped",     "legs": "long, smooth, crossed forward in the foreground",     "skin": {       "visible_areas": "face, shoulders, arms, upper chest, thighs, calves, feet",       "tone": "light warm-neutral skin tone",       "texture": "soft skin with natural pores and a touch of realistic smoothness, tactile rather than plastic",       "lighting_effect": "backlit by bright window light with soft ambient bounce from pale walls and wooden floor"     }   },   "pose": {     "position": "seated on the floor in front of a standing mirror",     "base": "one hand holding the phone near the face, the other arm extended back to support the body, torso upright, knees bent, legs crossed loosely toward the camera",     "overall": "relaxed, candid, slightly asymmetrical, natural weight distribution"   },   "clothing": {     "top": {       "type": "black fitted one-piece bodysuit with thin straps and a low scoop neckline",       "color": "black",       "details": "minimal, body-hugging, clean silhouette, no visible pattern",       "effect": "simple and striking, emphasizing skin tone, shape, and contrast against the bright room"     },     "bottom": {       "type": "integrated high-cut bodysuit bottom",       "color": "black",       "details": "seamless minimal look"     }   },   "accessories": {     "device": "silver smartphone with a triple-camera layout, held in front of the face for the mirror selfie"   },   "photography": {     "camera_"   }
+}
+```
+
+## Detailed JSON Prompt for Handheld Mirror Selfie
+
+> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Handheld mirror selfie snapshot captured on an iPhone 16 Pro front camera with typical arm distortion and lens curvature.",
+  "subject": {
+    "age": "Early 20s",
+    "body_type": "Young Woman, Large round breast shape, prominent projected profile, fuller bust measurement, large-breasted proportions, fuller chest frame, shapely upper silhouette, top-heavy silhouette, buxom figure, high waist-to-hip contrast, defined waistline, Large fuller glute measurement, curvy, prominent hips, rounded hip contour, curvy lower body, thick, powerful thighs, full thighs, push-up bra effect.",
+    "description": "The subject is a young woman with a buxom figure and a heart-shaped face, sporting short dark wavy hair and extensive black ink tattoos across her chest and neck.",
+    "ethnicity": "Na",
+    "expression": "Direct gaze with a slight, seductive pout",
+    "gender": "Female",
+    "mirror_rules": "Tattoos and text should appear mirrored; faint fingerprints and dust on the mirror surface reflect the indoor ceiling light.",
+    "pose_description": "Subject is taking a selfie with a phone, one hand is brought up to her chin with a finger lightly resting on her lip, showing off hand tattoos and long decorated nails.",
+    "tattoos": "Location: Forehead, neck, chest, hand. Motif: Black script 'Bite' on forehead, large intricate moth with spread wings on the chest, black ornamental linework on the neck, and 'yours' script with a heart on the hand."
+  },
+  "clothing": {
+    "bottom": {
+      "color": "Unknown",
+      "details": "Out of frame",
+      "fabric": "Unknown",
+      "type": "Casual bottoms"
+    },
+    "fit_and_physics": "The ribbed cardigan is strained over the fuller chest frame, showing fabric tension and horizontal compression creases across the knit.",
+    "outerwear": {
+      "color": "Dark grey",
+      "details": "Open front, chunky knit texture",
+      "fabric": "Ribbed wool blend",
+      "type": "Cardigan"
+    },
+    "shoes": {
+      "color": "None",
+      "details": "Out of frame",
+      "fabric": "None",
+      "type": "None"
+    },
+    "top": {
+      "color": "None",
+      "details": "Chest visible under open cardigan",
+      "fabric": "None",
+      "type": "None"
+    }
+  },
+  "hair": {
+    "color": "Dark brown to black",
+    "interaction": "Slightly damp strands falling over the forehead and tucked behind ears.",
+    "style": "Short, chin-length bob with a thick, wavy, and damp wet-look texture."
+  },
+  "face": {
+    "description": "Use the uploaded character reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Thick, dark, and well-defined arches",
+    "eyes": "Almond-shaped with dark irises and heavy, voluminous false lashes",
+    "lips": "Full, symmetrical with a distinct Cupid's bow and matte nude lipstick",
+    "makeup": "Heavy black eyeliner with winged tips, groomed eyebrows, and matte facial finish."
+  },
+  "skin_texture"
+```
+
+## Mirror Selfie Prompt for Nano Banana 2
+
+> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Mirror Selfie",
+  "subject": {
+    "age": "early 20s",
+    "body_type": "Young Woman, round breast shape, prominent projected profile, fuller bust measurement, large-breasted proportions, fuller chest frame, shapely upper silhouette, top-heavy silhouette, buxom figure, high waist-to-hip contrast, defined waistline, fuller glute measurement, curvy, prominent hips, rounded hip contour, curvy lower body, thick, powerful thighs, full thighs",
+    "description": "A Young Woman with a buxom, top-heavy figure and high waist-to-hip contrast, capturing a casual mirror reflection in an outdoor setting.",
+    "ethnicity": "Na",
+    "expression": "Neutral and focused, looking at the smartphone screen",
+    "gender": "Female",
+    "mirror_rules": "Mirror surface contains faint dust particles and minor smudges near the corners; the arm holding the phone shows realistic lens curvature and slight distortion due to proximity.",
+    "pose_description": "Standing front-on to a mirror, holding a black smartphone with both hands to take a selfie, with one hand slightly lower and a casual, relaxed stance.",
+    "tattoos": "None"
+  },
+  "clothing": {
+    "bottom": {
+      "color": "Creamy white",
+      "details": "High-cut bikini bottom with a gathered, ruched waistband sitting high on the hips",
+      "fabric": "Ribbed textured cotton-blend",
+      "type": "Bikini bottom"
+    },
+    "fit_and_physics": "The bikini top is strained over the fuller bust, creating realistic tension lines and compression creases; the high-waisted bottoms show minor fabric bunching at the hip contour.",
+    "outerwear": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "shoes": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "top": {
+      "color": "Creamy white",
+      "details": "Ruched balconette bikini top with wide-set straps and gathered center detail",
+      "fabric": "Ribbed textured fabric",
+      "type": "Bikini top"
+    }
+  },
+  "hair": {
+    "color": "Dark brown-to-black",
+    "interaction": "Hair falls naturally around the shoulders with realistic volume.",
+    "style": "Thick, dark brown-to-black hair with a wavy texture, styled with a side part that adds volume."
+  },
+  "face": {
+    "description": "Use the uploaded character reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Dark, well-defined, and arched",
+    "eyes": "Large, almond-shaped, light brown",
+    "lips": "Full and symmetrical with a natural dusty-rose color",
+    "makeup": "Subtle winged eyeliner and natural tones"
+  },
+  "skin_texture": "Authentic skin with visible pores, fine vellus hair on the jawline, and natural dermal translucency.",
+  "biological_features": {
+    "eye_complexity": "Sharp corneal reflections, visible wetness of the tear duct, and subtle vascularity in the sclera.",
+    "hair_strand_physics": "Individual dark wa
+```
+
+## Aesthetic Mirror Selfie Prompt for Gemini Nano Banana Pro
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "aesthetic mirror selfie of a young woman with long red hair lying on a white bed, wearing a red floral summer dress, soft natural sunlight streaming through window blinds creating warm highlights on her skin, elegant white ornate mirror frame, minimal cozy bedroom with a plant and wooden door in the background, glowing skin, soft makeup, relaxed pose, modern smartphone in hand, bright airy atmosphere, lifestyle photography, high detail, photorealistic",
+  "style": "natural light photography",
+  "lighting": "soft warm sunlight through window blinds",
+  "camera_angle": "mirror selfie perspective",
+  "composition": "subject lying across bed centered in ornate mirror frame",
+  "environment": "minimal bright bedroom with white bedding and houseplant",
+  "mood": "soft, calm, aesthetic",
+  "quality": "high detail, photorealistic, 4k"
+}
+```
+
+## Korean Celebrity Bed Selfie Focusing on Outer Hip Skin
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{   "subject": {     "description": "Beautiful young Korean female celebrity in early 20s lying on bed, close-up focus on fully exposed outer lateral hip skin",     "mirror_rules": "N/A - direct overhead phone selfie, not mirror reflection",     "age": "early 20s",     "expression": {       "eyes": {         "look": "direct gaze at camera",         "energy": "soft inviting",         "direction": "upward to lens"       },       "mouth": {         "position": "gentle slight smile",         "energy": "sweet and relaxed"       },       "overall": "playful yet intimate and confident"     },     "face": {       "preserve_original": true,       "makeup": "natural dewy Korean makeup, subtle blush, glossy lips"     },     "hair": {       "color": "jet black",       "style": "long wavy hair spread messily on bed",       "effect": "natural tousled flow"     },     "body": {       "frame": "slim toned figure",       "waist": "slim defined waist",       "chest": "natural in crop top",       "legs": "partially visible smooth legs",       "skin": {         "visible_areas": "fully exposed outer lateral hip skin, flat abdomen with prominent navel, natural waist curves",         "tone": "fair smooth Korean skin tone",         "texture": "silky smooth supple warm to the touch",         "lighting_effect": "gentle natural highlights on outer hip curve and belly"       }     },     "pose": {       "position": "lying on back on bed",       "base": "relaxed supine",       "overall": "one arm raised for selfie, body slightly angled to showcase outer hip"     },     "clothing": {       "top": {         "type": "white ribbed spaghetti strap crop top bralette",         "color": "pure white",         "details": "ribbed texture thin straps fitted cut",         "effect": "short crop design fully exposing lower midriff, abdomen and outer lateral hip skin"       },       "bottom": {         "type": "no visible bottoms",         "color": "n/a",         "details": "focus on exposed outer hip skin only"       }     }   },   "accessories": {     "jewelry": "delicate thin gold necklace small stud earrings"   },   "photography": {     "camera_style": "casual smartphone overhead selfie Korean influencer aesthetic",     "angle": "top-down overhead view",     "shot_type": "close-up midriff and outer hip focus upper body to hip level",     "aspect_ratio": "9:16 vertical",     "texture": "sharp natural skin and fabric details",     "lighting": "soft diffused natural bedroom light",     "depth_of_field": "shallow focus on exposed outer hip skin soft bed bg"   },   "background": {     "setting": "cozy bedroom bed",     "wall_color": "neutral",     "elements": ["wrinkled beige bedsheets"],     "atmosphere": "relaxed intimate morning",     "lighting": "warm soft ambient"   },   "the_vibe": {     "energy": "calm seductive",     "mood": "intimate confident",     "aesthetic": "natural Korean celebrity beauty casual selfie",
+```
+
+## Detailed JSON Prompt for Asian Schoolgirl Mirror Selfie
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{   "subject": {     "description": "young Asian woman in school uniform taking mirror selfie while sitting on wooden floor, face completely hidden behind white iPhone she is holding",     "mirror_rules": "mirror reflection selfie, phone text readable and correctly oriented, no flipped mirror artifacts, accurate reflection of pose and clothing",     "age": "18-22",     "expression": {       "eyes": {"look": "hidden behind phone", "energy": "neutral", "direction": "unknown"},       "mouth": {"position": "hidden", "energy": "neutral"},       "overall": "mysterious and calm"     },     "face": {"preserve_original": true, "makeup": "minimal natural"},     "hair": {"color": "blonde with visible black roots", "style": "straight bob to shoulders", "effect": "smooth shiny"},     "body": {       "frame": "slim",       "waist": "slender",       "chest": "modest",       "legs": "long smooth thighs and calves visible",       "skin": {"visible_areas": "thighs, lower legs, forearms", "tone": "pale fair", "texture": "soft smooth to touch", "lighting_effect": "soft even indoor light"}     },     "pose": {       "position": "sitting on floor knees bent up",       "base": "butt on floor",       "overall": "relaxed casual, legs slightly apart, one foot forward"     },     "clothing": {       "top": {"type": "white school shirt", "color": "white", "details": "long sleeves, collared, large pink striped bow tie", "effect": "slightly loose"},       "bottom": {"type": "plaid school skirt", "color": "blue black plaid", "details": "short hiked-up", "effect": "revealing thighs"}     }   },   "accessories": {     "device": "white iPhone with triple camera held in hand covering entire face"   },   "photography": {     "camera_style": "smartphone mirror selfie aesthetic, casual phone photography",     "angle": "eye-level mirror reflection, slight natural tilt",     "shot_type": "knees-up full torso mirror shot, subject centered",     "aspect_ratio": "9:16 vertical",     "texture": "sharp skin and fabric details with subtle phone grain",     "lighting": "soft ambient front light, even illumination, no harsh shadows",     "depth_of_field": "subject sharp, background softly focused"   },   "background": {     "setting": "simple indoor room",     "wall_color": "white textured panels",     "elements": ["light wood floor", "mirror frame edges visible on sides"],     "atmosphere": "clean minimalist",     "lighting": "natural diffuse indoor daylight"   },   "the_vibe": {     "energy": "quiet intimate tension",     "mood": "playful yet seductive schoolgirl moment",     "aesthetic": "authentic Japanese JK uniform mirror selfie",     "authenticity": "raw casual social media photo with natural imperfections",     "intimacy": "private bedroom after-school vibe",     "story": "a cute girl capturing her outfit in the mirror, face shyly hidden",     "caption_energy": "soft mysterious inviting"   },   "constraints": {     "must_keep": ["face fully obsc
+```
+
+## Detailed JSON Prompt for Gym Mirror Selfie
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Mirror Selfie",
+  "subject": {
+    "age": "Mid-20s",
+    "body_type": "Young Woman, round breast shape, prominent projected profile, fuller bust measurement, large-breasted proportions, fuller chest frame, shapely upper silhouette, top-heavy silhouette, buxom figure, high waist-to-hip contrast, defined waistline, fuller glute measurement, curvy, prominent hips, rounded hip contour, curvy lower body, thick, powerful thighs, full thighs",
+    "description": "Young \woman with an oval-to-heart-shaped face, high prominent cheekbones, and a fair complexion with warm undertones. She has a highly curvy, buxom figure with a notable push-up bra effect and high compression in her athletic wear.",
+    "ethnicity": "NA",
+    "expression": "Neutral, focused on the phone screen",
+    "gender": "Female",
+    "mirror_rules": "The phone and text in the background should be mirrored correctly; slight smudges and faint fingerprints are visible on the mirror surface",
+    "pose_description": "Standing side-profile to a large gym mirror, body angled to highlight the silhouette, one hand holding an iPhone to take the photo while the other arm hangs naturally, slightly grasping a sports drink bottle.",
+    "tattoos": "Small, minimalistic cursive tattoo on the inner left wrist."
+  },
+  "clothing": {
+    "bottom": {
+      "color": "Heather Grey",
+      "details": "High-waisted with darker grey contouring panels around the glutes to emphasize shape",
+      "fabric": "Marl-textured compression spandex",
+      "type": "Athletic leggings"
+    },
+    "fit_and_physics": "The fabric shows significant tension and compression creases around the waistband and gluteal seams; the sports bra is strained over a fuller bust with visible fabric stretching.",
+    "outerwear": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "shoes": {
+      "color": "N/A",
+      "details": "Not visible in frame",
+      "fabric": "N/A",
+      "type": "N/A"
+    },
+    "top": {
+      "color": "Crisp White",
+      "details": "Scoop neck design with a thick under-bust band for support",
+      "fabric": "Ribbed performance nylon-blend",
+      "type": "Sports bra"
+    }
+  },
+  "hair": {
+    "color": "Dark brown",
+    "interaction": "Cascading down the back and over the shoulders in loose waves",
+    "style": "Dark, dense, and wavy texture"
+  },
+  "face": {
+    "description": "Use the uploaded character reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Thick, dark, and highly arched",
+    "eyes": "Large, almond-shaped with dark brown irises and wetness in the tear ducts",
+    "lips": "Full, symmetrical with a well-defined Cupid's bow",
+    "makeup": "Minimal, gym-ready look with natural skin finish"
+  },
+  "skin_texture": "Natural fair skin with warm undertones, showing visible pores on the nose and cheeks, and faint redness from physical exertion.",
+  "biological_features": {
+```
+
+## Ultra Photorealistic Steamy Bathroom Mirror Selfie
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+   "meta": {     "quality": "ultra photorealistic",     "resolution": "8k",     "camera": "iPhone 15 Pro",     "lens": "24mm wide",     "aspect_ratio": "4:3",     "style": "raw iphone mirror selfie, wet hair, steamy bathroom atmosphere, subtle sensor noise, natural skin texture"   },    "scene": {     "location": "modern minimalist bathroom",     "time": "late night",     "atmosphere": "steamy, intimate post-shower vibe",     "details": [       "foggy mirror",       "marble sink",       "soft warm overhead light",       "steam lingering in the air"     ],     "no_men_visible": true   },    "subject": {     "gender": "female",     "age": "mid 20s (clearly adult)",     "ethnicity": "{argument name="ethnicity" default="slavic blonde"}",     "beauty_level": "instagram model",      "outfit": {       "top": {         "type": "large white bath towel",         "fit": "wrapped loosely around chest"       },       "bottom": {         "type": "bath towel wrap",         "color": "white",         "fit": "slightly loose, covering one side while the other side reveals part of the hip"       },       "accessory": {         "type": "small silver necklace",         "material": "silver"       }     },      "pose": {       "action": "mirror selfie",       "orientation": "back facing mirror",       "hips": "turned slightly sideways",       "pose_detail": "one hand holding the towel while the other holds the phone, towel covering one side of the hips while the other side is partially visible",       "expression": "playful teasing glance over shoulder"     }   },    "lighting": {     "type": "soft warm bathroom lighting",     "effect": "gentle highlights on damp skin and wet hair"   },    "photography_rules": {     "suggestive_not_explicit": true,     "iphone_only_look": true,     "realism": "very high"   } }
+```
+
+## Nano Banana 2 Prompt Failure and Comparison
+
+> Sinematik kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+woman, young, East Asian, casual, modern, comfortable, ponytail with bangs, fair skin, pale complexion, visible pores, natural imperfections, oval face, delicate refined Asian facial structure, symmetrical features, Korean K-beauty makeup style, fresh natural dewy skin, gradient lips, straight brows, innocent gaze, relaxed, rim lighting, edge glow, dramatic, cinematic lighting, dramatic rim light, film lighting, dramatic three-point lighting with warm key light from left, cooler fill light from right, strong rim light creating edge separation, high contrast duality, lighting, strong contrast, deep blacks, chiaroscuro, light and shadow, sophisticated, softbox
+```
+
+## Disney-Pixar Style 3D Portrait of Man in Neon Sweater (Full)
+
+> Sinematik, fütüristik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+3D in the style of Disney-Pixar, a man in fluorescent green glasses, a man focused but smiling, red hair in a large neon green knitted sweater, white trousers, gray concrete background in the background, warm cinematic lighting, high detail, 8K, without text and numbers. The image is made with high detail, with subtle highlights of light on a glossy translucent body, which corresponds to the warm cinematic lighting of the stage, front view, portrait
+```
+
+## Cinematic Black and White Portrait with Low-Key Lighting
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a high-contrast black-and-white cinematic portrait of a man around 30 years old. He has natural facial proportions, strong jawline, expressive eyes, defined cheekbones, and realistic skin texture with visible pores and fine details. His expression is serious, confident, and introspective, looking directly into the camera.
+Pose him in a thoughtful pose with one hand resting gently on his chin, head slightly angled toward the camera. His hair should look natural with visible strand detail, and if facial hair is present, it should appear well-defined and realistic.
+Use low-key studio lighting with a key light slightly above eye level from the viewer’s left, creating sculpted highlights on the forehead, nose bridge, cheekbones, and beard texture, with deep but detailed shadows. Add very subtle rim light along the hair and shoulders for separation.
+Background should be pure black with no texture. Composition is a tight head-and-shoul{argument name="composition" default="ders portrait (4:5)"} with sharp focus on the eyes and shallow depth of field.
+Style: cinematic fine-art monochrome photography, ultra-realistic, editorial studio quality, 8K resolution, sharp micro-details.
+```
+
+## Ultra Photorealistic Mirror Selfie of Sadie Sink and Millie Bobby Brown
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "quality": "ultra photorealistic",
+    "resolution": "8k",
+    "camera": "iPhone 15 Pro Max",
+    "lens": "24mm",
+    "aspect_ratio": "2:3",
+    "style": "raw iphone mirror selfie, elevator lighting, subtle grain"
+  },
+
+  "subjects": {
+    "count": 2,
+    "vibe": "two chaotic brat besties, dangerous energy"
+  },
+
+  "character_lock": {
+    "girl_A": {
+      "name": "Sadie Sink",
+      "age": "late teens (adult look)",
+      "ethnicity": "Caucasian",
+      "hair": "long straight red hair",
+      "expression": "mischievous smirk"
+    },
+    "girl_B": {
+      "name": "Millie Bobby Brown",
+      "age": "late teens (adult look)",
+      "ethnicity": "Caucasian",
+      "hair": "messy dark brown waves",
+      "expression": "brat pout"
+    }
+  },
+
+  "scene": {
+    "location": "modern elevator",
+    "time": "night",
+    "atmosphere": "girls-night-out chaos"
+  },
+
+  "subject": {
+    "action": "mirror selfie together",
+    "pose": [
+      "girl A leaning slightly into frame",
+      "girl B hip popped aggressively",
+      "playful toxic tension"
+    ],
+
+    "outfit": {
+      "girl_A": {
+        "top": "tiny light blue crop top, fully covering chest",
+        "bottom": "low-rise mini skirt (black)"
+      },
+      "girl_B": {
+        "top": "tight light blue tank top, fully covering chest",
+        "bottom": "micro shorts (grey)"
+      }
+    }
+```
+
+## Close-up Candid Selfie Portrait of Young Woman
+
+> Sinematik, lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+close-up candid selfie portrait young woman short bob chestnut hair icy blue eyes porcelain skin beauty mark under eye soft blush natural makeup glossy lips subtle pout, hair clips oversized yellow circle and berry claws, black premium fleece pullover gold embroidered "C III", delicate gold necklace, luxury car interior autumn foliage background, soft window light golden hour cinematic, shot on iPhone 16 Pro natural bokeh shallow depth of field 50mm lens, hyper-detailed face skin texture pores hair strands realistic imperfections film grain, award-winning photography --ar 9:16 --v 7 --stylize 80 --style raw --chaos 10
+```
+
+## High-Contrast Black-and-White Cinematic Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a high-contrast black-and-white cinematic portrait of a British woman around 25 years old with natural facial proportions, expressive eyes, defined cheekbones, and realistic skin texture with visible pores. Her expression is calm, confident, and introspective, looking directly at the camera.
+She is posed thoughtfully with one hand gently resting on her chin, head slightly angled. Her hair is shoulder-length with natural volume and visible strand detail.
+Use low-key studio lighting with a key light slightly above eye level from the viewer’s left, creating sculpted highlights on the forehead, nose bridge, and cheekbones with deep but detailed shadows. Add a subtle rim light on the hair and shoulders for separation.
+Background is pure black with no texture. Tight head-and-shoulders composition (4:5), sharp focus on the eyes with shallow depth of field.
+Style: cinematic fine-art monochrome photography, ultra-realistic, editorial studio quality, high detail.
+```
+
+## Intimate iPhone Selfie in Hotel Duvet
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{   "subject": {     "description": "A young woman in her early 20s with long wavy ash-blonde hair, fair freckled skin, silver nose ring, taking an intimate iPhone front-camera selfie while wrapped in a rumpled white striped hotel duvet held tightly by both hands at chest level but slipping down loosely, not fully covering her body, exposing two-thirds of her full teardrop-shaped breasts, deep cleavage and smooth upper thighs",     "mirror_rules": "",     "age": "early 20s",     "expression": {       "eyes": {         "look": "direct sultry gaze",         "energy": "soft inviting",         "direction": "straight into camera"       },       "mouth": {         "position": "slightly parted glossy lips",         "energy": "subtle seductive"       },       "overall": "playful yet sensual"     },     "face": {       "preserve_original": true,       "makeup": "natural glam with winged eyeliner, rosy blush, glossy nude lips"     },     "hair": {       "color": "ash blonde",       "style": "long loose wavy cascading over shoulders",       "effect": "soft natural waves"     },     "body": {       "frame": "slim",       "waist": "defined",       "chest": "full teardrop breasts, deep cleavage",       "legs": "smooth upper thighs exposed",       "skin": {         "visible_areas": "shoulders arms upper chest cleavage upper thighs",         "tone": "fair warm with freckles",         "texture": "smooth soft to the touch",         "lighting_effect": "soft focused city window light highlighting curves"       }     },     "pose": {       "position": "sitting up in bed leaning forward",     "base": "both hands clutching duvet at chest while lower duvet slips down revealing thighs",       "overall": "casual arm-extended selfie pose with teasing exposure"     },     "clothing": {       "top": {         "type": "white grey striped hotel duvet wrapped around torso",         "color": "{argument name="duvet color" default="white with thin grey stripes"}",         "details": "rumpled fabric held by hands at chest, small tag visible",         "effect": "draped loosely at top exposing upper breasts and slipping down to reveal upper thighs"       },       "bottom": {         "type": "none visible, duvet partially covering hips"       }     }   },   "accessories": {     "jewelry": {       "necklace": "thin gold chain with wolf cursive pendant",       "rings": "two thin gold rings on fingers",       "other": "silver nose ring"     }   },   "photography": {     "camera_style": "realistic iPhone front camera selfie aesthetic smartphone photography",     "angle": "arm's length front camera selfie slightly upward",     "shot_type": "medium close-up bust portrait",     "aspect_ratio": "{argument name="aspect ratio" default="9:16"} vertical",
+     "texture": "sharp natural phone grain soft skin",
+     "lighting": "soft focused city light gently illuminating only the woman, dramatic high-contrast with deep shadows in the room",
+```
+
+## Intimate Bedroom Selfie with Lingerie and Plush Toys
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "description": "A young woman in her early 20s with long wavy chestnut brown hair lying casually on a bed taking a selfie",
+    "mirror_rules": "",
+    "age": "early 20s",
+    "expression": {
+      "eyes": {
+        "look": "direct to camera",
+        "energy": "calm and intimate",
+        "direction": "looking up at the lens"
+      },
+      "mouth": {
+        "position": "gently closed with subtle pout",
+        "energy": "neutral seductive"
+      },
+      "overall": "relaxed yet alluring gaze"
+    },
+    "face": {
+      "preserve_original": true,
+      "makeup": "natural dewy finish"
+    },
+    "hair": {
+      "color": "chestnut brown",
+      "style": "long wavy cascading",
+      "effect": "natural flow over shoulders"
+    },
+    "body": {
+      "frame": "slender toned with noticeably large bust",
+      "waist": "slim with visible midriff",
+      "chest": "very large prominent breasts, big rounded shape, heavy and full, deep pronounced cleavage",
+      "legs": "smooth thighs",
+      "skin": {
+        "visible_areas": "face, shoulders, upper chest, abdomen, arms, thighs",
+        "tone": "fair",
+        "texture": "soft and smooth to the touch, warm and supple",
+        "lighting_effect": "gently glowing from purple ambient light"
+      }
+    },
+    "pose": {
+      "position": "lying on back",
+      "base": "right arm extended holding phone",
+      "overall": "casual relaxed upper body selfie pose"
+    },
+    "clothing": {
+      "top": {
+        "type": "white tie-up lingerie",
+        "color": "white",
+        "details": "thin strings tied in front, barely containing large breasts",
+        "effect": "revealing most of breasts with extremely deep cleavage, fabric stretched tight"
+      },
+      "bottom": {
+        "type": "black panties",
+        "color": "black",
+        "details": "minimal bikini cut"
+      }
+    }
+  },
+  "accessories": {
+    "jewelry": "gold chain bracelet on right wrist",
+    "prop": "black cat plush toy next to body, surrounded by pink and white bunny stuffed animals"
+  },
+  "photography": {
+    "camera_style": "casual non-professional smartphone selfie",
+    "angle": "high angle from extended arm with natural tilt",
+    "shot_type": "waist-up medium shot",
+    "aspect_ratio": "{argument name="aspect ratio" default="9:16"} vertical",
+    "texture": "realistic phone camera quality with soft grain",
+    "lighting": "dim purple ambient bedroom lighting",
+    "depth_of_field": "shallow focus on subject"
+  },
+  "background": {
+    "setting": "cozy bedroom bed with white sheets",
+    "wall_color": "dark",
+    "elements": ["fluffy pillows", "multiple stuffed animals (bunnies and black cat plush)"],
+    "atmosphere": "intimate nighttime",
+    "lighting": "low purple mood light creating soft glow and shadows"
+  },
+  "the_vibe": {
+    "energy": "soft and inviting",
+    "mood": "cozy seduction",
+    "aesthetic": "authentic casual bedroom selfie",
+    "authenticity": "spontaneous real life moment",
+    "intimacy": "high person
+```
+
+## Photorealistic Selfie Portrait with 'Duck Face' Expression
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Photorealistic casual indoor selfie-style portrait, 9:16 aspect ratio, medium waist-up shot at eye level with soft bright diffused natural frontal lighting casting gentle shadows behind the subject.
+
+Young adult woman with warm golden-bronze sun-kissed tan skin, smooth glowing complexion. Long thick blonde hair with dark brown roots (balayage/ombre), center-parted with loose voluminous waves extending past the shoulders and soft face-framing strands.
+
+Oval face with softly contoured jawline. One eye open looking directly at the camera (dark brown or hazel), the other tightly closed in a playful wink. Black winged eyeliner and dark mascara on upper lashes, well-defined softly arched medium-brown eyebrows. Slim straight nose with subtle highlight and contour. Contoured cheekbones with warm rosy-peach blush on the apples. Very full glossy rosy-pink lips puckered outward in a pronounced kissing “duck face” expression. Overall expression playful, confident, flirtatious.
+
+She wears a tight light blue and white gingham corset-style camisole with sweetheart neckline, structured underwire cup stitching, thick matching straps, and delicate white scalloped lace trim along the neckline and bottom hem. Bottoms are light-wash denim jeans, low-to-mid rise with the top metal button undone and waistband slightly folded open.
+
+Hands rest lightly on the waist/hips with fingers spread across the ribs. Multiple stacked silver rings on the right hand. Long almond-shaped acrylic nails painted light pink/nude.
+
+Background: modern bright indoor room (bedroom). Smooth white walls and light oak wood flooring. On the left wall a framed pastoral landscape painting of a green field, with the edge of a bed showing white sheets and a textured beige/cream throw blanket. On the right side a dark doorframe or open door and a woven wicker/rattan floor basket partially visible. Ceiling includes a rectangular white HVAC vent and a circular white smoke detector or light fixture.
+
+Photorealistic, high detail, natural indoor portrait.
+```
+
+## Sydney Sweeney Aesthetic Flash Portrait (Gloorv Signature)
+
+> Fotogerçekçi portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "metadata": {
+    "title": "Sydney Sweeney Aesthetic - Gloorv Signature Portrait",
+    "version": "1.0",
+    "category": "Photorealistic Portraiture",
+    "tags": [
+      "portrait",
+      "flash-photography",
+      "celebrity-likeness",
+      "gloorv-aesthetic"
+    ]
+  },
+  "generation_parameters": {
+    "aspect_ratio": "{argument name="aspect ratio" default="9:16"}",
+    "stylize_value": "high",
+    "chaos": "medium",
+    "reference_mode": "character_likeness"
+  },
+  "visual_style": {
+    "aesthetic_core": "Signature Gloorv",
+    "medium": "Digital Photography",
+    "texture_quality": "Hyper-realistic",
+    "finish": "Dewy, Porcelain Glass Skin"
+  },
+  "subject_details": {
+    "identity": {
+      "reference": "{argument name="celebrity reference" default="Sydney Sweeney"}",
+      "age_group": "Young Adult",
+      "archetype": "Stunning"
+    },
+    "physical_attributes": {
+      "skin": {
+        "type": "Porcelain",
+        "finish": "Highly reflective, dewy, glistening",
+        "highlights": [
+          "Cheekbones",
+          "Exposed Décolletage",
+          "Arms",
+          "Chest"
+        ]
+      },
+      "hair": {
+        "length": "Long",
+        "volume": "Voluminous",
+        "styling": "Loose strands framing face"
+      },
+      "hands": {
+        "pose": "Heart shape gesture",
+        "position": "In front of chest, framing neckline",
+        "nails": "Clear, super glossy finish"
+      }
+    },
+    "expression": {
+      "mouth": "Gentle smile",
+      "eyes": "Direct eye contact",
+      "mood": [
+        "Elegant",
+        "Warm",
+        "Affectionate"
+      ]
+    }
+  },
+  "fashion_and_accessories": {
+    "apparel": {
+      "item": "Top",
+      "color": "Crisp White",
+      "sleeve_style": "Short puff sleeves",
+      "neckline": "Sweetheart",
+      "fabric_notes": "Contrast against glistening skin"
+    },
+    "jewelry": {
+      "ears": "Small silver hoop earrings",
+      "neck": "Delicate silver necklace",
+      "fingers": "Simple thin-band diamond ring"
+    }
+  },
+  "scene_composition": {
+    "setting": {
+      "location": "Upscale Restaurant",
+      "lighting_condition": "Dimly lit",
+      "atmosphere": "Dark, Atmospheric"
+    },
+    "props": {
+      "foreground": [
+        "Wooden table surface",
+        "Wine glasses (partially visible)"
+      ],
+      "background": [
+        "Hanging lamp fixture (implied/out of frame)"
+      ]
+    },
+    "camera_work": {
+      "angle": "Frontal",
+      "depth_of_field": "Shallow (Bokeh background)",
+      "focus": "Sharp focus on face and hands"
+    }
+  },
+  "lighting_configuration": {
+    "technique": "Direct Flash Photography",
+    "quality": "Harsh, High-Contrast",
+    "effects": [
+      "Intense specular highlights",
+      "Deep shadows",
+      "Reflective surfaces (skin, lips, nails, ring)"
+    ],
+    "background_light": "Blurred warm bokeh"
+  },
+  "compiled_prompt": "Portrait of a stunning young woman resembling Sydney Sweeney, Signature Gloorv aesthetic, hyper-realistic porcelain glass skin, dewy
+```
+
+## Black on Black Sultry Portrait
+
+> Minimal, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "type": "woman",
+    "age": "young adult",
+    "body_type": "curvy, hourglass figure",
+    "pose": "standing, relaxed, confident posture",
+    "expression": "soft, slightly sultry gaze",
+    "hair": {
+      "color": "jet black",
+      "length": "long",
+      "style": "slightly wavy, flowing over shoulders"
+    },
+    "face": {
+      "features": "soft feminine features",
+      "lipstick_color": "{argument name="lipstick color" default="matte black"}",
+      "makeup_style": "smoky eyes, subtle contour, defined brows"
+    },
+    "clothing": {
+      "top": {
+        "type": "form-fitting top",
+        "color": "black",
+        "details": "off-shoulder, emphasizes curves"
+      },
+      "bottom": {
+        "type": "high-waisted skirt",
+        "color": "dark",
+        "details": "snug fit, accentuates hips"
+      }
+    }
+  },
+  "style": {
+    "overall_vibe": "modern, confident, slightly gothic aesthetic",
+    "render_type": "highly detailed, realistic",
+    "color_palette": "deep blacks, soft skin tones, subtle contrast"
+  },
+  "photography": {
+    "shot_type": "three-quarter body shot",
+    "camera_angle": "eye-level",
+    "lighting": "soft studio lighting with gentle shadows",
+    "aspect_ratio": "{argument name="aspect ratio" default="9:16"} vertical"
+  },
+  "background": {
+    "setting": "simple dark gradient or minimal studio backdrop",
+    "atmosphere": "moody, elegant"
+  }
+}
+```
+
+## Dreamy Ethereal Selfie Portrait
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+“image_type”: “portrait_selfie”,
+“composition”: {
+“framing”: “tight head-and-shoulders crop”,
+“orientation”: “square”,
+“camera_angle”: “slightly above eye level”,
+“subject_position”: “centered with slight right offset”,
+“pose”: “one arm raised with hand placed in hair, head slightly tilted, tongue playfully sticking out”,
+“crop”: “top of hair slightly cropped, chest partially visible”
+},
+“subject”: {
+“gender_presentation”: “female”,
+“age_appearance”: “young adult”,
+“facial_expression”: “playful and flirtatious”,
+“gaze_direction”: “towards camera”,
+“skin_tone”: “light-medium warm tan with luminous glow”,
+“facial_features”: {
+“eyebrows”: “thick, dark, well-defined arches”,
+“eyes”: “large dark eyes behind glasses with soft reflective highlights”,
+“nose”: “small narrow bridge”,
+“lips”: “full lips with glossy nude lipstick”,
+“jawline”: “soft oval face shape”
+}
+},
+“hair”: {
+“color”: “deep black”,
+“length”: “long”,
+“style”: “voluminous loose hair swept over one side of face”,
+“texture”: “soft silky with natural wave”,
+“movement”: “light airy strands creating dreamy motion”
+},
+“accessories”: {
+“glasses”: {
+“type”: “round oversized eyeglasses”,
+“frame_color”: “{argument name="frame color" default="black with thin gold metal bridge and arms"}”,
+“lens”: “clear reflective lenses with soft glow reflections”
+},
+“earrings”: {
+“type”: “pearl stud earrings”,
+“material”: “white pearl with metallic base”
+},
+“bracelet”: {
+“type”: “thin metallic bracelet”,
+“color”: “gold”
+}
+},
+“clothing”: {
+“top”: {
+“type”: “casual v-neck t-shirt”,
+“color”: “dark grey”,
+“trim”: “black neckline trim”,
+“fit”: “soft relaxed fit”
+}
+},
+“lighting”: {
+“type”: “soft diffused ethereal lighting”,
+“direction”: “front soft light with ambient wrap”,
+“contrast”: “very low contrast”,
+“shadows”: “soft faded shadows”,
+“highlights”: “gentle glowing highlights on cheeks, lips, and glasses”,
+“bloom_effect”: “subtle light bloom around bright areas”
+},
+“color_palette”: {
+“dominant_colors”: [
+“soft charcoal grey”,
+“deep black”,
+“warm luminous skin tones”
+],
+“accent_colors”: [
+“muted gold”,
+“pearl white”,
+“soft pastel glow”
+],
+“background_color”: “misty pale grey”
+},
+“background": {
+“type”: “minimal soft gradient wall”,
+“color”: “misty pale grey”,
+“detail_level”: “smooth and slightly hazy”,
+“atmosphere”: “dreamy ethereal haze”
+},
+“camera_details": {
+“device_type”: “smartphone front camera”,
+“focal_length_equivalent": “approximately 24-28mm”,
+“depth_of_field”: “moderately shallow with soft falloff”,
+“sharpness”: “medium-soft focus for dreamy look”,
+“noise_level”: “low”
+},
+“editing_style”: {
+“filter_style”: “ethereal beauty filter”,
+“skin_smoothing”: “high but natural”,
+“color_grading”: “soft pastel tones with gentle desaturation”,
+“clarity”: “reduced clarity for dreamlike softness”,
+“glow_effect”: “subtle halo glow around subject”,
+“bloom”: “light bloom on highlights”,
+“vignette”: “very soft vignette”,
+“vibe”: “dreamy playful confident”
+},
+“artistic_elements”: {
+“mood": “dreamy playful confident”,
+```
+
+## Low-Angle Amateur Snapshot with Extreme Perspective
+
+> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Amateur low-angle smartphone snapshot",
+  "subject": {
+    "age": "Young adult",
+    "body_type": "Well Endowed Young Woman (From Uploaded reference Image)",
+    "description": "A Well Endowed Young Woman looking up at the camera from a low seated position, appearing smaller in the frame due to the extreme perspective.",
+    "ethnicity": "NA",
+    "expression": "Slightly pouting, looking directly up at the lens",
+    "gender": "Female",
+    "mirror_rules": "None",
+    "pose_description": "Sitting on the floor with knees pulled tightly to the chest, head tilted back and looking straight up into the camera lens.",
+    "tattoos": "None"
+  },
+  "clothing": {
+    "bottom": {
+      "color": "Dark blue",
+      "details": "Visible denim grain and vertical seam stitching",
+      "fabric": "Denim",
+      "type": "Jeans"
+    },
+    "fit_and_physics": "The jeans are bunched up around the knees and thighs due to the crouched sitting position; the white top is pulled taut across the chest and shoulders.",
+    "outerwear": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "shoes": {
+      "color": "None",
+      "details": "Not visible",
+      "fabric": "None",
+      "type": "None"
+    },
+    "top": {
+      "color": "White",
+      "details": "Ribbed texture, sleeveless tank style",
+      "fabric": "Cotton",
+      "type": "Tank top"
+    }
+  },
+  "hair": {
+    "color": "Dark brown to black",
+    "interaction": "Tied back away from the face",
+    "style": "Long, wavy texture, high density, pulled into a low ponytail that drapes over the shoulder"
+  },
+  "face": {
+    "description": "Use the uploaded character reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Thick, dark, and arched",
+    "eyes": "Dark brown, almond-shaped",
+    "lips": "Full lips held in a pursed pout",
+    "makeup": "Minimal, natural look"
+  },
+  "skin_texture": "Light-to-medium skin tone with warm undertones, clear texture with visible vellus hair on the jawline",
+  "biological_features": {
+    "eye_complexity": "Sharp corneal reflections, visible wetness on the tear duct, slight veins in the sclera",
+    "hair_strand_physics": "Fine stray hairs escaping the ponytail, individual strands catching the overhead light",
+    "skin_micro_texture": "Visible pores on the nose and cheeks, subsurface scattering around the ears",
+    "subsurface_scattering": "Natural warmth visible where light hits the skin edges",
+    "vascularity_and_pigment": "Faint natural redness on the cheeks and knuckles"
+  },
+  "texture_details": {
+    "environment": "Smooth matte white ceiling with slight texture, recessed plastic light fixture",
+    "fabric": "Rough, heavy weave of denim contrasted with soft, thin cotton ribbing",
+    "hair": "Richly textured dark strands with a healthy sheen",
+    "skin": "Natural skin with subtle imperfections, not "
+  }
+}
+```
+
+## Dreamy Scrapbook Collage Aesthetic with Identity Preservation
+
+> Minimal, lüks kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"Dreamy scrapbook collage aesthetic of the SAME girl, 5 multiple angles and poses arranged in a cute collage layout. Preserve the same face identity from the reference image. Do not change facial features, face shape, eyes, nose, lips, or skin tone. White grid notebook-style background with clean cut-out photo edges. Soft paper shadows to create a pasted scrapbook effect. Add cute pastel scrapbook stickers: {argument name="sticker elements" default="bows, flowers, hearts, butterflies, paper tape elements and handwritten doodles"}. Soft natural lighting, smooth realistic skin texture, feminine and elegant mood, romantic pastel tones. Pinterest-style aesthetic moodboard, ultra high quality, sharp details, soft colors, clean composition.
+
+Negative Prompt: face change, different face, face swap, new identity, plastic skin, over-smoothed face, cartoon, anime, distorted face, extra face, unrealistic lighting"
+```
+
+## Ultra-realistic Night Photo of a Stylish Young Man
+
+> Fotogerçekçi, sinematik erkek figürlü görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic night photo of a stylish young man  (facial detail 100% matches with the reference photo) standing on a city walkway, standing confidently with one foot slightly forward, hands inside a jeans pocket, body facing forward, manly posture, head slightly raised looking to the side.
+Outfit: black hoodie, black baseball cap, grey jeans, black shoes.
+Lighting: dramatic warm orange street lighting, cinematic night mood, strong light from the side creating reflections on the wet ground.
+Background : dark street at night, bare tree branches behind him, modern metal fence on the right, vertical warm light bar, soft bokeh lights.
+Full body, vertical composition, ultra realistic, sharp subject, shallow depth of field, DSLR mode, realistic skin texture, cinematic photography, 4:5 portrait ratio.
+```
+
+## Raw Outdoor iPhone Snap of a Curvy Woman
+
+> Fotogerçekçi kadın figürlü görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Casual outdoor snapshot, amateur smartphone photography",
+  "subject": {
+    "age": "Early 20s",
+    "body_type": "Athletic and extremely curvy hourglass figure with highly pronounced glutes",
+    "description": "An individual with an oval-shaped face and a smooth, fair complexion. Long, dark, wavy hair is parted to the side, with a red hibiscus flower tucked behind one ear.",
+    "ethnicity": "Fair-skinned",
+    "expression": "Soft, direct gaze with a subtle, natural smile",
+    "gender": "Female",
+    "mirror_rules": "n/a",
+    "pose_description": "Standing with her back to the camera, twisting her torso to look back over her right shoulder directly at the lens. Her hands are raised near her shoulders, lightly touching the sides of her head and hair.",
+    "tattoos": "Small dark tattoo visible on the side of the ribs, partially obscured by the left arm."
+  },
+  "clothing": {
+    "bottom": {
+      "color": "Matte black",
+      "details": "High-waisted, tight-fitting athletic compression shorts",
+      "fabric": "High-density spandex-polyester blend",
+      "type": "Athletic shorts"
+    },
+    "fit_and_physics": "Extreme fabric tension over the glutes and hips, visible compression creases around the waist and underarms, with stretching seams highlighting the material's elasticity.",
+    "outerwear": {
+      "color": "n/a",
+      "details": "n/a",
+      "fabric": "n/a",
+      "type": "n/a"
+    },
+    "shoes": {
+      "color": "n/a",
+      "details": "n/a",
+      "fabric": "n/a",
+      "type": "n/a"
+    },
+    "top": {
+      "color": "Matte black",
+      "details": "Tight-fitting short-sleeved athletic shirt with a small white stylized 'x' logo on the left sleeve",
+      "fabric": "Performance compression fabric",
+      "type": "Athletic top"
+    }
+  },
+  "hair": {
+    "color": "Dark brown",
+    "interaction": "Hand interaction with hair strands near the shoulders",
+    "style": "Long, dark, wavy hair is parted to the side, with a red hibiscus flower tucked behind one ear"
+  },
+  "face": {
+    "description": "Use the uploaded character reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Dark, well-defined arched eyebrows",
+    "eyes": "Large, almond-shaped brown eyes",
+    "lips": "Full, symmetrical lips with a prominent cupid's bow",
+    "makeup": "Minimal, natural 'no-makeup' look"
+  },
+  "skin_texture": "Smooth, fair complexion with visible micro-texture, including natural pores and very fine vellus hair (peach fuzz) along the jawline.",
+  "biological_features": {
+    "eye_complexity": "Sharp corneal reflections and visible veins in the sclera for realistic wetness",
+    "hair_strand_physics": "Individual flyaway strands reacting to the air, richly textured dark waves",
+    "skin_micro_texture": "Authentic skin grain with varying pore sizes on the nose and cheeks",
+    "subsurface_scattering": "Soft light penetration on the edges of the ears and
+```
+
+## Black and White Aesthetic Close-up Portrait
+
+> Portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A Black And White Aesthetic Close-upPortrait Of A Stylish Person, Photographed As In The Attached Image (Use An Image With 100% Face-accuracy). She Wears An Oversize Dark Coat, Her Face Is Partially Observed By Tousled, Bouncy Hair, And Her Pose Is Emotional, Introspective, And Confident. Looking At The Camera.
+The shadow from the window falls on the wall behind her, creating a melancholy and artistic atmosphere. The overall atmosphere is mysterious and emotional.
+```
+
+## Sun-Kissed Rainbow Bikini Portrait (Amateur Snapshot Style)
+
+> Portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Outdoor amateur snapshot, smartphone portrait",
+  "subject": {
+    "age": "Early 20s",
+    "body_type": "Young Woman, round breast shape, prominent projected profile, fuller bust measurement, large-breasted proportions, fuller chest frame, shapely upper silhouette, top-heavy silhouette, buxom figure, high waist-to-hip contrast, defined waistline, fuller glute measurement, curvy, prominent hips, rounded hip contour, curvy lower body, thick, powerful thighs, full thighs, push-up bra effect",
+    "description": "A radiant young woman with a vibrant tan and a buxom figure posing on a sun-drenched balcony.",
+    "ethnicity": "Caucasian appearance with warm, sun-kissed skin",
+    "expression": "Broad, joyful smile with bright eyes",
+    "gender": "Female",
+    "mirror_rules": "None",
+    "pose_description": "Standing frontally with a slight tilt, right hand raised touching her hair, left hand resting at her side, weight shifted to one hip.",
+    "tattoos": "None; visible belly button piercing with a small silver stud"
+  },
+  "clothing": {
+    "bottom": {
+      "color": "Off-white and orange",
+      "details": "Open-knit macrame construction with long dangling fringe tassels and orange string ties visible at the hip",
+      "fabric": "Coarse crochet cotton",
+      "type": "Crochet mini skirt cover-up"
+    },
+    "fit_and_physics": "The bikini top is strained over the fuller bust; the crochet skirt hangs loosely with fringe reacting to a light breeze; visible compression creases at the hip where the strings tie.",
+    "outerwear": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "shoes": {
+      "color": "None",
+      "details": "Not visible",
+      "fabric": "None",
+      "type": "None"
+    },
+    "top": {
+      "color": "Multi-colored rainbow stripes",
+      "details": "Triangle style bikini with thin orange straps and vibrant vertical stripes in pink, orange, teal, and yellow",
+      "fabric": "Lycra nylon blend",
+      "type": "Bikini top"
+    }
+  },
+  "hair": {
+    "color": "Bright platinum blonde",
+    "interaction": "Right hand gently brushing through the side, creating volume",
+    "style": "Long, voluminous, and wavy with a soft side part, cascading over the shoulders"
+  },
+  "face": {
+    "description": "Use the uploaded character reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Dark, well-defined arches",
+    "eyes": "Almond-shaped, sparkling",
+    "lips": "Full, wearing a glossy neutral pink shade",
+    "makeup": "Dewy summer look with light bronzer and mascara"
+  },
+  "skin_texture": "Sun-kissed and glowing with a natural oily sheen from the heat; visible pores on the nose and cheeks; slight redness on the chest from sun exposure.",
+  "biological_features": {
+    "eye_complexity": "Sharp corneal reflections showing the bright sky; wetness in the tear ducts",
+    "hair_strand_physi
+```
+
+## Photorealistic Selfie of a Young Woman in a Bikini
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Photorealistic selfie of a young adult female in her early 20s, shot in a 3:4 aspect ratio from a high-angle, elevated top-down perspective, using a wide-angle front-facing smartphone lens.
+
+She has an oval face with a defined jawline and pointed chin, fair to light tan skin with warm golden undertones, smooth flawless makeup base, and luminous highlighter on cheekbones, tip of the nose, and forehead.
+
+Her eyes are dark brown or hazel, almond shaped, with very long thick black eyelashes (extensions or heavy mascara), subtle dark eyeliner on the upper lash line, and medium-thick arched medium-brown eyebrows.
+
+Her nose has a straight narrow bridge with a slightly rounded tip, subtle contour on the sides, and a bright highlight down the center and tip.
+
+She has prominent high cheekbones with warm rosy-pink blush on the apples of the cheeks blended upward.
+
+Her lips are plump and full with glossy nude-pink tint, showing straight white upper teeth in a wide smile, with a textured pink tongue playfully sticking out over the bottom lip.
+
+Her hair is bright blonde with darker brown roots, straight with slight volume, parted slightly off-center, falling past the shoulders and framing the face.
+
+Expression is joyful, playful, cheeky, relaxed, eyes slightly crinkled from smiling.
+
+She is standing and leaning slightly forward toward the camera, right arm raised making a peace/V sign, left arm extended forward holding the camera, head tilted slightly upward looking at the lens.
+
+She is wearing a two-piece bikini (bikini top and matching bikini bottoms), athletic fit, revealing midriff.
+
+Footwear: white ankle socks with a faint black logo and brown slip-on slide sandals with mirrored white text reading “eòlhC.”
+
+Accessories include small thick gold hoop earrings, a thin gold chain bracelet with small star/clover charms on the right wrist, and neatly filed nails painted pale pink or off-white.
+
+The setting is an indoor bedroom. On the left side, an unmade bed with a light beige fabric base, crumpled white sheets, two stacked white pillows, and a piece of black clothing on the bed.
+
+On the right side, an open bright pink suitcase on the floor containing folded black, white, and blue clothes, the top of an olive green suitcase near the bottom right, and a dark wooden chair or table leg behind the pink suitcase.
+
+The floor is light oak wood laminate with vertical planks.
+
+Lighting comes from bright natural sunlight streaming from the left, creating strong highlights on the face, hair, and shoulders and crisp shadows on the bed, sheets, and floor, indicating a strong direct light source.
+```
+
+## Pixar-Style 3D Character Portraits (Male and Female)
+
+> Sinematik, minimal 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Prompt 1 (first image):
+
+3D stylized character portrait of a young man, curly dark hair, wearing black round glasses and a dark hoodie, subtle smirk expression while looking sideways, small tattoo on the neck, smooth skin, highly detailed Pixar-style character design, soft studio lighting, clean light gray background, ultra-sharp, cinematic render, high detail, modern animated film style.
+
+Prompt 2 (second image):
+3D stylized character portrait of a young girl with short black bob haircut and a purple hair streak, big blue eyes, playful expression with tongue sticking out, small neck tattoo, wearing a denim jacket over a black shirt, cute Pixar/Disney style character design, soft studio lighting, clean light gray background, ultra detailed, cinematic render, vibrant colors, animated movie style.
+```
+
+## High-Fidelity Mirror Selfie with Identity Lock
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16) Raw high-fidelity mirror selfie photo, eye-level, medium-wide shot. Simulated iPhone 17 Pro, 24mm lens, f/2.8, natural optical background bokeh, subtle digital grain.
+
+Framing
+Subject centered, kneeling on a bed, occupying ~60% of frame height. Rumpled white bedding fills lower frame; neutral grey wall upper frame. Camera ~1m from mirror (arm’s length).
+
+Identity
+Identity Lock: inherit all facial features, skin tone, and hair from the provided selfie. Maintain natural skin texture (pores, fine facial hair, realistic skin physics). Subtle photogenic enhancement: even skin tone, soft jaw contour, gentle cheek highlight, bright natural eyes with catchlights, groomed brows, defined lashes, clean natural teeth.
+
+Expression: relaxed and pensive. Eyes looking at phone screen (~15° off-camera left). Lips closed with soft neutral pout. Brows relaxed.
+
+Hair
+Same color and texture as selfie. Long straight hair with messy “bedhead” volume, strands falling over the right shoulder. Soft window light highlights.
+
+Makeup
+Winged black eyeliner, light natural foundation, soft rose lip gloss.
+
+Accessories
+Light pink smartphone in right hand with black charging cable. Thin black elastic on right wrist. Single white wireless earbud in left ear.
+
+Outfit
+Oversized optic-white cotton crew-neck t-shirt, mid-thigh length. Realistic heavyweight fabric wrinkles and drape. Kneeling posture creates natural bunching around waist and hips. Silhouette subtly visible through fabric.
+
+Pose
+Kneeling upright on bed, knees together. Torso facing mirror. Head slightly tilted down toward phone. Right hand holding phone, left hand resting behind on mattress.
+
+Mood & Color
+Cozy, dreamy mood. Palette: white, slate grey, soft pink, cool daylight blue.
+
+Lighting
+Mid-morning window light from the left (~6000K). Soft diffused light wrapping face and body, moderate-high contrast with gentle shadows to the right.
+
+Environment
+Bedroom scene: rumpled white duvet and pillows with visible texture. On bed behind subject: pink plush cat-ear headband and pink handheld gaming console. Neutral grey wall background. Small white vanity with pink items partially visible on far left.
+```
+
+## Josephine Langford Inspired Portrait with Cowboy Hat
+
+> Fotogerçekçi portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_prompt": {
+    "subject": {
+      "type": "young woman",
+      "pose": "head slightly turned, looking away from the camera",
+      "expression": "neutral, relaxed"
+    },
+    "physical_attributes": {
+      "hair": "long, wavy, light brown",
+      "eyes": "dark brown",
+      "skin": "fair with warm, peachy blush",
+      "lips": "full, soft pink",
+      "features": "freckle or small beauty mark on the chest"
+    },
+    "apparel": {
+      "headwear": "{argument name=\"hat style\" default=\"cowboy hat, white with black cow-print pattern, fuzzy or felt texture\"}",
+      "top": "white bralette or crop top with black trim, featuring black text on the straps and chest band"
+    },
+    "accessories": [
+      "silver hoop nose ring",
+      "thin gold chain necklace with a Star of David pendant"
+    ],
+    "environment": {
+      "background": "beige, tufted or padded wall panels, resembling a headboard",
+      "lighting": "soft, natural daylight, casting gentle shadows on the face and neck",
+      "depth_of_field": "shallow, background slightly out of focus"
+    },
+    "style": "photorealistic, modern portrait, casual selfie aesthetic, high resolution"
+  }
+}
+```
+
+## Golden Hour Portrait of a Smiling Young Woman
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Portrait of a smiling young woman with long wavy dark brown hair, tilting her head slightly while touching her hair, warm natural sunlight illuminating her face from the side, soft glowing skin, light blue eyes, wearing a fitted brown long-sleeve top and high-waisted black skirt, red cherry-shaped earring visible, cozy café interior background with wooden chairs and warm-toned wall art, golden hour lighting, soft shadows, shallow depth of field, natural candid pose, high-resolution, realistic photography, DSLR quality, 85mm lens, f/2 aperture, warm color grading
+```
+
+## Photorealistic Mirror Selfie with Identity Lock
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16) Photorealistic mirror selfie, high angle looking down, medium shot, iPhone 17 Pro sim, 24mm, f/2.2, subject sharp, natural falloff, digital grain.
+
+Subject head→lap ~75% frame, camera ~0.5m arm-length angled downward. Background: cream walls, bed with sage/green patterned duvet left, dark desk with items right.
+
+IDENTITY LOCK — inherit ALL facial traits from selfie (face shape, eyes, nose, lips, chin, skin tone, hair color/texture, freckles/moles). Natural skin fidelity: micro-pores, vellus hair, soft luminosity, even tone.
+
+Expression: pensive, subtly confident; gaze upward to lens, relaxed closed lips / soft pout; head tilted forward ~15°.
+
+Hair: inherit selfie color/texture; long voluminous loose waves, high-definition strand separation. Left hand lifting roots at crown; hair framing face and falling over shoulders.
+
+Makeup: minimal natural — neutral gloss, even skin, defined brows.
+
+Accessories: black rectangular glasses, thin gold chain necklace.
+
+Outfit: black rib-knit long-sleeve henley bodysuit (deep button neckline) + grey heather athletic leggings; defined S-curve silhouette (+20%).
+
+Pose: seated leaning forward; right arm holding camera; left hand in hair behind head; collarbones subtly defined.
+
+Mood: casual, intimate bedroom selfie. Palette: black, slate-grey, sage green, cream.
+
+Lighting: warm indoor ~3000K, soft diffused front-left light, moderate contrast.
+
+Environment: bedroom/dorm; bed with green geometric duvet (left), black desk with red bottle + notebooks (right), colorful anime poster upper-right; background soft bokeh.
+```
+
+## Cherry Blossom Parking Lot Portrait Prompt
+
+> Fotogerçekçi portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16) Photorealistic medium-wide environmental portrait, iPhone 17 Pro sim, 35mm, f/8, everything sharp, authentic digital grain.
+
+Subject seated on stone wall (~50% frame), camera ~3m. Upper frame: overcast sky + cherry blossom canopy (~40%). Lower frame: concrete parking lot (~20%).
+
+IDENTITY LOCK — inherit ALL permanent facial features from selfie (face shape, bone structure, eyes, nose, lips, chin, skin tone, hair color/texture, freckles/moles/distinct marks). Natural skin detail: micro-pores, vellus hair, soft luminosity, even tone, subtle jaw shadow, nasal highlight, zygomatic light, defined lashes/brows, bright teeth, groomed hair strands.
+
+Expression: pensive, serene; head turned left, gaze upper-left (~45° off-camera); relaxed closed lips.
+
+Hair: inherit selfie color/texture; long voluminous wavy blowout, center part, hair flowing back from face.
+
+Outfit: pale {argument name="dress color" default="mint-blue"} rib-knit sleeveless maxi dress, scoop neckline, ribbed texture, defined S-curve silhouette (+20% waist-hip emphasis).
+
+Pose: sitting on weathered stone retaining wall, torso angled left; right hand holding white smartphone outward; left hand on thigh. White quilted shoulder bag beside subject.
+
+Environment: concrete parking lot with painted lines, white modern sedan mid-ground, sparse cherry blossom trees with dusty-rose blossoms behind.
+
+Mood: serene breezy spring day. Palette: mint-blue, optic white, dusty rose, concrete grey.
+
+Lighting: bright diffused overcast daylight (~5500K), low-moderate contrast, soft shadows on stone and ground.
+```
+
+## E-Girl Mirror Selfie Prompt (JSON Format)
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_prompt": {
+    "meta": {
+      "aspect_ratio": "9:16",
+      "style": "0.5x mirror selfie, E-Girl bedroom chaos"
+    },
+    "subject": {
+      "description": "20-year-old E-Girl with an edgy, alternative vibe",
+      "face": "Looking at the phone screen through the mirror, sticking her tongue out slightly, heavy makeup, septum piercing",
+      "skin": "Sharp highlights from the phone flash, contrasting with the dark room",
+      "hair": "Messy space buns with colorful butterfly clips",
+      "pose": "Sitting cross-legged on a messy bed, holding a phone covered in anime stickers directly in front of her face, shooting into a full-length mirror",
+      "outfit": "Black pleated mini skirt, ripped fishnet tights, oversized black hoodie, chunky platform boots with silver chains"
+    },
+    "environment": {
+      "location": "A dark bedroom covered in posters",
+      "background_elements": [
+        "Ceiling lined with glowing purple and blue LED strip lights",
+        "Mirror frame covered in polaroids and sticker residue",
+        "Messy unmade bed with black sheets and stuffed animals"
+      ]
+    },
+    "lighting": {
+      "type": "Harsh Smartphone Flash + Ambient LED Strips",
+      "characteristics": [
+        "Flash starburst dominating the mirror reflection",
+        "Vignetted edges emphasizing the flash pop",
+        "Electric purple glow spilling into the shadows"
+      ]
+    },
+    "photography_style": {
+      "style": "TikTok era photo dump",
+      "camera_look": "Smartphone 0.5x ultra-wide lens, distorted leg proportions",
+      "imperfections": "Fingerprints and smudges on the mirror glass, digital grain, chaotic background",
+      "mood": "Rebellious, chaotic, digital-native, aesthetic"
+    }
+  }
+}
+```
+
+## Aesthetic Mirror Selfie in Sunlight
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "aesthetic mirror selfie of a young woman with long red hair lying on a white bed, wearing a red floral summer dress, soft natural sunlight streaming through window blinds creating warm highlights on her skin, elegant white ornate mirror frame, minimal cozy bedroom with a plant and wooden door in the background, glowing skin, soft makeup, relaxed pose, modern smartphone in hand, bright airy atmosphere, lifestyle photography, high detail, photorealistic",
+  "style": "natural light photography",
+  "lighting": "soft warm sunlight through window blinds",
+  "camera_angle": "mirror selfie perspective",
+  "composition": "subject lying across bed centered in ornate mirror frame",
+  "environment": "minimal bright bedroom with white bedding and houseplant",
+  "mood": "soft, calm, aesthetic",
+  "quality": "high detail, photorealistic, 4k"
+}
+```
+
+## Hyper-Realistic Beach Selfie with Specific Body Proportions
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "photo_type": "Casual vacation selfie captured on an iPhone 16 Pro front camera with typical arm distortion and lens curvature",
+  "subject": {
+    "age": "Early 20s",
+    "body_type": "Young Woman, round breast shape, prominent projected profile, fuller bust measurement, large-breasted proportions, fuller chest frame, shapely upper silhouette, top-heavy silhouette, buxom figure, high waist-to-hip contrast, defined waistline, fuller glute measurement, curvy, prominent hips, rounded hip contour, curvy lower body, thick, powerful thighs, full thighs, push-up bra effect",
+    "description": "A young woman with an oval face shape, fair skin with warm undertones, and a buxom silhouette holding a smartphone for a self-portrait while standing in ocean water.",
+    "ethnicity": "NA",
+    "expression": "Slightly pouting, neutral yet confident gaze looking directly into the lens",
+    "gender": "Female",
+    "mirror_rules": "Not a mirror selfie, direct front-camera handheld capture",
+    "pose_description": "Upper body shot, standing in waist-deep water, one arm extended out of frame to hold the camera, torso slightly angled toward the camera to accentuate the figure",
+    "tattoos": "None visible"
+  },
+  "clothing": {
+    "bottom": {
+      "color": "White",
+      "details": "Matching bikini bottom partially submerged",
+      "fabric": "Ribbed texture",
+      "type": "Bikini bottom"
+    },
+    "fit_and_physics": "The bikini top is strained over a fuller chest, creating visible fabric tension and a push-up effect; wet fabric clinging slightly to the skin with realistic bunching at the seams.",
+    "outerwear": {
+      "color": "None",
+      "details": "None",
+      "fabric": "None",
+      "type": "None"
+    },
+    "shoes": {
+      "color": "None",
+      "details": "Submerged",
+      "fabric": "None",
+      "type": "None"
+    },
+    "top": {
+      "color": "Off-white / Cream",
+      "details": "Ribbed vertical patterns with thick decorative gold chain links as shoulder straps",
+      "fabric": "Textured ribbed synthetic swim fabric",
+      "type": "Triangle bikini top"
+    }
+  },
+  "hair": {
+    "color": "Dark brown, nearly black",
+    "interaction": "Gathered into a messy high bun with several loose, damp strands falling around the face and one long wet strand draping over the shoulder",
+    "style": "Thick, wavy hair tied up, looking damp from sea spray"
+  },
+  "face": {
+    "description": "Use the uploaded character reference image, keep all facial details 100% unchanged",
+    "eyebrows": "Well-defined, arched, and dark",
+    "eyes": "Almond-shaped with winged black eyeliner",
+    "lips": "Full, symmetrical lips with a soft pink matte finish",
+    "makeup": "Sunkissed look with soft blush on the cheeks, sharp eyeliner, and natural-looking mascara"
+  },
+  "skin_texture": "Natural skin with visible pores on the nose and cheeks, faint beauty marks, and a slight glossy sheen from the water and sun.",
+  "biological_featur
+```
+
+## Pixar-Style Avatar Stickers with Identity Lock
+
+> Minimal profil görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Using the uploaded selfie as strict face reference, keep identical facial features, hair, expression, and likeness. Create cute 3D Pixar-style avatar stickers: glossy 3D rendered cartoon character, soft lighting, depth with shadows, big sparkling eyes, chibi cute proportions, vibrant and fun. Generate multiple variations in one sheet - different poses, emotions like happy, cheeky wink, surprised - sticker format with clean edges and subtle border shadow, transparent background ready for use, high detail, 8K.
+```
+
+## 3x3 Grid Portrait Photos with Differentiated Expressions
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A professional 3x3 grid layout of 9 high-quality portrait photos featuring a consistent character of a stunning young East Asian woman with long wavy dark hair and small silver earrings, wearing a black strapless tube top. Each grid cell shows a distinct and highly differentiated facial expression to ensure no repetition.
+The 9 expressions are:
+Top Row: [{argument name="expression 1" default="Gentle wink with a subtle smile"}] | [{argument name="expression 2" default="Wide teeth-showing joyful grin"}] | [{argument name="expression 3" default="Angry scowl with furrowed brows"}].
+Middle Row: [Playful wink with a cheeky tongue-out] | [Bursted loud laughter with closed eyes] | [Disgusted face with a wrinkled nose].
+Bottom Row: [Naughty side-view with tongue sticking out] | [Ecstatic head-tilted laughter] | [Depressed downward gaze with a sad pout].
+Technical Settings: Clean solid light grey background, soft studio high-key lighting, ultra-realistic skin texture with visible pores, 8k resolution, cinematic photography, shot on 85mm lens, f/1.8, hyper-detailed, masterpiece, photorealistic.”
+```
+
+## Mirror Selfie Yoga Prompt (Sadie Sink)
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "description": "A young woman taking a mirror selfie while kneeling on a pink yoga mat in a bright minimalist room. She is wearing a {argument name="outfit color" default="light purple"} sports bra and matching shorts with a wristband, her hair tied in a ponytail. A water bottle and dumbbells are placed on the wooden floor beside the mat. Natural light is coming through a large window, creating a soft and clean fitness atmosphere.",
+  "environment": {
+    "location": "indoor home workout space",
+    "lighting": "natural daylight from large window",
+    "floor": "wooden floor",
+    "background": ["standing mirror", "white sofa", "minimalist wall"]
+  },
+  "subject": {
+    "activity": "taking a mirror selfie during workout",
+    "pose": "kneeling on yoga mat and leaning forward",
+    "outfit": "light purple sports bra and shorts",
+    "hair": "brown ponytail",
+    "accessories": ["smartphone", "wristband"]
+  },
+  "objects": [
+    "pink yoga mat",
+    "dumbbells",
+    "water bottle",
+    "large mirror"
+  ],
+  "style": "fitness lifestyle, casual selfie, natural light"
+}
+```
+
+## High-Fidelity Photographic Transformation Selfie
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a high-fidelity photographic transformation. Maintain the exact facial identity from the provided source image with absolute precision and zero alteration.
+[SCENE]: A bright, warm-toned indoor setting, likely a home environment. The background is a soft, light-colored wall with abstract patterns of natural light and shadows, possibly from a window or nearby foliage, adding subtle depth. A glimpse of a blurred green plant or object is visible in the far right corner. The composition is an upper-body shot, captured in a portrait orientation, with the subject leaning slightly into the left side of the frame as she holds her phone. The entire scene is in sharp focus, without any background blur or bokeh.
+[SUBJECT]: An adult woman with a fair complexion, captured mid-selfie. Her dark brown hair is long and voluminous, styled with soft mermaid waves, prominent butterfly-style layers that frame her face and shoulders, and soft curtain bangs gently sweeping across her forehead. She is wearing a light pink button-up cardigan over a light grey ribbed knit bralette or top featuring a subtle cut-out and delicate strappy detail at the chest. Her right arm is slightly raised, holding a light purple smartphone with a triple camera array towards the camera, while her left shoulder is subtly lower, demonstrating natural weight shift. Her head is slightly tilted to her right (viewer's left), and her gaze is soft and direct, with subtle, natural-looking hazel contact lenses that blend with the natural eye color, adding warmth and depth. Her expression is serene and inviting, with a gentle, soft smile causing a slight micro-tightening at the outer corners of her eyes. Her lips are glossy, plump, and a natural pinkish-mauve with a subtle shimmer, slightly parted. Her brows are relaxed. Her skin is flawless and luminous, featuring a 'glass skin' texture with intense, dewy highlights on the bridge and tip of the nose, complemented by a subtle blush applied with high placement on the cheekbones.
+[LIGHTING]: Natural daylight with soft rosy undertones reflecting subtly on the skin, enhancing the natural blush tones. The clean white balance ensures true-to-life colors, with a soft highlight rolloff that prevents harshness.
+[AESTHETIC]: A hyper-realistic, ultra-sharp photograph taken on a modern smartphone, specifically an iPhone 15 Pro, characterized by its digital clarity. The image showcases realistic, digital texture with sharp details, including visible pores on the skin. There is minimal contrast, no HDR flattening, and no heavy color grading, preserving the soft pink warmth of the skin. ar 4:5
+```
+
+## Cinematic Monochrome Portrait with Face Intact
+
+> Sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A cinematic monochrome portrait that keeps my real face exactly intact. I am shown in profile, leaning with ease against a smooth wall. My pose is relaxed yet graceful—head tilted slightly back, chin lifted, and eyes closed in a quiet moment of introspection. My left arm rests naturally, while my right arm bends gently to hold a clear glass tumbler at my waist.
+```
+
+## First-Person Selfie Hugging Stylized Tom and Jerry
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A Realistic First Person (Pov) Selfie Taken With An Outside Arm, In The Same Clothes As In The Uploaded Photo.
+Close-up Of Me Hugging Tom, The Cartoon Gray Cat From Tom And Jerry, With A Small Smile (Jerry Can Be Looking Out Of My Shoulder Or My Pocket).
+Photorealistic Environment: Studio Set, Office Interior, Warm Light, Props, Spotlights And Cables In The Background.
+Tom Is A Strongly Stylized Toon 3d: Cel-shading, Multi-proportions, Clear Contour, No Realistic Fur, Not Live-action.
+Organic: Zoom To The Chest, Contact Of Hugs, Single Light, Natural Shadows. 4k.natural shadows. 4k.
+```
+
+## Black Bikini Tropical Lawn Selfie Vibe
+
+> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Black bikini + over-shoulder glow (tropical lawn vibe).
+```
+
+## Close-up Portrait with Metallic Chainmail Top
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+    "scene_description": "A close-up, slightly high-angle shot of a young woman with voluminous curly hair posing for a video. She is leaning forward slightly, making a playful 'kissy face' expression. She wears a striking metallic chainmail halter top with fringe details. The lighting is warm and somewhat dim, creating a moody or intimate atmosphere.",
+    "time_of_day": "Indeterminate (Indoor)",
+    "weather_atmosphere": "Playful/Flirty/Warm",
+    "lighting": {
+      "source": "Artificial/Ambient",
+      "direction": "Front/Side",
+      "quality": "Warm, soft shadows",
+      "color_temp": "Warm Orange/Red tint"
+    }
+  },
+  "color_palette": {
+    "dominant_hex_estimates": [
+      "#8A5A4A",
+      "#D9C0A3",
+      "#2E3B28",
+      "#C0C0C0"
+    ],
+    "accent_colors": [
+      "Silver/Gold (Top)",
+      "Dark Green"
+    ],
+    "contrast_level": "Medium"
+  },
+  "composition": {
+    "camera_angle": "Eye-level / Slightly High-angle",
+    "framing": "Medium-close-up (Chest up)",
+    "depth_of_field": "Shallow (Background is blurred)",
+    "focal_point": "The subject's face and metallic top"
+  },
+  "objects": [
+    {
+      "id": "obj_001",
+      "label": "Subject",
+      "category": "Person",
+      "location": "Center",
+      "prominence": "Foreground",
+      "visual_attributes": {
+        "color": "Tan skin, Brown hair",
+        "texture": "Skin, Curly hair 
+      },
+      "micro_details": [
+        "Voluminous curly brown hair falling over right shoulder",
+        "Small black bindi on forehead",
+        "Glossy lips puckered in a kiss",
+        "Winged eyeliner visible"
+      ],
+      "pose_or_orientation": "Leaning forward, head tilted, facing camera",
+      "text_content": "null"
+    },
+    {
+      "id": "obj_002",
+      "label": "Chainmail Halter Top",
+      "category": "Clothing",
+      "location": "Upper Torso",
+      "prominence": "Foreground",
+      "visual_attributes": {
+        "color": "Silver/Gold Metallic",
+        "texture": "Chainmail/Rhinestone",
+        "material": "Metal/Crystal mesh",
+        "state": "Worn",
+        "dimensions_relative": "Small/Fitted"
+      },
+      "micro_details": [
+        "Halter neck chain strap",
+        "Deep cowl or draped neckline",
+        "Long metallic fringe hanging from the hem",
+        "Reflective surface catching the light"
+      ],
+      "pose_or_orientation": "Worn on torso",
+      "text_content": "null"
+    },
+    {
+      "id": "obj_003",
+      "label": "Skirt/Bottoms",
+      "category": "Clothing",
+      "location": "Lower Body",
+      "prominence": "Foreground (Partial)",
+      "visual_attributes": {
+        "color": "Dark Green",
+        "texture": "Fabric",
+        "material": "Silk or Velvet",
+        "state": "Worn",
+        "dimensions_relative": "Partial view"
+      },
+      "micro_details": [
+        "Waistband visible",
+        "Dark solid color contrasting with the bright t
+```
+
+## Sadie Sink Selfie in a Convenience Store
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+"description": "A stylish young woman with long wavy red hair taking a selfie inside a small convenience store. She is wearing a light green ribbed sweater and a dark high-slit skirt with a wide belt. Her arm is raised holding a smartphone to capture the selfie. Behind her is a brick wall and a black door, while on the right side there is a yellow snack and drink refrigerator stocked with beverages and candies. The lighting is bright and indoor, giving the scene a casual yet fashionable vibe.",
+  "location": "convenience store",
+  "pose": "standing selfie pose with one arm raised holding a smartphone",
+  "appearance": {
+    "hair": "long wavy red hair",
+    "expression": "confident and slightly serious expression",
+    "outfit": "light green ribbed sweater with a dark high-slit skirt and wide belt"
+  },
+  "background": {
+    "wall": "red brick wall",
+    "objects": [
+      "yellow snack refrigerator",
+      "drink bottles and cans",
+      "glass fridge door",
+      "black door"
+    ]
+  },
+  "lighting": "bright indoor lighting",
+  "style": "fashionable casual selfie"
+}
+```
+
+## Business Woman in Navy Suit Portrait
+
+> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a picture of business woman wearing a deep navy blue slim-fit suit with a crisp white shirt and patterned tie, positioned against a smooth monochromatic navy background. Soft cinematic side lighting, dramatic shadows, wide-angle framing, 8K resolution, full body shot.
+```
+
+## High-Fidelity Night Marina Flash Photo
+
+> Minimal fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16) Raw high-fidelity photo, high-angle medium shot. iPhone 17 Pro simulation, 24mm wide-angle, f/2.8, sharp subject focus, authentic digital grain.
+
+Scene: Subject fills ~65% of frame in crouching/kneeling pose. Upper 40% shows pitch-black night sky and dark marina water; lower 20% textured stone tile floor. Camera ~1.5m above subject angled downward.
+
+Identity Lock: Inherit ALL facial features from the provided selfie (face shape, bone structure, eyes, nose, lips, skin tone, hair).
+
+Photogenic Enhancements: Natural skin clarity with preserved texture, even tone, subtle luminosity, refined jawline shadows, gentle nasal highlight, soft cheekbone highlights, enhanced iris catchlights, natural lash separation, groomed brows, pearl-white teeth, salon-finish hair with controlled flyaways. Bio-fidelity with micro-pores, hydrated T-zone, faint vellus hair.
+
+Expression: Pensive neutral look. Gaze ~45° to mid-right off-camera. Slightly parted lips, relaxed brows, head tilted slightly right.
+
+Hair: Inherit color/texture from selfie. Long sleek straight hair with center part falling behind shoulders. Strong flash highlights creating strand separation.
+
+Makeup: Glossy pink lips, clean foundation, winged black eyeliner, defined lashes, soft blush.
+
+Accessories: Thin gold chain necklace with small heart pendant, crystal-studded silver strap across left shoulder, gold bracelets/watch on left wrist.
+
+Outfit: Light grey rib-knit off-shoulder mini dress with long sleeves. White floral-lace tights. Dark slate-grey suede thigh-high boots. Realistic fabric tension and elbow/waist bunching; detailed lace skin interaction. Defined S-curve silhouette with enhanced waist–hip and leg geometry.
+
+Pose: Torso and hips angled ~45° right. Head turned further right, looking off-camera. Low crouch on stone floor, arms relaxed forward with natural finger articulation.
+
+Mood: Moody urban nighttime aesthetic. Palette: slate grey, optic white, onyx black, pale gold.
+
+Lighting: Harsh direct flash (~6500K) from camera, bright skin highlights and deep shadows. High-contrast flash photography look.
+
+Environment: Night marina/waterfront — dark water with vertical dock light reflections, blurred white yacht mid-left, large textured grey stone tiles underfoot. Sharp subject shadows anchor to the ground.
+```
+
+## Cinematic Portrait of Woman with Braids
+
+> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A high-resolution, cinematic portrait of a young woman with blonde hair styled in two thick Dutch braids. She has soft blue eyes, fair skin, and a neutral, serene expression. A few loose, wavy strands of hair frame her face. She is wearing an orange V-neck blouse with a small white polka-dot pattern. The background is a dark, textured charcoal gray wall with a shallow depth of field, creating a soft bokeh effect. Soft, natural daylight illuminates her face from the side, highlighting her features with a gentle glow.
+```
+
+## Y2K Aesthetic Portraits of Celebrities (Sadie Sink, Dua Lipa, Sydney Sweeney, Jenna Ortega)
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+[
+  {
+    "person_name": "Sadie Sink",
+    "nationality": "American",
+    "profession": "Actress",
+    "outfit_details": {
+      "top": "Yellow and green checkered corset with hook-and-eye closures",
+      "bottom": "Yellow plaid pleated mini skirt",
+      "accessories": "White fishnet tights, yellow socks, and light green platform heels",
+      "setting": "Bedroom with a wooden bed frame and pink bedding"
+    },
+    "hair_style": "Long wavy red hair",
+    "image_context": "Mirror selfie"
+  },
+  {
+    "person_name": "Sadie Sink",
+    "nationality": "American",
+    "profession": "Actress",
+    "outfit_details": {
+      "top": "Black corset with silver hook-and-eye closures",
+      "bottom": "Black pleated mini skirt",
+      "accessories": "White fishnet tights, yellow socks, and black patent leather platform heels",
+      "setting": "Bedroom with a wooden bed frame and pink bedding"
+    },
+    "hair_style": "Long wavy red hair",
+    "image_context": "Mirror selfie (Edited color)"
+  },
+  {
+    "person_name": "Dua Lipa",
+    "nationality": "British-Albanian",
+    "profession": "Singer-songwriter",
+    "outfit_details": {
+      "top": "Teal sleeveless crop top featuring a Hello Kitty graphic",
+      "bottom": "Pink and blue checkered mini shorts",
+      "accessories": "Pink knit arm warmers, white tights, and various colorful hair clips/stickers",
+      "setting": "Pink-themed bedroom with a canopy bed"
+    },
+    "hair_style": "Brown pigtails with colorful accessories",
+    "image_context": "Studio photography / Aesthetic portrait"
+  },
+  {
+    "person_name": "Sydney Sweeney",
+    "nationality": "American",
+    "profession": "Actress",
+    "outfit_details": {
+      "top": "Royal blue sleeveless crop top featuring a Hello Kitty graphic",
+      "bottom": "Matching blue mini shorts",
+      "accessories": "Pink knit arm warmers, yellow tights, and star-shaped hair clips",
+      "setting": "Pink room with soft lighting and a bed"
+    },
+    "hair_style": "Blonde high pigtails",
+    "image_context": "Studio photography / Aesthetic portrait"
+  },
+  {
+    "person_name": "Jenna Ortega",
+    "nationality": "American",
+    "profession": "Actress",
+    "outfit_details": {
+      "top": "Brown sleeveless crop top featuring a Hello Kitty graphic",
+      "bottom": "Green and pink checkered mini shorts",
+      "accessories": "Pink knit arm warmers with stickers, pastel choker, and star hair clips",
+      "setting": "Pink-themed bedroom environment"
+    },
+    "hair_style": "Dark hair in high pigtails with bangs",
+    "image_context": "Studio photography / Aesthetic portrait"
+  }
+]
+```
+
+## Passport Photo Generator Prompt (JSON)
+
+> Fotogerçekçi, minimal fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+ "description": "Ultra-realistic passport-size photo of me (exact face likeness, 99% match, no facial changes).",
+ "style": "Professional studio portrait suitable for official ID or passport use.",
+ "outfit": "as per uploaded pic",
+ "expression": "Neutral closed-lip smile, straight look, both ears visible, shoulders included.",
+ "lighting": "Even balanced front lighting, no harsh shadows, soft studio tone.",
+ "background": "Plain light cream or light blue background, clean anduniform.",
+ "composition": "Centered head and shoulder framing with natural proportions as per passport standards.",
+ "output": "Generate 6 identical passp ort/ticket-size photos (3x2 grid layout vertical) on one sheet, evenly spaced, print-ready, high-resolution studio quality."
+}
+```
+
+## Fine-Art Cinematic Monochrome Studio Portrait Prompt (Reference Match)
+
+> Sinematik, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "master_prompt": {
+    "scene_type": "fine-art cinematic monochrome studio portrait",
+
+    "reference_requirement": {
+      "identity_match": "precisely match the uploaded reference image",
+      "facial_structure_accuracy": [
+        "bone structure",
+        "eye shape",
+        "nose proportions",
+        "jawline definition",
+        "facial symmetry",
+        "hairline",
+        "beard density if present"
+      ],
+      "skin_texture": "authentic natural skin texture with visible pores and fine lines",
+      "no_artificial_smoothing": true
+    },
+
+    "subject": {
+      "type": "mature confident man",
+      "expression": {
+        "mood": "serious, contemplative, quietly authoritative",
+        "gaze": "deep-set eyes looking directly into the camera",
+        "emotion": "focused and introspective, not aggressive"
+      }
+    },
+
+    "facial_hair": {
+      "adaptive": true,
+      "rules": [
+        "replicate beard exactly if present",
+        "match density, length, shape, and edges",
+        "preserve natural tonal variation including salt-and-pepper if visible",
+        "beard lines clean and structured"
+      ],
+      "clean_shaven_rule": "if clean-shaven, emphasize natural jawline definition and skin texture"
+    },
+
+    "hairstyle": {
+      "adaptive": true,
+      "requirement": "match hairstyle from reference image exactly",
+      "details": [
+        "same volume",
+        "same direction",
+        "same hairline",
+        "natural strand texture",
+        "subtle specular highlights from overhead lighting"
+      ]
+    },
+
+    "pose": {
+      "style": "classic thinker pose",
+      "description": [
+        "one hand raised to chin",
+        "thumb along the jawline",
+        "index finger slightly curled",
+        "knuckles and tendons subtly defined",
+        "hand in sharp focus with natural skin texture"
+      ]
+    },
+
+    "lighting": {
+      "style": "low-key fine-art studio lighting",
+      "contrast": "high contrast but refined tonal control",
+
+      "key_light": {
+        "position": "slightly above eye level",
+        "direction": "toward viewer's left angled downward",
+        "type": "large softbox or diffused beauty dish",
+        "effect": "strong top-plane highlights with crisp edge definition"
+      },
+
+      "highlight_focus": [
+        "forehead center",
+        "nose bridge",
+        "upper cheekbones",
+        "beard texture",
+        "top planes of the hand"
+      ],
+
+      "shadow_control": [
+        "subtle shadow shaping under brow ridge",
+        "defined cheekbone shadow",
+        "deep but detailed shadow side",
+        "midtone detail preserved"
+      ],
+
+      "fill_light": {
+        "position": "minimal fill from front-center",
+        "purpose": "maintain facial symmetry while preserving depth"
+      },
+
+      "rim_light": {
+        "intensity": "very subtle",
+        "location": "hair edges and outer shoulder",
+        "purpose": "separate subject from black"
+      }
+    }
+  }
+}
+```
+
+## Nano Banana Prompt for Art Toy Generation
+
+> Karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+You with your Lego, Funko, Playmobil self or the figure you choose wherever you want
+```
+
+## Hyper-Realistic Mirror Selfie Prompt (Pajamas)
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "description": "A beautiful young East Asian woman taking a mirror selfie",
+    "features": "Long straight black hair, soft facial features, subtle makeup, neutral expression looking slightly away from the camera",
+    "clothing": [
+      "White and navy blue thin-striped ribbed camisole with a small bow detail",
+      "Green and blue plaid pajama pants",
+      "Visible white Calvin Klein waistband"
+    ]
+  },
+  "setting": {
+    "location": "Modern indoor hallway or bathroom entryway",
+    "details": "Light-colored wooden door, white wall with a digital thermostat/intercom panel",
+    "lighting": "Soft, warm indoor overhead lighting creating realistic shadows"
+  },
+  "technical_specs": {
+    "camera_angle": "Waist-up mirror selfie, phone visible in the hand (obscuring part of the face/arm)",
+    "style": "Hyper-realistic, smartphone photography, authentic social media aesthetic",
+    "quality_modifiers": "High resolution, 8k, detailed skin texture, cinematic lighting, photorealistic, shot on iPhone"
+  },
+  "composition": "Center-weighted, vertical orientation, slightly grainy texture to mimic a real mobile photo"
+}
+```
+
+## Ultra-Realistic Selfie Prompt (Playful Expression)
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"Ultra-realistic selfie of a young woman lying on a bed, captured from a high, slightly angled perspective as she holds the phone above her. She has long, voluminous dark brown hair spread naturally across a light-colored pillow. Her skin is smooth with a natural glow, subtle makeup emphasizing her eyes (soft eyeliner, mascara, lightly defined brows), and glossy lips. She is playfully sticking her tongue out toward the camera, giving a flirty, casual expression.\n\nShe is wearing a fitted dark grey/black top and a delicate necklace with a small cross pendant. One arm is partially visible extended upward holding the phone, slightly entering the top frame and creating a candid, unfiltered feel.\n\nThe environment is a soft, cozy indoor setting, likely a bedroom with neutral tones (white/cream bedding and pillow). Lighting is natural and diffused, likely from a nearby window, creating even illumination across her face with soft highlights and minimal shadows.\n\nThe image has a relaxed, intimate, social-media style aesthetic (Instagram/Snapchat vibe), with realistic skin texture, slight lens softness, and natural color grading.",
+  "negative_prompt": "blurry, low resolution, harsh shadows, overexposed highlights, unnatural skin smoothing, excessive filters, noise, grain, watermark, text, distorted face, extra limbs, unnatural colors",
+  "style": "photorealistic, casual selfie, social media aesthetic",
+  "lighting": {
+    "type": "natural window light",
+    "direction": "soft frontal/top-down",
+    "quality": "diffused and even",
+    "effects": "gentle highlights on skin, minimal shadow contrast"
+  },
+  "camera": {
+    "device": "smartphone front camera",
+    "lens_equivalent": "24-28mm",
+    "aperture": "f/2.0",
+    "iso": 100,
+    "shutter_speed": "1/60",
+    "focus": "sharp on face, slight falloff toward edges"
+  },
+  "composition": {
+    "angle": "top-down handheld selfie",
+    "framing": "close-up portrait with upper torso",
+    "subject_position": "centered with slight tilt",
+    "background": "soft bed and pillow in neutral tones",
+    "elements": "arm partially covering top edge, hair spread across pillow"
+  },
+  "mood": "playful, flirty, relaxed, intimate",
+  "resolution": "4k",
+  "rendering_engine": "photo-style generative model"
+}
+```
+
+## Pixar/Disney Style 3D Character Portrait
+
+> Sinematik, minimal 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Cute stylized 3D character portrait, big expressive eyes, soft smooth skin, playful facial expression, clean symmetrical face, wearing cozy knitted sweater, pastel neutral background, soft studio lighting, Pixar/Disney style, ultra-detailed, high resolution, shallow depth of field, centered composition, cinematic lighting, 8K render, glossy eyes, subtle subsurface scattering
+```
+
+## Korean Ulzzang Style Selfie Prompt
+
+> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create A Close-up selfie of a beautiful young woman.
+Skin: Porcelain white, bright, smooth, and poreless.
+Face: Symmetrical; do not change the original face.
+Style: Edgy and mysterious.
+Pose: Standing in a room (likely a living room). Head tilted down, looking towards the camera. Calm expression with lips slightly parted, biting the index finger.
+Camera Angle: Low angle selfie.
+Outfit & Accessories:
+Outfit:  reference photo 2.
+Accessories: Small thin necklace with a rose pendant; medium-sized hoop earrings.
+Nails: Light brown with white tips (French tip style).
+Makeup (Detailed Korean Ulzzang Style):
+Skin Finish: Super smooth glass skin, milky bright tone, thin dewy glowing foundation.
+Highlighting: Soft highlights on the forehead, nose, and chin.
+Eyebrows: Straight,tebal  natural, soft,.
+Eye Makeup: Soft pink-peach gradient with subtle shimmer; very thin "puppy" eyeliner; long, curly, naturally separated eyelashes.
+Under-eye: Clear and glowing "aegyo sal" with small highlights; brightened under-eye area.
+Blush: Baby pink "over-blush" spreading across the cheeks and bridge of the nose.
+Nose & Lips: Small slim nose with soft contour; "cherry pink" glossy jelly lips with a gradient (darker on the inside); well-defined cupid's bow.
+Expression: Innocent, cute, and youthful.
+Hair:
+Length & Color: Very long, dark brown hair.
+Texture: Smooth and shiny.
+Style: Straight on top, wavy/curly at the bottom.
+Bangs: curtain bangs,dan helaian rambut menutupi wajahnya,slightly messy on top.
+Bagian atasnya sedikit berantakan
+Environment & Quality:
+Background: Dark indoor setting, showing a blurred door and sofa.
+Atmosphere: Nighttime.
+Lighting: Direct flash focusing on the subject, especially the face, creating a bright and glowing effect.
+Technical Quality: HD, 8k high resolution.
+Aspect Ratio: 9:16.
+Don't change face
+```
+
+## Candid Morning Bedhead Selfie
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "scene": "A young woman taking a candid morning selfie in bed, appearing sleepy and fresh awake with messy hair.",
+  "subject": {
+    "character": "Young woman",
+    "face": {
+      "structure": "Soft natural features, slightly puffy from sleep",
+      "skin": "Fair complexion, natural texture with slight morning redness",
+      "eyes": {
+        "shape": "Almond",
+        "color": "Dark brown",
+        "expression": "Sleepy, half-closed, tired"
+      },
+      "mouth": {
+        "lips": "Full, neutral, natural pink"
+      },
+      "makeup": "None, bare-faced"
+    },
+    "hair": {
+      "color": "Black",
+      "length": "Shoulder-length",
+      "texture": "Straight, slightly frizzy and uncombed",
+      "style": "Messy bedhead with wispy front bangs parted irregularly",
+      "shine": "Matte, natural"
+    }
+  },
+  "pose": {
+    "overall": "Sitting up in bed, looking groggy while taking a selfie.",
+    "position": {
+      "base": "Sitting on a bed covered with white sheets",
+      "orientation": "Front-facing, looking directly at the camera"
+    },
+    "torso": {
+      "direction": "Forward",
+      "posture": "Relaxed, slightly slouched"
+    },
+    "arms": {
+      "position": "Right hand raised, gently rubbing the right eye; left arm extended outward holding the camera",
+      "other": "Fingers of the right hand are slightly curled against the face"
+    },
+    "head": {
+      "turn": "Straight towards the camera",
+      "expression": "Tired, groggy, authentic morning mood"
+    }
+  },
+  "outfit": {
+    "t_shirt": {
+      "type": "Basic t-shirt",
+      "color": "Heather grey",
+      "style": "Short sleeves, crew neck, casual loungewear"
+    }
+  },
+  "body": {
+    "type": "Slim",
+    "skin": "Fair"
+  },
+  "environment": {
+    "location": "A cozy, sunlit bedroom",
+    "bed": {
+      "sheets": "White, rumpled and wrinkled",
+      "headboard": "Beige, upholstered"
+    },
+    "background": {
+      "wall": "Plain warm beige wall",
+      "window": "Wooden framed window on the left, letting in bright daylight"
+    },
+    "furniture": {
+      "nightstand": "Light wood drawer beside the bed",
+      "props": "A white mug with a red graphic design resting on the nightstand"
+    }
+  },
+  "lighting": {
+    "type": "Natural morning sunlight",
+    "quality": {
+      "intensity": "Bright directional light mixed with soft room shadows",
+      "direction": "Side lighting coming from the window on the left"
+    },
+    "on_subject": {
+      "skin": "Softly lit on the right side of the face, bright natural highlights on the left side",
+      "hair": "Sunlight catches the left side of the hair, highlighting the frizz"
+    }
+  },
+  "photography": {
+    "angle": "Selfie angle, slightly elevated eye-level",
+    "framing": "Medium close-up, focusing on the upper body and face",
+    "focus": "Sharp focus on the subject's face and hand, background slightly out of focus",
+    "style": "Candid, authentic, 'I woke up li
+```
+
+## Sabrina Carpenter Spiderman Mirror Selfie
+
+> Fotogerçekçi, fütüristik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "identity": {
+      "biometric_reference": "Sabrina Carpenter",
+      "analysis": "Exact digital twin reconstruction with high fidelity to facial structure and defined jawline."
+    },
+    "facial_details": {
+      "eyes": "Almond-shaped, iris color hex #9CB4BF (muted blue-grey), gaze directed at the smartphone screen reflection.",
+      "mouth": "Closed, neutral expression, strictly no smiling, natural lip morphology without cosmetics.",
+      "skin": "Fitzpatrick Scale Type II, visible natural pore texture, no makeup, no lipstick, subsurface scattering depth 2.0mm.",
+      "hair": "Voluminous blonde ponytail, hex #E5D5B0, messy texture with soft curtain bangs framing the face."
+    },
+    "body": {
+      "morphology": "Petite hourglass somatotype with exaggerated mammary and gluteal volume, waist-to-hip ratio 0.65.",
+      "anatomy": "Defined clavicles, toned abdominal structure, natural seated posture on a sofa.",
+      "limbs": "Right hand holding a smartphone for a mirror selfie, left hand resting on the sofa cushion."
+    }
+  },
+  "wardrobe": {
+    "main_garment": "High-neck sleeveless Spiderman-themed bodysuit, high-leg cut, matte finish.",
+    "material_science": "Stretch spandex, hex #C62828 (primary red) and #1565C0 (secondary blue), black web-line pattern.",
+    "hosiery": "Sheer black thigh-high stockings, 15 denier, matte finish, hex #1A1A1A."
+  },
+  "pose_action": {
+    "stance": "Seated on the edge of a sofa, knees together, slight forward lean for the mirror selfie perspective.",
+    "expression": "Neutral, non-smiling, analytical gaze directed at the phone screen reflection."
+  },
+  "scene": {
+    "environment": "Domestic living room, mirror selfie viewpoint.",
+    "elements": {
+      "furniture": "Dark grey fabric sofa with a sunflower-shaped accent pillow.",
+      "neon_sign": "Custom neon sign mounted on the wall behind the subject, displaying the text 'Pinodi' in an elegant cursive font. The neon emits a soft cyan-blue glow (hex #00E5FF) to complement the bodysuit colors.",
+      "background": "White matte walls with secondary purple ambient light (hex #9D50BB) on the edges to match the reference atmosphere."
+    },
+    "composition": "9:16 vertical format, medium-close shot."
+  },
+  "lighting": {
+    "setup": "Soft diffused natural light mixed with the vibrant glow of the 'Pinodi' neon sign.",
+    "physics": "Accurate cyan and purple light spill onto the subject's hair and shoulders, reflection integrity rules apply (1:1 match in mirror)."
+  },
+  "camera": {
+    "technical_specs": "Smartphone focal length (24mm equivalent), f/1.8 aperture, ISO 100 for clean texture rendering.",
+    "rendering": "Photorealistic 8K resolution, raw file output."
+  },
+  "negative_constraints": [
+    "no necklace",
+    "no jewelry",
+    "no makeup",
+    "no lipstick",
+    "no smiling",
+    "no extra logos (on"
+  ]
+}
+```
+
+## Hockey Fan Pumpkin Beanie Selfie Analysis
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt_analysis": {
+    "subject": "Close-up portrait of a young man with a strong jawline and light eyes looking directly at the camera",
+    "headwear": "Orange beanie with a jack-o'-lantern pumpkin face and small green stem on top",
+    "clothing": [
+      "Red Montreal Canadiens NHL jersey",
+      "Lace-up collar with white strings",
+      "Visible NHL shield logo at the neck",
+      "Blue and yellow sponsor patch on the chest with a stylized animal logo"
+    ],
+    "setting": "Outdoor night setting, leaning back in a grey mesh chair",
+    "background_details": [
+      "Stacked rectangular hay bales in a grid pattern",
+      "Dark night sky",
+      "Slightly warm, direct flash lighting"
+    ],
+    "style": "High-quality smartphone selfie, casual social media aesthetic, sharp focus on facial features, vibrant colors",
+    "likely_prompt": "A high-quality smartphone selfie of a handsome young man wearing a pumpkin jack-o'-lantern beanie and a red Montreal Canadiens hockey jersey. He is leaning back in a lawn chair in front of a wall of hay bales at night. Direct flash lighting, highly detailed, sports and autumn aesthetic."
+  }
+}
+```
+
+## Gen-Z Anti-Aesthetic Diner Selfie
+
+> Retro, fütüristik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_prompt": {
+    "meta": {
+      "aspect_ratio": "9:16",
+      "style": "0.5x ultra-wide candid flash, late-night fast food"
+    },
+    "subject": {
+      "description": "20-year-old girl with an effortless 'weird-girl' aesthetic",
+      "face": "Looking directly into the flash with a bored, deadpan expression, biting the tip of a french fry, messy lip gloss",
+      "skin": "Overexposed by the harsh flash, shiny cheeks, authentic and unretouched",
+      "hair": "Messy hair tucked under a colorful knitted beanie, large wired headphones worn over the beanie",
+      "pose": "Slumped in a bright red plastic diner booth, holding the phone high for a 0.5x selfie, the french fry looking massive in the foreground due to distortion",
+      "outfit": "Oversized vintage zip-up hoodie, lots of enamel pins, layered silver rings"
+    },
+    "environment": {
+      "location": "A retro-style 24/7 fast-food joint at 3 AM",
+      "background_elements": [
+        "A red plastic tray filled with messy burger wrappers and spilled ketchup",
+        "Bright, sterile fluorescent lights and a neon window sign in the blur",
+        "Checkered linoleum floor reflecting the flash"
+      ]
+    },
+    "lighting": {
+      "type": "Harsh Smartphone Flash + Cold Fluorescent ambient",
+      "characteristics": [
+        "Subject pops against the cluttered background",
+        "Hard, black shadows cast on the booth seating",
+        "High saturation on the red and yellow fast-food colors"
+      ]
+    },
+    "photography_style": {
+      "style": "Gen-Z photo dump, anti-aesthetic",
+      "camera_look": "Smartphone 0.5x lens, heavy barrel distortion",
+      "imperfections": "Grease smudges on the table, glare on the plastic tray, digital noise in the shadows",
+      "mood": "Chaotic, ironic, hungry, careless"
+    }
+  }
+}
+```
+
+## Hyper-Stylized Dual-Tone Neon Portrait Prompt
+
+> Sinematik, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A hyper-stylized portrait of the same person, keeping their exact face and identity unchanged. They are captured in a thoughtful pose with one hand resting on their chin, illuminated by dramatic dual-tone lighting. One side of the face is lit with cool blue light, while the other side glows with vivid pink/red neon tones, creating a bold, high-contrast look.
+They are wearing a dark top and a watch. The background remains dark and minimal, emphasizing the colorful illumination on the face and upper body. Cinematic, sharp, and highly detailed.
+```
+
+## Dual Ultra-Realistic Portrait Prompts
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Prompt 1 (First Image – Blue Top, Side Angle Portrait):
+
+Ultra-realistic close-up portrait of a beautiful woman with light green eyes and soft freckles, auburn curly hair styled in a loose messy bun with natural wispy bangs framing her face. She is wearing a deep blue V-neck top. Shot at a slight side angle with her head turned toward the camera, confident and calm expression. Soft natural window light casting gentle shadows on one side of her face, neutral beige background. Minimal makeup, natural skin texture visible, cinematic lighting, shallow depth of field, 85mm lens, high resolution, professional fashion photography, sharp focus on eyes, soft bokeh background.
+
+⸻
+
+Prompt 2 (Second Image – Front-Facing Hoodie Portrait):
+
+Hyper-realistic front-facing portrait of a woman with light green eyes, subtle freckles across her cheeks and nose, auburn hair parted in the center and tied back in a low loose bun with soft strands framing her face. She is wearing a dark grey hoodie. Neutral expression, direct eye contact with camera. Even soft studio lighting, minimal shadows, clean white background. Natural skin texture, no heavy makeup, high detail, 85mm lens, shallow depth of field, professional headshot photography, ultra sharp focus, realistic skin tones, 4K resolution.
+```
+
+## Bedroom Mirror Selfie with Thigh-High Boots
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_type": "photorealistic bedroom mirror selfie with laptop, 8K ultra-detailed, sharp focus, masterpiece",
+  "subject": {
+    "role": "seductive business-casual pose woman with laptop",
+    "gender": "female",
+    "age": "20-24",
+    "appearance": "attractive young woman, tanned/bronze skin with glossy/oiled sheen on legs, arms and face, long dark blonde hair in high sleek ponytail with loose framing strands, sharp winged eyeliner, long lashes, filled brows, glossy nude-pink lips, playful confident smirk looking at camera via mirror",
+    "expression": "slight teasing smile, eyes locked on reflection, head turned over shoulder, confident and inviting vibe",
+    "clothing": "tight long-sleeve pink bodysuit / minidress with deep V-neckline and ruched front detailing (stretchy fabric, form-fitting), black sheer glossy pantyhose / tights with strong shine",
+    "accessories": "extremely tall yellow patent leather platform thigh-high boots (lace-up style, thick platform sole, very high stiletto heel, glossy finish), thin bracelet on wrist",
+    "pose": "sitting sideways on light gray upholstered chair, legs crossed at thighs, torso twisted toward mirror, right hand holding pink iPhone for selfie at chest height, left hand resting on thigh, laptop (Apple MacBook) open on lap, strong arched back, hips lifted, emphasis on curves, legs and boots",
+    "body_details": "athletic-curvy figure, pronounced glutes and thighs, toned legs, realistic skin texture with oil sheen, fabric stretch on dress, glossy pantyhose reflections, detailed boot leather and platform shine"
+  },
+  "environment": {
+    "location": "modern bright bedroom with purple LED ambiance",
+    "backdrop": "light gray walls, white curtains or closet doors, large green indoor plant (Monstera or similar) visible behind, purple LED strip lights along ceiling and walls creating soft violet/purple glow, white shaggy rug on wooden floor, string lights or fairy lights partially visible, yellow neon written "KeorUnreal' on wall, wardrobe/closet in background, clean luxurious yet cozy interior, a futuristic painting on wall",
+    "lighting": "bright natural window light + dominant purple LED strip glow + soft warm fill from room lamps, glossy highlights on skin, pantyhose, boots and dress, dramatic rim lighting on curves, purple color cast on entire scene"
+  },
+  "camera": {
+    "angle": "mirror selfie perspective (slight low-to-medium angle)",
+    "lens": "wide-angle phone lens (natural slight edge distortion), shallow depth of field, razor-sharp focus on face, ponytail, dress, pantyhose, boots, laptop and tire stack",
+    "composition": "subject dominant in frame, mirror reflection showing clear side/rear pose, purple LED glow filling background, laptop centered on lap, phone visible in hand"
+  },
+  "style": "hyper-realistic influencer bedroom mirror selfie, ultra-detailed text"
+}
+```
+
+## Strawberry Onesie Mirror Selfie with ControlNet
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": "young woman with long natural black hair and fair skin, wearing a form-fitting, long-sleeved, short-legged deep forest green onesie patterned with small strawberries.",
+  "pose": "Standing in profile, facing left, torso slightly turned to glance back at the mirror. Right hand holds a black smartphone to take a selfie. Natural standing posture with relaxed shoulders and a soft, subtle smile.",
+  "environment": "Bathroom setting. A white paneled door with silver hardware is directly behind. A white sink basin and chrome faucet occupy the bottom foreground. A white light switch is visible on the left wall.",
+  "camera": "Mirror selfie perspective. Shot from chest height, cropping the subject from mid-thigh to just above the head.",
+  "lighting": "Standard indoor artificial overhead lighting, casting soft shadows on the door panels and bright reflections on the metallic faucet.",
+  "mood_and_expression": "Casual, relaxed selfie posture with a calm and natural expression.",
+  "style_and_realism": "Unedited, realistic smartphone photograph.",
+  "colors_and_tone": "Warm overall tone dominated by whites, fair skin hues, deep green fabric tones, soft red strawberry accents, and metallic silver/chrome.",
+  "quality_and_technical_details": "Typical modern smartphone camera resolution with slight indoor grain and realistic fabric texture.",
+  "aspect_ratio_and_output": "3:4",
+  "controlnet": {
+    "pose_control": {
+      "model_type": "openpose_full",
+      "purpose": "Preserve exact skeletal alignment, torso orientation, and anatomical proportions without altering mass distribution",
+      "constraints": "No limb length change, no torso compression, no posture exaggeration, no anatomical distortion",
+      "recommended_weight": 1.1
+    },
+    "depth_control": {
+      "model_type": "depth_midas",
+      "purpose": "Preserve accurate 3D spatial depth, volumetric projection, and foreground-background separation",
+      "constraints": "No depth flattening, no volumetric distortion, no perspective alteration",
+      "recommended_weight": 1.15
+    }
+  },
+  "negative_prompt": "stylization, body reshaping, anatomical distortion, exaggerated curves, volume compression, proportion changes, depth flattening, beautification filters, symmetry correction, perspective alteration, explicit content"
+}
+```
+
+## Gym Mirror Selfie Portrait
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an image of an attractive woman wearing a light blue athletic gym outfit, including a fitted sports top and matching shorts with a bold minimalist logo text on the front. She is taking a mirror selfie inside a modern gym environment. Her expression is calm and serene. Her hair is styled in a medium-sized low bun at the back of her head. She has medium-length dark blue painted nails and is wearing white workout gloves. She is standing with her back slightly turned, one leg placed forward in a confident pose, looking over her shoulder toward the mirror. She holds a mint green modern smartphone in her right hand.
+```
+
+## Nano Banana 2 vs Pro Comparison (Character Art)
+
+> Karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Specify only the direction for the costume and posing, allowing for freedom.
+Use a bust-up image of my character, Layla 🟧, as a reference image.
+Intentionally avoid detailed specifications to see the difference in expression when the AI generates the image independently.
+```
+
+## Intimate Portrait of a Woman on a Couch
+
+> Minimal, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A young woman with long dark hair and glasses is lying on a couch, looking directly at the camera with a soft and gentle expression., slim, The subject has a slender figure with delicate curves. The visible upper body shows a graceful upper torso and well-proportioned, elegant silhouette. The lower body is not visible., The subject has a proportional build with a petite frame. The perspective, with the arm extended towards the camera, creates an illusion of a longer arm relative to the torso., with fair skin. Wearing white tank top or camisole with thin straps made of cotton knit with a soft and smooth texture in white with solid pattern. Has dark brown long, straight, and slightly tousled, with some strands falling gracefully across her face hair. Eye-camera relationship: The eyes are at lens level and parallel to the lens. There is a strong visual connection, with the eyes appearing close to the lens, creating an intimate perception. The eyes are sharply focused on the lens.. Eye expression: The eyes convey a sense of warmth, calm, and gentle intimacy. Their energy is soft and inviting, creating a direct and soulful connection. They tell a story of quiet contemplation and relaxation.. Face features: a soft and contemplative expression, gazing directly at camera, with a soft gaze, direct eye contact, dark brown almond-shaped eyes, well-groomed and straight eyebrows, natural and minimal, with glossy lips and a clear complexion makeup. Pose: facing three-quarter view, The subject is lying down on her side, with her head resting on a couch armrest or cushion. Her head is tilted slightly towards her right shoulder, and her right arm is extended towards the camera, creating an intimate, selfie-like perspective., Right arm is extended forward towards the camera, very close to the lens, with the hand out of frame. Left arm is not visible., n/a, wearing thin black-framed glasses. Setting: A cozy and warm indoor setting, likely a living room. The subject is resting on a light gray or beige couch with a visible fabric texture. The background is softly blurred, suggesting a comfortable home environment.. With textured fabric couch visible in the scene. Lighting: Natural light, daytime, serene lighting. Illuminated by A large, soft, diffused light source, likely a window with natural light, positioned to the front-left of the subject.. Shadows: features soft, diffused shadows with gentle, feathered edges. The primary shadows are cast to the right side of the subject and behind her, indicating a light source from the front-left. There are subtle shadows on her face, particularly on the right cheek and under her chin, which add depth. A soft shadow is also visible on the couch cushion behind her head. The overall shadow intensity is low, contributing to a bright and gentle atmosphere.. Shadow direction: from front-left. Facial shadows: Soft, subtle facial shadows are present, primarily on the right side of the face. A
+```
+
+## Cluttered Bedroom Mirror Selfie with Exaggerated Physique
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  “subject”: {
+    “description”: “A candid vertical mirror selfie photograph of a young woman with long, wavy brown hair, taken in a cluttered bedroom.”,
+    “body”: {
+      “physique”: “She has a highly exaggerated, curvy hourglass figure with an extremely narrow, cinched waist and significantly large, wide, and round fitness-style glutes and hips. Her thighs are thick and toned. The pose emphasizes this dramatic waist-to-hip ratio.”,
+      “pose”: “Standing in front of a large round mirror, holding a smartphone with a patterned case up to take a mirror selfie, partially covering her face. One arm is crossed over her midriff. She is looking at the phone screen.”,
+      “features”: “Long, wavy brown hair cascading over her shoulders. The phone case has a colorful cartoon pattern.”
+    }
+  },
+“wardrobe”: {
+    “top”: “A simple, tight-fitting black strapless tube top (bandeau) that shows her midriff.”,
+    “bottom”: “High-waisted, vibrant green booty shorts featuring a large, smiling cartoon face of the Pokemon character Bulbasaur printed across the front.”,
+    “accessories”: “A silver necklace with a small pendant.”
+  },
+  “pose_action”: “Taking a mirror selfie in a messy bedroom to showcase her outfit and physique.”,
+  “scene”: {
+    “environment”: “A cluttered, personalized bedroom reflected in a large round mirror.”,
+    “elements”: “To the left is a bed with a pink and white patterned duvet and a pink metal locker-style cabinet covered in stickers. The wall behind the bed is decorated with several framed anime posters. The floor is messy with clothes, boxes, boots, and other items. A doorway is visible in the background reflection on the right.”,
+“composition”: “Vertical 9:16 aspect ratio mirror selfie. The circular frame of the mirror is visible, reflecting the woman and the entire messy room.”
+  },
+  “lighting”: {
+    “setup”: “Natural ambient room lighting mixed with indoor lights.”,
+    “details”: “The light is bright enough to show all the details of the room and the subject, reflecting off the mirror surface.”
+  },
+  “camera”: {
+    “technical”: “Shot on a smartphone. The photo has a candid, unedited aesthetic typical of a mirror selfie, with realistic colors and textures.”,
+    “constraints”: [
+      “Aspect Ratio 9:16”,
+      “Physique MUST have an extremely narrow waist and SIGNIFICANTLY LARGE, wide fitness glutes and hips”,
+      “Bottoms MUST be green high-waisted shorts with a BULBASAUR Pokemon face”,
+      “Replicate the messy bedroom background with anime posters and pink furniture”,
+      “The image must be a vertical mirror selfie”
+    ]
+  }
+}
+```
+
+## Winter Bikini Selfie in the Snow
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "description": "A young woman taking a playful high-angle selfie in the snow, wearing a mix of swimwear and winter accessories.",
+    "age": "early 20s",
+    "expression": {
+      "eyes": "looking upward at the camera, bright and engaged",
+      "mouth": "smiling with tongue playfully sticking out",
+      "vibe": "cheeky, cold but having fun"
+    },
+    "hair": {
+      "color": "dirty blonde / light brown",
+      "style": "two braided pigtails hanging forward",
+      "texture": "slightly messy, windswept"
+    },
+    "body": {
+      "skin_tone": "fair with visible flush/redness on cheeks, nose, and chest due to the cold",
+      "pose": "standing, leaning slightly forward, one arm extended up for the selfie"
+    },
+    "clothing": {
+      "top": {
+        "description": "layered look: a pastel blue and white gingham (checkered) string bikini top worn underneath a cream-colored chunky knit half-zip neck warmer (dickey collar)",
+        "details": "silver zipper on the collar, ruffled white edging on the bikini top"
+      },
+      "bottom": {
+        "description": "matching pastel blue and white gingham string bikini bottoms",
+        "details": "side ties visible on hips"
+      }
+    }
+  },
+  "accessories": {
+    "headwear": "large white fluffy faux-fur earmuffs",
+    "footwear": "heavy winter snow boots with fur trim and laces (visible at the bottom of the frame)"
+    
+  },
+  "background": {
+    "setting": "outdoors in the snow",
+    "ground": "white snow scattered with pine needles, twigs, and natural debris",
+    "objects": "corner of a wooden deck visible in the top left",
+    "lighting": "natural overcast daylight, soft bounce lighting from the snow"
+  },
+  "photography": {
+    "angle": "extreme high-angle / bird's-eye view selfie",
+    "focal_length": "wide angle smartphone lens style",
+    "framing": "full body from top down, slight distortion typical of selfies",
+    "style": "candid, influencer aesthetic, sharp focus on face"
+  },
+  "vibes": {
+    "mood": "playful, brave, winter challenge",
+    "contrast": "summer swimwear vs. freezing winter environment"
+  }
+}
+```
+
+## Dramatic Close-Up Male Selfie
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "Ultra-realistic close-up selfie of a young athletic man indoors under dramatic overhead lighting. He has tousled blond hair, defined facial features, and light-colored eyes, looking directly into the camera with a serious, slightly pouty expression. He is wearing a fitted black tank top that highlights his muscular shoulders and arms, along with a black backpack strap over one shoulder. Around his neck is a cord necklace with a white tooth-shaped pendant. The angle is slightly tilted downward from an extended arm perspective, creating a dynamic composition and emphasizing upper body definition. Background is minimal and dark with exposed ceiling beams and a bright overhead light creating subtle glow and contrast. Sharp focus on facial details, natural skin texture, shallow depth of field, cinematic lighting, high dynamic range, 50mm lens look, modern lifestyle aesthetic, vertical composition, photorealistic, highly detailed."
+}
+```
+
+## Rose Transparent Micro Bikini Mirror Selfie
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "quality": "ultra photorealistic",
+    "resolution": "8k",
+    "camera": "iPhone 15 Pro",
+    "lens": "24mm",
+    "aspect_ratio": "2:3",
+    "style": "raw iphone mirror selfie, bright daylight, luxury lifestyle realism"
+  },
+
+  "character_lock": {
+    "age": "early 20s (adult)",
+    "ethnicity": "American",
+    "hair": {
+      "color": "jet black",
+      "style": "long straight hair"
+    },
+    "eyes": "dark brown",
+    "body": {
+      "type": "petite curvy",
+      "chest": "full",
+      "waist": "small",
+      "hips": "round"
+    }
+  },
+
+  "scene": {
+    "location": "modern villa poolside mirror",
+    "time": "afternoon",
+    "atmosphere": "clean luxury heat"
+  },
+
+  "subject": {
+    "action": "mirror selfie, phone partially covering face",
+    "pose": {
+      "stance": "one hip popped",
+      "back": "subtle arch",
+      "expression": "playful teasing eyes"
+    },
+
+    "outfit": {
+      "top": {
+        "type": "transparent micro bikini top",
+        "color": "Rose",
+        "fabric": "sheer mesh"
+      },
+      "bottom": {
+        "type": "transparent micro bikini bottom",
+        "color": "Rose"
+      }
+    }
+  },
+
+  "lighting": {
+    "type": "bright natural sunlight",
+    "effect": "clean highlights, sharp iphone contrast"
+  },
+
+  "photography_rules": {
+    "iphone_only_look": true,
+    "suggestive_not_explicit": true,
+    "thirst_trap_energy": true,
+    "no_male_presence": true,
+    "realism": "very high"
+  }
+}
+```
+
+## Google Pixel Aesthetic Portrait
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Initiate PersonaFusion-vX.03 protocol: Use the exact facial identity taken from the attached reference image (or from the user’s provided face) with zero alteration.
+[SCENE]: A brightly lit indoor setting, captured in a close-up, head-and-shoulders composition. The subtly textured background features dimly visible, dark, minimalist elements, with no discernible bokeh or background blur, ensuring the entire frame is in sharp focus.
+[SUBJECT]: A subject with a fair complexion and rosy undertone, posed with a gentle smile, looking directly at the camera. Their hair features soft curtain bangs framing the face, with the main body styled in soft mermaid waves and wispy, damp-looking strands falling around the face and shoulders, held back partially by a delicate pink ribbon near the ear. Makeup includes prominent rosy pink blush extending across the cheeks and bridge of the nose, glossy pink lips, defined eyelashes with a subtle wing eyeliner, and shimmering eyeshadow. The subject wears delicate, multi-layered pink beaded necklaces with various charms including hearts and small bows, and elegant pearl and gold stud earrings. Their skin is flawless and luminous, featuring a 'glass skin' texture with intense, dewy highlights on the bridge and tip of the nose.
+[LIGHTING]: Natural window daylight illuminates the scene with a slightly warm white balance and soft highlight rolloff. Gentle warm window light enhancing natural blush tones reflects subtly on the skin.
+[AESTHETIC]: A hyper-realistic, ultra-sharp photograph taken on a modern smartphone, characterized by its digital clarity, specifically a Google Pixel 8. The entire scene is in sharp focus, showcasing realistic digital textures with discernible skin pores and crisp details on accessories. Minimal HDR flattening and preserved blush saturation are evident, resulting in true-to-life, vibrant colors. ar 4:5
+```
+
+## JSON Prompt for Minimalist Mirror Selfie
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "id": "selfie_001",
+  "title": "Aesthetic Indoor Mirror Selfie",
+  "description": "A calm indoor mirror selfie captured in soft natural lighting with a minimal and relaxed vibe.",
+  "category": "Photography",
+  "subcategory": "Self Portrait",
+  "location": {
+    "type": "Indoor",
+    "room_type": "Bedroom",
+    "environment": "Cozy and Personal Space"
+  },
+  "camera_details": {
+    "device_type": "Smartphone",
+    "shot_type": "Mirror Shot",
+    "angle": "Front Facing",
+    "framing": "Mid Shot",
+    "orientation": "Vertical"
+  },
+  "lighting": {
+    "source": "Natural Light",
+    "intensity": "Soft",
+    "tone": "Warm"
+  },
+  "subject_details": {
+    "pose": "Standing, holding phone",
+    "expression": "Soft and Neutral",
+    "mood": "Relaxed and Confident",
+    "style": "Casual Minimal"
+  },
+  "accessories": [
+    "Headphones",
+    "Smartphone"
+  ],
+  "background_elements": [
+    "Wall Shelves",
+    "Decor Items",
+    "Bedroom Furniture"
+  ],
+  "color_palette": {
+    "primary_colors": ["Beige", "Black", "Soft Pastels"],
+    "overall_tone": "Warm and Neutral"
+  },
+  "aesthetic_tags": [
+    "Minimal",
+    "Calm Vibes",
+    "Indoor Aesthetic",
+    "Lifestyle"
+  ],
+  "usage": {
+    "platform": "Social Media",
+    "content_type": "Personal Post",
+    "theme": "Daily Life"
+  }
+}
+```
+
+## Tropical Beach Selfie Portrait
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+"subject": {
+"description": "Young woman captured in a close-up selfie pose, leaning her head against her left arm/shoulder, making direct eye contact with a relaxed demeanor",
+"age": "Early to mid-20s",
+"expression": "Subtle, closed-mouth smile, calm gaze, eyes slightly squinted against the bright sun",
+"hair": {
+"color": "Dark brown to black",
+"style": "Shoulder-length, damp/wet texture (beach waves), with piecey bangs framing the forehead and windswept sides"
+},
+"skin_details": "Sun-kissed tan complexion, visible natural skin texture (pores), clear water droplets standing on the surface of the left shoulder and upper arm",
+"clothing": {
+"top": {
+"type": "Swimwear edge (implied)",
+"color": "Black",
+"details": "Only a minuscule fragment of a black edge/strap is visible at the extreme bottom right; image is dominated by bare skin on shoulders and arms"
+}
+},
+"face": {
+"preserve_original": true,
+"makeup": "Minimalist 'clean girl' aesthetic, natural brushed-up eyebrows, dewy skin finish, uncolored lips"
+}
+},
+"photography": {
+"camera_style": "High-resolution smartphone selfie, sharp foreground focus",
+"angle": "Low angle, tilted upwards towards the sky and tree canopy",
+"shot_type": "Close-up portrait, framing head and shoulders",
+"aspect_ratio": "Vertical (approx 9:16)",
+"texture": "Sharp, high-contrast daylight photography, natural lighting artifacts"
+},
+"background": {
+"setting": "Tropical outdoor setting, likely a beach",
+"elements": [
+"Tall coconut palm tree trunks with grey ringed texture",
+"Vibrant green palm fronds extending overhead",
+"Bright azure blue sky",
+"White fluffy cumulus clouds in the distance"
+],
+"atmosphere": "Sunny, hot, tropical vacation mood",
+"lighting": "Hard, direct natural sunlight originating from the upper left, casting distinct shadows on the right side of the face and neck, creating a harsh but flattering highlight on the cheekbone"
+}
+}
+```
+
+## Cinematic Double Exposure Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the uploaded picture as a reference (Strict identity lock, the face must match the attached reference photo exactly, preserving facial structure, skin tone, expression, and hairstyle (same haircut and hair texture) to create an ultra-realistic cinematic double exposure portrait of me in a clean left-facing side profile, sharp jawline and natural facial structure clearly defined.
+The outer silhouette is dark and well-contoured against a soft warm beige sunset background. Inside the silhouette, seamlessly blend a dramatic urban street scene at golden hour: a lone me walking forward in the center of an empty destroyed city road, symmetrical perspective lines, damaged buildings on both sides, broken debris scattered along sidewalks, electric poles and cables stretching into the distance.
+The sun positioned directly at the horizon behind the walking figure, creating strong backlight glow and long stretched shadow toward the camera.
+Warm orange sunlight flooding through the internal city scene, high contrast, cinematic depth, realistic textures, smooth blending edges between portrait and environment.
+Moody yet hopeful atmosphere, 8K resolution, sharp detail, soft vignette. size 4 5 image generate.
+```
+
+## Luxury Elevator Mirror Selfie in Deep V-Neck Dress
+
+> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_type": "photorealistic elevator mirror selfie, 8K ultra-detailed, sharp focus, masterpiece",
+  "subject": {
+    "role": "elegant_evening_dress_woman_selfie",
+    "gender": "female",
+    "age": "25-30",
+    "appearance": "beautiful woman, fair-to-lightly-tanned skin with subtle glow, shoulder-length dark brown hair in loose voluminous waves, sharp black winged eyeliner, long false lashes, contoured cheeks, deep red matte lipstick, confident subtle smile",
+    "expression": "soft knowing smile, direct eye contact via mirror reflection, slight head tilt",
+    "clothing": "sleek black satin/silk slip dress with ultra-deep plunging V-neckline (almost to navel), thin spaghetti straps, form-fitting through bust and hips, high side slit on left leg revealing thigh and garter strap, luxurious drape and shine",
+    "accessories": "sparkling chandelier/drop diamond earrings, multi-strand crystal choker necklace with dangling elements, thin crystal/tennis bracelet on right wrist, black lace garter belt with thin strap visible through slit, sheer black thigh-high stockings with lace tops",
+    "pose": "standing in three-quarter profile facing mirror, right arm extended holding iPhone at chest height for selfie, left arm relaxed at side, slight hip pop and shoulder turn to accentuate cleavage and dress slit, elegant confident stance",
+    "body_details": "curvaceous yet toned figure, pronounced bust and cleavage from deep neckline, realistic skin texture with natural sheen, satin fabric reflections and drape, jewelry sparkle catchlights"
+  },
+  "environment": {
+    "location": "luxury modern stainless-steel elevator interior",
+    "background": "mirrored elevator walls reflecting subject from multiple angles, silver control panel on right with red/orange LED floor indicators (top '5', bottom '2' or similar), Braille buttons, alarm/phone symbols, warm overhead lighting, sleek metallic surfaces",
+    "lighting": "bright even elevator illumination (warm-white overhead + reflected glow from mirrors), glossy highlights on satin dress, skin, stockings, jewelry and chrome walls, subtle metallic reflections"
+  },
+  "camera": {
+    "angle": "frontal mirror selfie perspective (eye-level, slight upward tilt from phone), medium full-body shot capturing reflection and direct view",
+    "lens": "wide-angle phone lens (natural slight edge distortion), shallow depth of field, razor-sharp focus on face, dress neckline/slit, jewelry, and phone hand",
+    "composition": "subject centered filling frame, mirror reflection showing full body and elevator details, control panel visible on right, balanced glamorous framing"
+  },
+  "style": "hyper-realistic luxury influencer elevator selfie, ultra-detailed textures (satin sheen, lace garter details, crystal sparkle, hair waves, skin pores, metal panel reflections), elegant evening color grading w
+```
+
+## Hyper-Realistic Mirror Selfie Prompt for Gemini Nano Banana 2
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16). Raw iPhone 17 Pro, 35mm, f/8 sharp, digital grain. Identity Lock Reference A: absolute facial/hair geometry inheritance. Bio-Fidelity: micro-pores, vellus hair, satin hydration on limbs. Expression Lock Reference B: mirror-selfie geometry, partially obscured face. Outfit: Technical white ruched high-tensile mini-dress, 1mm spaghetti straps; white handbag with red/brown striped strap. Hyper-defined S-curve, 20% waist-to-hip and leg emphasis. Pose: standing frontal stance, right hand behind head, left hand holding phone. Lighting: neutral indoor ambient light. Environment: pixel-perfect walk-in closet, white shelves with folded/hanging clothes, wicker baskets, wooden floor.
+```
+
+## Photorealistic Mirror Selfie in a Modern Gym Locker Room
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "A stylish young man taking a mirror selfie in a modern gym locker room. He has messy blond hair and a sharp jawline, wearing a {argument name="hoodie color" default="brown"} zip-up hoodie over a black shirt. He holds a smartphone in one hand and wears wireless earbuds. His expression is calm and serious. The background features dark-toned lockers, minimalistic industrial design, and soft overhead lighting with subtle reflections on the mirror. Clean, aesthetic gym environment. Photorealistic, high detail, sharp focus, natural skin texture, cinematic lighting, 50mm lens, shallow depth of field, modern lifestyle photography."
+}
+```
+
+## Hyper-Realistic 3D Caricature with Extreme Exaggeration
+
+> Fotogerçekçi, sinematik 3B sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Hyper-realistic 3D caricature based on the provided photo, extreme facial exaggeration, elongated neck, oversized ears and glasses, wide expressive grin with ultra-detailed teeth and metallic braces, hyper-detailed skin texture with visible pores and fine lines, glossy reflective eyes with sharp catchlights, cinematic studio lighting, 8k resolution, Unreal Engine 5 render style, sharp focus, intricate hair grooming, high-contrast and vivid details.
+```
+
+## Sydney Sweeney Sports Selfie Collage Prompt
+
+> Minimal, stüdyo ışıklı selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+"task": "sports_selfie_collage",
+"output": {
+"type": "single_image",
+"layout": "2x2_grid",
+"aspect_ratio": "4:5",
+"resolution": "medium_low",
+"camera_style": "smartphone_front_camera",
+"image_quality": {
+"sharpness": "slightly_soft",
+"noise": "visible_film_grain",
+"compression_artifacts": true,
+"dynamic_range": "limited",
+"white_balance": "slightly_warm"
+}
+},
+"subject": {
+"identity": "Sydney Sweeney",
+"appearance": {
+"hair": "natural blonde, tied back in a sporty ponytail or loose athletic style",
+"makeup": "minimal, natural, slightly flushed from activity",
+"expression": "casual confident smile, candid selfie energy",
+"skin_texture": "realistic, visible pores, no heavy retouching"
+},
+"outfit": {
+"type": "sporty",
+"top": "athletic sports bra or fitted workout top",
+"bottom": "high-waisted leggings or athletic shorts",
+"colors": "neutral or soft sporty tones"
+}
+},
+"poses": {
+"grid_panels": [
+{
+"panel": "top_left",
+"pose": "slight upward selfie angle, relaxed smile",
+"action": "holding phone with one hand, casual posture"
+},
+{
+"panel": "top_right",
+"pose": "side-angled selfie, subtle grin",
+"action": "shoulders turned, natural candid look"
+},
+{
+"panel": "bottom_left",
+"pose": "straight-on selfie",
+"action": "lightly biting lip or soft smile, playful but natural"
+},
+{
+"panel": "bottom_right",
+"pose": "slightly downward selfie angle",
+"action": "laughing or mid-smile, imperfect framing"
+}
+]
+},
+"environment": {
+"location": "gym or outdoor sports area",
+"background": "blurred gym equipment or open athletic space",
+"lighting": {
+"type": "natural or overhead gym lighting",
+"quality": "uneven, realistic, non-studio"
+}
+},
+"photography_style": {
+"vibe": "casual sports selfie",
+"lens_simulation": "smartphone wide lens",
+"depth_of_field": "shallow but inconsistent",
+"imperfections": [
+"slight motion blur",
+"uneven framing",
+"minor lens distortion"
+]
+},
+"restrictions": {
+"no_professional_retouching": true,
+"no_studio_lighting": true,
+"no_ai_beauty_filters": true,
+"no_high-end_camera_look": true
+}
+}
+```
+
+## Structured Prompt for Red Confidence Studio Selfie
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "id": "img_9021",
+  "title": "Red Confidence Studio Selfie",
+  "category": "Fitness Photography",
+  "description": "A woman capturing a mirror selfie inside a modern fitness studio after a workout session. She is dressed in a fitted red long-sleeve crop top paired with gray athletic shorts. Her hair is styled in a high ponytail, and her skin has a natural post-workout glow. She is holding a smartphone in one hand while standing confidently in front of a large mirror.",
+  "location": {
+    "type": "Indoor",
+    "place": "Fitness studio",
+    "floor": "Polished wooden floor",
+    "background_elements": [
+      "Large wall mirrors",
+      "Wooden ballet barre",
+      "Bright rectangular ceiling lights"
+    ]
+  },
+  "appearance": {
+    "hair_style": "High ponytail",
+    "expression": "Soft smile with confident look",
+    "makeup": "Minimal and natural",
+    "skin_tone": "Light to medium complexion"
+  },
+  "outfit": {
+    "top": {
+      "type": "Long-sleeve crop top",
+      "color": "Red",
+      "fit": "Fitted"
+    },
+    "bottom": {
+      "type": "Athletic shorts",
+      "color": "Gray",
+      "fit": "Stretch fit"
+    }
+  },
+  "pose": {
+    "position": "Standing",
+    "action": "Taking mirror selfie",
+    "camera_device": "Smartphone",
+    "body_language": "Confident and relaxed"
+  },
+  "lighting": {
+    "source": "Ceiling panel lights",
+    "intensity": "Bright and even",
+    "effect": "Clear visibility with soft shadows"
+  },
+  "mood": "Energetic, confident, and post-workout freshness",
+  "theme": "Fitness lifestyle and self-confidence"
+}
+```
+
+## Raw iPhone Mirror Selfie Prompt with Identity Lock
+
+> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16). Raw iPhone 17 Pro, 35mm, f/5.6 sharp, digital grain. Identity Lock Reference A: absolute facial/hair geometry inheritance. Bio-Fidelity: micro-pores, vellus hair, satin hydration, epidermal physics on décolletage. Expression Lock Reference B: mirror-selfie geometry, partially obscured face, neutral tension. Outfit: Technical long-sleeve black floral-lace maxi-dress, architectural sweetheart neckline, eyelash-lace trim, high-tensile nude underlay, red nails. Hyper-defined S-curve, 20% bust/waist-to-hip emphasis. Pose: standing frontal mirror-selfie holding beige smartphone with skin-on-object physics. Lighting: neutral indoor ambient, soft bedside lamp glow, ray-traced shadows. Environment: pixel-perfect arched gold-framed mirror, white wall, grey floor-to-ceiling drapes, dark wood nightstand.
+```
+
+## Natural Photo Generation Prompt for Gemini Nano Banana 2
+
+> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16). Raw iPhone 17 Pro, 35mm, f/2.8, natural bokeh, digital grain. Identity Lock Image A + Glow-Up Protocol: zero-imperfection porcelain skin, zero acne/ojeras, 20% slimmed architectural jawline and cheekbone definition. Salon-finish straight brunette hair. Outfit: Technical black V-neck rib-knit top with high-tensile fit; layered with a cream-colored architectural open-weave crochet cardigan featuring intricate lace patterns. Accessories: Realistic 3D high-fidelity fish pendant on a black technical cord; red star-shaped brooch with white dot details and gold metallic framing on the left chest. Hyper-defined silhouette, 20% anatomical bust volume and waist-to-bust ratio emphasis. Pose: Seated frontal torso alignment, relaxed shoulders. Lighting: Soft indoor 3000K ambient light, ray-traced shadow physics from pendant and cardigan weave. Environment: Pixel-perfect indoor setting: teal-green wall panels with white molding, beige upholstered seating, black technical bag (lower right), light wood table surface (bottom margin).
+```
+
+## Action Video Game Character Cosplay Selfie Prompt
+
+> Fotogerçekçi oyun görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_prompt": {
+    "subject": {
+      "gender": "female",
+      "age_appearance": "young adult",
+      "hair": "long, straight, light brown hair with face-framing bangs",
+      "expression": "thoughtful or slightly pouting, with one index finger resting near her lip",
+      "pose": "kneeling or sitting on the floor, taking a mirror selfie"
+    },
+    "attire": {
+      "top": "white sleeveless crop top",
+      "bottom": "black pleated mini skirt with a branded waistband",
+      "hosiery": "black sheer tights or pantyhose",
+      "accessories": [
+        "black fingerless gauntlet gloves extending up the forearms with silver and red accents",
+        "black straps or suspenders over the shoulders",
+        "black band around the left upper arm"
+      ],
+      "style": "action video game character cosplay"
+    },
+    "props": {
+      "item": "white smartphone",
+      "details": "white pop-it style textured phone case"
+    },
+    "environment": {
+      "setting": "casual indoor bedroom or living space",
+      "flooring": "textured beige or light grey carpet",
+      "background_elements": [
+        "white paneled interior door",
+        "wall covered with a collage of photos and a white angel wings decoration",
+        "white shelving unit holding various small items and plushies",
+        "white sofa or futon",
+        "large blue and white plush cushion",
+        "pink tumbler cup sitting on the floor"
+      ]
+    },
+    "composition": {
+      "camera_angle": "high angle, mirror reflection",
+      "lighting": "soft indoor room lighting",
+      "style": "photorealistic, candid mirror selfie"
+    }
+  }
+}Add this face
+
+{
+  "image_prompt": {
+    "subject": {
+      "gender": "female",
+      "age_appearance": "young adult",
+      "hair": "long, straight, light brown hair with face-framing bangs",
+      "expression": "thoughtful or slightly pouting, with one index finger resting near her lip",
+      "pose": "kneeling or sitting on the floor, taking a mirror selfie"
+    },
+    "attire": {
+      "top": "white sleeveless crop top",
+      "bottom": "black pleated mini skirt with a branded waistband",
+      "hosiery": "black sheer tights or pantyhose",
+      "accessories": [
+        "black fingerless gauntlet gloves extending up the forearms with silver and red accents",
+        "black straps or suspenders over the shoulders",
+        "black band around the left upper arm"
+      ],
+      "style": "action video game character cosplay"
+    },
+    "props": {
+      "item": "white smartphone",
+      "details": "white pop-it style textured phone case"
+    },
+    "environment": {
+      "setting": "casual indoor bedroom or living space",
+      "flooring": "textured beige or light grey carpet",
+      "background_elements": [
+        "white paneled interior door",
+        "wall covered with a collage of photos and a white angel wings decoration",
+        "white shelving unit holding various small items and plushies",
+```
+
+## Ultra Realistic Kawaii Gamer Girl Mirror Selfie
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "ultra realistic mirror selfie of a red-haired woman sitting in a pink gaming chair, wearing pink cat ear headphones, soft white tank top with strawberry detail and pink shorts, holding a pink smartphone, cozy pastel gaming room setup with desk, monitor, and plush toys in background, golden hour sunlight streaming through window casting warm soft shadows, aesthetic kawaii gamer girl atmosphere, natural skin texture, highly detailed hair, photorealistic, cinematic lighting, shallow depth of field, 8k resolution",
+  "negative_prompt": "low quality, blurry, pixelated, distorted anatomy, extra fingers, extra limbs, bad hands, bad proportions, unrealistic skin, plastic skin, overexposed, underexposed, noise, grain, watermark, logo, text, cartoon, anime, illustration",
+  "settings": {
+    "resolution": "1024x1536",
+    "steps": 30,
+    "cfg_scale": 7,
+    "sampler": "DPM++ 2M Karras",
+    "style": "photorealistic, kawaii aesthetic",
+    "lighting": "golden hour sunlight through window",
+    "camera": "smartphone selfie, 50mm lens equivalent",
+    "quality": "ultra high detail"
+  }
+}
+```
+
+## Nano Banana 2 Detailed JSON Style Prompt (Kawaii Bedroom)
+
+> Fotogerçekçi, retro kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "quality": "ultra_photorealistic, raw style, 8k",
+    "camera": "iPhone 15 Pro Max",
+    "lighting": "soft indoor ambient lighting, vintage film glow",
+    "style": "amateur selfie, no filter, sharp focus"
+  },
+  "scene": {
+    "location": "cute Japanese bedroom with cream-colored bedding, heart-shaped pillows and soft pink lighting",
+    "atmosphere": "cozy, sweet, dreamy kawaii"
+  },
+  "subject": {
+    "gender": "female",
+    "body": {
+      "type": "cute young Japanese girl with natural attractive hourglass figure, youthful feminine proportions",
+      "breasts": "perky medium breasts, natural soft cleavage",
+      "waist": "slim feminine waist, gentle definition",
+      "hips": "shapely hips, toned thighs, cute curvy silhouette"
+    },
+    "face": {
+      "features": "adorable Japanese features, big sparkling doe eyes, long eyelashes, small nose, soft full lips, fair porcelain skin with natural blush, light chestnut brown hair in loose waves with cute hair clips",
+      "expression": "playful shy smile, direct eye contact"
+    },
+    "outfit": {
+      "description": "pastel blue cropped hoodie, white mini skirt with lace trim, fluffy white socks",
+      "fit": "perfectly fitted, accentuating her cute feminine figure"
+    },
+    "pose": "kneeling on the bed, leaning slightly forward, holding a white phone, soft head tilt"
+  }
+}
+```
+
+## Blue Seat Gym Mirror Selfie Portrait
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "id": "img_001",
+  "title": "Blue Seat Gym Mirror Selfie Portrait",
+  "category": "Fitness Photography",
+  "location": {
+    "place": "Modern Fitness Gym",
+    "environment_type": "Indoor",
+    "flooring": "Rubber gym flooring",
+    "background_details": "Multiple workout machines, weight equipment, and blurred gym members"
+  },
+  "subject": {
+    "type": "Person",
+    "gender": "Female",
+    "age_group": "Young adult",
+    "pose": "Sitting on workout machine seat while taking mirror selfie",
+    "facial_expression": "Calm and focused",
+    "hair": {
+      "color": "Blonde",
+      "style": "Tied back ponytail"
+    }
+  },
+  "clothing": {
+    "top": {
+      "type": "Sleeveless shirt",
+      "color": "White",
+      "fit": "Comfortable gym wear"
+    },
+    "bottom": {
+      "type": "Jogger pants",
+      "color": "Black with light tie-dye pattern",
+      "style": "Athletic"
+    },
+    "shoes": {
+      "type": "Sneakers",
+      "color": "White",
+      "purpose": "Workout footwear"
+    }
+  },
+  "accessories": {
+    "headphones": {
+      "type": "Over-ear",
+      "color": "White",
+      "usage": "Listening to music during workout"
+    },
+    "mobile_phone": {
+      "type": "Smartphone",
+      "color": "Green",
+      "usage": "Taking mirror selfie"
+    }
+  },
+  "equipment": {
+    "machine_type": "Strength training machine",
+    "seat": {
+      "color": "Blue",
+      "material": "Cushioned padding"
+    },
+    "frame": {
+      "color": "Grey",
+      "material": "Metal"
+    }
+  },
+  "lighting": {
+    "type": "Indoor artificial lighting",
+    "brightness": "Well-lit",
+    "mood": "Neutral and professional"
+  },
+  "camera"
+```
+
+## Nano Banana Pro Prompt: Changing Facial Expressions with Emojis
+
+> Minimal görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Make this person have the expressions of 4 emojis: {argument name="emoji 1" default="😒"} {argument name="emoji 2" default="🤫"}{argument name="emoji 3" default="🙂"}{argument name="emoji 4" default="😉"}
+```
+
+## Indoor Makeup Room Mirror Selfie
+
+> Fotogerçekçi, retro selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+"scene": "Indoor makeup room mirror selfie",
+"subject": {
+"character": "Young woman",
+"face": {
+"structure": "Oval",
+"skin": "Clear, smooth, slightly tanned",
+"eyes": {
+"shape": "Almond",
+"color": "Dark brown",
+"expression": "Focused on phone screen"
+},
+"mouth": {
+"lips": "Puckered in a kissy face"
+},
+"makeup": "Light eyeliner, natural glossy lips, subtle blush"
+},
+"hair": {
+"color": "Black",
+"length": "Shoulder-length",
+"texture": "Straight with wispy bangs",
+"style": "Worn down",
+"shine": "Glossy"
+},
+"accessories": {
+"necklace": "Thin gold chain",
+"phone": "Smartphone with clear case and a polaroid picture inside",
+"nails": "Dark burgundy manicure"
+}
+},
+"pose": {
+"overall": "Taking a mirror selfie",
+"position": {
+"base": "Standing",
+"orientation": "Facing the mirror"
+},
+"torso": {
+"direction": "Frontal",
+"posture": "Relaxed, slight tilt"
+},
+"arms": {
+"position": "One arm raised holding the phone, other out of frame",
+"other": "Fingers wrapped naturally around phone"
+},
+"legs": {
+"position": "Standing straight",
+"visible": "Upper thighs and waistband visible"
+},
+"head": {
+"turn": "Slight tilt to the side",
+"expression": "Playful, kissy face"
+}
+},
+"outfit": {
+"top": {
+"type": "Cropped t-shirt",
+"color": "White",
+"style": "Fitted"
+},
+"jacket": {
+"type": "Vintage racing jacket",
+"color": "Cream, black, and orange",
+"style": "Oversized, zipped open",
+"details": {
+"branding": "McLaren and Shell logos",
+"texture": "Distressed fabric"
+}
+},
+"bottoms": {
+"type": "Leggings or yoga pants",
+"color": "Black",
+"style": "High-waisted"
+}
+},
+"body": {
+"type": "Slim",
+"skin": "Smooth, naturally tanned",
+"midriff": "Slightly exposed above waistband"
+},
+"environment": {
+"location": "Backstage dressing room or makeup studio",
+"lighting_fixture": {
+"mirror": "Wooden frame with large round light bulbs",
+"ceiling": "Black stage lights"
+},
+"background": {
+"room": "Clothing rack with various garments hanging",
+"counter": "Makeup tools, brushes, and a clear water bottle on a black surface"
+}
+},
+"lighting": {
+"type": "Artificial vanity lighting",
+"quality": {
+"intensity": "Bright",
+"direction": "Frontal from the mirror bulbs"
+},
+"on_subject": {
+"skin": "Evenly illuminated with soft shadows",
+"hair": "Prominent catchlights showing shine"
+}
+},
+"photography": {
+"angle": "Eye-level mirror reflection",
+"framing": "Medium shot, from upper thighs up",
+"focus": "Subject and phone in sharp foreground",
+"style": "Casual mirror selfie"
+},
+"color_palette": {
+"subject": {
+"hair": "Black",
+"skin": "Warm beige",
+"top": "White",
+"jacket": "Cream, faded black, orange",
+"nails": "Dark red"
+},
+"environment": {
+"lights": "Warm white",
+"frame": "Light wood",
+"background": "Black, grey, white, pink clothing"
+}
+},
+"vibe": {
+"energy": "Youthful, stylish",
+"mood": "Casual, confident, playful",
+"aesthetic": "Vintage streetwear, behind-the-scenes"
+},
+"critical_requirements": {
+"HAIR": "Black, shoulder-length, straight with wispy bangs.",
+"FACE": "L
+```
+
+## Black and White Digital Illustration Portrait
+
+> Minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A portrait size image of highly detailed black and white digital illustration in a comic book or vector art style, depicting a person ({argument name="person" default="uploaded photo"}) she has a calm expression. Her eyes are gazing upwards and slightly to the side. She is dressed in a formal collared shirt underneath a zipped-up leather or bomber-style jacket with a high collar, rendered with clean lines, high contrast shading, and cross-hatching for texture. The background is plain white, focusing entirely on the bust portrait from the chest up, angled slightly from below to emphasize her upward gaze. Style reminiscent of noir graphic novels or modern pop art portraits, monochromatic with gradients from pure black to white.
+```
+
+## Ultra-Realistic Portrait with Vintage Camera and Flowers
+
+> Fotogerçekçi, retro portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic portrait of a young woman (use uploaded photo for exact face likeness 100% match, no facial alterations). A medium close-up, low-angle shot; stylish square black glasses; dressed in a red oversized collared t-shirt. A brown leather camera strap crosses her chest as she holds a vintage film camera in her hands. She looks upward thoughtfully, surrounded by lush white climbing flowers in soft focus.
+```
+
+## Nano Banana Pro Prompt: Candid Mirror Selfie with Cat
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "A candid mirror selfie of a woman with long dark hair, whose face is based on a provided reference image, sitting on a white bed next to a fluffy, light-colored cat. She is wearing a dark tank top and light grey wide-leg sweatpants, holding a smartphone up to take the photo. Her bare feet with dark nail polish are visible at the bottom of the frame. The background includes blue floor-to-ceiling curtains and a wooden wardrobe door. The lighting is soft and warm indoors."
+}
+```
+
+## AI Influencer in Goth Fashion Portrait
+
+> Minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+AI influencer in alternative goth fashion wearing a black glossy face mask, spiked leather wrist cuffs, and long black nails in an indoor setting.
+```
+
+## Golden Hour Beach Selfie with Pink Flower
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "Ultra-realistic beach selfie of a young woman with long wavy red hair standing on a rocky sandy beach at golden hour. She is holding a bright pink flower over one eye, looking directly at the camera with a soft, natural expression. She is wearing a white strapless top and a delicate gold heart necklace. Sun-kissed glowing skin with light freckles, dewy makeup, glossy lips. Ocean waves and scattered rocks in the background, warm sunset lighting, cinematic natural light, high detail, sharp focus, shallow depth of field, 4k resolution, photorealistic.",
+  "negative_prompt": "blurry, low resolution, overexposed, underexposed, distorted face, extra fingers, bad anatomy, watermark, text, logo",
+  "settings": {
+    "resolution": "1024x1536",
+    "style": "photorealistic",
+    "lighting": "golden hour",
+    "camera": "selfie perspective",
+    "quality": "high detail, 4k"
+  }
+}
+```
+
+## Rapper Transformation Prompt
+
+> Görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Make me a rapper with a purple camo BAPE hoodie, give me diamond chains and diamond grill. Keep this same image, just make me a rapper
+```
+
+## Realistic Bathroom Selfie in Turkish
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "version": "1.0",
+  "type": "image_prompt_descriptor",
+  "language": "tr",
+  "image_info": {
+    "filename": "HATX7pYWkAAhEOf.jpg",
+    "width": 1529,
+    "height": 2048,
+    "aspect_ratio": "3:4",
+    "orientation": "portrait"
+  },
+  "scene": {
+    "location": "modern shower cabin / bathroom",
+    "background": [
+      "large grey ceramic tiles",
+      "glass shower panel",
+      "shower faucet/handle",
+      "towel"
+    ],
+    "environment_style": "minimal, modern, clean"
+  },
+  "subject": {
+    "count": 1,
+    "description": {
+      "gender_presentation": "female-presenting adult",
+      "hair": {
+        "color": "platinum blonde / light blonde",
+        "style": "messy bun with face-framing strands",
+        "roots": "dark roots visible"
+      },
+      "accessories": [
+        "large hoop earrings",
+        "star necklace",
+        "nose piercing"
+      ],
+      "outfit": "black bikini / strapless top"
+    }
+  },
+  "pose_composition": {
+    "camera_type": "selfie (front camera feel)",
+    "angle": "high angle downwards",
+    "pose": "crouching pose",
+    "framing": "close-medium shot, most of the body in frame",
+    "arm_position": "arm holding camera extended forward",
+    "gaze": "direct look at camera",
+    "expression": "neutral / slightly serious"
+  },
+  "lighting": {
+    "type": "indoor bathroom lighting",
+    "quality": "soft-diffused / mix of slightly harsh overhead light",
+    "highlights": "glare/reflection on wet skin",
+    "shadows": "soft, natural"
+  },
+  "visual_style": {
+    "mood": "casual selfie, candid",
+    "color_palette": [
+      "grey",
+      "black",
+      "skin tones",
+      "light blonde"
+    ],
+    "texture_notes": [
+      "wet skin sheen",
+      "steam/droplet marks on glass",
+      "matte ceramic surface"
+    ]
+  },
+  "technical_estimate": {
+    "sharpness": "high",
+    "focus": "face centered, wide angle effect",
+    "lens_feel": "smartphone wide lens",
+    "distortion": "slight perspective deformation due to selfie"
+  },
+  "ai_generation_prompt_tr": "Modern gri fayanslı duş kabininde çekilmiş gerçekçi bir ayna/ön kamera selfie hissi. Platin sarı topuz saçlı, yüz çevresinde iki tutam saç bulunan yetişkin kadın, büyük halka küpe, yıldız kolye ve burun piercingi ile çömelmiş pozda. Siyah strapless bikini üst. Kamera yukarıdan elde tutuluyor, kol öne uzanmış. Islak ciltte doğal parlama ve banyo ışığı yansımaları, cam duş panelinde hafif damla/buğu izleri, minimal modern banyo atmosferi, yüksek detay, doğal renkler, smartphone wide-angle selfie composition.",
+  "ai_generation_prompt_en": "A realistic smartphone selfie shot inside a modern grey-tiled shower cabin. An adult woman with platinum blonde hair in a messy bun, dark roots visible, and face-framing strands, wearing large hoop earrings, a star necklace, and a nose piercing. She is in a crouching pose, holding the camera above at a high angle with her arm extended. Black strapless bikini top. Wet skin highlights with natural bathroom"
+}
+```
+
+## Cozy Aesthetic Mirror Selfie with White Cat
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "Aesthetic mirror selfie of a young man in a dimly lit modern bedroom, wearing a black oversized sweatshirt, holding a smartphone. A white cat is sitting on his shoulder and licking his hair affectionately. Soft warm overhead lighting from a hanging lamp creates a cozy mood. Slightly messy mirror with smudges and dust visible for a candid, realistic feel. Neutral expression, soft facial features, natural hair. Minimalist interior background with a door and light-colored walls. Subtle grain and low-light noise for a film-like, casual Instagram aesthetic.",
+  "style": "photorealistic, candid, lifestyle, soft lighting, cozy aesthetic",
+  "camera": {
+    "type": "smartphone front camera",
+    "angle": "mirror selfie, eye level",
+    "lighting": "warm overhead light, soft shadows",
+    "focus": "sharp on subject, slightly soft background"
+  },
+  "details": [
+    "white cat interacting with subject",
+    "messy mirror texture",
+    "oversized streetwear",
+    "muted color palette",
+    "natural imperfections"
+  ],
+  "mood": "calm, intimate, casual",
+  "resolution": "high"
+}
+```
+
+## Indoor Mirror Selfie with Bikini and Crochet Skirt
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "scene_subject": "woman taking mirror selfie indoors, blue printed bikini, orange crochet fringe skirt, oversized black shoulder tote bag, smartphone in right hand",
+  "layout_control": {
+    "diagonal_body_anchor": "torso aligned along lower-right to https://t.co/QkgIKVuMyf
+```
+
+## Mirror Selfie with Exaggerated Hourglass Figure and Charmander Shorts
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  “subject”: {
+    “description”: “A candid vertical mirror selfie photograph of a young woman with long hair, taken in a cluttered bedroom.”,
+    “body”: {
+      “physique”: “She has a highly exaggerated, curvy hourglass figure with an extremely narrow, cinched waist and significantly large, wide, and round fitness-style glutes and hips. Her thighs are thick and toned. The pose emphasizes this dramatic waist-to-hip ratio.”,
+      “pose”: “Standing in front of a large round mirror, holding a smartphone with a patterned case up to take a mirror selfie, partially covering her face. One arm is crossed over her midriff. She is looking at the phone screen.”,
+      “features”: “Long hair cascading over her shoulders. The phone case has a colorful cartoon pattern.”
+    }
+  },
+“wardrobe”: {
+    “top”: “A simple, tight-fitting black strapless tube top (bandeau) that shows her midriff.”,
+    “bottom”: “High-waisted, vibrant red booty shorts featuring a large, smiling cartoon face of the Pokemon character Charmander printed across the front.”,
+    “accessories”: “A silver necklace with a small pendant.”
+  },
+  “pose_action”: “Taking a mirror selfie in a messy bedroom to showcase her outfit and physique.”,
+  “scene”: {
+    “environment”: “A cluttered, personalized bedroom reflected in a large round mirror.”,
+    “elements”: “To the left is a bed with a pink and white patterned duvet and a pink metal locker-style cabinet covered in stickers. The wall behind the bed is decorated with several framed anime posters. The floor is messy with clothes, boxes, boots, and other items. A doorway is visible in the background reflection on the right.”,
+“composition”: “Vertical 9:16 aspect ratio mirror selfie. The circular frame of the mirror is visible, reflecting the woman and the entire messy room.”
+  },
+  “lighting”: {
+    “setup”: “Natural ambient room lighting mixed with indoor lights.”,
+    “details”: “The light is bright enough to show all the details of the room and the subject, reflecting off the mirror surface.”
+  },
+  “camera”: {
+    “technical”: “Shot on a smartphone. The photo has a candid, unedited aesthetic typical of a mirror selfie, with realistic colors and textures.”,
+    “constraints”: [
+      “Aspect Ratio 9:16”,
+      “Physique MUST have an extremely narrow waist and SIGNIFICANTLY LARGE, wide fitness glutes and hips”,
+      “Bottoms MUST be red high-waisted shorts with a CHARMANDER Pokemon face”,
+      “Replicate the messy bedroom background with anime posters and pink furniture”,
+      “The image must be a vertical mirror selfie”
+    ]
+  }
+}
+```
+
+## Hyper-Realistic Bikini Mirror Selfie Prompt
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "description": "A beautiful woman with an hourglass figure",
+    "features": {
+      "hair": "Long, wavy blonde hair with dark roots",
+      "eyes": "Soft brown eyes, looking towards the camera",
+      "facial_details": "Well-defined cheekbones, subtle pink lipstick, glowing skin",
+      "accessories": "Large gold hoop earrings, a gold chain waist belt with hanging tassels"
+    },
+    "pose": "Mirror selfie, leaning slightly to the left, holding a black smartphone with one hand",
+    "attire": "{argument name="bikini color" default="Hot pink"} string bikini with side-tie bottoms"
+  },
+  "environment": {
+    "setting": "Modern, minimalist bathroom",
+    "background_elements": [
+      "Smooth white wall",
+      "Chrome towel rack with a white hanging towel",
+      "Marble countertop with a built-in sink in the foreground",
+      "Blurred reflection in the bottom mirror edge"
+    ]
+  },
+  "lighting_and_atmosphere": {
+    "type": "Direct, harsh sunlight through a window",
+    "effects": [
+      "Strong diagonal shadows across the wall",
+      "Warm highlights on the subject's skin",
+      "High contrast between light and shadow",
+      "Bright, airy daytime aesthetic"
+    ]
+  },
+  "technical_specifications": {
+    "camera_angle": "Eye-level, front-facing mirror reflection",
+    "composition": "Medium shot, vertical orientation",
+    "style": "Hyper-realistic lifestyle photography",
+    "color_palette": ["{argument name="color 1" default="Vivid pink"}", "Crisp white", "Warm gold", "Soft marble grey"]
+  }
+}
+```
+
+## High-Contrast Black and White Family Studio Portrait
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Realistic black and white studio portrait photograph of a family of four in profile, facing right. Subjects overlap in a staggered line from left to right: a toddler in a white collared shirt, a young girl in a beaded dark dress, a woman with a delicate necklace, and a man with a mustache. High-contrast monochromatic palette with dramatic side-lighting from the right, illuminating facial profiles against a pure black background. Intimate, timeless mood. Crisp textures on hair, skin, and fabric, with clear catchlights in the eyes. 1:1 ratio, 4K, highly detailed, sharp focus.
+```
+
+## Ultra-Realistic Close-Up Portrait of Handsome Young Man
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic close-up portrait of a handsome young man with sharp facial features, light blue eyes, short textured brown hair, and a well-groomed beard, wearing a plain white t-shirt, centered composition, neutral expression, studio lighting with soft shadows, clean solid blue background, high detail skin texture, 85mm lens, shallow depth of field, professional headshot, 8K, cinematic color grading.
+```
+
+## Elegant Lingerie Mirror Selfie
+
+> Lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "concept": "Elegant Lingerie Mirror Selfie",
+  "description": "Blonde woman in light blue lace lingerie taking a mirror selfie in a classic bedroom setting.",
+  "elements": [
+    "Light blue lace lingerie set",
+    "Ornate white mirror frame",
+    "Floral curtains",
+    "Bedside lamp",
+    "Smartphone",
+    "Blonde wavy hair"
+  ],
+  "mood": "Intimate and soft",
+  "art_style": "Realistic lifestyle photography",
+  "color_palette": [
+    "#A9D0E5",
+    "#F5F5DC",
+    "#FFFFFF",
+    "Powder blue, cream, and white"
+  ],
+  "lighting": "Soft indoor lighting with warm lamp glow"
+}
+```
+
+## Amateur Selfie Pin-Up with Extreme Hourglass Figure
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "quality": "ultra_photorealistic, raw style, 8k",
+    "camera": "iPhone 15 Pro Max",
+    "lighting": "soft indoor ambient lighting, vintage film glow",
+    "style": "amateur selfie, no filter, sharp focus"
+  },
+  "scene": {
+    "location": "elegant bedroom with toile de jouy patterned curtains and a cream-colored fringed sofa",
+    "atmosphere": "cozy, vintage boudoir aesthetic"
+  },
+  "subject": {
+    "gender": "female",
+    "body": {
+      "type": "hyper-extreme hourglass figure, non-standard proportions, biologically impossible ratio",
+      "breasts": "massive volumetric breasts, heavy full chest, deep cleavage, spilling out of top",
+      "waist": "impossibly tiny waist, snatched waist, extreme contrast to hips",
+      "hips": "wide shelf hips, thick thighs, massive glutes, curvy silhouette"
+    },
+    "face": {
+      "features": "natural beauty, minimal makeup, realistic skin texture, visible pores, blonde hair with bangs and voluminous waves, silver earrings",
+      "expression": "sultry, direct eye contact, slightly parted lips"
+    },
+    "outfit": {
+      "description": "light blue off-the-shoulder ruffled crop top, matching lace-trimmed panties, ruffled garter on one thigh, light blue pointed-toe heels",
+      "fit": "extremely tight, bursting seams, struggling to contain volume, fabric under maximum tension"
+    },
+    "pose": "kneeling on the carpeted floor in a pin-up style crawl, arching back to emphasize the extreme hourglass silhouette"
+  }
+}
+```
+
+## Image Generation Prompt for 'never2never' Character
+
+> Karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+never2never
+
+▶ Nana
+
+▶ Color：{argument name="color" default="Pink"}
+```
+
+## Ultra-Realistic Mirror Selfie in Luxury Marble Bathroom
+
+> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "description": "A vertical straight-on mirror selfie of a young woman with long wavy blonde highlighted hair in a luxurious dark marble bathroom at night.",
+    "body": {
+      "physique": "A slim, exaggerated hourglass figure with a curvaceous bust and extremely narrow waist accentuated by the corset silhouette.",
+      "pose": "Standing directly facing the mirror head-on, body fully square to the mirror, taking a selfie with a gold iPhone held straight up at face level. Subtle weight shift to one hip for natural posture.",
+      "features": "Long wavy blonde highlighted hair worn down. Full lips, defined brows, glamorous makeup. Flawless, tattoo-free skin."
+    },
+    "wardrobe": {
+      "outfit": "A matching leopard print strapless corset top and ruched leopard print mini skirt with a midriff cutout between the two pieces."
+    }
+  },
+  "pose_action": "Standing perfectly square and straight-on to the mirror, phone held centered at face height, capturing a direct full front-facing mirror selfie with no body angle or rotation.",
+  "scene": {
+    "environment": "A high-end hotel or luxury penthouse bathroom at night.",
+    "elements": "Dark brown and black marble walls, large ornate gold-framed mirror centered on the wall, glass shower enclosure with gold fixtures visible in background, warm recessed ceiling lighting.",
+    "composition": "Vertical straight-on mirror selfie capturing full body from mid-thigh to top of head, subject perfectly centered in the mirror frame, phone and hand visible reflected in mirror at face level."
+  },
+  "lighting": {
+    "setup": "Warm ambient evening lighting from recessed ceiling lights, supplemented by soft glow of the phone screen illuminating her face from the front.",
+    "details": "Warm golden tones reflect off the marble walls. Even front-facing illumination with soft highlights on hair and skin. No harsh shadows. Mirror reflection is sharp and clear."
+  },
+  "camera": {
+    "technical": "Ultra-realistic straight-on mirror selfie photograph in 9:16 aspect ratio. Sharp focus on face and full outfit. Subject centered in frame. Editorial fashion photography quality, highly detailed."
+  }
+}
+```
+
+## Ultra-Realistic Indoor Selfie Portrait
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic portrait of a young woman taking a casual indoor selfie, soft natural daylight from a nearby window, long wavy brunette hair swept to one side, clear blue eyes, defined brows, subtle natural makeup, light freckles, wearing a fitted ribbed long-sleeve burgundy top and delicate beaded necklace with small drop earrings, relaxed confident expression, slightly tilted head, cozy minimal bedroom background with white walls and door, shallow depth of field, high detail skin texture, cinematic soft lighting, DSLR quality, 50mm lens, realistic color grading
+```
+
+## Mirror Selfie Prompt: Sports Jersey and Fishnets
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "A woman taking a mirror selfie, sitting on a fluffy white rug. Wearing a red and black striped sports jersey over a black mesh long-sleeve top, patterned fishnet tights, and chunky black combat boots. Layered silver necklaces. Phone case with stickers. Background features white slatted closet doors and a wood floor. Full body view."
+}
+```
+
+## Gamer Bedroom Selfie Prompt with Neon Sign
+
+> Fotogerçekçi, fütüristik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  “subject”: {
+    “description”: “A vertical selfie of a young woman with blue and platinum blonde hair in a bun, lying on a bed at night.”,
+    “body”: {
+      “physique”: “An athletic, sculpted build with prominent, muscular glutes accentuated by the pose.”,
+      “pose”: “Lying face down, taking a wide-angle selfie. Her head is turned with a pouty expression, and her body is angled to show her face and prominent glutes.”,
+      “features”: “Mixed blue and platinum blonde hair in a messy bun. Flawless, tattoo-free skin.”
+    },
+    “wardrobe”: {
+      “outfit”: “A skin-colored strappy crop top and white string bikini bottoms.”
+    }
+  },
+  “pose_action”: “Taking a wide-angle selfie while lying face down, showing her face and rear physique.”,
+  “scene”: {
+    “environment”: “A dimly lit gamer bedroom at night.”,
+“elements”: “Crisp white bed sheets. The background features a detailed gamer setup with a PC, monitors, and a prominent pink ‘Noira_exe’ neon sign.”,
+    “composition”: “Vertical selfie capturing face and torso in the upper frame, prominent glutes in the lower frame.”
+  },
+  “lighting”: {
+    “setup”: “Atmospheric dim evening light, dominated by the pink glow of the neon sign, supplemented by PC RGB lights and the phone screen.”,
+    “details”: “The pink light highlights her back and the room. The phone screen illuminates her face.”
+  },
+  “camera”: {
+    “technical”: “Ultra-realistic wide-angle selfie photograph in 9:16 aspect ratio. Sharp focus on face and glutes. No plush toys on the bed.”
+  }
+}
+```
+
+## Voluptuous Asian Woman Mirror Selfie Prompt
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{ "subject": { "description": "A young Asian woman taking a casual mirror selfie in a walk-in closet, wearing a black strappy bikini and sheer arm sleeves, capturing a moment of relaxed intimacy.", "mirror_rules": "Smartphone reflection, phone held up and positioned to obscure the right eye and cheek, authentic mirror geometry without physical warping.", "age": "early 20s", "expression": { "eyes": { "look": "mostly hidden by the phone and hair", "energy": "focused on the phone screen", "direction": "looking down slightly at the device" }, "mouth": { "position": "gentle, relaxed closed-lip smile", "energy": "effortless, quietly confident" }, "overall": "casual, private, relaxed" }, "face": { "preserve_original": true, "makeup": "subtle, natural warm lip tint" }, "hair": { "color": "dark black-brown", "style": "long, voluminous, messy, swept heavily over one shoulder", "effect": "loose, stray strands falling stubbornly across the face and nose as if just tossed casually by hand, catching the overhead light." }, "body": { "frame": "slender yet voluptuous hourglass figure, narrow waist, prominent chest, wide hips", "waist": "narrow with defined curves", "chest": "full, pronounced", "legs": "smooth upper thighs visible", "skin": { "visible_areas": "chest, abdomen, upper thighs, shoulders", "tone": "warm, natural Asian skin tone", "texture": "feels soft, warm to the touch, and naturally moisturized, retaining body heat", "lighting_effect": "overhead physical spotlight hits the collarbone and cleavage, creating natural oily highlights and deep, realistic shadows beneath the curves" } }, "pose": { "position": "standing, one hand holding the phone in front of the face, the other hand gently touching the hair near the neck", "base": "weight shifted, left hip popped out slightly creating an asymmetric curve", "overall": "slouchy but sensual, unposed natural stance" }, "clothing": { "top": { "type": "triangle string bikini top, paired with sheer nude-colored mesh arm sleeves", "color": "black bikini top", "details": "the bikini top fabric has a subtle, scattered glitter or starry shimmer texture", "effect": "highlights the chest volume" }, "bottom": { "type": "string bikini bottom", "color": "black", "details": "long, thin crisscrossing straps wrapping multiple times around the bare midriff and waist, tied loosely at the sides" } } }, "accessories": { "jewelry": "a very delicate, thin gold necklace, multiple thin gold chain bracelets on the left wrist", "device": "black modern smartphone with a triple-lens camera bump, held vertically", "prop": "long manicured nails painted metallic blue, a simple black hair tie worn on the right wrist" }, "photography": { "camera_style": "smartphone mirror selfie aesthetic", "angle": "slightly downward eye-level mirror reflection", "shot_type": "mid-thigh up framing
+```
+
+## Ultra-Realistic Miniature Clone Studio Portrait
+
+> Fotogerçekçi 3B sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use my uploaded photo as the main and only face reference. My face must remain exactly the same — do NOT change facial features, expression, eye shape, nose, lips, skin tone, age, or identity. No face swap, no beautification, no stylization on the face.
+Create an ultra-realistic studio portrait using a miniature clone concept:
+Main person:
+Sitting on the floor, centered in frame, relaxed pose, calm and confident mood. Facial expression must match the reference exactly.
+Miniature clones (same face, same identity): Gemini 
+• Two miniatures standing on my open palms (palms facing upward)
+• One miniature sitting on my right shoulder
+• One miniature pushing my right shoe
+• One miniature running in the foreground toward the camera (sense of motion but still sharp and realistic)
+• One miniature hugging my left knee from behind
+All miniatures must have the exact same face, expression, and identity as the main person.
+```
+
+## High Fidelity Face Swap Task Definition
+
+> Fotogerçekçi görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"task": "face_swap",
+  "model": "nano_banana_pro",
+  "instructions": {
+    "primary_goal": "Transfer the face from source image (image1) onto the subject in target image (image2) with seamless, ultra-realistic integration",
+    "source_mapping": {
+      "face_source": "image1",
+      "face_target": "image2",
+      "preserve_source_identity": true
+    },
+    "identity": {
+      "match_skin_tone": true,
+      "match_facial_expression": true,
+      "maintain_face_structure": true
+    },
+    "blending": {
+      "seamless_edges": true,
+      "match_lighting": true,
+      "match_color_grading": true,
+      "preserve_shadows_highlights": true,
+      "no_visible_artifacts": true
+    },
+    "background": {
+      "preserve_original_background": true,
+      "preserve_environment_details": true,
+      "no_changes_to_objects": true,
+      "no_blur_or_distortion": true
+    },
+    "composition": {
+      "keep_original_pose": true,
+      "keep_camera_angle": true,
+      "keep_framing": true
+      "maintain_depth_of_field": true
+    },
+    "quality": {
+      "ultra_realistic": true,
+      "high_resolution": true,
+      "natural_texture": true,
+      "no_ai_look": true
+```
+
+## Ultra-Realistic Close-Up Portrait
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic close-up portrait of a young woman with light skin, blue-green eyes, and long dark brown hair, soft natural makeup, glossy pink lips, wearing a light blue button-up shirt and a pearl necklace, soft daylight from front window, warm indoor bedroom background blurred, shallow depth of field, sharp focus on eyes, natural skin texture, high detail, DSLR quality, 85mm lens, cinematic lighting, elegant casual aesthetic
+```
+
+## Photorealistic Night Selfie Prompt
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "photorealistic selfie of a handsome young athletic man, 20-25 years old, lying back on an outdoor lounge chair at night, golden blonde tousled curly hair, piercing green eyes, sharp jawline, symmetrical face, slight smile, relaxed expression, wearing a plain white t-shirt, dark night background, dry grass or hay field behind him, warm subtle lighting from nearby source, starry sky or dark ambiance, casual candid iPhone selfie style, natural skin texture, detailed facial features, high resolution, realistic portrait, soft shadows, cinematic night mood",
+  "negative_prompt": "blurry, low quality, deformed, ugly, extra limbs, bad anatomy, watermark, text, overexposed, underexposed, cartoon, anime, illustration, painting, plastic skin, old, elderly, female, child, glasses, hat, beard, heavy makeup",
+  "additional_settings": {
+    "style_influences": ["photorealistic", "candid smartphone photo", "night portrait", "natural lighting"],
+    "camera_angle": "selfie from above, arm extended, slightly tilted",
+    "lighting": "dim warm ambient light, cool night tones",
+    "model_likely_used": "realistic checkpoint (e.g. Realistic Vision, Juggernaut XL, CyberRealistic)",
+    "common_tags_included": "detailed eyes, detailed face, sharp focus, 8k, RAW photo"
+  }
+}
+```
+
+## Golden Hour Outdoor Lifestyle Portrait Prompt
+
+> Minimal, retro portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "scene_type": "Outdoor lifestyle portrait",
+  "environment": {
+    "location": "Quiet urban park during golden hour",
+    "background": {
+      "main_elements": "Lush green grass, scattered wildflowers, large old oak trees with dappled light, soft bokeh city skyline peeking through distant foliage",
+      "props": "Vintage wooden bench partially visible, fallen petals on the ground",
+      "color_palette": "Warm golds, soft greens, creamy highlights, subtle pastel wildflower accents"
+    },
+    "atmosphere": "Warm, peaceful, golden, gently breezy, late-afternoon serenity"
+  },
+  "subject": {
+    "gender_presentation": "Feminine",
+    "approximate_age_group": "Young adult",
+    "skin_tone": "Fair with natural texture and subtle sun-kissed glow",
+    "hair": {
+      "color": "{argument name="hair color" default="Platinum blonde"}",
+      "style": "Long, loose waves with natural movement from a light breeze, strands catching golden light"
+    },
+    "facial_features": {
+      "expression": "Soft, content half-smile, eyes gently looking toward camera / reflection, relaxed and dreamy",
+      "makeup": "Minimal, natural dewy look with soft glow and hint of bronzer"
+    },
+    "body_details": {
+      "build": "Slim to average",
+      "visible_tattoos": [
+        "Floral and illustrative tattoos on arms",
+        "Small delicate tattoo visible on upper thigh / calf area"
+      ]
+    }
+  },
+  "pose": {
+    "position": "Standing casually in open grassy area, holding phone for mirror-style selfie (using phone screen reflection or front camera)",
+    "body_orientation": "Three-quarter turn toward camera, weight on back leg, hip slightly popped for natural curve",
+    "legs": "Relaxed stance, one foot playfully turned inward, creating gentle S-curve silhouette",
+    "arms": "One hand holding phone at chest/waist level, other hand lightly brushing hair back or resting on hip",
+    "head": "Slightly tilted, looking directly at camera with soft eye contact",
+    "overall_feel": "Effortless, carefree, sun-warmed confidence, lightly playful outdoor moment"
+  },
+  "clothing": {
+    "outfit_type": "Light, breezy summer dress or co-ord set",
+    "color": "Soft buttery cream / pale lavender with subtle floral print",
+    "material": "Flowy cotton-linen blend or chiffon with gentle movement in the breeze",
+    "details": "Delicate thin straps or off-shoulder neckline, midi or just-above-knee length, soft ruffle or lace trim accents"
+  },
+  "styling": {
+    "accessories": [
+      "Delicate layered thin necklaces",
+      "Small hoop or stud earrings",
+      "Minimalist ring or two"
+    ],
+    "overall_style": "Romantic, feminine, sun-drenched casual elegance"
+  },
+  "lighting": {
+    "type": "Golden hour natural sunlight",
+    "source": "Low warm sun from slightly behind and to the side (back/side lighting)",
+    "quality": "Rich golden rim light, soft flattering fill, long gentle shadows",
+    "shadows": "Subtle and sculpted — defining cheekbones, collarbones, fabric fold"
+```
+
+## Photorealistic Heisei Gyaru Portrait in Shibuya
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Strictly photorealistic, ultra-detailed 4K vertical 9:16 portrait of an original Japanese gyaru-style young woman (age 21+), strong Heisei gyaru influence.
+
+Appearance: light brown or ash-blonde long hair, voluminous curls, bold eyeliner, slightly tanned skin tone, glossy lips, sparkly eye makeup, confident playful smile, direct intense eye contact, slightly teasing expression.
+
+Outfit: trendy winter street gyaru fashion, short puffer jacket or fitted down coat, mini skirt or skinny jeans, knee-high boots, bold accessories, hoop earrings. Stylish and eye-catching.
+
+Background: Shibuya crossing during daytime, city energy, blurred pedestrians, no readable signs, vibrant urban atmosphere, cinematic contrast.
+
+Camera: 50mm lens look, f/2.0, shallow depth of field, subject sharp, background softly blurred, natural daylight with slight contrast boost, realistic skin texture.
+
+No text, no logo, no watermark.
+
+NEGATIVE: low quality, blurry, bad anatomy, deformed hands, extra fingers, fused fingers, unnatural face, plastic skin, over-smoothed skin, text, watermark, logo, readable signage, nsfw
+```
+
+## Gym-Bro Mirror Selfie Prompt
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"prompt": "mirror selfie in clothing store fitting room, athletic young man early 20s shirtless showing ripped abs and muscular torso, defined six-pack, tanned skin, short brown hair, serious/downward looking expression, holding up a white cropped t-shirt with curved hem in both hands examining it, wearing black slim jeans with belt, orange wristband, silver ring, black coat partially visible, phone in hand taking selfie visible in mirror reflection, fitting room gray curtain, beige wooden walls, price tags, pile of jeans and clothes on floor, casual candid gym-bro vibe, natural indoor store lighting, photorealistic, detailed skin texture pores sweat, sharp focus, 8k, shot on iPhone 15 Pro, realistic shadows",
+  "style": "photorealistic",
+  "aspect_ratio": "9:16",
+  "quality": "8k",
+  "lighting": "natural indoor store lighting",
+  "camera": "shot on iPhone 15 Pro",
+  "negative_prompt": "blurry, low resolution, cartoon, anime, deformed, extra limbs, bad anatomy, watermark, text, signature, overexposed, underexposed, ugly, poorly drawn face, bad proportions",
+  "model": "realistic",
+  "seed": null,
+  "steps": 50,
+  "cfg_scale": 7.5
+```
+
+## Candid Mirror Selfie with Exaggerated Figure and Cluttered Room
+
+> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A vertical 2:3 candid mirror selfie of American Woman [uploaded image], Full Bust, Rambut Hitam panjang bergelombang, standing in front of a large round mirror inside a cluttered, personalized bedroom. She holds a smartphone with a colorful cartoon-patterned case up to take the photo, partially covering her face while looking at the screen. One arm crosses lightly over her midriff, subtly emphasizing her dramatically defined hourglass silhouette with an extremely narrow cinched waist and significantly wide, rounded fitness-style hips and glutes, along with thick toned thighs. She wears a tight black strapless tube top that reveals her midriff and high-waisted vibrant green booty shorts featuring a large smiling Bulbasaur cartoon face printed across the front. A delicate silver necklace with a small pendant rests at her collarbone. The mirror’s circular frame is visible, reflecting the entire messy room: a bed with a pink and white patterned duvet, a pink metal locker-style cabinet covered in stickers, several framed anime posters on the wall, and a floor scattered with clothes, boxes, boots, and miscellaneous items. A doorway appears in the right-side reflection. Natural ambient light mixed with indoor lighting brightens the room evenly, showing realistic colors and textures. Shot on a smartphone with an unedited, spontaneous mirror-selfie aesthetic.
+```
+
+## Off-Center Flash Street Snap Portrait Generator
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "type": "portrait_generation_parameters",
+  "version": "1.3",
+  "style_preset": "Off-Center Composition / Flash Street Snap",
+  "parameters": {
+    "subject_description": {
+      "base": "A cute and trendy young woman with a strong sense of lens awareness.",
+      "user_portrait_slot": "{User Portrait}",
+      "facial_expression": "Playful smile with bright eyes looking directly at the camera.",
+      "head_direction": "Head tilted and turned slightly towards the right."
+    },
+    "apparel_and_outfit": {
+      "base": "High-fashion street style.",
+      "outfit_slot": "{Apparel/Outfit}",
+      "styling_notes": "The outfit should have movement and texture, suitable for a dynamic street snap."
+    },
+    "pose_and_action": {
+      "leg_position": "Legs pressed tightly together, knees slightly buckled inward, one foot slightly forward.",
+      "body_orientation": "The body leaning forward and angled towards the right side of the frame.",
+      "hands": "Hands resting on the thighs to support the leaning posture.",
+      "overall_dynamic": "A cute, youthful standing pose that looks candid and energetic."
+    },
+    "composition": {
+      "framing": "Medium-full body shot.",
+      "visual_balance": "Off-center composition. The subject is positioned in the **left third** of the frame (Rule of Thirds).",
+      "directional_flow": "The subject's body and gaze are directed from the left side towards the right (into the negative space).",
+      "camera_angle": "Eye-level or slightly low angle to accentuate the legs."
+    },
+    "lighting": {
+      "type": "Direct On-Camera Flash (Night).",
+      "characteristics": "Hard, direct flash illuminating the subject, creating sharp contrast against the darker street background.",
+      "shadows": "Hard drop shadows falling behind the subject."
+    },
+    "environment": {
+      "setting": "Urban night street. The empty space on the right side reveals blurred city lights and street details.",
+      "atmosphere": "Casual, spontaneous, gritty but stylish."
+    },
+    "color_palette": {
+      "style": "Fujifilm Classic Negative (NC).",
+      "tones": "Moody cool tones in the background, warm flash tones on the skin. High contrast."
+    },
+    "negative_prompt": [
+      "center frame",
+      "centered subject",
+      "legs apart",
+      "wide stance",
+      "straight legs",
+      "looking left",
+      "body facing left",
+      "bad anatomy",
+      "distorted hands",
+      "missing fingers",
+      "blurry face",
+      "flat lighting"
+    ]
+  }
+}
+```
+
+## Cinematic Muslim Woman Portrait in Mosque Prompt
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+High-resolution, masterpiece, best quality, perfect lighting, dramatic shadows, detailed textures, vertical 9:16. Close-up photo of a young Muslim woman inside a mosque, seated in the women’s prayer row during Tarawih prayers in Ramadan. She has flawless, smooth, very bright fair skin, a subtle, natural smile, bareface look with visible pores, naturally curled eyelashes, and clear hazel eyes—no blush, no porcelain finish. Natural ombré lips: inner lips soft pink, fading to light pink nude with a soft, blurred edge, non-full-coverage. She wears a white satin mukenah with delicate lace framing the face and front. Accessories: gold chain bracelet with a flower charm on one hand. Pose: one hand gently supporting her face, a folded prayer mat resting on her head. Lighting: soft camera flash highlights her face, giving a gentle glow. Background: interior of a mosque with other congregants praying, warm and spiritual Ramadan atmosphere. Photographic style: Muslimah portrait, positive and photogenic vibes, Instagram dump aesthetic, ultra-realistic, professional iPhone capture, cinematic, 8K resolution, editorial portrait quality, sharp focus, detailed skin texture. DO NOT ALTER THE FACE.
+```
+
+## Ultra-Realistic Muslimah Portrait Prompt
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  “type”: “image_generation_prompt”,
+  “style”: “ultra-realistic, cinematic, Muslimah portrait, editorial photography”,
+  “resolution”: “8K”,
+  “aspect_ratio”: “9:16”,
+  “quality”: “masterpiece, best quality, extremely detailed, photorealistic”,
+  “identity_preservation”: {
+    “preserve_face”: true,
+    “strict_identity_lock”: true,
+    “notes”: “Do not alter the face in any way. Maintain exact facial features, skin texture, proportions, and natural expression.”
+  },
+  “subject”: {
+    “gender”: “female”,
+    “expression”: “soft subtle smile, calm and peaceful”,
+    “appearance”: {
+      “skin”: “flawless, smooth, bright fair skin with visible pores and natural realism”,
+      “eyes”: “clear natural hazel eyes, naturally curled eyelashes”,
+      “makeup”: “bareface, no makeup, natural skin look”,
+      “lips”: “natural ombré lips, soft pink inner tone fading into light nude pink, soft blurred lip line”
+    },
+    “clothing”: {
+      “outfit”: “elegant black modest Islamic outfit”,
+      “headwear”: “black hijab neatly framing the face”
+    },
+    “accessories”: [
+      “gold chain bracelet with a small flower charm”,
+      “tasbih (prayer beads) held gently in hand”
+    ],
+    “pose”: {
+      “position”: “standing”,
+      “hands”: “one hand holding tasbih naturally, relaxed posture”,
+      “body_language”: “graceful, modest, calm presence”
+    }
+  },
+  “environment”: {
+    “location”: “inside a mosque”,
+    “atmosphere”: “peaceful spiritual Ramadan Tarawih atmosphere”,
+    “background_elements”: [
+      “softly blurred worshippers praying”,
+      “mosque interior architecture”,
+      “warm spiritual ambiance”
+    ]
+  },
+  “lighting”: {
+    “type”: “camera flash combined with soft ambient mosque lighting”,
+    “effects”: [
+      “glowing natural skin highlights”,
+      “soft cinematic shadows”,
+      “balanced exposure”,
+      “dramatic yet gentle lighting”
+    ]
+  },
+  “camera”: {
+    “device”: “latest iPhone camera”,
+    “focus”: “sharp focus on face and upper body”,
+    “depth_of_field”: “shallow depth with soft background blur”,
+    “style”: “professional smartphone photography”,
+    “clarity”: “ultra sharp, extremely clear”
+  },
+  “mood”: {
+    “emotion”: “peaceful, spiritual, modest, serene”,
+    “aesthetic”: “natural Muslimah portrait, Instagram-style realism, positive vibes”
+  },
+  “constraints”: [
+    “Do not alter the face”,
+    “No artificial filters”,
+    “No unrealistic skin smoothing”,
+    “No distortion”,
+    “No watermark”,
+    “No text”
+  ],
+  “output_goal”: “Create an ultra-realistic close-up portrait of a young Muslim woman standing inside a mosque, wearing a black modest outfit and holding tasbih, with glowing natural skin, calm expression, and a peaceful Ramadan spiritual atmosphere.”
+}
+```
+
+## Ayesha Outdoor Portrait Prompt
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "name": "Ayesha",
+  "description": "A young woman smiling brightly outdoors in natural sunlight.",
+  "appearance": {
+    "hair": "Long, straight dark brown hair styled to one side",
+    "expression": "Happy and cheerful smile",
+    "outfit": "White shirt with blue butterfly prints and a blue skirt",
+    "accessories": "Small earrings and a hair clip"
+  },
+  "environment": {
+    "location": "Outdoor setting",
+    "background": "Blurred greenery and building in the background",
+    "lighting": "Bright natural sunlight"
+  },
+  "mood": "Fresh, joyful, and lively"
+```
+
+## Hyper-Defined Elevator Mirror Selfie Prompt
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+(9:16). Raw iPhone 17 Pro, 35mm, f/2.8, natural bokeh, digital grain in shadows. Identity Lock Reference A: absolute facial and hair geometry inheritance. Bio-Fidelity: micro-pores, satin-finish hydration on midriff and thighs, epidermal physics. Framing: Chest-to-thigh anatomical focus. Outfit: Leopard-pattern sequined technical corset top, black high-tensile micro-skirt with lateral ruching, architectural oversized black trench coat draped open. Gold layered necklaces and visible technical navel piercing. Hyper-defined S-curve silhouette, 20% over-described emphasis on waist-to-hip ratio and upper-thigh geometry. Pose: Standing mirror-selfie geometry, hand articulated holding silver chain of a small black bag. Lighting: Warm dim indoor 3000K illumination, soft ambient occlusion. Environment: Pixel-perfect elevator interior, horizontal metallic panels, dark minimalist background.
+```
+
+## Iggy Azalea Walk of Fame Portrait Prompt
+
+> Stüdyo ışıklı portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "Portrait photography from above, Iggy Azalea with long blonde shoulder length straight hair, looking up directly at camera, both hand resting on thighs, sitting or kneeling on concrete walk of fame in los angeles, wearing green lime off-shoulder sleeveless top with ruffle details on sleeves with V deep necklace, natural freckles scattered across face nose and forehead, light blue eyes with long dark eyelashes, red mauve lips, multiple gold and diamonds rings on fingers, small gold hoop earrings, gold chain with stone agata necklace, fair skin with sun freckles, snake tattoo and butterfly, soft natural golden hour sunlight creating diagonal shadow on pavement, outdoor sidewalk setting, intimate close-up portrait, looking up at camera with soft neutral expression, iPhone style portrait photography, warm afternoon lighting",
+  "negative_prompt": "indoor, studio lighting, heavy makeup, dark hair, side angle, full body, harsh shadows",
+  "style": "natural portrait photography, golden hour outdoor, intimate close-up, social media aesthetic",
+  "aspect_ratio": "3:4",
+  "camera": {
+    "type": "smartphone portrait or mirrorless camera",
+    "angle": "high overhead angle looking down at subject looking up",
+    "framing": "close-up portrait, head shoulders and hands visible"
+  },
+  "lighting": {
+    "type": "natural golden hour sunlight",
+    "quality": "warm soft afternoon sun, diagonal light creating gentle shadow on concrete",
+    "atmosphere": "warm outdoor natural light, intimate mood"
+  },
+  "mood": "intimate, soft, natural, candid, warm, gentle",
+  "color_palette": "long straight black, purple clothing, gold jewelry accents, warm skin tones, grey concrete, natural freckle tones",
+  "subject_features": {
+    "hair": "long blonde straight shoulder length, soft waves, middle parted, natural texture",
+    "skin": "fair with natural freckles across nose cheeks and forehead, sun-kissed",
+    "eyes": "light blue, large, looking directly up at camera, long dark lashes",
+    "lips": "red mauve, soft full shape",
+    "eyebrows": "natural dark brown, well groomed",
+    "expression": "soft neutral, intimate, slightly pouty, direct eye contact",
+    "freckles": "natural scattered freckles prominent across nose bridge, cheeks, forehead"
+  },
+  "accessories": {
+    "piercings": "small silver hoop on belly",
+    "earrings": "small diamond star hoop earrings",
+    "rings": "multiple gold and diamonds stacking rings on both hands fingers",
+    "necklace": "delicate gold chain necklace with skull pendant"
+  },
+  "wardrobe": {
+    "top": "green lime off-shoulder sleeveless top, ribbed texture, ruffle frill details on sleeve cuffs, bare shoulders exposed"
+  },
+  "pose": {
+    "position": "sitting or kneeling on ground of walk of fame in los angeles with gold star vip on the ground",
+    "hands": "one resting on waistline and the
+```
+
+## Ana de Armas Winter Cozy Portrait Prompt
+
+> Fotogerçekçi, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt_structure": {
+    "subject_identity": {
+      "name": "{argument name="subject name" default="Ana de Armas"}",
+      "description": "The actress Ana de Armas, distinct hazel-green eyes, soft facial features, brunette hair, light olive complexion.",
+      "likeness_strength": "High fidelity, accurate facial structure."
+    },
+    "expression_and_pose": {
+      "action": "Looking upwards towards the night sky, head tilted back playfully.",
+      "facial_expression": "Joyful and cute, smiling widely with tongue slightly sticking out in a playful manner, catching snowflakes.",
+      "angle": "Side profile to three-quarter view, candid snapshot style."
+    },
+    "attire_and_accessories": {
+      "outerwear": "Voluminous, high-texture black faux fur coat.",
+      "inner_layer": "Light gray heather hoodie worn underneath, hood down.",
+      "accessories": "Black quilted luxury leather handbag (Chanel style) with a silver chain strap draped over the shoulder.",
+      "details": "Realistic fabric textures, fur distinct from the leather."
+    },
+    "environment": {
+      "location": "Urban park at night, winter season.",
+      "background": "Tall leafless trees with snow-dusted branches, deep snow on the ground.",
+      "lighting_elements": " glowing spherical street lamps in the background creating bokeh, dark night sky."
+    },
+    "technical_specifications": {
+      "visual_style": "Ultra-realistic, HDR (High Dynamic Range), candid paparazzi or influencer lifestyle photography.",
+      "lighting": "Flash photography aesthetic mixed with ambient street light, high contrast, sharp shadows.",
+      "resolution": "8k, detailed skin texture, visible pores, moisture in eyes, photorealistic snow texture.",
+      "aspect_ratio": "Vertical portrait (9:16)"
+    }
+  }
+```
+
+## Mirror Selfie in Leopard Print Dress
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_description": {
+    "subject": {
+      "gender": "female",
+      "hair": {
+        "color": "brunette to blonde",
+        "style": "ombre wavy hair",
+        "texture": "glossy"
+      },
+      "face": {
+        "expression": "sultry, neutral",
+        "makeup": "Natural ",
+        "eye_color": "light hazel or green"
+      "skin_tone": " Fair Skin
+      },
+    "clothing": {
+      "type": "dress",
+      "pattern": "leopard print",
+      "style": "backless, halter neck, bodycon/fitted",
+      "fabric_texture": "smooth"
+    },
+    "accessories": {
+      "jewelry": [
+        "gold hoop earrings",
+        "thin chain necklace with a cross pendant hanging down the back",
+        "stack of gold and silver bangles/bracelets on wrist"
+      ],
+      "objects": "smartphone (iPhone style) held in right hand"
+    },
+    "pose": {
+      "stance": "standing, angled profile showing back and side",
+      "head_position": "turned over left shoulder facing the mirror",
+      "action": "taking a mirror selfie"
+    },
+    "environment": {
+      "location": "bedroom",
+      "background_elements": [
+        {
+          "object": "bed",
+          "details": "white linens, chunky beige knit throw blanket at the foot"
+        },
+        {
+          "object": "furniture",
+          "details": "wooden dresser with rattan/cane drawers, wooden bedside table"
+        },
+        {
+          "object": "lighting_fixture",
+          "details": "bedside lamp with warm yellow light"
+        }
+      ],
+      "walls": "plain, neutral beige/cream color"
+    },
+    "lighting": {
+      "source": "camera flash reflected in mirror",
+      "effect": "bright starburst flare from flash, warm ambient glow from bedside lamp",
+      "atmosphere": "dim, cozy, evening setting"
+    },
+    "technical_details": {
+      "type": "mirror selfie",
+      "perspective": "reflection",
+      "focus": "sharp on subject, slightly softer background"
+    }
+  }
+}
+```
+
+## Tattooed Woman Mirror Selfie Prompt
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "A mirror selfie of a confident woman with long straight {argument name="hair color" default="platinum blonde"} hair wearing a {argument name="dress color" default="hot pink"} sequin mini dress. She has detailed floral tattoos covering both arms, neck, and thigh. She is posing sideways in a bright modern bathroom with white walls, a glass shower, and soft overhead lighting. She is holding a gold smartphone and winking at the mirror with a playful kiss expression. Glam makeup, glossy lips, hoop earrings, high detail, realistic lighting, sharp focus, 4k.",
+  "negative_prompt": "blurry, low resolution, distorted body, bad anatomy, extra fingers, overexposed lighting, messy background",
+  "style": "photorealistic, fashion photography, glam aesthetic",
+  "camera": "mirror selfie, eye-level angle, slight side pose",
+  "lighting": "soft indoor bathroom lighting, even illumination",
+  "quality": "high detail, 4k, sharp focus"
+}
+```
+
+## Extreme Hourglass Street Style Mirror Selfie Prompt
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "quality": "ultra_photorealistic, raw style, 8k",
+    "camera": "iPhone 15 Pro Max",
+    "lighting": "natural outdoor daylight, soft city shadows, sharp focus",
+    "style": "amateur mirror selfie, no filter, authentic street vibe"
+  },
+  "scene": {
+    "location": "European city street, Prague sidewalk with crosswalk, goth architecture and storefronts in the background",
+    "atmosphere": "chic, urban, fashionable afternoon"
+  },
+  "subject": "{argument name="subject name" default="Ana de Armas"}",
+    "gender": "female",
+    "body": {
+      "type": "hyper-extreme hourglass figure, non-standard proportions, biologically impossible ratio",
+      "chest": "heavy full chest, spilling out of the collar",
+      "waist": "impossibly tiny waist, snatched to the extreme, corset-like definition",
+      "hips": "wide shelf hips, thick powerful thighs, extreme curvy silhouette"
+    },
+    "face": {
+      "features": "natural beauty, blonde brown hair with a white headband, minimal makeup, realistic skin texture, visible pores, slight imperfections",
+      "expression": "confident, slight pout, direct gaze into the mirror"
+    },
+    "outfit": {
+      "description": "white knit short romper with black trim on the sleeves, collar, and hem; matching blue headband; red stiletto high heels; small grey designer handbag",
+      "fit": "extremely tight, bursting seams, fabric under maximum tension,"
+    },
+    "pose": "standing mirror selfie, one arm raised holding a {argument name="phone model" default="iphone 17 pro orange"}, other arm holding a  yellow handbag at the side, legs slightly parted to accentuate the hip shelf"
+  }
+}
+```
+
+## Luxury Leopard Print Mirror Selfie Fashion Prompt
+
+> Fotogerçekçi, lüks moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt": "A mirror selfie of a confident woman with long wavy red hair wearing a strapless leopard print corset top and matching mini skirt. She is standing in a luxurious marble bathroom with dark brown walls and warm lighting. She is holding a gold smartphone in front of a mirror. Glam makeup with highlighted cheeks, soft eyeliner, and natural lips. Fashion-forward, stylish, high detail, realistic lighting, sharp focus, 4k.",
+  "negative_prompt": "blurry, low resolution, distorted body, bad anatomy, extra fingers, overexposed lighting, messy background",
+  "style": "photorealistic, fashion photography, luxury aesthetic",
+  "camera": "mirror selfie, eye-level angle, shallow depth of field",
+  "lighting": "warm indoor lighting, soft glow, reflective marble surfaces",
+  "quality": "high detail, 4k, sharp focus"
+}
+```
+
+## Exaggerated Hourglass Mirror Selfie Prompt
+
+> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  “subject”: {
+    “description”: “A candid vertical mirror selfie photograph of a young woman with long, wavy brown hair, taken in a cluttered bedroom.”,
+    “body”: {
+      “physique”: “She has a highly exaggerated, curvy hourglass figure with an extremely narrow, cinched waist and significantly large, wide, and round fitness-style glutes and hips. Her thighs are thick and toned. The pose emphasizes this dramatic waist-to-hip ratio.”,
+      “pose”: “Standing in front of a large round mirror, holding a smartphone with a patterned case up to take a mirror selfie, partially covering her face. One arm is crossed over her midriff. She is looking at the phone screen.”,
+      “features”: “Long, wavy brown hair cascading over her shoulders. The phone case has a colorful cartoon pattern.”
+    }
+  },
+“wardrobe”: {
+    “top”: “A simple, tight-fitting black strapless tube top (bandeau) that shows her midriff.”,
+    “bottom”: “High-waisted, vibrant {argument name="shorts color" default="green"} booty shorts featuring a large, smiling cartoon face of the Pokemon character {argument name="pokemon character" default="Bulbasaur"} printed across the front.”,
+    “accessories”: “A silver necklace with a small pendant.”
+  },
+  “pose_action”: “Taking a mirror selfie in a messy bedroom to showcase her outfit and physique.”,
+  “scene”: {
+    “environment”: “A cluttered, personalized bedroom reflected in a large round mirror.”,
+    “elements”: “To the left is a bed with a pink and white patterned duvet and a pink metal locker-style cabinet covered in stickers. The wall behind the bed is decorated with several framed anime posters. The floor is messy with clothes, boxes, boots, and other items. A doorway is visible in the background reflection on the right.”,
+“composition”: “Vertical 9:16 aspect ratio mirror selfie. The circular frame of the mirror is visible, reflecting the woman and the entire messy room.”
+  },
+  “lighting": {
+    “setup”: “Natural ambient room lighting mixed with indoor lights.”,
+    “details”: “The light is bright enough to show all the details of the room and the subject, reflecting off the mirror surface.”
+  },
+  “camera”: {
+    “technical”: “Shot on a smartphone. The photo has a candid, unedited aesthetic typical of a mirror selfie, with realistic colors and textures.”,
+    “constraints”: [
+      “Aspect Ratio 9:16”,
+      “Physique MUST have an extremely narrow waist and SIGNIFICANTLY LARGE, wide fitness glutes and hips”,
+      “Bottoms MUST be green high-waisted shorts with a BULBASAUR Pokemon face”,
+      “Replicate the messy bedroom background with anime posters and pink furniture”,
+      “The image must be a vertical mirror selfie”
+    ]
+  }
+}
+```
+
+## Hyper-Extreme Hourglass Figure in Rustic Garden
+
+> Fotogerçekçi, minimal kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+ "meta": {
+ "quality": "ultra_photorealistic, raw style, 8k, highly detailed skin",
+ "camera": "iPhone 15 Pro Max, mobile photography",
+ "lighting": "natural golden hour sunlight, soft shadows, warm outdoor glow",
+ "style": "amateur candid shot, no filter, sharp focus on subject"
+ },
+ "scene": {
+ "location": "mediterranean rustic garden terrace, terracotta tiled floor, stone wall, lush green bushes with pink flowers, hanging metal ornaments",
+ "atmosphere": "serene, earthy, sun-drenched afternoon, cottagecore aesthetic"
+ },
+ "subject": {
+ "gender": "female",
+ "body": {
+ "type": "hyper-extreme hourglass figure, non-standard proportions, biologically impossible ratio, extreme silhouette",
+ "breasts": "massive volumetric breasts, heavy full chest, deep cleavage, impossibly large and spilling out of the neckline",
+ "waist": "impossibly tiny waist, snatched midsection, corset-like definition against massive bust and hips",
+ "hips": "wide shelf hips, thick thighs, extreme curvy lower body"
+ },
+ "face": {
+ "features": "natural beauty, long dark wavy hair, minimal makeup, realistic skin texture, visible pores, slight imperfections, soft jawline",
+ "expression": "focused, gentle, looking down at the flowers"
+ },
+ "outfit": {
+ "description": "tight blue denim midi dress, sleeveless with thick straps, white floral bandana headscarf, gold hoop earrings",
+ "fit": "extremely tight, bursting seams, fabric under maximum tension, struggling to contain extreme body volume"
+ },
+ "pose": "leaning forward over a flower bush, reaching out to pick a flower, holding a wicker basket, side profile showing extreme body curvature"
+ }
+}
+```
+
+## Intimate Car Selfie with Two Women and Golden Hour Lighting
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "prompt_structure": {
+    "image_type": "Close-up selfie inside a car",
+    "aspect_ratio": "3:4",
+    "subjects": [
+      {
+        "identity": "Young woman (right), dominant subject",
+        "appearance": {
+          "hair": "Long dark wavy brown hair, messy loose strands framing face ('wispies'), small pink plastic butterfly clip above left ear",
+          "skin": "Warm tan tone, smooth but natural texture, glowing from sunlight",
+          "makeup": "Defined arched eyebrows, long lashes/mascara, matte brownish-nude lipstick, soft contour",
+          "expression": "Direct eye contact with camera, neutral to soft alluring gaze, lips slightly parted"
+        },
+        "apparel": {
+          "top": "White ribbed tank top/bodysuit, low scoop neckline showing cleavage",
+          "accessories": "Thin silver chain necklace with small oval religious pendant"
+        }
+      },
+      {
+        "identity": "Young woman (left), secondary subject",
+        "appearance": {
+          "hair": "Dark hair pulled back tight, visible shaved undercut above ear",
+          "skin": "Fairer tone, mostly in shadow",
+          "pose": "Profile view, leaning in closely against the right subject"
+        },
+        "action": "Licking the right subject's neck/jawline area with tongue extended, intimate and playful gesture",
+        "apparel": {
+          "top": "Black t-shirt with large white graphic print (partial face visible)",
+          "accessories": "Thick gold rope chain necklace, small silver hoop earring in cartilage/lobe"
+        }
+      }
+    ],
+    "environment": {
+      "setting": "Car interior (daytime)",
+      "elements": [
+        "Grey fabric car seats with patterned texture",
+        "Car headrests visible behind subjects",
+        "Rearview mirror in top left corner",
+        "Gold/yellow beaded rosary or necklace hanging from rearview mirror",
+        "Rear window showing blurred outdoor scenery (trees, bright sky)"
+      ]
+    },
+    "lighting_and_atmosphere": {
+      "source": "Natural sunlight entering from the right (golden hour)",
+      "quality": "Warm, hazy, diffused",
+      "effects": [
+        "Strong sun flare/light leak on right edge causing washed-out contrast",
+        "Warm golden cast over the entire image",
+        "Soft shadows on the left subject",
+        "Overexposed highlights on right subject's shoulder and cheek"
+      ]
+    },
+    "camera_technical": {
+      "perspective": "Handheld selfie angle, slightly high",
+      "focal_length": "Wide angle (phone camera)",
+      "style": "Candid, social media aesthetic, slightly soft focus, not professionally sharp",
+      "artifacts": "Slight grain/noise in shadows, reduced contrast due to lens flare"
+    }
+  }
+}
+```
+
+## Old Photo Restoration to DSLR Quality
+
+> Fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Generate image based on reference images and prompt: ""Restore this old photo into professional portrait of DLSR - quality colour and detail, using an advanced upscaling algorithm comparable to the results from canon EOS R6 II. Ensure the restored the image looks natural, retains exact facial features, has great clarity......" "
+```
+
+## Mirror Selfie with Hyper-Pronounced Anatomy
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "ethnicity": "European Caucasian",
+    "features": "Striking facial features, high cheekbones, straight nose, piercing eyes, long flowing blonde hair with natural highlights and voluminous texture.",
+    "body": {
+      "physique": "Hyper-pronounced hourglass silhouette with an athletic yet highly curvaceous build.",
+      "torso": "Narrow, cinched waist with visible definition of the rectus abdominis and external obliques; large, firm mammary glands with natural cleavage projection.",
+      "lower_body": "Hyper-developed gluteus maximus and medius creating very large, wide hips; high waist-to-hip ratio; toned adductors and quadriceps leading to bare feet.",
+      "extremities": "Well-groomed bare feet, smooth skin texture, toes featuring clean, professional white nail polish; hands holding a smartphone.",
+      "skin_texture": "Realistic dermis with visible pores, subtle skin folds, and natural imperfections; no beautify smoothing; uniform tanned complexion with fair undertones."
+    }
+  },
+  "wardrobe": {
+    "top": "Solid matte black cropped long-sleeve sweatshirt; heavy cotton fabric texture; strictly plain with no logos and no text.",
+    "bottom": "High-cut black thong bikini bottom featuring contrast white elastic piping along the edges; positioned high on the iliac crest to emphasize hip width.",
+    "accessories": "Sleek smartphone in a plain, minimalist case; strictly no stickers, no decals, and no cartoon graphics."
+  },
+  "pose_action": {
+    "position": "Seated on a plush carpeted floor in front of a full-length mirror; legs spread in a V-shape with one knee slightly bent to accentuate the glutes and pelvic area.",
+    "action": "Capturing a mirror selfie; gaze directed toward the phone screen; relaxed yet confident posture."
+  },
+  "scene": {
+    "environment": "Bright, airy modern bedroom.",
+    "background": "Large bed with white linen sheets; multiple ruffled decorative pillows and shams in white and cream; neutral beige plush carpet texture.",
+    "reflection_integrity": "Perfect spatial consistency between the subject and the mirror reflection."
+  },
+  "lighting": {
+    "setup": "High-key natural daylight flooding from a side window; soft-box effect; subtle ambient occlusion shadows in the fabric folds and body curves.",
+    "highlights": "Soft specular highlights on the hair and skin to define muscle separation and volume."
+  },
+  "camera": {
+    "angle": "Eye-level mirror selfie perspective; wide-angle mobile lens simulation (approx. 24mm); sharp focus on the reflection.",
+    "technical_specs": "9:16 aspect ratio; high resolution 8k; raw photography style; deep depth of field to keep the background texture visible but soft.",
+    "negative_constraints": "no logos, no text, no stickers, no beautify smoothing, no extra limbs, no warped proportions, no socks, no footwear."
+  }
+}
+```
+
+## Hyper-Realistic Summer Selfie Prompt
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+"subject": {
+"description": "Young woman with deep tan and visible sun exposure",
+"hair": "Dark blonde to light brown, pulled back into a high, slightly messy bun, appearing damp or slicked back with some loose strands near the hairline",
+"eyes": "Light blue-green, piercing and clear, direct gaze",
+"skin": "Bronzed, heavily tanned complexion with distinct, sharp white tan lines vertically crossing the upper chest and shoulders (strap marks), visible reddish undertones indicating recent sun exposure, shiny texture suggesting sweat or natural oils, detailed pores and skin imperfections",
+"features": "Full, glossy pink lips slightly parted, strong eyebrows, sharp jawline",
+"clothing": "{argument name="clothing color" default="Black"} strapless tube top, tight-fitting, positioned low on the bust",
+"jewelry": "Silver chain bracelet on right wrist, thin silver necklace with small pendant, small silver hoop earrings",
+"anatomy": "Full, heavy bust volume visibly affected by gravity and the tube top compression, prominent cleavage, natural soft tissue distribution, distinct tan lines contouring over the chest volume"
+},
+"pose": {
+"type": "High-angle selfie close-up",
+"head": "Tilted slightly to the right, facing camera directly",
+"arms": "Right arm raised with elbow out of frame, hand touching the back of the head/hair bun; Left arm extended downwards out of frame",
+"body_orientation": "Upper torso facing forward, slight lean towards the camera",
+"expression": "Confidence, direct eye contact, slightly sultry, mouth relaxed and open"
+},
+"environment": {
+"location": "Balcony or porch exterior",
+"background": "White window frame with horizontal glass jalousie (louvered) blinds, dark mesh screen behind the glass, partial view of a green painted wall or shutter on the far right",
+"details": "Architectural lines of the blinds create a horizontal pattern behind the subject"
+},
+"camera": {
+"perspective": "High-angle selfie perspective (camera above eye level)",
+"shot_type": "Close-up, bust shot",
+"focal_length": "Wide angle (24mm-28mm equivalent), typical of smartphone front cameras",
+"depth_of_field": "Deep, keeping both the face and the window blinds behind in relative focus",
+"framing": "Top of head cropped slightly, chest prominent in the lower center foreground"
+},
+"lighting": {
+"source": "Natural daylight, diffused",
+"direction": "Frontal, slightly overhead",
+"quality": "Soft but distinct, creating highlights on the forehead, nose bridge, and upper curvature of the chest",
+"shadows": "Soft shadows under the chin and nose, natural shading in the cleavage and collarbone areas"
+},
+"mood_and_expression": {
+"mood": "Candid, summer, confident, direct",
+"expression": "Neutral to slightly alluring, intense gaze"
+},
+"style_and_realism": {
+"style": "Raw, unfiltered smartphone photography style",
+"realism": "Hyper-realistic skin texture, accurate depiction of sunburn and tan lines, no airbrushing, high fidelity to natural skin imperfections and oiliness"
+},
+"colors_and_tone": {
+"palette":
+```
+
+## Oppenheimer Scene Face Swap and Restoration
+
+> Fotogerçekçi, sinematik sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Use the uploaded Oppenheimer movie frame as the PRIMARY and ONLY scene reference.
+
+Reproduce the scene EXACTLY as shown:
+same interior room and background blur,
+same soft daylight from camera-left,
+same muted green–yellow color temperature,
+same camera angle and proximity (tight close-up),
+same framing and crop,
+same shallow depth of field,
+same outfit (teal shirt, dark tie),
+same hand-to-temple gesture,
+same ring on finger,
+same anxious, mentally strained expression,
+same posture and head tilt.
+
+DO NOT reinterpret the scene.
+DO NOT change the environment, lighting, or composition.
+
+Replace ONLY the face with my uploaded face reference.
+My face must remain 100% identical:
+exact facial structure,
+skin tone,
+eye shape,
+nose,
+lips,
+jawline,
+hairline,
+stubble pattern preserved.
+
+Face swap must perfectly match:
+original head angle,
+original facial muscle tension,
+original eye direction,
+original lighting and shadow falloff.
+
+Ultra-realistic cinematic realism.
+Natural film grain preserved.
+No stylization, no creative liberty.
+
+Aspect ratio: 1.90:1 (IMAX digital frame).
+Full headroom preserved.
+No crop, no zoom, no reframing.
+No background change
+No lighting change
+No pose change
+No hand movement
+No expression change
+No color grading
+No stylization
+No AI artifacts
+No face morphing
+No resemblance to Cillian Murphy
+```
+
+## Photorealistic Close-Up Portrait (JSON)
+
+> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_generation_specification": {
+    "meta": {
+      "type": "photorealistic close-up portrait",
+      "aspect_ratio": "9:16",
+      "target_resolution": "4K UHD"}}}
+```
+
+## 6-Panel Photobooth Grid with Pink Dress and Rose
+
+> Minimal, retro kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "task_type": "photobooth_film_flash_6panel_grid_no_text",
+      "language": "en",
+      "priority": "highest",
+      "version": "v1.0_PHOTOBOOTH_PINK_DRESS_ROSE_6POSE"
+    },
+    "input": {
+      "mode": "text_to_image",
+      "notes": "Create a 2x3 photobooth-style collage with the same adult woman and the same outfit in all six panels. Direct on-camera flash, warm film look, casual candid expressions. No text, no logos, no watermark."
+    },
+    "output": {
+      "aspect_ratio": "4:5",
+      "resolution": "ultra_high",
+      "num_images": 1,
+      "layout": {
+        "type": "grid",
+        "rows": 3,
+        "cols": 2,
+        "gutter": "thin"
+      },
+      "sharpness": "slightly_soft_film",
+      "grain": "true_film_grain"
+    },
+    "scene": {
+      "environment": "simple indoor wall backdrop in warm beige/cream tone, minimal, photobooth feel",
+      "style": "vintage film photobooth strip aesthetic, early-2000s casual editorial"
+    },
+    "subject": {
+      "person": "adult woman",
+      "hair": "shoulder-length black hair with soft volume, slightly messy playful movement",
+      "makeup": "minimal natural makeup, fresh skin, soft lip tint",
+      "wardrobe": {
+        "dress": "{argument name="dress color and style" default="pink fitted sundress with small red/pink scattered pattern, thin straps, square neckline"}"
+      },
+      "prop": "{argument name="prop" default="one long-stem pale pink rose with green leaves"}"
+    },
+    "poses": {
+      "panel_1": "standing, playful smile, holding the rose horizontally near the face, eyes closed, head tilted slightly",
+      "panel_2": "standing, rose near nose as if smelling it, soft smile, eyes half-closed, relaxed shoulder",
+      "panel_3": "standing, extending the rose toward the camera (slight foreshortening), gentle smile, direct eye contact",
+      "panel_4": "laughing candidly, body leaning forward slightly, holding the rose close to chest, motion blur in hair",
+      "panel_5": "shy giggle pose, one hand covering mouth lightly, rose held in the other hand, head down a bit",
+      "panel_6": "calm pose, rose tucked behind ear like a hair accessory, subtle smile, looking at camera"
+    },
+    "lighting": {
+      "style": "direct on-camera flash",
+      "effect": "slight halation, bright face highlights, soft shadow behind subject on the wall",
+      "white_balance": "warm"
+    },
+    "camera": {
+      "look": "35mm film snapshot",
+      "lens": "50mm",
+      "depth_of_field": "moderate, face sharp in each panel",
+      "imperfections": "tiny film softness, natural skin texture, no heavy retouch"
+    },
+    "negative_prompt": "text, typography, logo, watermark, extra people, extra limbs, extra fingers, deformed hands, distorted face, beauty filter, over-smooth plastic skin, HDR, ultra sharp digital look, cartoon"
+  }
+}
+```
+
+## Passport Photo Aesthetic Portrait
+
+> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Front-facing identification card portrait, passport photo aesthetic, close-up headshot, neutral expression, subtle film grain, flat overhead lighting, document scan texture, realistic skin, plain background.
+```
+
+## Ana de Armas Mirror Selfie Simulation
+
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "subject": {
+    "identity": {
+      "biometric_reference": "{argument name="identity" default="Ana de Armas"}",
+      "facial_geometry": "High-fidelity cranial structure match; prominent zygomatic arches, soft jawline taper, specific philtrum depth, and upper lip vermilion border characteristic of the reference. Forensic-level skin texture with subtle ephelides.",
+      "dentition": "Natural dental alignment; slight visible incisal edges of the maxillary centrals through a soft-parted labial posture.",
+      "ocular_details": "Highly detailed hazel-green iris patterns with intricate radial furrows and a dark pupillary border; realistic scleral vascularization and wet-eye specular highlights."
+    },
+    "wardrobe": {
+      "top": "Semi-transparent ultra-thin white crop-top; lightweight cotton-jersey weave with visible micro-fiber texture; raw-cut hemline. Color: #FFFFFF.",
+      "bottom": "High-waisted relaxed lounge shorts in off-white cotton; elasticated waistband with subtle fabric bunching. Color: #F9F9F9."
+    },
+    "pose_action": {
+      "body_position": "Seated on the floor in a cross-legged tuck; left arm draped over the knees; right arm raised at a 45-degree angle holding a smartphone for a mirror selfie.",
+      "hand_anatomy": "Perfectly rendered five-finger grip on the device; realistic knuckle articulation and fingernail lunula; no merged digits.",
+      "hair_styling": "Messy high bun secured with two wooden hair sticks (kanzashi); loose blonde-brunette tendrils framing the face with subsurface scattering effects on individual strands."
+    },
+    "scene": {
+      "environment": "Sun-drenched bedroom interior viewed through a vertical mirror; beige high-pile plush carpet texture; background includes a minimalist wooden bed frame with rumpled white linens and a white vanity chair.",
+      "reflection_integrity_rules": "Ray-traced reflection logic; mirror surface includes realistic dust motes and vertical light streaks; the subject's gaze is directed toward the phone's screen or the mirror's focal plane.",
+      "atmosphere": "Volumetric lighting with visible suspended dust particles; hazy, warm morning ambiance."
+    },
+    "lighting": {
+      "source": "Hard directional golden hour sunlight entering from a right-side window at a low angle; #FFD27F color temperature.",
+      "surface_physics": "Strong rim lighting on the subject's silhouette; high-contrast chiaroscuro on the floor; subsurface scattering on the ears and skin; specular highlights on the phone glass."
+    },
+    "camera": {
+      "technical_specs": "Mobile sensor simulation; 24mm wide-angle perspective; f/1.8 aperture for shallow depth of field in the background; slight chromatic aberration near mirror edges; 9:16 vertical aspect ratio.",
+      "negative_constraints": [
+        "no logos",
+        "no text",
+        "no watermarks",
+        "no extra limbs",
+        "no distorted fingers",
+        "no beautify smoothing",
+        "no warped fur"
+    ]
+  }
+}
+```
+
+## Identity Swap on Expression Grid (4x4)
+
+> Minimal görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "generation_request": {
+    "meta_data": {
+      "task_type": "identity_swap_into_existing_expression_grid",
+      "language": "en",
+      "priority": "highest",
+      "version": "v1.0_KEEP_GRID_SWAP_IDENTITY_4X4"
+    },
+    "input": {
+      "mode": "image_to_image",
+      "reference_image_usage": "very_high",
+      "preserve_identity": true,
+      "preserve_facial_features": true,
+      "preserve_hairstyle": true,
+      "notes": "PRIMARY STRUCTURE ANCHOR: use the uploaded 4x4 expression grid image. Keep the exact grid layout, crop, panel framing, pose variety, hand positions, and background. PRIMARY IDENTITY ANCHOR: use the uploaded reference portrait of the target person. Replace the person in every panel with the reference identity while keeping each panel's expression and gesture. Maintain natural skin texture, realistic anatomy, correct hands."
+    },
+    "output": {
+      "aspect_ratio": "2:3",
+      "resolution": "ultra_high",
+      "num_images": 1,
+      "sharpness": "crisp",
+      "grain": "subtle_analog"
+    },
+    "style": {
+      "keep_original": true,
+      "background": "keep exactly the same as the grid image",
+      "lighting": "match the grid image lighting",
+      "color": "keep original (or convert to pure black and white if requested)",
+      "finish": "clean, realistic, no plastic skin"
+    },
+    "quality_control": {
+      "identity_lock": "strict",
+      "hands_priority": "very_high",
+      "avoid": [
+        "extra fingers",
+        "missing fingers",
+        "deformed hands",
+        "warped face",
+        "uneven eyes",
+        "melted mouth",
+        "text",
+        "watermark",
+        "logo"
+      ]
+    },
+    "negative_prompt": [
+      "low resolution",
+      "blur",
+      "distorted anatomy",
+      "face mismatch",
+      "plastic skin",
+      "over-smoothing"
+    ]
+  }
+}
+```
+
+## Raw Flash Mirror Selfie in Mirrored Elevator
+
+> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "image_prompt": {
+    "meta": {
+      "aspect_ratio": "9:16",
+      "style": "0.5x ultra-wide mirror selfie, raw flash"
+    },
+    "subject": {
+      "description": "22-year-old trendsetter with a confident, edgy aura",
+      "face": "Looking at her own phone screen in the mirror, biting her lip slightly, heavy winged eyeliner, looking seductive",
+      "skin": "Sharp highlights from the phone flash, glistening skin texture, glowing collarbones",
+      "hair": "Sleek 'wet look' ponytail, perfectly styled baby hairs on the forehead",
+      "pose": "Sitting on the floor of a mirrored elevator, legs extended towards the mirror (extreme 0.5x distortion), holding the phone high",
+      "outfit": "Black vinyl/latex bodysuit, oversized leather jacket falling off one shoulder, chunky silver chains"
+    },
+    "environment": {
+      "location": "A modern elevator with mirrored walls and scratched metal",
+      "background_elements": [
+        "Infinite reflections of the subject fading into the distance",
+        "Red LED floor number 'B2' glowing in the corner",
+        "Subtle hand-smudges and fingerprints on the mirror glass"
+      ]
+    },
+    "lighting": {
+      "type": "Direct, harsh smartphone flash + Cold overhead LED",
+      "characteristics": [
+        "Hard black shadows on the back wall",
+        "Specular highlights on the vinyl fabric (liquid look)",
+        "Vignetted edges due to the wide-angle lens"
+      ]
+    },
+    "photography_style": {
+      "style": "Paparazzi-style 'night out' dump",
+      "camera_look": "Smartphone camera with 0.5x distortion, high contrast",
+      "imperfections": "Small dust specks on the mirror, lens flare from the flash, digital grain in the dark areas",
+      "mood": "Rebellious, powerful, seductive, electric"
+    }
+  }
+}
+```
+
+## Voluptuous Blonde in Car Portrait
+
+> Fotogerçekçi portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+"subject": {
+"description": "Young woman with shoulder-length blonde wavy hair, seated in a vehicle. She has fair skin with natural texture, including a small mole on her chest. Her facial features include arched eyebrows, brown eyes, and deep dimples while smiling.",
+"body_characteristics": {
+"build": "Curvy and voluptuous",
+"bust": "Visibly large, full, and heavy bust volume with prominent cleavage and deep projection. Natural soft tissue behavior with gravity affecting the shape. Bust depth is significantly greater than ribcage depth.",
+"torso": "Narrow waist relative to bust size, soft skin texture."
+},
+"clothing": {
+"item": "String bikini top",
+"color": "White or very pale blue base",
+"pattern": "Small purple floral print with green leaves",
+"fit": "Tight fit, emphasizing bust volume"
+},
+"accessories": {
+"nails": "Long, squared shape with white polish"
+}
+},
+"pose": {
+"type": "Seated portrait, close-up",
+"head": "Tilted slightly to her right, facing the camera directly",
+"expression": "Playful and flirtatious smile, showing teeth, with distinct dimples. She is biting her left thumb or resting it on her lower lip.",
+"arms": "Left arm raised with hand curled near mouth, thumb touching lip. Right arm down at side.",
+"body_orientation": "Upper torso angled slightly towards the camera, seated back against the car seat."
+},
+"environment": {
+"location": "Interior of a vehicle, likely a Jeep Wrangler",
+"elements": "Black leather car seats with headrests, visible roll bars or vehicle frame in the background. Through the rear window, a blurred outdoor scene with a building and signage (partially visible text includes 'BANK' and 'REAL ESTATE') and a green trash bin.",
+"atmosphere": "Casual, sunny day, semi-open vehicle cabin"
+},
+"camera": {
+"shot_type": "Close-up portrait, high-angle",
+"perspective": "Arm's length perspective (simulating a selfie angle without the phone visible)",
+"focal_length": "35mm to 50mm equivalent",
+"depth_of_field": "Moderate, keeping the subject in sharp focus while the car interior background is slightly softened but recognizable.",
+"framing": "Framed from the mid-torso up, centering on the face and chest."
+},
+"lighting": {
+"type": "Natural daylight",
+"source": "Ambient sunlight entering the vehicle from the front and left",
+"quality": "Bright and diffuse, creating soft shadows under the chin and defining the contours of the collarbones and cleavage.",
+"highlights": "Natural highlights on the forehead, nose, and upper chest."
+},
+"mood_and_expression": {
+"mood": "Playful, confident, flirtatious, happy",
+"expression": "Genuine smile with dimples, engaging eye contact, suggestive gesture with the thumb near the mouth."
+},
+"style_and_realism": {
+"style": "Photorealistic, candid lifestyle photography",
+"fidelity": "High-fidelity texture rendering, capturing skin pores, hair strands, and fabric details without stylization."
+},
+"colors_and_tone": {
+"palette": "Natural skin tones, bright blonde hair"
+}
+```
+
+## Vintage Photo Restoration and Upscaling Prompt
+
+> Retro fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"Restore this old photo into professional portrait of DLSR - quality colour and detail, using an advanced upscaling algorithm comparable to the results from canon EOS R6 II. Ensure the restored the image looks natural, retains exact facial features, has great clarity.”
+```
+
+## Pixar/Disney Style X (Twitter) Profile Card Prompt
+
+> Sinematik, minimal arayüz tasarımı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Cute, ultra-detailed 3D animation style, in the style of Pixar/Disney,
+sitting naturally on the bottom edge of the X (Twitter) profile card, floating up from the profile frame.
+The person's features are based on: "{argument name="person features" default="Input Image"}".
+The girl is sitting on the profile frame.
+The girl is taking a picture with a camera.
+The following are clearly displayed on the X profile UI: Name: {argument name="name" default="Lovart Official"} (blue verified badge)
+Username: {argument name="username" default="@lovart_jp"} 
+A clean, modern X (Twitter) interface, a rounded white profile card, discreet icons "Input Image", and the profile picture is visible.
+A person's hand gripping the bottom edge of the social media card. Soft pastel beige background, warm studio lighting, realistic depth and shadows, cinematic composition, ultra-high resolution, 4K, professional 3D illustration, and social media trending aesthetic.
+```
+
+## Vlog Style Fashion Video Generation Prompt
+
+> Minimal moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a video-style shot facing forward. The camera is fixed at face height and positioned directly in front of the subject. The subject is indicated to be sitting based on their posture and composition.
+
+The composition is simple and stable, with no dramatic angles or noticeable camera movements. Lighting is realistic, considering a [Add realistic lighting considering UGC style shots]. The face is clearly visible.
+
+The subject's expression is calm and relaxed, with a natural, subtle smile. It looks as if she is about to start talking to the camera for a vlog. The image quality reflects a high-quality video shot indoors at night, with no filters, beautification effects, or artificial sharpening applied.
+
+The space feels personal. The bokeh is due to the camera's limitations, not artificial depth-of-field effects. The overall atmosphere is warm, bright, and intimate, reminiscent of a real vlog moment just before the subject begins to speak.
+
+The woman's dialogue is: "Today's fashion highlight is [Add fashion features]!" She speaks in a gentle tone while touching her clothes. She smiles at the end.
+
+BGM: A comfortable sound suitable for a vlog-style fashion atmosphere is playing.
+```
+
+## Spider-Man Bodysuit Mirror Selfie in Luxury Bedroom
+
+> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "style": "ultra-realistic mirror selfie portrait",
+    "quality": "8k high resolution",
+    "camera": "Full-frame DSLR",
+    "lens": "85mm f/1.8 portrait lens",
+    "aperture": "f/2.2",
+    "lighting": "soft natural window light, warm golden ambient tones",
+    "color_grading": "warm beige and soft gold cinematic tones",
+    "aspect_ratio": "4:5 vertical",
+  "scene": {
+    "location": "luxury bedroom interior",
+    "environment": "ornate full-length mirror with decorative frame",
+    "background_elements": [
+      "cream-colored upholstered bed",
+      "textured beige bedspread",
+      "soft white pillows",
+      "sheer curtains filtering daylight",
+      "warm-toned walls",
+      "subtle ambient interior shadows"
+    ],
+    "time_of_day": "morning golden hour",
+    "atmosphere": "calm, cozy, softly illuminated"
+  },
+
+  "subject": {
+    "gender": "female",
+    "age_range": "mid-20s",
+    "skin_tone": "light warm complexion",
+    "physique": "fit, athletic build",
+    "pose": "standing upright in front of mirror, holding smartphone for selfie",
+    "expression": "soft confident smile, relaxed gaze directed at phone screen",
+ 
+      "style": "shoulder-length, natural loose waves",
+      "parting": "center part"
+    },
+    "makeup": "natural soft glam, subtle blush, neutral lips, light eye definition"
+  },
+
+  "wardrobe": {
+    "outfit_type": "superhero- bodysuit",
+    "design": "Spider-Man inspired pattern",
+    "primary_colors": ["deep red", "navy blue"],
+    "details": [
+      "metallic red web pattern across torso and arms",
+      "black spider emblem centered on chest",
+      "long fitted sleeves",
+      "high-cut leg design",
+      "form-fitting athletic material",
+      "subtle fabric texture with slight sheen"
+    ],
+    "material": "stretch spandex-like performance fabric",
+    "fit": "snug, contouring to body shape"
+  },
+
+  "props": {
+    "smartphone": {
+      "brand_style": "modern flagship smartphone",
+      "color": "dark graphite",
+      "camera_module": "triple camera system",
+      "usage": "held vertically for mirror selfie"
+    }
+  },
+
+  "composition": {
+    "framing": "centered composition",
+    "crop": "mid-thigh to head framing",
+    "camera_angle": "straight-on mirror perspective",
+    "depth_of_field": "shallow depth of field, background softly blurred",
+    "symmetry": "balanced vertical alignment using mirror frame"
+  },
+
+  "lighting_details": {
+    "key_light": "natural window light from side",
+    "fill_light": "soft interior ambient bounce",
+    "highlight_behavior": "gentle highlights on metallic red sections",
+    "shadow_quality": "soft, diffused shadows"
+  },
+
+  "rendering_style": {
+    "realism_level": "photorealistic",
+    "skin_texture": "natural skin texture with subtle softness",
+    "fabric_detail": "fine web pattern detailing visible",
+    "dynamic_range": "high dynamic range with preserved highlights",
+    "post_processing": [
+      "soft sk
+```
+
+## Passport Size Image Generator
+
+> Fotogerçekçi fotoğraf üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+"Ultra-realistic passport-size photo of me (exact face likeness, 100% match, no facial changes).",."style": "Professional studio portrait suitable for official ID or passport use.",
+"outfit": "{argument name=\"outfit description\" default=\"white coller shirt and matching tie with branded modern\"}", "expression": "Neutral closed-lip smile, straight look, both ears visible, shoulders included."
+```
+
+## Ultra-Realistic Corporate Headshot of Businessman
+
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Ultra-realistic studio portrait of a confident young businessman wearing a tailored black suit and black tie, white dress shirt, slight natural smile, well-groomed beard, adjusting his suit cuff while showcasing a luxury wristwatch. Clean grey studio background, soft gradient backdrop, professional corporate headshot style. Soft diffused key light, subtle rim lighting, sharp facial details, natural skin texture, shallow depth of field, 85mm lens, f/2, high dynamic range, crisp focus, cinematic color grading, 8K resolution, premium editorial photography.
+```
+
+## Ultra-Realistic Mirror Selfie Fitness Portrait
+
+> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+{
+  "meta": {
+    "style": "ultra-realistic smartphone fitness lifestyle photography",
+    "quality": "4K Ultra HD, high detail, natural skin texture",
+    "camera": "iPhone 17 Pro Max",
+    "lens": "1x native lens",
+    "aperture_simulation": "f/1.8 computational",
+    "iso": 160,
+    "white_balance": "neutral daylight balanced",
+    "color_grading": "natural tones with slightly warm highlights",
+    "aspect_ratio": "9:16 vertical",
+    "focus": "sharp mirror reflection, realistic smartphone depth"
+  },
+  "scene": {
+    "location": "modern home gym corner or bedroom workout space",
+    "time_of_day": "late afternoon",
+    "lighting": {
+      "primary": "natural window light",
+      "secondary": "soft indoor ambient lighting",
+      "mood": "energetic, fresh, authentic",
+      "shadows": "soft natural shadow falloff"
+    },
+    "background_elements": [
+      "full-length mirror",
+      "rolled yoga mat",
+      "small towel on floor",
+      "minimal decor",
+      "water bottle nearby"
+    ],
+    "atmosphere": "post-workout candid moment, healthy lifestyle vibe"
+  },
+  "subject": {
+    "gender": "female",
+    "age": "young adult",
+    "body_type": "slim, toned physique with natural feminine curves",
+    "skin_tone": "fair with natural redness from workout",
+    "skin_details": "light sweat sheen on forehead and collarbone, subtle acne marks, visible pores, realistic texture",
+    "hair": {
+      "color": "light blonde",
+      "style": "slightly messy ponytail with loose damp strands framing face"
+    },
+    "expression": "soft satisfied smile, slightly flushed cheeks",
+    "pose": {
+      "position": "standing in front of mirror",
+      "action": "holding phone in one hand for mirror selfie",
+      "posture": "slight hip shift, relaxed but energized stance"
+    },
+    "wardrobe": {
+      "outfit_type": "athletic yoga set",
+      "top": "fitted sports bra slightly darkened from sweat",
+      "bottom": "high-waisted compression leggings",
+      "style_description": "modern athletic wear, minimal branding"
+    },
+    "emotion": "accomplished, confident, natural beauty after workout"
+  },
+  "composition": {
+    "camera_angle": "mirror selfie perspective",
+    "framing": "vertical centered composition",
+    "depth_of_field": "moderate depth, subject crisp, background softly blurred",
+    "realism_effects": "authentic iPhone HDR processing, slight lens distortion, subtle smartphone grain"
+  },
+  "rendering_details": {
+    "skin_detail": "natural skin texture with visible pores and realistic sweat highlights",
+    "fabric_detail": "stretch fabric texture with subtle damp areas",
+    "hair_detail": "individual slightly damp strands visible",
+    "lighting_effects": "natural glow reflections on skin",
+    "realism_level": "photorealistic, authentic smartphone capture"
+  },
+  "mood_keywords": [
+    "post-workout",
+    "fitness lifestyle",
+    "mirror selfie",
+    "natural beauty",
+    "authentic",
+    "
+}
+```
+
+## Stylish Man on Balcony with Identity Lock
+
+> Fotogerçekçi erkek figürlü görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A photorealistic, candid shot of a stylish young man standing on a balcony with bright yellow railings and pillars with 9:16 ratio. (Use exact same face for my image)subject has messy, voluminous dark hair and skin like glass skin . He is leaning casually against the railing with his arms crossed, looking off to the side with a relaxed expression. He is wearing a fuzzy red  long-sleeved knitted polo sweater with a white collar visible underneath, paired with light beige loose-fitting jeans.
+​Background: A scenic outdoor landscape featuring rolling hills, mountains, scattered houses, trees, and a clear blue sky with soft wispy clouds.
+Lighting & Style: Bright natural sunlight casting sharp shadows, slightly low angle shot, high resolution, raw smartphone photography style, realistic textures
+```
+
+## Natural Blonde Woman Portrait Prompts
+
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create an image of a normal, attractive blonde woman who looks partially Japanese, with green eyes and freckles, and make it look natural, not AI-generated. and the other one was with this one both first try
+```
+
+## Passport Photo Style Portrait Replication Prompt
+
+> Fotogerçekçi portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a hyper-realistic, portrait that perfectly replicates the face from the uploaded image, maintaining all original facial features and expressions. Ensure the pose feels relaxed and authentic, matching both the outfit and the setting. The subject should be looking directly at the camera with a warm, cute smile. The final composition should appear lifelike, detailed, and of professional photographic quality. Professional male portrait, wearing a navy suit and tie, neutral facial expression, white background, passport photo style, evenly lit, sharp focus. Dimensions: 2 x 2 inches (600 x 600 pixels at 300 DPI)
+```
+
 ## Ultra Realistic Walk-in Closet Mirror Selfie
 
 > Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -165,7 +5887,7 @@
 
 ## Y2K Aesthetic Mirror Selfie Prompt
 
-> Fotogerçekçi, retro selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 {
@@ -1254,18 +6976,7 @@ Composition prompts useful for generating images of {argument name="subject" def
 
 ```
 {
-  "prompt": "Ultra-realistic candid outdoor lifestyle photograph of me (use my face reference, identity must match exactly). Shot from a slightly elevated angle, camera positioned above eye level looking downward. I am standing still on uneven moss-covered stone steps in a lush green forest. My body is angled about 20–30 degrees away from the camera, shoulders relaxed, posture natural and upright. My head is slightly tilted upward, eyes directed toward the camera. Expression is calm, confident, relaxed, and neutral — no smile, no tension.\
-Appearance: natural hair exactly as in the uploaded reference — dense, healthy hair with natural wave and curl pattern, medium length on top, neatly shaped and groomed, sides subtly tapered but not faded. Hair looks freshly styled for a photo shoot using light product for definition and texture, maintaining a completely natural, effortless look with no artificial shine or exaggerated volume. Full well-groomed beard and mustache. Wearing rectangular black sunglasses with dark lenses.\
-\
-Outfit includes a muted {argument name=\"sweatshirt color\" default=\"sage-green\"} oversized sweatshirt with soft fabric texture, a thin silver chain necklace visible on the neckline, a black cross-body sling bag worn diagonally across the chest, and black trousers (lower body partially visible).\
-\
-Environment: outdoor forest setting with dense green foliage, moss, and natural stone steps. Background feels organic, slightly wild, untouched, and realistic.\
-\
-Lighting: soft natural daylight filtered through trees, overcast or shaded forest light, evenly diffused with no harsh shadows or highlights. Natural skin tones preserved.\
-\
-Camera & realism: DSLR photo realism, 50mm–85mm lens look, medium depth of field, sharp focus on subject, gently softened background. Natural colors with earthy green tones. Visible skin texture and pores, no beauty retouching, no stylization.\
-\
-Mood: effortless masculinity, grounded confidence, modern casual fashion. Feels like a candid frame from a premium outdoor fashion editorial.",
+  "prompt": "Ultra-realistic candid outdoor lifestyle photograph of me (use my face reference, identity must match exactly). Shot from a slightly elevated angle, camera positioned above eye level looking downward. I am standing still on uneven moss-covered stone steps in a lush green forest. My body is angled about 20–30 degrees away from the camera, shoulders relaxed, posture natural and upright. My head is slightly tilted upward, eyes directed toward the camera. Expression is calm, confident, relaxed, and neutral — no smile, no tension.\nAppearance: natural hair exactly as in the uploaded reference — dense, healthy hair with natural wave and curl pattern, medium length on top, neatly shaped and groomed, sides subtly tapered but not faded. Hair looks freshly styled for a photo shoot using light product for definition and texture, maintaining a completely natural, effortless look with no artificial shine or exaggerated volume. Full well-groomed beard and mustache. Wearing rectangular black sunglasses with dark lenses.\n\nOutfit includes a muted {argument name=\"sweatshirt color\" default=\"sage-green\"} oversized sweatshirt with soft fabric texture, a thin silver chain necklace visible on the neckline, a black cross-body sling bag worn diagonally across the chest, and black trousers (lower body partially visible).\n\nEnvironment: outdoor forest setting with dense green foliage, moss, and natural stone steps. Background feels organic, slightly wild, untouched, and realistic.\n\nLighting: soft natural daylight filtered through trees, overcast or shaded forest light, evenly diffused with no harsh shadows or highlights. Natural skin tones preserved.\n\nCamera & realism: DSLR photo realism, 50mm–85mm lens look, medium depth of field, sharp focus on subject, gently softened background. Natural colors with earthy green tones. Visible skin texture and pores, no beauty retouching, no stylization.\n\nMood: effortless masculinity, grounded confidence, modern casual fashion. Feels like a candid frame from a premium outdoor fashion editorial.",
   "negative_prompt": "low quality, cartoon, illustration, anime, painting, over-processed skin, plastic face, smooth skin, beauty retouching, cinematic lighting, dramatic lighting, studio lighting, exaggerated pose, exaggerated emotion, smiling, fashion runway pose, extreme contrast, color grading, blur, noise, grainy, watermark, logo, text, instagram UI, interface elements",
   "style": "photorealistic",
   "camera": {
@@ -3983,13 +9694,7 @@ Convert the input photo into a hyper-expressive 3D cartoon portrait in the exact
     },
 
     "creative_prompt": {
-      "scene_summary": "Create a photoreal close-up fashion selfie of one adult woman in clean indoor daylight. Camera is slightly above eye level, framing from upper chest to top of head, with a subtle tilt. The woman has long, softly waved medium-brown hair with natural highlights, parted slightly off-center.\
-\
-Styling details (must match): {argument name=\"sunglasses type\" default=\"tortoiseshell cat-eye sunglasses\"} with dark lenses; soft glam makeup with natural brows, subtle contour, and full glossy rose-nude lips; a chunky gold hoop earring visible; layered pearl necklaces including a statement pendant charm. Outfit: light blue thin-striped button-up shirt, collar open, slightly oversized fit.\
-\
-Environment: bright modern interior with a white wall/tiles on one side, a wooden louvered door or panel behind, and a white cabinet/ceiling fixture in the background. Background should be softly out of focus (shallow depth of field).\
-\
-Lighting: natural window light, soft and even, with realistic reflections visible on the sunglasses lenses. Preserve real skin texture and pores; avoid smoothing or beauty retouching. No text, no logos,"
+      "scene_summary": "Create a photoreal close-up fashion selfie of one adult woman in clean indoor daylight. Camera is slightly above eye level, framing from upper chest to top of head, with a subtle tilt. The woman has long, softly waved medium-brown hair with natural highlights, parted slightly off-center.\n\nStyling details (must match): {argument name=\"sunglasses type\" default=\"tortoiseshell cat-eye sunglasses\"} with dark lenses; soft glam makeup with natural brows, subtle contour, and full glossy rose-nude lips; a chunky gold hoop earring visible; layered pearl necklaces including a statement pendant charm. Outfit: light blue thin-striped button-up shirt, collar open, slightly oversized fit.\n\nEnvironment: bright modern interior with a white wall/tiles on one side, a wooden louvered door or panel behind, and a white cabinet/ceiling fixture in the background. Background should be softly out of focus (shallow depth of field).\n\nLighting: natural window light, soft and even, with realistic reflections visible on the sunglasses lenses. Preserve real skin texture and pores; avoid smoothing or beauty retouching. No text, no logos,"
     }
   }
 }
@@ -8481,7757 +14186,6 @@ Identity remains unchanged and accurate from every angle
   "technical": {
     "aspect_ratio": "3:4 or 9:16 (vertical phone mirror selfie style)",
     "lighting": "warm ambient hotel sconce/ceiling lights (~3200K) + cool phone flash fill, strong rim "
-}
-```
-
-## Influencer Candid Bedtime Selfie (Clean Girl Aesthetic)
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ "meta": { "aspect_ratio": "9:16", "quality": "raw_photo, uncompressed, 8k", "camera": "iPhone 15 Pro Max front camera", "lens": "23mm f/1.9", "style": "influencer candid bedtime selfie, clean girl aesthetic, natural beauty, ultra-realistic", "iso": "800-1600 (natural low light grain)" }, "scene": { "location": "Luxury bedroom interior", "environment": [ "high thread count white or cream bedding", "fluffy down pillows", "soft warm ambient light from background", "hint of a silk headboard" ], "time": "Late night / Bedtime", "atmosphere": "intimate, relaxing, soft luxury" }, "lighting": { "type": "Phone screen softbox effect", "key_light": "Soft cool light from phone screen illuminating the face center", "fill_light": "Warm, dim bedside lamp in background creating depth", "shadows": "Gentle contouring shadows under cheekbones and chin", "highlights": "Dewy highlights on the nose bridge, cheekbones, and forehead (skincare glow)" }, "camera_perspective": { "pov": "Selfie (arm extended)", "angle": "High angle, slightly tilted head (flattering portrait angle)", "framing": "Close-up on face and upper chest", "focus": "Sharp focus on eyes and lips, slight blur on ears and background" }, "subject": { "demographics": { "gender": "female", "age": "32 years old", "ethnicity": "Hispanic / Latina", "look": "High-fashion model off-duty" }, "face": { "structure": "Symmetrical model features, high sculpted cheekbones, defined jawline, elegant nose", "skin_texture": "Flawless but realistic texture, 'glass skin' effect (well-hydrated), visible pores but no blemishes, radiant natural glow (no foundation)", "lips": "Naturally large, full and plush lips, soft mauve/rosy natural pigment, hydrated texture", "eyes": "Large, expressive dark eyes, long natural dark lashes (no mascara clumps, just length), looking into camera lens", "brows": "Naturally thick, well-groomed, brushed up" }, "hair": { "color": "Dark chocolate brown", "style": "Loose, voluminous waves falling on the pillow", "texture": "Silky, healthy shine" }, "expression": "Soft, confident, alluring but sleepy, slight relaxing smile" }, "outfit": { "headwear": { "item": "Luxury silk sleep mask", "position": "Pushed up onto the forehead/hair", "color": "Champagne gold or blush pink", "texture": "Satin sheen" }, "top": { "type": "Silk or satin pajama camisole", "color": "Matching champagne or soft white", "details": "Delicate lace trim at neckline, thin straps, fabric draping naturally over collarbones" } }, "details": { "realism_focus": [ "Moisturizer sheen on skin (skincare routine look)", "Realistic lip texture (creases, hydration)", "Reflection of phone screen in the pupils", "Natural fabric folds of the silk pajamas and bedding", "Avoid plastic smoothing - preserve skin grain" ], "negative_prompt": [ "heavy makeup", "foundation", "cakey skin", "plastic skin", "airbrushed", "acne", "blemishes" ] } }
-```
-
-## Playful Mirror Selfie in a Bedroom (Duplicate)
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject": {
-      "age": 19,
-      "gender": "female",
-      "facial_features": {
-        "skin_tone": "fair, youthful, flawless",
-        "lips": "pink, plump, tongue sticking out playfully",
-        "eyes": "dark brown, one eye winking, the other open",
-        "cheeks": "rosy, youthful",
-        "nose": "defined, straight"
-      },
-      "hair": "long, light brown, styled with pink bows and white over-ear headphones",
-      "expression": "playful wink and tongue out"
-    },
-    "attire": {
-      "top": "pink ribbed tank top",
-      "bottom": "white pleated mini skirt with white waistband"
-    },
-    "pose": "sitting on grey carpet, legs bent, leaning back slightly, holding an iPhone with a clear case to take a mirror selfie",
-    "environment": {
-      "location": "bedroom",
-      "bed": "large white bed with textured white duvet and pillows",
-      "furniture": "white side table next to bed, white doors, one closed, one open showing bathroom",
-      "walls": "light grey",
-      "flooring": "grey patterned carpet",
-      "objects": "lamp on side table, small items on bathroom counter"
-    },
-    "lighting": "soft, natural daylight from a window",
-    "aspect_ratio": "4:5"
-  }
-}
-```
-
-## Playful Mirror Selfie in a Bedroom
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject": {
-      "age": 19,
-      "gender": "female",
-      "facial_features": {
-        "skin_tone": "fair, youthful, flawless",
-        "lips": "pink, plump, tongue sticking out playfully",
-        "eyes": "dark brown, one eye winking, the other open",
-        "cheeks": "rosy, youthful",
-        "nose": "defined, straight"
-      },
-      "hair": "long, light brown, styled with pink bows and white over-ear headphones",
-      "expression": "playful wink and tongue out"
-    },
-    "attire": {
-      "top": "pink ribbed tank top",
-      "bottom": "white pleated mini skirt with white waistband"
-    },
-    "pose": "sitting on grey carpet, legs bent, leaning back slightly, holding an iPhone with a clear case to take a mirror selfie",
-    "environment": {
-      "location": "bedroom",
-      "bed": "large white bed with textured white duvet and pillows",
-      "furniture": "white side table next to bed, white doors, one closed, one open showing bathroom",
-      "walls": "light grey",
-      "flooring": "grey patterned carpet",
-      "objects": "lamp on side table, small items on bathroom counter"
-    },
-    "lighting": "soft, natural daylight from a window",
-    "aspect_ratio": "4:5"
-  }
-}
-```
-
-## Ana de Armas Playful Portrait in Modern Living Room
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image": {
-    "general": {
-      "style": "photorealistic",
-      "mood": "candid, playful",
-      "lighting": {
-        "type": "natural",
-        "intensity": "harsh",
-        "effect": {
-          "high_contrast": true,
-          "highlights": {
-            "intensity": "strong",
-            "focus": "on the subject and couch"
-          },
-          "shadows": {
-            "intensity": "deep",
-            "focus": "on the subject, couch"
-          }
-        }
-      },
-      "image_ratio": "3:4"
-    },
-    "scene": {
-      "location": {
-        "type": "indoor",
-        "style": "modern living room",
-        "elements": {
-          "sofa": {
-            "type": "plush",
-            "color": "white",
-            "texture": "soft, luxurious"
-          },
-          "lighting_source": {
-            "type": "sunlight",
-            "direction": "streaming from a large window",
-            "effect": "bright and direct"
-          },
-          "room_features": [
-            "minimalistic decor",
-            "large windows",
-            "open space with natural light"
-          ]
-        }
-      }
-    },
-    "subject": {
-      "identity": {
-        "name": "{argument name="celebrity name" default="Ana de Armas"}",
-        "age_range": "mid-20s to early 30s",
-        "characteristics": [
-          "Latin descent",
-          "light skin",
-          "youthful appearance"
-        ]
-      },
-      "physical_appearance": {
-        "hair": {
-          "color": "brown",
-          "texture": "wavy",
-          "length": "long",
-          "style": "high pigtails",
-          "details": "loose strands around the face"
-        },
-        "eyes": {
-          "expression": "playful",
-          "focus": "winking at the camera"
-        },
-        "facial_expression": {
-          "emotion": "playful",
-          "details": "slight smile with a wink"
-        },
-        "body_type": {
-          "build": "slender",
-          "focus": "natural curves"
-        }
-      },
-      "outfit": {
-        "top": {
-          "type": "corset-style",
-          "color": "black",
-          "details": "fitted design accentuating the figure"
-        },
-        "bottom": {
-          "type": "mini dress",
-          "fit": "tight",
-          "material": "stretch fabric"
-        },
-        "style": "elegant yet casual"
-      },
-      "pose": {
-        "body_position": "seated",
-        "position_details": {
-          "sitting": "on a white plush sofa",
-          "legs": "crossed at the knees",
-          "arm_position": "one arm resting on the sofa, the other holding a strand of hair"
-        },
-        "facial_focus": "winking and playful expression",
-        "gesture": "subtle motion, holding hair with one hand, the other hand resting casually on the sofa"
-      }
-    },
-    "visual_effects": {
-      "lighting_effects": {
-        "shadows": {
-          "depth": "deep",
-          "focus": "on the figure and sofa, creating a dramatic effect"
-      }
-```
-
-## Detailed Fitness Mirror Selfie Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-"subject": {
-"demographics": "Young female adult, appearing to be in her 20s, with a fit, athletic physique and light tanned skin tone.",
-"hair": "Long, wavy, dirty blonde hair with lighter highlights (balayage), parting in the middle and cascading down her back, extending below the shoulder blades.",
-"attire": {
-"upper_body": "{argument name="top color" default="White"}, long-sleeved compression crop top, tight-fitting, showing fabric tension across the arms and torso.",
-"lower_body": "{argument name="legging color" default="Burgundy or deep maroon"} high-waisted seamless leggings, form-fitting, emphasizing the gluteal curve and leg musculature.",
-"accessories": "White Apple AirPods in ears, holding a smartphone with a light-colored case."
-},
-"anatomy": "Curvy and athletic build. Prominent gluteal projection visible in profile. Slim waist. Bust profile shows natural volume and projection consistent with the side-view perspective. Posture is upright with an anterior pelvic tilt emphasizing the lower back curve."
-},
-"pose": {
-"type": "Standing mirror selfie, side profile orientation.",
-"details": "Body is turned sideways to the mirror (facing the viewer's right). Torso is slightly twisted towards the mirror. The right arm is raised, elbow bent, holding a smartphone in front of the chest/face area to take the photo. The left arm hangs naturally by the side. The head is turned slightly to look at the phone screen. Legs are straight, feet planted on the floor.",
-"angle": "Eye-level relative to the standing subject, capturing a full-body profile reflection."
-},
-"environment": {
-"setting": "Spacious gym or dance studio.",
-"flooring": "Polished hardwood or laminate flooring with visible wood grain and linear planks running diagonally in perspective.",
-"walls": "Matte black walls. A large wall-to-wall mirror covers the left side of the room, reflecting the gym equipment and the other side of the room.",
-"ceiling": "High ceiling with exposed dark wooden beams and industrial linear LED lighting fixtures.",
-"background_elements": "Stacks of gray aerobic steppers against the back wall. Dumbbell racks visible in the mirror reflection on the left. A window letting in daylight is visible on the far right side."
-},
-"camera": {
-"type": "Smartphone mirror selfie.",
-"perspective": "Reflected view. The camera is the phone seen in the mirror.",
-"focal_length": "24mm to 26mm equivalent (standard smartphone wide lens).",
-"framing": "Medium-full shot, cropping just below the knees, capturing the subject centrally with ample background context.",
-"depth_of_field": "Deep depth of field, keeping both the subject and the background gym environment in relatively sharp focus."
-},
-"lighting": {
-"sources": "Mixed lighting. Overhead industrial LED tube lights providing cool, diffuse top-down illumination. Natural daylight entering from a window on the right side, creating a rim light effect on the hair and shoulders.",
-"quality": "Soft and diffuse, typical of indoor gym environments. Re
-```
-
-## Ultra-Photorealistic iPhone Vertical Portrait in Hotel Suite
-
-> Fotogerçekçi portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_prompt": {
-    "meta": {
-      "aspect_ratio": "9:16 vertical",
-      "camera": "iPhone 15 Pro Max (rear camera)",
-      "lens_feel": "24mm wide, slight wide-angle realism without face distortion",
-      "quality": "ultra-photorealistic, looks like a real iPhone camera roll photo",
-      "texture_rules": [
-        "natural skin texture (no plastic smoothing)",
-        "subtle smartphone noise/grain in shadows",
-        "tiny handheld imperfections (micro-tilt, not perfectly centered)"
-      ]
-    },
-    "scene": {
-      "location": "modern hotel-suite / upscale apartment living room",
-      "key_background_elements": [
-        "large floor-to-ceiling dark charcoal curtains on the left side",
-        "warm textured plaster wall on the right side (brown/tan, slightly mottled)",
-        "soft warm light gradient on the wall (like a hidden lamp or sconce spill)",
-        "neutral-toned interior, quiet late-night vibe"
-      ],
-      "foreground": [
-        "large beige fabric sectional sofa with visible woven texture",
-        "seat cushions slightly creased from weight (real compression, not perfect)",
-        "bottom-right corner hint of a speckled stone/marble tabletop edge (out of focus)"
-      ],
-      "extra_realism_details": [
-        "a few personal items/bags faintly visible in the back-right area (messy-but-real, not staged)",
-        "dim room depth, corners fall into shadow naturally"
-      ]
-    },
-    "lighting": {
-      "type": "warm indoor ambient lighting",
-      "sources": [
-        "soft warm lamp spill from camera-right creating a golden cast on skin and wall",
-        "darker fill from the curtain side (camera-left) for contrast"
-      ],
-      "look": [
-        "gentle highlights on shoulders, chest, thighs",
-        "soft but noticeable shadows under legs and along couch seams",
-        "overall warm tungsten color temperature"
-      ]
-    },
-    "subject": {
-      "person": "one adult woman",
-      "ethnicity": "fair-skinned European look",
-      "skin": {
-        "tone": "light warm-fair beige with a golden indoor cast",
-        "finish": "natural, slight sheen on shoulders and legs, visible pores/real texture"
-      },
-      "face": {
-        "structure": "soft pretty features, small nose, full lips, delicate jawline",
-        "expression": "calm, slightly dreamy/relaxed, eyes looking down to her right (not at camera)",
-        "makeup": "minimal glam: even skin, subtle blush, natural brows, soft lip tint (not bold)"
-      },
-      "hair": {
-        "color": "light blonde",
-        "length": "shoulder-length to slightly longer",
-        "style": "straight with a loose natural fall, center/soft-middle part, a few face-framing strands"
-      },
-      "body": {
-        "type": "slim-curvy hourglass (fit waist, rounded hips, very full bust but still natural)",
-        "waist": "tight and visibly cinched from seated twist and posture",
-        "le
-```
-
-## Playful Kawaii Mirror Selfie Prompt
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject": {
-      "demographics": {
-        "gender": "female",
-        "age_group": "young adult",
-        "skin_tone": "fair"
-      },
-      "hair": {
-        "color": "blonde",
-        "length": "long",
-        "style": "straight/wavy",
-        "accessory": "white fluffy cat ears headband"
-      },
-      "face": {
-        "expression": {
-          "mood": "playful",
-          "mouth": "tongue sticking out, slight smile",
-          "gaze": "looking up and to the left"
-        },
-        "makeup": {
-          "eyes": "light makeup with winged liner",
-          "lips": "pink color",
-          "cheeks": "rosy",
-          "features": "defined nose"
-        }
-      },
-      "wardrobe": {
-        "upper_body": {
-          "item": "corset",
-          "material": "brocade",
-          "color": "{argument name="corset color" default="pink"}",
-          "details": ["front lacing", "trim"]
-        },
-        "lower_body": {
-          "item": "mini skirt",
-          "pattern": "gingham",
-          "color": "pink",
-          "details": ["ruffled layers", "white lace trim"]
-        },
-        "leg_wear": {
-          "item": "thigh-high socks",
-          "color": "white",
-          "details": "pink stripes at the top"
-        },
-        "accessories": {
-          "neck": "pink collar choker with small silver bell",
-          "ears": "small stud earrings",
-          "wrist": "delicate gold bracelet"
-        }
-      },
-      "pose": {
-        "action": "taking mirror selfie",
-        "hand_position": "holding phone in right hand",
-        "posture": "standing"
-      }
-    },
-    "scene": {
-      "environment": {
-        "location": "modern apartment interior",
-        "flooring": "grey wood plank",
-        "walls": "grey tiled section"
-      },
-      "lighting": {
-        "source": "natural daylight",
-        "direction": "from floor-to-ceiling windows",
-        "quality": "bright"
-      },
-      "background_elements": {
-        "windows": "large floor-to-ceiling, showing bright daytime cityscape and sky",
-        "furniture": {
-          "left": "large brown teddy bear leaning against wall",
-          "right": [
-            "white upholstered armchair",
-            "wooden side table",
-            "clear glass vase on shelf"
-          ]
-        }
-      },
-      "foreground_elements": {
-        "props": "green artificial ivy plant hanging",
-        "overlays": {
-          "text_content": "{argument name="overlay text" default="HIII"}",
-          "text_color": "white",
-          "position": "overlaying background near the chair"
-        }
-      }
-    },
-    "technical_specifications": {
-      "medium": "photography",
-      "sub_genre": "mirror selfie",
-      "device_prop": "white iPhone",
-      "composition": "reflection showing subject and room context",
-      "aspect_ratio": "2:3"
-    }
-  }
-}
-```
-
-## Kawaii E-Girl Mirror Selfie Prompt
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_description": {
-    "subject": {
-      "type": "woman",
-      "hair": "long, straight, platinum blonde",
-      "features": "light skin tone, soft makeup, finger resting on lip",
-      "tattoos": "small text tattoo on chest, '{argument name="wrist tattoo" default="XXX"}' tattoo on wrist"
-    },
-    "outfit": {
-      "top": "{argument name="top garment" default="white satin corset"} with pink cartoon/anime print (My Melody style), lace trim, ribbon tie front",
-      "bottom": "black pleated mini skirt, raw hem",
-      "accessories": "black lace-top thigh-high stockings, fishnet tights",
-      "phone_case": "graphic black and white anime style illustration"
-    },
-    "pose": {
-      "type": "mirror selfie",
-      "stance": "standing, one hip popped",
-      "hand_position": "holding phone with right hand, left hand touching lip"
-    },
-    "environment": {
-      "location": "indoor hallway or bedroom",
-      "background": "white walls, grey tiled floor, framed posters on wall",
-      "lighting": "warm golden hour sunlight, soft shadows",
-      "decor": "minimalist, potted plant in background"
-    },
-    "style": {
-      "aesthetic": "e-girl, soft grunge, coquette, trendy",
-      "camera_angle": "eye level, reflection",
-      "quality": "high definition, photorealistic, vivid colors"
-    }
-  }
-}
-```
-
-## Sydney Sweeney Vintage Film Portrait Prompt
-
-> Sinematik, retro portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded reference image as the absolute identity anchor. Preserve the subject’s facial features, facial proportions, bone structure, eyes, nose, lips, skin tone, hairline, hair texture, body shape, and overall likeness with maximum fidelity. Do not beautify, idealize, or alter the person in any way. A cinematic, vintage-style outdoor portrait of the same person. For each generation, vary the subject’s pose naturally (e.g., slight body angle changes, subtle lean, head tilt, arm positioning) while keeping the same prop: a bright {argument name="prop color" default="red"} lollipop held near the lips or face. Maintain a calm, confident expression. The subject wears a white strapless bandeau top and high-waisted light-blue distressed denim shorts. Lighting is soft, warm, and natural during golden hour. The image has a strong analog film aesthetic with heavy grain, dust, scratches, subtle fading, and a warm brown-orange color cast, resembling an old 35mm photograph. Background is softly blurred with shallow depth of field. Framing remains cinematic and consistent.",
-  "identity_preservation": {
-    "face_likeness": "maximum",
-    "body_proportions": "exact_match",
-    "hair": "match_reference"
-  },
-  "pose_variation": {
-    "enabled": true,
-    "mode": "random_per_generation",
-    "constraints": [
-      "natural human poses only",
-      "no extreme or distorted angles",
-      "no change to body shape or identity"
-    ]
-  },
-  "prop": {
-    "name": "{argument name="prop name" default="red lollipop"}",
-    "consistency": "same_prop_every_generation"
-  },
-  "style_keywords": [
-    "vintage film photography",
-    "analog grain",
-    "cinematic portrait",
-    "retro aesthetic",
-    "natural light",
-    "shallow depth of field",
-    "realistic skin texture"
-  ],
-  "camera_settings": {
-    "lens": "35mm",
-    "aperture": "f/1.8",
-    "iso": 800,
-    "film_grain": "heavy",
-    "vignette": "light"
-  },
-  "negative_prompt": [
-    "face change",
-    "different person",
-    "altered identity",
-    "idealized beauty",
-    "smooth plastic skin",
-    "CGI",
-    "illustration",
-    "digital HDR look",
-    "modern studio lighting",
-    "missing prop",
-    "changed prop"
-  ],
-  "generation_settings": {
-    "image_weight": "1.5–2.0",
-    "face_consistency": "max",
-    "denoising_strength": "0.2–0.35",
-    "cfg_scale": "low_to_medium",
-    "aspect_ratio": "16:9"
-  }
-}
-```
-
-## Selfie in Salon with Cropped Soccer Jersey Prompt
-
-> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "type": "woman",
-    "ethnicity": "western",
-    "
-    "hair": {
-      "color": "blonde",
-      "length": "long",
-      "style": "loose"
-    },
-    "skin": "fair",
-    "facial_features": "same as reference image",
-    "makeup": {
-      "style": "dramatic",
-      "details": {
-        "golden_glitter_dots": "cheekbones",
-        "winged_eyeliner": "sharp",
-        "lips": "full, glossy dark red"
-      }
-    },
-    "expression": "seductive"
-  },
-  "pose": {
-    "action": "taking a selfie",
-    "camera": "Canon, right hand",
-    "left_hand": "touching hair",
-    "body_position": "dynamic"
-  },
-  "clothing": {
-    "top": {
-      "type": "cropped soccer jersey",
-      "color": "{argument name="jersey color" default="pink"}",
-      "stripes": "green and red",
-      "logo": "Moroccan national team",
-      "sponsor": "PUMA",
-      "custom_text": "AMUQ",
-      "fit": "extremely low-cropped, showing underboob"
-    },
-    "necklace": "heart-shaped pendant",
-    "bracelets": "gold",
-    "jeans": {
-      "style": "high-waisted skinny",
-      "color": "light blue",
-      "details": "ripped",
-      "fit": "tight, hugging massive curvy hips and thick thighs"
-    },
-    "tattoos": "small tattoo on arm"
-  },
-  "environment": {
-    "location": "modern luxury hair salon",
-    "background": "black leather salon chairs",
-    "lighting": {
-      "type": "bright ring light and professional studio lighting",
-      "effects": "strong rim light, lens flare",
-      "mood": "dark dramatic, cinematic"
-    }
-  },
-  "output": {
-    "style": "hyper-realistic, photorealistic",
-    "resolution": "8k",
-    "skin_texture": "high detail"
-  }
-}
-```
-
-## Photorealistic Gym Mirror Selfie Prompt
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "A confident young woman taking a mirror selfie in a luxurious modern gym, full-body shot, athletic curvy hourglass figure with a very defined waist and prominent rounded glutes, standing in a side-angle pose to highlight curves. Long high ponytail, natural-looking makeup with glossy lips. Wearing an oversized loose {argument name="top color" default="white"} cropped sweatshirt and tight black high-waisted seamless biker shorts. Pink over-ear wireless headphones (Sony or AirPods Max style). Holding an iPhone while taking the selfie. Bright, spacious, high-end gym interior with large mirrors, abundant natural light, cardio machines and weight equipment in the background. Clean aesthetic, photorealistic, sharp details, 8k resolution, professional smartphone selfie photography, natural skin texture, soft cinematic lighting.",
-  "negative_prompt": "blurry, low resolution, overprocessed skin, unrealistic body proportions, extra limbs, distorted hands, distorted face, harsh flash, cluttered background, text, watermark, logo",
-  "style": "photorealistic",
-  "camera": {
-    "type": "smartphone",
-    "perspective": "mirror selfie",
-    "shot": "full body",
-    "angle": "side angle"
-  },
-  "lighting": "soft cinematic natural light",
-  "environment": "luxury modern gym",
-  "quality": {
-    "resolution": "8k",
-    "detail": "high",
-    "sharpness": "high"
-  }
-}
-```
-
-## Nightlife Selfie Flash Editorial Portrait
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "generation_request": {
-    "meta_data": {
-      "tool": "NanoBanana Pro",
-      "task_type": "photoreal_selfie_flash_nightlife_editorial",
-      "version": "v1.0_PEARL_HEADCHAIN_SELFIE_FLASH_NO_AI_LOOK_NO_TEXT",
-      "priority": "highest"
-    },
-
-    "references": {
-      "reference_image_1": {
-        "source": "UPLOAD_REFERENCE_IMAGE (OPTIONAL)",
-        "purpose": "FACE_IDENTITY_AND_GLAM_STYLE_LOCK",
-        "strict_lock": true,
-        "face_similarity_priority": "MAX",
-        "no_identity_blending": true,
-        "no_beautify": true,
-        "no_age_shift": true,
-        "preserve_skin_texture": true,
-        "preserve_facial_proportions": true,
-        "preserve_expression": true
-      }
-    },
-
-    "output_settings": {
-      "aspect_ratio": "4:5",
-      "orientation": "portrait",
-      "resolution_target": "ultra_high_res",
-      "render_style": "flash_candid_editorial",
-      "sharpness": "flash_crisp_face_soft_background",
-      "film_grain": "subtle_35mm",
-      "color_grade": "warm_night_flash_neutral_skin",
-      "dynamic_range": "natural_not_hdr",
-      "skin_rendering": "real_texture_editorial_finish"
-    },
-
-    "creative_prompt": {
-      "scene_summary": "Ultra-photorealistic close-up selfie portrait at night with direct phone flash. A glamorous young woman with long straight jet-black hair looks into the camera with a confident, slightly pouty expression. She wears an intricate pearl-and-crystal head chain (net pattern) draped over the hairline with small dangling drops, plus long pearl drop earrings. Outfit is an elegant ivory shimmer halter dress with modest coverage and realistic fabric folds. The overall look is luxury nightlife, candid but editorial, with clean skin texture and perfect facial structure.",
-
-      "environment": {
-        "location": "dim indoor-outdoor lounge / villa entrance at night",
-        "background": "dark wood beams, soft ambient practical lights, shallow depth of field, bokeh highlights",
-        "lighting": "dominant direct phone flash as key, minimal ambient fill, realistic specular highlights on pearls"
-      },
-
-      "subject": {
-        "appearance": {
-          "hair": "long straight black hair, glossy but natural, visible strands, no waxy look",
-          "makeup": "soft glam, sharp eyeliner, defined brows, subtle blush, glossy nude lips, realistic pores",
-          "skin": "real skin texture, no smoothing, no plastic finish"
-        },
-        "accessories": {
-          "headpiece": "pearl-and-crystal lattice head chain, symmetrical net pattern across the top of the head, small dangling pearl drops at the forehead and sides, realistic sparkle",
-          "earrings": "long pearl drop earrings, elegant, realistic reflections"
-        },
-        "wardrobe": {
-          "dress": "ivory shimmer halter dress, elegant neckline, modest coverage, realistic drape and micro-glitter"
-        },
-        "pose": "selfie angle, arms extended toward camera, shoulders relax"
-      }
-    }
-  }
-}
-```
-
-## Hyper-Realistic Gym Mirror Selfie Prompt (iPhone 17 Pro Simulation)
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-(Vertical 9:16 smartphone aspect ratio). A raw, high-contrast [Gym Interior Mirror Capture] taken with an iPhone 17 Pro using the 0.5x ultra-wide-angle lens. NO ARTIFICIAL BOKEH. Every focal plane remains SHARP and in focus, from the subject's skin to the distant gym equipment.
-Subject & Identity Locking:
-•Identity: Strictly preserve the exact heart-shaped facial structure and unique features of the woman in Image 1 (Selfie).
-•Bio-Fidelity: Render high-fidelity "TrueLens" biological physics: visible micro-pores, a natural "satin-finish" night hydration glow, and fine vellus hair catching the overhead light ONLY along the jawline.
-•Silhouette Calibration (MAXIMUM UFF-FACTOR): Prioritize a dominant structural upper-torso volume and substantial, thick-toned anatomical depth in the lower extremities. Focus on an aggressive architectural tapering at the midsection to maximize the S-curve geometry.
-Outfit & Textural Interaction:
-•Clothing: A high-density, matte-black technical textile tee and matching high-tension minimalist athletic shorts.
-•Tension: The technical fabric exhibits extreme mechanical tension and a vacuum-tight fit, creating realistic textural expansion and "tension lines" where the material contours to her fit silhouette.
-•Matter Physics: White high-density cotton crew socks showing realistic textural contact and weight distribution against the tiled floor.
-Pose & Composition:
-•Pose: A 3/4 side-profile mirror selfie. She is standing with an axial rotation of the torso toward the mirror, arching her spine and popping her hip to highlight the symmetrical 3D volume of her physique.
-•Action: Her RIGHT HAND holds a smartphone with a decorative casing, capturing the full-body "fit-check" reflection.
-•UI Overlay: A white digital clock timestamp in the top-left corner reads "8:33 PM" in a simple sans-serif font.
-Environment & Social Realism:
-•Lighting: Direct, harsh overhead industrial lighting creating high-contrast specular highlights and deep, defining shadows that amplify her 3D form.
-•Background (SHARP): A detailed commercial gym interior. A vibrant neon-green structural pillar, a white tiled floor with visible grout lines, and dark athletic benches are all perfectly IN FOCUS. No artificial blur.
-Quality: Raw unedited social-media dump aesthetic, high dynamic range, visible digital grain in the deep shadows (ISO 1600 style), 8k resolution. Everything is sharp, detailed, and physically real.
-```
-
-## Avatar Girl Studio Portrait Transformation Prompt
-
-> Fotogerçekçi, minimal profil görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "JOB_TYPE": "image_generation",
-  "LANGUAGE": "en",
-  "REFERENCE_IMAGES": {
-    "REF_1_SUBJECT_IDENTITY": "Use the FIRST reference image as the ONLY source for the woman's identity (face, skin texture, freckles, eye area, nose, lips, jawline, proportions). Keep her identity unchanged.",
-    "REF_2_OPTIONAL": "If a second reference is used, it is ONLY for mood/lighting. Do not change identity."
-  },
-  "LOCKS": {
-    "IDENTITY_LOCK": "The woman’s identity MUST match REF_1 exactly. Do not change age, ethnicity, facial structure, freckles pattern, eye shape, nose, lips, or skin texture.",
-    "STUDIO_LOCK": "Must look like a professional studio portrait with a pure white seamless background.",
-    "FRAMING_LOCK": "Waist-up portrait. Head fully visible. Centered composition."
-  },
-  "SCENE": {
-    "SETTING": "professional photo studio",
-    "BACKGROUND": "pure white seamless backdrop, clean and shadow-minimized",
-    "LIGHTING": "softbox key light + gentle fill, high-key studio lighting, even exposure, soft shadows",
-    "CAMERA": {
-      "SHOT_TYPE": "waist-up portrait",
-      "ANGLE": "eye-level",
-      "LENS_LOOK": "portrait lens look, natural perspective, sharp focus on eyes",
-      "QUALITY": "ultra high resolution, crisp details, natural skin texture"
-    }
-  },
-  "SUBJECT": {
-    "POSE": "neutral relaxed posture, shoulders natural, head slightly tilted if needed, calm confident expression",
-    "GAZE": "looking into the camera",
-    "CLOTHING": "simple minimal top (neutral tone), no logos, studio-appropriate"
-  },
-  "TRANSFORMATIONS": {
-    "AVATAR_EARS": {
-      "DESCRIPTION": "Replace human ears with elegant fantasy avatar ears: elongated, slightly pointed, smooth organic shape, natural attachment to the head, realistic skin blending and shading, symmetrical, proportional to the face."
-    },
-    "HAIR": {
-      "COLOR": "{argument name="hair color" default="near-white silver gray (very light), cool-toned"}",
-      "STYLE": "neatly done rasta braids (dreadlock braids), thin-to-medium thickness, clean scalp parting lines, tidy edges, professional braiding, consistent braid length, natural fall around head and shoulders",
-      "DETAILS": "high strand definition, no frizz, realistic fiber texture"
-    }
-  },
-  "RENDERING_STYLE": {
-    "LOOK": "photorealistic studio portrait with subtle fantasy features",
-    "SKIN": "keep natural pores and freckles, no plastic skin, no over-smoothing",
-    "COLOR_GRADING": "clean neutral, high-key studio tones"
-  },
-  "NEGATIVE_PROMPT": [
-    "different person",
-    "face changed",
-    "extra ears",
-    "deformed ears",
-    "asymmetrical ears",
-    "blurry",
-    "low resolution",
-    "cartoon",
-    "anime",
-    "over-smooth skin",
-    "heavy makeup",
-    "harsh shadows",
-    "colored background",
-    "busy background",
-    "text",
-    "watermark",
-    "logo",
-    "cropped head",
-    "out of frame"
-  ],
-  "OUTPUT": {
-    "ASPECT_RATIO": "1:1",
-    "STYLE_STRENGTH": "medium",
-    "REA
-```
-
-## iPhone 15 Pro Candid Beach Selfie Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-    "format": {
-      "type": "editorial",
-      "intent": "candid/selfie/accidental",
-      "aspect_ratio": "9:16",
-      "resolution": "4K"
-    },
-    "camera_system": {
-      "body": "iPhone 15 Pro",
-      "lens": "Main Camera",
-      "focal_length": "24mm",
-      "associative_traits": "computational photography, deep depth of field, sharp digital readout, auto-exposure"
-    },
-    "subject": {
-      "identity": "young woman with specific porcelain doll features",
-      "physical_details": "flawless pale skin, large round icy blue eyes with defined lashes, small defined nose, pouty neutral mouth, platinum blonde hair in two tight braids, vibrant blue manicured nails",
-      "clothing": "light blue form-fitting top with a very deep, wide plunging V-neckline revealing significant cleavage",
-      "action": "high-angle selfie POV, shielding eyes with one hand against bright coastal light, looking up at camera",
-      "expression": "neutral, wide-eyed, deadpan, vacant doll-like stare"
-    },
-    "lighting": {
-      "source": "bright natural coastal daylight + sand bounce",
-      "direction": "overhead and omnidirectional fill",
-      "quality": "soft, diffused but very bright",
-      "color_temp": "neutral daylight (5500K)",
-      "fill": "maximum fill from bright white sand reflection",
-      "distribution": "even illumination, few shadows, flattering on skin texture",
-      "intent": "bright beach day"
-    },
-    "environment": {
-      "setting": "sandy beach during the day",
-      "hero_materials": [
-        {
-          "material": "sand",
-          "micro_detail": "fine white grains, highly reflective"
-        },
-        {
-          "material": "fabric",
-          "micro_detail": "light blue swimwear/stretch cotton blend"
-        },
-        {
-          "material": "skin",
-          "micro_detail": "smooth, poreless, porcelain texture, slightly dewy from heat"
-        }
-      ],
-      "objects": "ocean horizon line blurred in far background, expansive sand",
-      "state": "bright, sunny, coastal"
-    },
-    "technical_finish": {
-      "film_stock": "Digital Source",
-      "exposure": "brightly exposed (high key)",
-      "grain": "none/digital noise",
-      "tone_curve": "linear neutral",
-      "color_science": "pastel palette (light blues, white sand, pale skin), natural daylight colors"
-    },
-    "constraints": {
-      "avoid": [
-        "snow",
-        "winter clothes",
-        "red nails",
-        "black top",
-        "modest neckline",
-        "heavy shadows"
-      ],
-      "must_include": [
-        "blue nails",
-        "light blue top",
-        "deep cleavage",
-        "beach background",
-        "porcelain doll features"
-      ]
-    }
-  }
-```
-
-## Selfie to Professional LinkedIn Headshot Conversion
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Turn this selfie into a professional LinkedIn headshot of a man. Background: softly blurred office with big windows. Style: clean, realistic, subtle retouching, no heavy filters. Lighting: soft daylight from the front. Constraints: keep facial features and hairstyle accurate, no text.
-```
-
-## Image-to-Image Winter Alpine Portrait
-
-> Fotogerçekçi portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "type": "image_to_image",
-  "model": "stable-diffusion-xl",
-  "prompt": "Use the uploaded image as the main reference and keep the same person, face structure, skin tone, and identity. Create an ultra-realistic outdoor winter portrait on a wooden balcony in snowy alpine mountains. The person is leaning slightly forward toward the camera with a playful kiss-pout expression. Platinum blonde hair styled into two long braided pigtails. Wearing a fitted black long-sleeve top and black pants. Stylish black rectangular sunglasses. Natural fair skin texture with realistic pores and highlights. Background includes snow-covered mountains, pine trees, wooden cabins, and a clear blue winter sky. Fresh snow visible on the balcony railing. A white coffee cup placed casually on the wooden railing. Bright natural winter daylight, crisp sunlight, realistic shadows. Shot with a wide-angle lens, travel lifestyle photography, Instagram aesthetic, ultra-detailed, hyper-realistic, professional photo.",
-  "negative_prompt": "blurry, low quality, distorted face, wrong identity, extra fingers, extra limbs, bad anatomy, cartoon, anime, CGI, plastic skin, overexposed snow, watermark, logo, text",
-  "settings": {
-    "denoise_strength": 0.5,
-    "cfg_scale": 7,
-    "steps": 30,
-    "sampler": "DPM++ 2M Karras",
-    "aspect_ratio": "3:4",
-    "seed": -1
-  }
-}
-```
-
-## E-Girl Mirror Selfie in Golden Hour Lighting
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_description": {
-    "subject": {
-      "type": "woman",
-      "hair": "long, straight, platinum blonde",
-      "features": "light skin tone, soft makeup, finger resting on lip",
-      "tattoos": "small text tattoo on chest, 'XXX' tattoo on wrist"
-    },
-    "outfit": {
-      "top": "white satin corset with pink cartoon/anime print ({argument name="cartoon character" default="My Melody"} style), lace trim, ribbon tie front",
-      "bottom": "black pleated mini skirt, raw hem",
-      "accessories": "black lace-top thigh-high stockings, fishnet tights",
-      "phone_case": "graphic black and white anime style illustration"
-    },
-    "pose": {
-      "type": "mirror selfie",
-      "stance": "standing, one hip popped",
-      "hand_position": "holding phone with right hand, left hand touching lip"
-    },
-    "environment": {
-      "location": "indoor hallway or bedroom",
-      "background": "white walls, grey tiled floor, framed posters on wall",
-      "lighting": "warm golden hour sunlight, soft shadows",
-      "decor": "minimalist, potted plant in background"
-    },
-    "style": {
-      "aesthetic": "e-girl, soft grunge, coquette, trendy",
-      "camera_angle": "eye level, reflection",
-      "quality": "high definition, photorealistic, vivid colors"
-    }
-  }
-}
-```
-
-## Self-Portrait Generation Prompt (Placeholder)
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Generate a photorealistic portrait of the uploaded subject in the style of a {argument name="style" default="cinematic fashion editorial"} with {argument name="lighting" default="dramatic studio lighting"} and a {argument name="background" default="minimalist dark background"}.
-```
-
-## E-Girl Mirror Selfie in Golden Hour Lighting (Duplicate)
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_description": {
-    "subject": {
-      "type": "woman",
-      "hair": "long, straight, platinum blonde",
-      "features": "light skin tone, soft makeup, finger resting on lip",
-      "tattoos": "small text tattoo on chest, 'XXX' tattoo on wrist"
-    },
-    "outfit": {
-      "top": "white satin corset with pink cartoon/anime print ({argument name="cartoon character" default="My Melody"} style), lace trim, ribbon tie front",
-      "bottom": "black pleated mini skirt, raw hem",
-      "accessories": "black lace-top thigh-high stockings, fishnet tights",
-      "phone_case": "graphic black and white anime style illustration"
-    },
-    "pose": {
-      "type": "mirror selfie",
-      "stance": "standing, one hip popped",
-      "hand_position": "holding phone with right hand, left hand touching lip"
-    },
-    "environment": {
-      "location": "indoor hallway or bedroom",
-      "background": "white walls, grey tiled floor, framed posters on wall",
-      "lighting": "warm golden hour sunlight, soft shadows",
-      "decor": "minimalist, potted plant in background"
-    },
-    "style": {
-      "aesthetic": "e-girl, soft grunge, coquette, trendy",
-      "camera_angle": "eye level, reflection",
-      "quality": "high definition, photorealistic, vivid colors"
-    }
-  }
-}
-```
-
-## Low-Light Phone Selfie with Screen Glow
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Vertical, realistic low-light phone selfie in a dim bedroom at night. Same face as reference (no changes). Cool bluish-purple screen glow lighting on a pale face; background mostly dark with beige blackout curtains on the left. Sleepy, cozy, late-night lo-fi vibe.
-Close-up, slightly low angle. Subject lying on stomach, propped on a grey pillow with subtle pattern. Messy black bedhead hair with wispy bangs. Soft, dreamy/blank stare, mouth slightly open. Hand near face, index finger touching lowerlip.
-Wearing a {argument name="clothing item" default="black sleeveless camisole"}; thin lace strap visible, left shoulder bare. Soft focus, visible grain/noise, high contrast between lit face and dark background.
-Negative Prompt:
-bright daylight, sunshine, studio/flash lighting, warm/orange tones, outdoor, sharp focus, professional camera, 4k clean, smooth skin, heavy makeup, cartoon, anime, 3D render, deformed hands, extra/missing fingers, out-of-focus face.
-```
-
-## Terminator Girl
-
-> Fütüristik kadın figürlü görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-use [uploaded image] as Woman Refference, A wounded female Terminator robot from a science fiction film, an Asian woman with long hair, a beautiful half-face, a cold demeanor, tanned skin, her left cheek injured and the skin peeling off to reveal the mechanical components underneath, a mechanical eyeball and a steel skeleton for her face. The film is futuristic, absurd, and imaginative, featuring a thick, tattered red leather jacket, battle marks, a post-apocalyptic atmosphere, dim lighting, and a faulty, leaky electrical environment. A masterpiece of science fiction, the film boasts a stunningly realistic post-apocalyptic aesthetic, rendered in ultra-high definition.
-
-<img width="1568" height="2720" alt="Image" src="https://github.com/user-attachments/assets/f53e933e-c521-48ac-831f-2db4ce852a1d" />
-```
-
-## High-End Influencer Lifestyle Photo with Cheetos Theme
-
-> Fotogerçekçi, lüks fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "meta": {
-    "aspect_ratio": "9:16",
-    "quality": "ultra_photorealistic",
-    "resolution": "8k",
-    "camera": "Sony A7R IV",
-    "lens": "50mm f/1.4 GM",
-    "style": "high-end influencer lifestyle photography, sharp focus, natural daylight, raw file aesthetic"
-  },
-
-  "scene": {
-    "location": "suburban home kitchen",
-    "environment": [
-      "granite countertop with beige and brown speckles",
-      "dark wood cabinetry in background",
-      "blurred dining area with dark chairs",
-      "large window with blinds letting in natural light",
-      "greenery visible through window blur"
-    ],
-    "time": "mid-day",
-    "atmosphere": "playful, cheeky, vibrant, casual glam"
-  },
-
-  "lighting": {
-    "type": "mixed natural and ambient indoor",
-    "key_light": "soft diffused daylight coming from window (back-right)",
-    "fill_light": "room ambience reflecting off light walls",
-    "effect": "soft shadows on skin, bright highlights on hair, natural falloff on background",
-    "reflections": "glossy reflection on the Cheetos bags"
-  },
-
-  "camera_perspective": {
-    "pov": "eye-level relative to subject on counter",
-    "framing": "medium shot, knees to head",
-    "focus": "shallow depth of field (bokeh background), sharp focus on eyes and face"
-  },
-
-  "subject": {
-    "gender": "female",
-    "age": "early 20s",
-    "ethnicity": "Caucasian",
-    "body": {
-      "type": "curvy fit",
-      "skin": "fair complexion, realistic skin texture with visible pores and natural flush, not airbrushed",
-      "waist": "tapered",
-      "glutes": "prominent and curvy (accentuated by pose)",
-      "legs": "toned"
-    },
-
-    "hair": {
-      "color": "vibrant copper red",
-      "length": "long, reaching mid-back",
-      "style": "straight with a half-up high ponytail, loose strands framing face",
-      "texture": "silky but realistic, catching the light"
-    },
-
-    "face": {
-      "expression": "alluring smile, confident gaze looking back over shoulder",
-      "eyes": "piercing bright blue",
-      "makeup": "full glam, matte foundation, heavy mascara, winged eyeliner, soft pink lip",
-      "details": "sharp jawline, silver hoop earring visible"
-    },
-
-    "pose": {
-      "position": "kneeling on top of kitchen island/counter",
-      "orientation": "profile/side view, turning torso back towards camera",
-      "back": "strongly arched (lordosis pose)",
-      "hands": "resting on thighs/counter for support",
-      "head": "turned slightly left to face lens directly"
-    },
-
-    "outfit": {
-      "bikini": {
-        "color": "{argument name="bikini color" default="bright yellow"} with orange trim",
-        "style": "triangle top and thong bottom",
-        "fabric": "matte swimwear material, slight tension on straps",
-        "details": "strings tied at neck and hips"
-      },
-      "accessories": {
-        "socks": "ankle socks with Cheetos-style flame print (yellow/red/orange)",
-        "jewelry": "large thin silver hoop earrings, del"
-      }
-    }
-  }
-}
-```
-
-## Gen Z Influencer Mirror Selfie in Pastel Hallway
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "meta_data": {
-    "prompt_version": "2.0",
-    "use_case": "Photorealistic Image Generation",
-    "main_subject_count": 1
-  },
-  "subject_layer": {
-    "anatomy": {
-      "demographics": {
-        "gender": "Female",
-        "age_group": "Young adult",
-        "ethnicity": "Caucasian",
-        "skin_tone": "Light with warm peach undertones",
-        "build": "Fit, petite"
-      },
-      "face_detail": {
-        "eyes": {
-          "color": "Blue",
-          "makeup": "Sharp black winged eyeliner, defined lashes"
-        },
-        "nose": "Small, button shape",
-        "mouth": {
-          "shape": "Open 'O' shape (pouty/surprised)",
-          "teeth_visibility": "Upper teeth visible",
-          "tongue_visibility": "Slightly visible behind teeth",
-          "lip_color": "Soft pink, natural"
-        },
-        "complexion_accents": "Heavy rosy pink blush across cheeks and nose bridge (sun-kissed look)"
-      },
-      "hair": {
-        "color": "Platinum blonde",
-        "style_core": "Two messy high space buns",
-        "framing": "Long loose tendrils framing the face",
-        "interaction": "Subject is pulling one long strand sideways with left hand"
-      }
-    },
-    "attire_layer": {
-      "garment_main": {
-        "item": "Tube dress",
-        "length": "Mini",
-        "fit": "Tight/Bodycon",
-        "color": "{argument name="dress color" default="Pastel green lime"}",
-        "texture": "Ruched fabric, natural horizontal folds"
-      },
-      "accessories": {
-        "neck": "Chunky turquoise/teal beaded choker"
-      },
-      "footwear": {
-        "type": "High heels stiletto",
-        "visibility": "One shoe visible on raised foot",
-        "color_way": "Orange"
-      }
-    },
-    "pose_dynamics": {
-      "posture": "Kneeling on floor, knees spread, slight lower back arch",
-      "orientation": "Front-facing towards mirror",
-      "limb_placement": {
-        "right_arm": "Raised holding phone near face",
-        "left_arm": "Extended to side holding hair strand",
-        "legs": "Kneeling, one foot raised slightly behind"
-      }
-    }
-  },
-  "environment_layer": {
-    "setting_type": "Domestic hallway/landing",
-    "spatial_layout": {
-      "floor": "Plush light yellow wall-to-wall carpeting",
-      "walls": "Pale pink paint, white baseboards",
-      "background_left": "Red interior paneled door with silver knob, white light switch",
-      "background_right": "Staircase with pink banisters and purple carpeted steps"
-    }
-  },
-  "composition_and_tech": {
-    "framing": {
-      "type": "Mirror Selfie",
-      "angle": "Eye-level",
-      "prop_device": "Alabaster apple iPhone smartphone, pearlescent/rainbow case, rear cameras visible"
-    },
-    "lighting": {
-      "source": "Diffused indoor natural light",
-      "direction": "Front/Right",
-      "shadows": "Soft, natural shadows on rear wall"
-    },
-    "aesthetic_style": {
-      "visual_core": "Photorealism",
-      "vibe": "Gen Z Infl"
-    }
-  }
-```
-
-## Photorealistic Mirror Selfie with Space Buns and Pink Dress (Duplicate)
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "meta_data": {
-    "prompt_version": "2.0",
-    "use_case": "Photorealistic Image Generation",
-    "main_subject_count": 1
-  },
-  "subject_layer": {
-    "anatomy": {
-      "demographics": {
-        "gender": "Female",
-        "age_group": "Young adult",
-        "ethnicity": "Caucasian",
-        "skin_tone": "Light with warm peach undertones",
-        "build": "Slim, petite"
-      },
-      "face_detail": {
-        "eyes": {
-          "color": "Blue/Grey",
-          "makeup": "Sharp black winged eyeliner, defined lashes"
-        },
-        "nose": "Small, button shape",
-        "mouth": {
-          "shape": "Open 'O' shape (pouty/surprised)",
-          "teeth_visibility": "Upper teeth visible",
-          "tongue_visibility": "Slightly visible behind teeth",
-          "lip_color": "Soft pink, natural"
-        },
-        "complexion_accents": "Heavy rosy pink blush across cheeks and nose bridge (sun-kissed look)"
-      },
-      "hair": {
-        "color": "Dark blonde to light brown",
-        "style_core": "Two messy high space buns",
-        "framing": "Long loose tendrils framing the face",
-        "interaction": "Subject is pulling one long strand sideways with left hand"
-      }
-    },
-    "attire_layer": {
-      "garment_main": {
-        "item": "Tube dress",
-        "length": "Mini",
-        "fit": "Tight/Bodycon",
-        "color": "{argument name="dress color" default="Pastel pink"}",
-        "texture": "Ruched fabric, natural horizontal folds"
-      },
-      "accessories": {
-        "neck": "Chunky turquoise/teal beaded choker"
-      },
-      "footwear": {
-        "type": "High-top sneaker",
-        "visibility": "One shoe visible on raised foot",
-        "color_way": "White base with navy blue and grey panels"
-      }
-    },
-    "pose_dynamics": {
-      "posture": "Kneeling on floor, knees spread, slight lower back arch",
-      "orientation": "Front-facing towards mirror",
-      "limb_placement": {
-        "right_arm": "Raised holding phone near face",
-        "left_arm": "Extended to side holding hair strand",
-        "legs": "Kneeling, one foot raised slightly behind"
-      }
-    }
-  },
-  "environment_layer": {
-    "setting_type": "Domestic hallway/landing",
-    "spatial_layout": {
-      "floor": "Plush light grey wall-to-wall carpeting",
-      "walls": "Pale blue-grey paint, white baseboards",
-      "background_left": "White interior paneled door with silver knob, white light switch",
-      "background_right": "Staircase with white banisters and grey carpeted steps"
-    }
-  },
-  "composition_and_tech": {
-    "framing": {
-      "type": "Mirror Selfie",
-      "angle": "Eye-level",
-      "prop_device": "White smartphone, pearlescent/rainbow case, rear cameras visible"
-    },
-    "lighting": {
-      "source": "Diffused indoor natural light",
-      "direction": "Front/Right",
-      "shadows": "Soft, natural shadows on rear wall"
-    },
-    "aesthetic_style": {
-      "visual_core": "Photorealism",
-      "vibe": ""
-    }
-  }
-}
-```
-
-## Photorealistic Mirror Selfie with Space Buns and Pink Dress
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "meta_data": {
-    "prompt_version": "2.0",
-    "use_case": "Photorealistic Image Generation",
-    "main_subject_count": 1
-  },
-  "subject_layer": {
-    "anatomy": {
-      "demographics": {
-        "gender": "Female",
-        "age_group": "Young adult",
-        "ethnicity": "Caucasian",
-        "skin_tone": "Light with warm peach undertones",
-        "build": "Slim, petite"
-      },
-      "face_detail": {
-        "eyes": {
-          "color": "Blue/Grey",
-          "makeup": "Sharp black winged eyeliner, defined lashes"
-        },
-        "nose": "Small, button shape",
-        "mouth": {
-          "shape": "Open 'O' shape (pouty/surprised)",
-          "teeth_visibility": "Upper teeth visible",
-          "tongue_visibility": "Slightly visible behind teeth",
-          "lip_color": "Soft pink, natural"
-        },
-        "complexion_accents": "Heavy rosy pink blush across cheeks and nose bridge (sun-kissed look)"
-      },
-      "hair": {
-        "color": "Dark blonde to light brown",
-        "style_core": "Two messy high space buns",
-        "framing": "Long loose tendrils framing the face",
-        "interaction": "Subject is pulling one long strand sideways with left hand"
-      }
-    },
-    "attire_layer": {
-      "garment_main": {
-        "item": "Tube dress",
-        "length": "Mini",
-        "fit": "Tight/Bodycon",
-        "color": "{argument name="dress color" default="Pastel pink"}",
-        "texture": "Ruched fabric, natural horizontal folds"
-      },
-      "accessories": {
-        "neck": "Chunky turquoise/teal beaded choker"
-      },
-      "footwear": {
-        "type": "High-top sneaker",
-        "visibility": "One shoe visible on raised foot",
-        "color_way": "White base with navy blue and grey panels"
-      }
-    },
-    "pose_dynamics": {
-      "posture": "Kneeling on floor, knees spread, slight lower back arch",
-      "orientation": "Front-facing towards mirror",
-      "limb_placement": {
-        "right_arm": "Raised holding phone near face",
-        "left_arm": "Extended to side holding hair strand",
-        "legs": "Kneeling, one foot raised slightly behind"
-      }
-    }
-  },
-  "environment_layer": {
-    "setting_type": "Domestic hallway/landing",
-    "spatial_layout": {
-      "floor": "Plush light grey wall-to-wall carpeting",
-      "walls": "Pale blue-grey paint, white baseboards",
-      "background_left": "White interior paneled door with silver knob, white light switch",
-      "background_right": "Staircase with white banisters and grey carpeted steps"
-    }
-  },
-  "composition_and_tech": {
-    "framing": {
-      "type": "Mirror Selfie",
-      "angle": "Eye-level",
-      "prop_device": "White smartphone, pearlescent/rainbow case, rear cameras visible"
-    },
-    "lighting": {
-      "source": "Diffused indoor natural light",
-      "direction": "Front/Right",
-      "shadows": "Soft, natural shadows on rear wall"
-    },
-    "aesthetic_style": {
-      "visual_core": "Photorealism",
-      "vibe": ""
-    }
-  }
-}
-```
-
-## Overhead Smartphone Selfie with Black Cat
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "intent": {
-    "image_type": "selfie",
-    "era_preset": "modern_standard",
-    "notes": "Maximizing physical realism by defining light-material interaction and sensor failure modes."
-  },
-  "subjects": {
-    "count": 1,
-    "primary": {
-      "type": "person",
-      "age_range": "20-25",
-      "gender_presentation": "female",
-      "region_target": "unspecified",
-      "expression": "neutral, looking up",
-      "pose": "looking directly into camera from below",
-      "gaze": "looking into lens"
-    },
-    "additional": [
-      {
-        "type": "black cat",
-        "position": "floor level, looking up",
-        "material": "dense organic fur with translucent whiskers"
-      }
-    ]
-  },
-  "framing_and_perspective": {
-    "framing": "high_angle_plunging",
-    "subject_fill_ratio": 0.82,
-    "camera_angle": "directly_overhead_downward",
-    "distance": "arm_length",
-    "camera_class": "smartphone_front",
-    "lens_equiv_mm": 24,
-    "distortion": {
-      "type": "mild_barrel",
-      "strength_1to5": 4
-    },
-    "perspective_effects": {
-      "foreground_scale_emphasis_1to5": 5,
-      "nose_emphasis_1to5": 3,
-      "ear_recession_1to5": 4
-    },
-    "depth_of_field": {
-      "mode": "minimal",
-      "strength_1to5": 2,
-      "focus_target": "eyes"
-    }
-  },
-  "lighting_and_exposure": {
-    "key_light": {
-      "type": "overhead_panel",
-      "direction": "top_down",
-      "hardness_1to5": 5,
-      "halo_bloom_1to5": 2
-    },
-    "exposure_behavior": {
-      "auto_exposure": true,
-      "hdr_tone_mapping_1to5": 4,
-      "overall_brightness_1to5": 5,
-      "contrast_1to5": 3,
-      "shadow_depth_1to5": 2,
-      "highlight_overflow_1to5": 5
-    },
-    "failure_modes_active": {
-      "highlight_clipping": true,
-      "shadow_chroma_noise": true,
-      "denoise_smear": false,
-      "sharpen_halos": true,
-      "motion_blur": false,
-      "jpeg_ringing_banding": false,
-      "banding_in_gradients": false,
-      "focus_falloff_edge_softness": true
-    }
-  },
-  "computational_pipeline": {
-    "skin_smoothing": {
-      "method": "edge_aware",
-      "strength_1to5": 2,
-      "specular_preservation": "required"
-    },
-    "sharpening": {
-      "strength_1to5": 3,
-      "halo_risk_1to5": 2
-    },
-    "noise_and_denoise": {
-      "shadow_chroma_noise_1to5": 3,
-      "denoise_smear_1to5": 2,
-      "grain_strength_1to5": 2
-    },
-    "compression": {
-      "jpeg_artifacts_1to5": 1,
-      "banding_risk_1to5": 1
-    },
-    "white_balance": {
-      "mode": "auto",
-      "highlight_temp_bias": "cool",
-      "shadow_temp_bias": "neutral"
-    }
-  },
-  "region_and_face_feature_sliders": {
-    "non_stereotype_policy": "sliders_over_labels",
-    "beauty_mark_under_right_eye": false,
-    "sliders_1to5": {
-      "face_oval_vline_1to5": 3,
-      "cheekbone_prominence_1to5": 3,
-      "brow_definition_1to5": 3,
-      "eye_emphasis_1to5": 4,
-      "eyelid_crease_definition_1to5": 3,
-      "nose_bridge_definition_1to5": 3,
-      "lip_fullness_1to5": 3,
-```
-
-## 2x2 Grid Collage of Woman in Kitchen
-
-> Fotogerçekçi kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic photorealistic 2×2 grid collage image, adult woman (21+), same person repeated in all frames with locked facial identity and body proportions. Slim athletic body with curvy hips, narrow defined waist, flat toned abdomen, smooth thighs. Fair to light beige skin with warm neutral undertones, natural smooth texture with slight realistic sheen.
-Soft heart-shaped to oval face, full cheeks with gentle blush, smooth feminine jawline, rounded chin. Medium almond-shaped light brown to hazel eyes with playful, happy expression. Medium-thickness softly arched dark-blonde eyebrows. Small-to-medium straight nose with soft rounded tip. Medium-full lips, natural soft pink color, slight gloss, wide cheerful smile showing teeth.
-Long blonde hair with warm golden highlights, styled in a high half-ponytail, straight texture with light natural volume, loose face-framing strands.
-Wearing a fitted white crop top with front chest cut-out, asymmetrical off-shoulder design, long sleeves featuring criss-cross lace-up cutouts along the arms, partially open back. Paired with high-waisted pastel {argument name="shorts color" default="light-green"} fitted shorts, smooth stretchy fabric, snug body-hugging fit.
-Grid composition: one single image divided into four equal panels (2×2) with thin white borders. Each panel shows a different pose of the same woman:
-• leaning forward against the kitchen counter, playful smile
-• standing sideways with hips angled, cheerful expression
-• over-the-shoulder pose showing back and hips
-• leaning back with one hand on waist, confident smile
-Environment consistent across all panels: modern indoor kitchen, light beige polished marble countertop, white vertically paneled cabinets with matte finish, neutral wall tones, small black and stainless-steel kitchen appliances visible.
-Vertical 9:16 final aspect ratio, full collage framed vertically, subject centered in each panel, balanced spacing, natural smartphone composition.
-Soft indoor overhead kitchen lighting, even illumination, minimal diffused shadows, gentle highlights on hair and skin. Neutral color grading with slight warmth, medium contrast, natural saturation.
-Shot on smartphone wide-angle camera, 24mm equivalent, eye-level to slightly high angle, sharp focus, minimal distortion.
-Extremely high realism, accurate anatomy, consistent face across all four panels, no blur, no artifacts.
-```
-
-## LA Rooftop Poolside Selfie Prompt (Harsh Midday Light)
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"title": "LA Rooftop Poolside Selfie",
-    "style_attributes": [
-      "Ultra-realistic cinematic lifestyle photography",
-      "8K resolution",
-      "Hyper-detailed",
-      "Photorealistic",
-      "iPhone-style casual shot",
-      "Cinematic photographic quality"
-    ],
-    "subject": {
-      "demographics": "Female, 20 years old, Slavic appearance",
-      "facial_features": {
-        "structure": "Naturally beautiful, well-balanced face, realistic proportions",
-        "eyes": "Large expressive green-hazel, calm confident gaze",
-        "lips": "Naturally full, soft, unexaggerated",
-        "makeup": "Light natural daytime, not heavy"
-      },
-      "skin_texture": {
-        "quality": "Sun-kissed, highly realistic, visible pores, subtle micro-imperfections",
-        "effects": "Wet skin, water and oil droplets catching sunlight, no plastic texture"
-      },
-      "hair": "Long, wet, slightly messy, strands sticking naturally to cheek and forehead",
-      "body": {
-        "pose": "Lying on stomach, legs gently bent at knees and lifted, feet together, arm extended for selfie",
-        "physique": "Slim waist, natural back line, realistic anatomy without exaggeration"
-      },
-      "clothing": "Small classic black bikini top with thin straps and deep plunge"
-    },
-    "props": [
-      "Fresh coconut with straw and subtle ADORE logo",
-      "Bright blue-and-white striped beach towel",
-      "Smartphone (partial visibility)"
-    ],
-    "environment": {
-      "location": "Luxurious rooftop pool, high-rise building, Los Angeles",
-      "background": "Modern downtown LA skyscrapers, slight atmospheric haze, white sun loungers and umbrellas",
-      "elements": "Turquoise pool water, lush tropical greenery (banana palms, monstera plants)",
-      "weather": "Bright sunny day, clear blue sky, no clouds"
-    },
-    "technical_specs": {
-      "lighting": "Harsh midday sunlight, strong contrast, deep natural shadows, bright specular highlights",
-      "camera_settings": "50–85mm lens look, shallow depth of field, high dynamic range (HDR)",
-      "color_grading": "Realistic, true-to-life skin tones"
-    },
-    "full_prompt_string": "Ultra-realistic cinematic lifestyle photography, 8K, hyper-detailed, photorealistic, An attractive woman aged 20, Slavic appearance. A naturally beautiful, well-balanced face with realistic proportions, no artificial perfection. Large expressive green-hazel eyes, calm confident gaze toward the camera. Naturally full lips, soft and unexaggerated. Light, natural daytime makeup emphasizing her features without looking heavy. Her skin is sun-kissed and wet, highly realistic with visible pores, subtle micro-imperfections, fine highlights, and water and oil droplets catching the sunlight. No plastic or overly smooth texture. Long wet hair, slightly messy after swimming, with a few strands sticking naturally to her cheek and forehead. She is lying on her stomach on a bright blue-and-white s
-```
-
-## Full-Body Selfie Portrait with Traditional Clothing and Face Lock
-
-> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create an image of my face exactly as in the attached file, 100% without any changes. A high-resolution 8k image selfie, high angle of a beautiful young woman with her hair styled in a large, loose braid cascading over one shoulder to the front, adorned with a {argument name="ribbon color" default="cream-colored"} ribbon. Her hair appears healthy, dark brown, and waist-length, with a few strands of hair blowing across her face and some small wisps fluttering in the wind.
-
-Facial features: Large, almond-shaped light brown eyes with long, naturally curled eyelashes. She has a dewy makeup style with soft pink blush on her cheeks and the tip of her nose. Her lips are coated with a gradient pink lip gloss, giving a full and moisturized look. Her skin is radiant and dewy, with light reflecting off her face and body, creating a luminous effect.
-She has an ideal hourglass figure and full bust.
-
-Pose: She is standing, a traditional black bag hanging from her belt, with a sweet smile and looking at the camera as if taking a selfie herself.
-
-Clothing: She is wearing traditionally inspired clothing: a cream-colored dress with a delicate texture, paired with a black embroidered vest adorned with floral metal embellishments, and a wide gold belt with circular details. She is also wearing gold jewelry, including a necklace and earrings that softly reflect the sunlight.
-
-Atmosphere: Natural outdoor environment
-Stone pathway in the foreground
-Green grass and trees in the background
-Open sky with soft clouds
-Realistic environment with clear depth and detail
-No artificial blur or bokeh.
-
-Color palette: Warm neutral colors, soft greens, gold accents
-Tone: Natural and warm sunlight
-Contrast: Balanced, realistic
-Highlights: Soft sunlight lighting on the face, especially the eyes and jewelry from front.
-Mood: Elegant, serene, natural
-Image size 2:3, camera angle: Full body shot, high angle.
-Do not alter her face from the image 100%.
-```
-
-## Midjourney Beautiful Girl Prompt
-
-> Minimal kadın figürlü görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-real photo, Japanese beautiful cuuvy girl street snap, strobo light. close up face.
-```
-
-## Intimate Low-Light Bedroom Selfie (Chiaroscuro)
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "main_prompt": "intimate low-light bedroom selfie portrait, young woman in her early-mid 20s with fair pale skin and natural soft glow, short-to-medium auburn/reddish-brown hair in messy high messy bun with loose strands framing face, subtle natural makeup with defined brows, light mascara, glossy soft pink-nude lips in relaxed expression, wide innocent yet captivating eyes looking directly at camera with slight curiosity, wearing loose light pink camisole top with thin straps and subtle zipper detail at bust, delicate silver chunky chain necklace with large oval green gemstone pendant (emerald or malachite), large intricate silver hoop earrings with dangling elements, cozy dimly lit bedroom at night: warm orange tungsten bedside lamp light from side creating strong golden rim light on face, hair and shoulders, mixed with cool purple-blue LED or phone light fill from below/right casting violet shadows and highlights on skin and clothing, wooden headboard bed with floral-patterned pillow, rumpled sheets and blanket in earthy tones, curtains in warm brown/beige behind, phone visible in hand implied for selfie, soft lens flare and light bloom from lamp, slight vignette and warm color cast with purple-blue accents, photorealistic, ultra-detailed skin texture with realistic pores, subtle freckles and natural imperfections, individual hair strands catching colored lights, cinematic moody grading with strong chiaroscuro contrast between warm orange and cool purple tones, light film grain, dreamy intimate late-night vibe, shot on smartphone with night mode or low-light portrait, shallow depth of field focus on face with soft bokeh on background bed and curtains, raw unfiltered cozy bedroom energy, warm yet mysterious nighttime aesthetic",
-  "negative_prompt": "blurry, lowres, deformed hands, extra fingers, fused fingers, bad anatomy, poorly drawn face, bad proportions, extra limbs, mutated hands, ugly, disfigured, tiling, out of frame, jpeg artifacts, signature, watermark, text, error, cropped badly, worst quality, low quality, cartoon, 3d render, plastic skin, doll-like, airbrushed skin, overexposed, harsh flash, pale washed-out skin, heavy makeup, glamorous look, instagram face, duck lips, smiling overly happy, elderly, child, male, group shot, bright daylight, clean minimalist room, white walls, no colored lighting, flat lighting, cold dominant blue tones, desaturated colors, synthetic look, perfect symmetrical face, no grain, modern high-res filter, visible phone blocking face, deformed reflection if mirror, cluttered foreground",
-  "style_tags": [
-    "photorealistic",
-    "low-light intimate selfie",
-    "warm tungsten + cool purple mix",
-    "chiaroscuro bedroom lighting",
-    "cozy nighttime aesthetic",
-    "messy bun redhead vibe",
-    "raw phone camera portrait",
-    "film grain subtle",
-    "dreamy melancholic expression",
-    "urban apartment late night",
-    "colored rim light glow"
-  ],
-  "technical": {
-    "aspect"
-  }
-}
-```
-
-## Nostalgic Low-Light Selfie Portrait Prompt
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "main_prompt": "intimate close-up selfie portrait of a young woman in her late teens to early 20s with warm olive-to-medium tan skin and natural radiant glow, long voluminous curly dark brown/black hair with tight defined ringlets cascading wildly over shoulders and chest, slightly messy and voluminous 90s/early 2000s style curls, subtle natural makeup with defined arched brows, dark winged eyeliner, long lashes, glossy nude-peach lips in soft pout, dreamy melancholic expression with half-lidded eyes gazing directly at camera, hand gently resting on cheek with fingers framing face, small nose piercing (tiny stud), delicate silver 'X' pendant necklace, thin red/orange string bracelet on wrist, wearing light teal/green cropped top visible at neckline, cozy dimly lit bedroom interior: grayish walls, dark wooden wardrobe with floral stickers or decals in background, warm tungsten room light from above/side creating soft golden highlights on hair curls and skin, slight orange film-like color cast and vignette edges, subtle lens flare and light leaks in corners, vintage phone camera aesthetic with date stamp overlay '{argument name="date stamp" default="13 2 .20"}' in orange bottom-left, light film grain, soft bokeh on background, photorealistic, ultra-detailed skin texture with realistic pores, freckles/subtle imperfections, individual curly hair strands with frizz and volume, cinematic warm grading with muted contrast and nostalgic fade, shot on old iPhone or Android with front camera in low light, shallow depth of field focus on face and hair, dreamy intimate teenage/young adult bedroom vibe, raw unfiltered selfie energy, early 2020s Tumblr aesthetic",
-  "negative_prompt": "blurry, lowres, deformed hands, extra fingers, fused fingers, bad anatomy, poorly drawn face, bad proportions, extra limbs, mutated hands, ugly, disfigured, tiling, out of frame, jpeg artifacts, signature, watermark, text overlay except subtle date stamp, error, cropped badly, worst quality, low quality, cartoon, 3d render, plastic skin, doll-like, airbrushed skin, overexposed, underexposed, flat lighting, harsh flash, pale skin, heavy makeup, glamorous look, instagram face, duck lips, smiling happy expression, elderly, child, male, group shot, bright daylight, clean modern room, white walls, no curls, straight hair, no piercing, no necklace, no bracelet, desaturated colors, cold blue tones, synthetic look, perfect symmetrical face, no grain, modern high-res filter, visible phone in frame",
-  "style_tags": [
-    "photorealistic",
-    "vintage selfie portrait",
-    "curly hair volume focus",
-    "warm tungsten bedroom lighting",
-    "nostalgic early 2020s aesthetic",
-    "film-like orange cast",
-    "light leaks and vignette",
-    "intimate dreamy expression",
-    "raw phone camera vibe",
-    "Tumblr / indie bedroom energy",
-    "subtle film grain"
-  ],
-  "technical": {
-    "aspect_ratio": "9:16 or 4:5 (vertical phone selfie style)",
-    "lighting": "warm tungsten/indoor bulb light ~2800-3200K"
-  }
-}
-```
-
-## Hyper-Realistic Mirror Selfie Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "character": "uploaded_photo",
-    "face_consistency": "true",
-    "body_consistency": "true",
-    "gender": "female",
-    "age_appearance": "young adult, early 20s",
-    "ethnicity": "Northern European",
-    "emotion": "composed, neutral, effortless, calm focus",
-
-    "hair": {
-      "color": "icy platinum blonde",
-      "length": "long, past shoulders",
-      "style": "straight with soft natural movement",
-      "texture": "silky, light-reflecting, fine strands",
-      "placement": "cascading over shoulders"
-    },
-
-    "face": {
-      "visibility": "partially visible in reflection",
-      "profile_visibility": "three-quarter view",
-      "skin_tone": "fair, pale, porcelain",
-      "expression": "neutral, relaxed lips, blue eyes looking at phone screen"
-    }
-  },
-
-  "meta": {
-    "aspect_ratio": "9:16",
-    "camera": "iPhone 15 Pro Max rear camera",
-    "lens": "24mm f/1.78 main lens equivalent",
-    "focal_character": "sharp focus on subject, natural depth of field",
-    "quality": "ultra photorealistic, 8k resolution",
-    "style": "authentic mirror selfie, raw mobile photography, natural daylight, subtle skin texture"
-  },
-
-  "visibility_rules": {
-    "mirror_only": true,
-    "no_direct_subject_visibility": true,
-    "no_body_parts_outside_mirror": true
-  },
-
-  "camera_angle": {
-    "vertical_position": "eye level",
-    "horizontal_alignment": "centered",
-    "tilt": "0 degree tilt",
-    "yaw": "facing mirror directly",
-    "roll": "no rotation",
-    "distance_to_mirror_meters": 1.0,
-    "handheld_behavior": "slight natural handheld lean"
-  },
-
-  "body_angle": {
-    "global_orientation": "crouching or squatting position",
-    "torso_rotation_degrees": 15,
-    "shoulder_alignment": "relaxed, one shoulder slightly higher holding phone",
-    "hip_rotation_degrees": 45,
-    "weight_distribution": "balanced on balls of feet in a squat",
-    "posture": "compact, athletic, modern pose"
-  },
-
-  "head_angle": {
-    "rotation_degrees": 10,
-    "tilt": "subtle side tilt",
-    "chin_position": "neutral",
-    "neck_tension": "relaxed"
-  },
-
-  "phone_angle": {
-    "phone_model": "Gold iPhone 15 Pro Max with triple-lens system",
-    "height_relative_to_face": "partial coverage of the left cheek",
-    "distance_from_face_cm": 25,
-    "angle": "slight inward tilt toward subject",
-    "coverage": "phone obscures a portion of the face but leaves eyes and hair visible"
-  },
-
-  "pose": {
-    "legs": {
-      "stance": "deep squat",
-      "front_leg": "bent, knee pointing toward camera",
-      "back_leg": "bent, supporting weight"
-    },
-    "hips": {
-      "action": "tucked in a crouching silhouette"
-    },
-    "arms": {
-      "phone_hand": "right hand holding phone, index finger on side",
-      "free_hand": "left arm resting on knee"
-    }
-  },
-
-  "clothing": {
-    "outfit_type": "long-sleeve bodysuit with patterned tights",
-    "color": "solid black top, black patterned bottoms",
-    "ma
-```
-
-## Mirror Selfie with Hyper-Pronounced Silhouette
-
-> Minimal, retro selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "description": "Young woman with a light-tan complexion, featuring short, voluminous curly black hair styled in a messy bob with soft bangs. Her face has a subtle smile, defined winged eyeliner (cat-eye), and well-groomed eyebrows.",
-    "body": {
-      "physique": "Hyper-pronounced hourglass silhouette with a very high waist-to-hip ratio. The anatomy features a narrow, tapered waist transitioning into exceptionally wide, curvilinear hips and voluminous, thick thighs (thigh brow visible).",
-      "proportions": "Broad, soft shoulders contrasting with a slim midsection; full, rounded bust; well-developed gluteal muscles and athletic leg density; realistic skin folds at the hip-waist junction.",
-      "details": "Three small five-pointed stars tattooed on the left clavicle. Detailed grayscale ink including a large butterfly on the dorsal side of the right hand and a vintage-style female figure on the inner right forearm."
-    }
-  },
-  "wardrobe": {
-    "apparel": "Single-piece, form-fitting spaghetti strap bodysuit in a solid {argument name="bodysuit color" default="taupe-brown"} shade. The fabric is a matte spandex-cotton blend with a subtle ribbed texture at the center of the chest and high-cut leg openings.",
-    "branding_note": "The garment is entirely monochrome and plain; no logos, no text, no brand names visible."
-  },
-  "pose_action": {
-    "position": "Sitting on a vintage rattan-backed chair, performing a mirror selfie. She holds a smartphone with a decorative butterfly-patterned case in her right hand, positioned at eye level.",
-    "expression": "Casual and confident, looking into the mirror's reflection with a soft, closed-mouth smile; head tilted slightly toward the shoulder."
-  },
-  "scene": {
-    "environment": "Modern, minimalist apartment interior. To the left, a wooden shelf holds a glass reptile terrarium with heat lamps. To the right, a mid-century modern wooden cabinet supports another glass tank.",
-    "flooring": "Dark wood laminate floor partially covered by a traditional area rug with intricate Persian motifs in faded blue, terracotta, and cream tones.",
-    "background": "Neutral light gray walls, a white rectangular ceiling air vent, and a silver pendant light fixture hanging from above."
-  },
-  "lighting": {
-    "type": "Soft, diffused natural indoor lighting combined with warm ambient overhead light. Subtle shadows define the abdominal curves and jawline.",
-    "quality": "Realistic skin texture with natural subsurface scattering, visible pores, and soft highlights on the shoulders and collarbone."
-  },
-  "camera": {
-    "setup": "Mobile photography aesthetic, 9:16 vertical aspect ratio, shot through a clean mirror. Focal length equivalent to 24mm to capture the full torso and upper legs.",
-    "technical": "Sharp focus on the subject, slight depth of field blurring the distant background, high dynamic range (HDR) to balance the bright walls and dark wood textures.",
-    "con"
-}
-```
-
-## Playful High-Fashion Studio Portrait
-
-> Fotogerçekçi, minimal moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ "style": "ultra-realistic studio portrait", "subject": { "gender": "female", "age": "young adult", "pose": "leaning slightly forward toward the camera", "expression": "playful, flirty", "facial\_details": { "wink": true, "tongue\_out": true, "freckles": "natural across fair skin", "makeup": { "blush": "soft pink", "lips": "glossy" } }, "hair": { "color": "{argument name="hair color" default="blonde"}", "length": "long", "part": "side-parted", "style": "falling naturally over shoulders" }, "outfit": { "dress": "off-shoulder fitted black dress", "jewelry": { "earrings": "long dangling gold earrings", "necklaces": "layered gold necklaces with small heart pendant" } } }, "environment": { "setting": "studio", "background": "clean minimal light neutral tones" }, "lighting": { "type": "soft diffused studio lighting", "shadows": "smooth natural shadows" }, "camera": { "lens": "50mm", "aperture": "f/1.8", "depth\_of\_field": "shallow" }, "quality": { "resolution": "high resolution", "detail": "ultra-detailed", "skin\_texture": "photorealistic", "focus": "sharp focus", "photography\_style": "high fashion lifestyle photography" }}
-```
-
-## Cozy Bedroom Selfie with Celebrity Lookalikes
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene": {
-    "type": "bedroom_interior",
-    "lighting": "natural_daylight",
-    "atmosphere": "casual, cozy, domestic"
-  },
-  "subject": {
-    "pose": {
-      "position": "lying_prone_on_bed",
-      "orientation": "facing_camera",
-      "legs": "knees_bent_upwards, ankles_crossed",
-      "arms": "left_arm_extended_for_selfie",
-      "head": "resting_on_pillow"
-    },
-    "appearance": {
-      "hair": "long, straight, dark_brown",
-      "expression": "gentle_smile, direct_eye_contact",
-      "complexion": "fair, rosy_cheeks"
-    },
-    "attire": {
-      "top": {
-        "item": "tank_top",
-        "color": "{argument name="top color" default="light_pink"}",
-        "texture": "ribbed",
-        "style": "spaghetti_straps"
-      },
-      "bottom": {
-        "item": "lounge_shorts",
-        "color": "light_pink",
-        "details": "ruffled_hem, scrunched_texture"
-      },
-      "accessories": {
-        "feet": "white_crew_socks"
-      }
-    }
-  },
-  "environment": {
-    "bedding": {
-      "sheets": "white, rumpled",
-      "pillows": "white_with_floral_pattern",
-      "duvet": "white, puffy"
-    },
-    "background_elements": {
-      "windows": {
-        "quantity": 2,
-        "features": "white_frames, horizontal_blinds"
-      },
-      "furniture": {
-        "side_table": {
-          "location": "left_side",
-          "visible_items": [
-            "skincare_products",
-            "pink_mug",
-            "small_potted_plant",
-            "tissues"
-          ]
-        }
-      }
-    }
-  },
-  "composition": {
-    "angle": "high_angle_selfie",
-    "framing": "medium_shot",
-    "focus": "sharp_subject, soft_background"
-  }
-}
-```
-
-## LA Rooftop Poolside Selfie (Midday Sun)
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"title": "LA Rooftop Poolside Selfie",
-    "style_attributes": [
-      "Ultra-realistic cinematic lifestyle photography",
-      "8K resolution",
-      "Hyper-detailed",
-      "Photorealistic",
-      "iPhone-style casual shot",
-      "Cinematic photographic quality"
-    ],
-    "subject": {
-      "demographics": "Female, 20 years old, Slavic appearance",
-      "facial_features": {
-        "structure": "Naturally beautiful, well-balanced face, realistic proportions",
-        "eyes": "Large expressive green-hazel, calm confident gaze",
-        "lips": "Naturally full, soft, unexaggerated",
-        "makeup": "Light natural daytime, not heavy"
-      },
-      "skin_texture": {
-        "quality": "Sun-kissed, highly realistic, visible pores, subtle micro-imperfections",
-        "effects": "Wet skin, water and oil droplets catching sunlight, no plastic texture"
-      },
-      "hair": "Long, wet, slightly messy, strands sticking naturally to cheek and forehead",
-      "body": {
-        "pose": "Lying on stomach, legs gently bent at knees and lifted, feet together, arm extended for selfie",
-        "physique": "Slim waist, natural back line, realistic anatomy without exaggeration"
-      },
-      "clothing": "Small classic black bikini top with thin straps and deep plunge"
-    },
-    "props": [
-      "Fresh coconut with straw and subtle ADORE logo",
-      "Bright blue-and-white striped beach towel",
-      "Smartphone (partial visibility)"
-    ],
-    "environment": {
-      "location": "Luxurious rooftop pool, high-rise building, Los Angeles",
-      "background": "Modern downtown LA skyscrapers, slight atmospheric haze, white sun loungers and umbrellas",
-      "elements": "Turquoise pool water, lush tropical greenery (banana palms, monstera plants)",
-      "weather": "Bright sunny day, clear blue sky, no clouds"
-    },
-    "technical_specs": {
-      "lighting": "Harsh midday sunlight, strong contrast, deep natural shadows, bright specular highlights",
-      "camera_settings": "50–85mm lens look, shallow depth of field, high dynamic range (HDR)",
-      "color_grading": "Realistic, true-to-life skin tones"
-    },
-    "full_prompt_string": "Ultra-realistic cinematic lifestyle photography, 8K, hyper-detailed, photorealistic, An attractive woman aged 20, Slavic appearance. A naturally beautiful, well-balanced face with realistic proportions, no artificial perfection. Large expressive green-hazel eyes, calm confident gaze toward the camera. Naturally full lips, soft and unexaggerated. Light, natural daytime makeup emphasizing her features without looking heavy. Her skin is sun-kissed and wet, highly realistic with visible pores, subtle micro-imperfections, fine highlights, and water and oil droplets catching the sunlight. No plastic or overly smooth texture. Long wet hair, slightly messy after swimming, with a few strands sticking naturally to her cheek and forehead. She is lying on her stomach on a bright blue-and-white striped
-```
-
-## Ultra-Realistic Kitchen Selfie with Chocolate Smudge
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "Objective": "Create ultra-realistic kitchen selfie of young woman making chocolate",
-  "FaceReference": {
-    "Mode": "Strict face preservation",
-    "Instruction": "Exact facial identity from reference - DO NOT CHANGE FACE",
-    "Consistency": "Face identical to reference photo"
-  },
-  "Subject": {
-    "Type": "Young female, reference identity match",
-    "FacialFeatures": {
-      "Expression": "Playful smile with chocolate smudge on chin and cheek",
-      "Eyes": "Green eyes bright with enjoyment, reference angle",
-      "Hair": "Hair with caramel-colored highlights from chocolate"
-    }
-  },
-  "Clothing": {
-    "Top": "Black t-shirt, reference fit",
-    "Bottom": "Pajama shorts",
-    "Footwear": "Barefoot"
-  },
-  "Pose": {
-    "BodyPosition": "Leaning over island with chocolate molds",
-    "Hands": "Hands with melted chocolate, holding chocolate-dipped strawberry",
-    "CameraAngle": "Mirror selfie eye-level"
-  },
-  "Scene": {
-    "Location": "Kitchen",
-    "State": "Chocolate workshop chaos",
-    "BackgroundObjects": [
-      "Melting chocolate bowls",
-      "Chocolate molds on counter",
-      "Dipped strawberries cooling",
-      "Cocoa powder dust",
-      "Tempered chocolate streaks"
-    ]
-  },
-  "Lighting": "Warm kitchen lighting, rich chocolate brown tones",
-  "Style": "Ultra-realistic, decadent atmosphere, glossy chocolate details",
-  "Technical": {
-    "AspectRatio": "4:5"
-  },
-  "NegativePrompt": ["different face", "altered features", "beautification", "flour instead of chocolate"]
-}
-```
-
-## Seductive Low-Light Mirror Selfie with Flash
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "main_prompt": "seductive mirror selfie portrait in dimly lit bedroom, young woman in her early-mid 20s with fair-to-light olive skin and natural glow, long straight dark brown/black hair with slight waves cascading over shoulders, dramatic makeup: heavy black winged eyeliner, long lashes, contoured cheeks with blush, glossy deep red/burgundy lips in soft pout, sultry half-lidded eyes looking directly at camera through reflection, posing seated on edge of bed facing full-length wardrobe mirror, one hand holding phone (iPhone visible in reflection with flash glow), other arm relaxed, wearing sheer metallic gold/bronze open-knit long-sleeve cardigan with deep V-neck revealing black lace bralette underneath showing cleavage, high-waisted black denim micro shorts or skirt with belt accent, sheer black thigh-high stockings or pantyhose with glossy sheen hugging toned legs, black ankle socks visible, large hoop earrings, delicate necklace, casual confident expression with slight head tilt, cozy urban bedroom interior: teal/blue-green painted walls, wooden wardrobe frame with diamond detail on top, frosted glass sliding door reflecting room, ceiling pendant light bulb on warm white creating soft glow and lens flare in mirror, rumpled beige bedsheets, shopping bag on floor, night time low-key lighting with phone flash adding cool rim light on face and body, subtle window glow from outside, cinematic color grading with warm amber highlights on skin/hair, cool teal shadows, photorealistic, ultra-detailed skin texture with pores and subtle imperfections, realistic sheer fabric transparency and stocking gloss, mirror reflection accurate with slight distortion, intimate raw selfie vibe, shot on iPhone with flash in low light portrait mode, shallow depth of field focus on reflection/subject, soft bokeh on background, film grain light, moody sensual nighttime aesthetic",
-  "negative_prompt": "blurry, lowres, deformed hands, extra fingers, fused fingers, bad anatomy, poorly drawn face, bad proportions, extra limbs, mutated hands, ugly, disfigured, tiling, out of frame, jpeg artifacts, signature, watermark, text, error, cropped badly, worst quality, low quality, cartoon, 3d render, plastic skin, doll-like, airbrushed skin, overexposed flash, harsh shadows, pale skin, no makeup, heavy filter, instagram face, duck lips, smiling happy, elderly, child, male, group shot, bright daylight, clean hotel room, modern minimalist decor, visible full phone body blocking face, deformed reflection, extra reflections, cluttered foreground, cold blue dominant lighting, desaturated colors, matte fabrics, no sheen on stockings, synthetic look, visible seams unnatural",
-  "style_tags": [
-    "photorealistic",
-    "mirror selfie candid",
-    "low-light intimate portrait",
-    "urban bedroom aesthetic",
-    "sheer gold cardigan focus",
-    "black sheer stockings gloss",
-    "nighttime phone flash vibe",
-    "raw unfiltered energy",
-    "cinematic moody gradin"
-  }
-}
-```
-
-## Photorealistic Schoolgirl Cosplay Mirror Selfie
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_type": "photorealistic suggestive cosplay portrait",
-  "main_composition": "full-body frontal mirror selfie of a single young woman standing confidently in a minimalist indoor room, holding a professional DSLR camera in one hand pointed at the mirror while the other hand lightly lifts the hem of her short skirt, subtle teasing expression with direct eye contact at camera, soft natural indoor lighting with light curtains and tiled floor in background, playful schoolgirl-inspired aesthetic",
-  "subject": {
-    "description": "beautiful young woman in her early 20s, attractive feminine features with light natural makeup (defined eyeliner, long lashes, subtle blush, glossy nude lips), large expressive eyes, fair smooth skin with healthy glow, shaved brown hair style",
-    "clothing": "classic schoolgirl-inspired outfit: fitted turquoise long-sleeve mini dress with crisp white pointed collar and French cuffs, flared short pleated skirt ending mid-thigh, paired with sheer black thigh-high stockings with wide intricate lace tops and subtle seam, completed with glossy black platform stiletto heels with thin ankle straps",
-    "details": "playful teasing pose with skirt slightly lifted revealing lace stocking tops, one hand holding black DSLR camera (lens pointed forward), confident subtle pout or smile with direct gaze, hair neatly braided with natural volume, manicured neutral nails"
-  },
-  "environment": {
-    "foreground": "smooth light-colored tiled floor with subtle reflections",
-    "midground": "woman centered in large mirror reflection",
-    "background": "minimalist indoor room with floor-to-ceiling light gray or beige sheer curtains softly diffused, clean modern setting with no clutter, subtle window light filtering through"
-  },
-  "lighting_and_atmosphere": "soft diffused natural indoor daylight from window behind curtains, gentle even illumination with warm highlights on skin, hair, lace textures, and glossy heels, subtle shadows enhancing outfit details and figure contours, intimate playful cosplay vibe with high contrast between black outfit and light background, photorealistic detail",
-  "technical_quality": "highly detailed, sharp focus on subject with realistic lace stocking patterns, dress fabric folds, hair braid details, camera lens reflections, and glasses frames, 8k resolution, professional mirror selfie photography style with accurate reflection and natural depth of field softly blurring curtains",
-  "negative_prompt_suggestions": "blurry, deformed, extra limbs, phone instead of camera, overexposed curtains, underexposed stockings, low quality, cartoon, anime style, text watermark, extra people, cluttered background, visible phone screen, harsh flash artifacts"
-}
-```
-
-## Ana de Armas Pink Metallic Mirror Selfie
-
-> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "specification_metadata": {
-    "version": "16.0_modular_atomic",
-    "rendering_engine": "8K Photorealistic Hyper-Definition",
-    "aspect_ratio": "9:16",
-    "style_intent": "High-End Influencer Lifestyle Photography"
-  },
-  "subject_schema": {
-    "biometrics": {
-      "identity": "Ana de Armas",
-      "physique": "Athletic / Toned build",
-      "facial_profile": {
-        "complexion": "Clear / Flawless",
-        "features": "Refined / Sharp",
-        "skin_shader": "Luminous / Natural texture"
-      }
-    },
-    "capillary_logic": {
-      "color": "Long, sleek blonde",
-      "style": "Straightened / High-sheen",
-      "fringe_logic": "Messy bangs spread naturally across the forehead",
-      "physics": "Silky texture / Individual strand rendering"
-    },
-    "performance_kinematics": {
-      "pose_archetype": "Crouching low mirror selfie",
-      "spatial_orientation": "Full-body reflection",
-      "gesture": "Holding device with both hands at a slight downward tilt"
-    }
-  },
-  "wardrobe_schema": {
-    "apparel_system": {
-      "type": "Avant-Garde Two-Piece Set",
-      "fabric_logic": {
-        "texture": "Shimmery / Glittery / Reflective",
-        "material": "High-luster metallic weave"
-      },
-      "chroma_profile": {
-        "primary": "Vibrant Hot Pink",
-        "accent": "Light Yellow"
-      },
-      "garment_architecture": {
-        "upper": "Strapless bandeau / Diagonal midriff cutout",
-        "lower": "High-waisted maxi skirt / Dramatic thigh-high slit / Hip-knot detailing"
-      }
-    },
-    "accessory_system": {
-      "material": "Polished Silver",
-      "items": [
-        { "type": "Necklace", "detail": "Layered silver chains" },
-        { "type": "Earrings", "detail": "Ornate silver chandeliers" },
-        { "type": "Bracelets", "detail": "Multiple thin silver bands" }
-      ]
-    }
-  },
-  "hardware_node": {
-    "device_spec": {
-      "model": "iPhone 16 Pro Max",
-      "finish": "Silver / Gray Titanium",
-      "peripheral": "Hot Pink phone case (High-saturation pop color)"
-    }
-  },
-  "environmental_rig": {
-    "scenography": {
-      "interior_style": "Modern Minimalist",
-      "surfaces": {
-        "floor": "Light wood planks",
-        "rug": "Light grey shag / High-pile texture",
-        "walls": "Neutral matte white"
-      },
-      "props": {
-        "mirror": "Large floor-length mirror with an ornate gold frame"
-      }
-    },
-    "illumination_architecture": {
-      "source_type": "Natural soft indoor daylight",
-      "distribution": "Even / Diffused",
-      "shadow_logic": "Soft-ambient / Zero harsh contrast"
-    }
-  },
-  "technical_logic_node": {
-    "optical_parameters": {
-      "shot_type": "Wide-angle mirror reflection",
-      "perspective": "Eye-level / Slightly tilted downward",
-      "focus_mapping": "Sharp focus on subject and garment textures"
-    },
-    "color_theory": {
-      "base_palette": ["Monochromatic grays", "Metallic silver"],
-      "contra
-```
-
-## Ultra-Realistic Bikini Collage in Outdoor Shower
-
-> Fotogerçekçi, minimal kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-realistic photorealistic image, adult woman (21+), curvy yet toned feminine body, light to medium warm beige skin tone with soft peach undertones, natural skin texture with visible pores, slightly wet skin with subtle reflective sheen.
-Soft oval face shape, gently rounded cheeks with natural blush, smooth feminine jawline, rounded chin. Almond-shaped medium brown eyes with calm, confident expression, slightly hooded eyelids, natural lashes. Medium-thickness softly arched dark brown eyebrows. Medium straight nose with soft rounded tip. Full natural lips, pink with warm undertone, lightly glossy, relaxed closed lips with faint confident smile.
-Dark brown hair, slicked back wet look, center-parted, smooth strands pulled back behind shoulders.
-Wearing a deep royal blue textured bikini, triangle bikini top with thin neck-tie straps, supportive natural fit, matching low-rise bikini bottoms, fabric slightly shimmering when wet.
-Scene set in a private outdoor stone shower courtyard. Large gray stone slab walls with visible cracks, weathering, damp stains. Wet stone tile floor with reflections. A metal wall-mounted shower spout releasing a thin stream of water, droplets frozen mid-air. Potted green plant in a brown clay pot near a simple wooden spa bench.
-2x2 grid collage layout, four different poses of the same woman:
-• kneeling pose with one leg forward, one arm raised behind head
-• close-up selfie angle focusing on face and upper torso
-• kneeling upright pose with direct eye contact
-• seated pose with legs extended diagonally, one arm supporting body
-Natural daylight from open sky, soft diffused lighting, gentle shadows, subtle highlights on wet skin and stone surfaces. Neutral color grading with slight warmth, medium contrast, natural saturation.
-Shot on wide-angle smartphone camera, 24mm equivalent, sharp focus, slight wide-angle edge distortion, realistic handheld perspective.
-Extremely high realism, face consistency across all frames, accurate anatomy, no blur, no distortion, no AI artifacts.
-Aspect ratio 9:16
-```
-
-## Photorealistic Gym Selfie Portrait with Specific Composition and Color Palette
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A young woman with a slender figure and graceful curves, with wavy dark long hair, is taking a mirror selfie in front of a mirror in a modern gym. She is wearing a set of eye-catching rose pink sportswear, including a tight sports bra and tight sports shorts, showcasing an excellent waist-to-hip ratio and fair skin tone. In terms of composition, she is standing sideways within the frame of a black Smith machine, holding her phone up with her right hand, stretching her left hand up to grasp the top beam of the equipment, and lightly lifting her left leg, resting the line of her leg on the horizontal barbell. The environmental lighting is sufficient and uniform, presenting a cool industrial feel, with the surfaces of the metal equipment reflecting cold highlights, and the floor being a dark gray non-slip rubber mat with fine particles. In the background, clearly visible are arranged barbell plates, orange fitness equipment supports, and a white wall with black artistic lettering. The color scheme features a strong contrast between high-saturation rose pink and calm black and gray, supplemented by a few touches of orange. The overall image quality is delicate, with distinct light and shadow layers, presenting a modern, fashionable, and vibrant fitness atmosphere.
-```
-
-## Nano Banana Pro Prompt for Realistic Selfie Photos
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Prompt for selfie photos using Nano Banana Pro
-```
-
-## Tense Mirror Selfie Before a Rave Prompt
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Tatum is frantically racing the clock—she's already {argument name="minutes late" default="30 minutes"} late for the underground warehouse rave downtown. Her friends are blowing up her phone, but she’s struggling with the final touch: a reflective, high-tension vinyl corset. She snatches a quick, tense mirror selfie in the hallway to check if the zipper is going to hold, capturing the rush, the sweaty skin from the stress, and the sheer chaos of trying to achieve peak glamour under pressure. She's not smiling; she's intensely focused on the phone screen's preview.
-```
-
-## Ultra Photorealistic Dinner Selfie Prompt
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "type": "photorealistic_dinner_selfie",
-  "subject": {
-    "physical_characteristics": {
-      "hair": "medium-length, straight platinum blonde hair, slightly tousled with a natural part",
-      "eyes": "clear light blue eyes",
-      "skin": "fair, pale complexion with smooth texture",
-      "face": "delicate facial features, heart-shaped face, naturally full lips with a soft pink hue, well-defined light eyebrows",
-      "build": "slender and elegant"
-    },
-    "emotional_state": {
-      "mood": "relaxed, intimate, slightly playful",
-      "expression": "soft smile with half-closed eyes, calm and content",
-      "vibe": "warm, cozy, emotionally present, enjoying the moment",
-      "gaze": "slightly sleepy, relaxed gaze toward camera"
-    },
-    "pose_and_gesture": {
-      "pose": "seated at a restaurant booth, leaning head on hand",
-      "gesture": "holding a wine glass raised slightly toward camera",
-      "posture": "relaxed, casual, intimate"
-    },
-    "clothing": {
-      "top": "strapless or thin-strap light-colored top",
-      "style": "minimal, elegant, evening wear",
-      "details": "no logos, soft fabric"
-    },
-    "accessories": {
-      "jewelry": [
-        "gold ring",
-        "thin bracelet"
-      ],
-      "tattoo": "small minimal tattoo on inner forearm"
-    }
-  },
-  "food_and_table": {
-    "dish": {
-      "type": "pasta with shrimp",
-      "size": "creamy light-colored sauce",
-      "presentation": "served in a white ceramic bowl",
-      "detail": "shrimp clearly visible on top of pasta"
-    },
-    "drink": {
-      "type": "white wine",
-      "glass": "large wine glass, partially filled",
-      "interaction": "held naturally in hand"
-    },
-    "table_setting": {
-      "tablecloth": "white",
-      "cutlery": "fork and knife placed neatly",
-      "additional_objects": "compact digital camera placed on table"
-    },
-    "lighting": {
-      "type": "low-light indoor ambient lighting",
-      "source": "warm overhead and side lighting",
-      "quality": "soft, cinematic, intimate",
-      "highlights": "wine glass, food surface",
-      "shadows": "gentle shadows adding depth and mood"
-    },
-    "camera_composition": {
-      "shot_type": "table-level selfie",
-      "angle": "slightly low and front-facing",
-      "framing": "centered subject with food in foreground",
-      "focus": "sharp on expression and wine glass",
-      "depth_of_field": "moderate, background softly blurred"
-    },
-    "style": {
-      "realism_level": "ultra photorealistic",
-      "retouching": "minimal, natural imperfections preserved",
-      "color_grading": "warm tones, cozy evening palette",
-    }
-  }
-```
-
-## Pro Sketch Transformation Prompt
-
-> Minimal, elle çizilmiş görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Turn any {argument name="person" default="[PERSON]"} into a pro sketch
-```
-
-## Dramatic Mirror Selfie with Red LED Lighting Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-"subject": {
-"demographics": {
-"age": "young adult",
-"gender": "female",
-"ethnicity": "caucasian with fair olive skin, slightly tanned"
-},
-"hair": {
-"color": "dark brown",
-"style": "long bob with douyin bangs framing the face",
-"texture": "straight, slightly messy"
-},
-"face": {
-"eyes": "light brown, direct gaze into the phone mirror",
-"lips": "full, natural pink tone",
-"expression": "serious, composed, confident"
-},
-"attire": {
-"top": {
-"item": "bandeau bikini top with silver hoop in the middle",
-"color": "{argument name="bikini color" default="orange"}",
-"style": "strapless, ribbed fabric"
-},
-"bottom": {
-"item": "high-waisted thong bikini bottoms",
-"color": "{argument name="bikini color" default="orange"}",
-"cut": "high-cut leg"
-},
-"cover_up": {
-"item": "loose-fitting shirt",
-"color": "white",
-"style": "long-sleeved, tied at the front over the waist",
-"fabric": "lightweight, slightly sheer"
-},
-"accessories": {
-"earrings": "large silver hoop earrings",
-"piercings": "silver navel piercing, silver nostril piercing",
-"necklace": "silver chain with a "J" pendant"
-"tan_lines": "soft bikini tan lines"
-}
-}
-},
-"pose": {
-"type": "seated mirror selfie",
-"position": "sitting on a small beige circular ottoman",
-"legs": "closed together, right knee bent with foot on the floor, left leg also bent",
-"arms": {
-"right_arm": "resting on the right thigh, hand relaxed",
-"left_arm": "raised, holding a smartphone for a mirror selfie, phone obscuring part of the face"
-}
-},
-"setting": {
-"location": "casual living room",
-"background_elements": {
-"wall": "plain white",
-"decor": "abstract painting hanging on the wall",
-"lighting_fixture": "simple lamp on the ceiling",
-"furniture": "corner of a brown tufted sofa visible on the right",
-"plants": "large green potted plant behind the subject",
-"other": "part of a black cat visible on the sofa"
-},
-"clutter": "minimal, lived-in feel"
-},
-"lighting": {
-"type": "mixed artificial and natural",
-"primary_source": "strong {argument name="light color" default="red"} LED light source from the left, casting a {argument name="light color" default="red"} glow on the subject and wall",
-"secondary_source": "softer natural daylight from a window on the right",
-"effect": "dramatic, moody lighting with strong color contrast, creating {argument name="light color" default="red"} highlights and shadows"
-},
-"camera": {
-"shot_type": "mirror selfie, full body",
-"device": "smartphone (iPhone with a dark case)",
-"angle": "eye-level reflected shot",
-"focus": "sharp on the subject in the mirror",
-"perspective": "first-person reflection",
-"aspect_ratio": "3:4 (vertical)"
-},
-"style_and_realism": {
-"aesthetic": "raw, unfiltered social media photo, after beach day",
-"realism_level": "high, candid snapshot quality",
-"texture": "perceptible film grain, realistic rendering of fabric and skin",
-"imperfections": "natural lens flare from the phone camera, slightly unpolished composition"
-}
-}
-```
-
-## Nano Banana Pro 'Sajiao' (Coquettish) Portrait Prompt
-
-> Fotogerçekçi portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "style": "ultra-realistic celebrity portrait, soft romantic photography",
-  "subject": {
-    "identity": "based on uploaded reference",
-    "gender": "female",
-    "age": "young adult",
-    "pose": "tilting head slightly to the side, looking up at camera through lashes, playful and cute posture",
-    "expression": "{argument name="expression" default="pouting lips, acting cute, puppy eyes, innocent look, 'sajiao' vibe"}",
-    "facial_details": {
-      "eyes": "big imploring eyes, looking up, soft gaze",
-      "mouth": "pouted lips, slight pout",
-      "cheeks": "faint blush",
-      "freckles": "visible natural freckles across nose and cheeks",
-      "makeup": {
-        "skin": "dewy natural finish",
-        "lips": "glossy pink",
-        "eyes": "doe-eyed makeup"
-      }
-    },
-    "hair": {
-      "color": "jet black",
-      "length": "long",
-      "style": "straight, soft texture, falling over one shoulder"
-    },
-    "outfit": {
-      "dress": "{argument name="outfit" default="black fitted dress with deep plunging V-neckline"}",
-      "jewelry": {
-        "earrings": "long dangling gold chain earrings",
-        "necklaces": "layered gold necklaces with a small heart pendant"
-      }
-    }
-  },
-  "environment": {
-    "setting": "soft studio setting",
-    "background": "creamy soft focus background, blurred"
-  },
-  "lighting": {
-    "type": "soft diffused light",
-    "mood": "romantic, sweet, charming",
-    "tone": "warm peach and cream tones"
-  },
-  "camera": {
-    "shot_type": "close-up portrait",
-    "angle": "slightly high angle (to emphasize big eyes)",
-    "focus": "sharp focus on eyes",
-    "lens": "85mm f/1.4"
-  },
-  "quality": {
-    "resolution": "8k",
-    "texture": "realistic skin texture",
-    "aesthetic": "k-pop aesthetic influence, soft dreamy style"
-  }
-}
-```
-
-## Intimate Black and White Candid Portrait
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject_details": {
-      "demographics": "Young woman, caucasian, estimated early 20s",
-      "hair": "Textured blonde curly hair styled in a messy updo/bun, loose wispy tendrils and stray hairs framing the face, backlit flyaways",
-      "face": "Natural skin texture with visible freckles across nose and cheeks, high cheekbones, strong brushed-up eyebrows, full lips, defined jawline, light natural makeup",
-      "gaze": "Direct eye contact, soft and alluring expression, slightly parted lips, calm demeanor"
-    },
-    "apparel_and_styling": {
-      "clothing": "{argument name="clothing item" default="Black spaghetti strap camisole top"}, V-neck, minimalist style",
-      "accessories": "None visible",
-      "styling": "Effortless, 'woke up like this' aesthetic, casual chic"
-    },
-    "pose_and_composition": {
-      "type": "Close-up portrait, selfie angle",
-      "framing": "Head and shoulders, center composition",
-      "posture": "Shoulders slightly angled, neck elongated, visible collarbones, head tilted very slightly"
-    },
-    "environment_and_background": {
-      "setting": "Indoor, domestic setting near a window",
-      "backdrop": "Sheer textured curtains with vertical folds, soft fabric detail",
-      "depth": "Shallow depth of field, background slightly out of focus to emphasize subject"
-    },
-    "lighting_and_atmosphere": {
-      "type": "Soft natural window lighting (diffused)",
-      "direction": "Front-lit with slight side bias",
-      "highlights": "Soft specular highlights on forehead, nose tip, and cheekbones",
-      "shadows": "Gentle, non-intrusive shadows under the chin and defining the neck",
-      "mood": "Intimate, raw, candid, serene, sentimental"
-    },
-    "technical_specs": {
-      "medium": "{argument name="medium style" default="Black and white photography"}, monochrome",
-      "camera_emulation": "iPhone front camera or 35mm film camera equivalent",
-      "lens": "35mm focal length (portrait appropriate but slightly wide for selfie feel)",
-      "aperture": "f/2.8",
-      "film_grain": "Fine film grain texture added for realism",
-      "quality_tags": [
-        "Photorealistic",
-        "8k resolution",
-        "highly detailed skin pores",
-        "sharp focus on eyes",
-        "high contrast monochrome",
-        "raw photo style"
-      ]
-    }
-  }
-}
-```
-
-## Digital Art Portrait of Girl with Pink-Tipped Hair in Winter
-
-> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A blonde girl with pink-tipped hair and vibrant {argument name="eye color" default="red"} eyes, wearing a black beanie, a navy blue turtleneck crop top, and an oversized light blue jacket. She is smiling cheerfully with a slight blush on her cheeks, posed outdoors against a snowy winter background with green foliage. High-quality digital art, detailed character design, soft cinematic lighting, vibrant colors.
-```
-
-## Playful Studio Portrait with Sydney Sweeney Vibes
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "style": "ultra-realistic studio portrait",
-  "subject": {
-    "gender": "female",
-    "age": "young adult",
-    "pose": "leaning slightly forward toward the camera",
-    "expression": "playful, flirty",
-    "facial_details": {
-      "wink": true,
-      "tongue_out": true,
-      "freckles": "natural across fair skin",
-      "makeup": {
-        "blush": "soft pink",
-        "lips": "glossy"
-      }
-    },
-    "hair": {
-      "color": "blonde",
-      "length": "long",
-      "part": "side-parted",
-      "style": "falling naturally over shoulders"
-    },
-    "outfit": {
-      "dress": "{argument name="dress color" default="black"} oversized hoodie with subtle street logo",
-      "jewelry": {
-        "earrings": "long dangling gold earrings",
-        "necklaces": "layered gold necklaces with small heart pendant"
-      }
-    }
-  },
-  "environment": {
-    "setting": "studio",
-    "background": "clean minimal light neutral tones"
-  },
-  "lighting": {
-    "type": "soft diffused studio lighting",
-    "shadows": "smooth natural shadows"
-  },
-  "camera": {
-    "lens": "50mm",
-    "aperture": "f/1.8",
-    "depth_of_field": "shallow"
-  },
-  "quality": {
-    "resolution": "high resolution",
-    "detail": "ultra-detailed",
-    "skin_texture": "photorealistic",
-    "focus": "sharp focus",
-    "photography_style": "high fashion lifestyle photography"
-  }
-}
-```
-
-## Seductive Catgirl Selfie Portrait Prompt
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "main_prompt": "cute seductive catgirl selfie portrait, young woman in her early 20s with fair skin and subtle blush, long straight dark brown hair with side-swept bangs framing face, heavy dark eyeliner with cat-eye flick, long lashes, glossy pink/nude lips in soft pout, half-lidded sultry eyes looking directly at camera, wearing pink fluffy cat ear headband with white inner ears and small gold bells, thin white spaghetti strap crop top showing midriff and cleavage, light pink shorts or skirt implied below frame, delicate gold choker necklace with small heart/pendant, multiple bracelets on wrist including pink beaded one, pale pink manicured nails with glossy finish, playful peace sign hand gesture near face, low angle selfie shot from below (phone held high), lying on stomach on bed propped on elbows, arched back emphasizing curves, cozy bedroom background: soft pinkish walls, wooden furniture blurred, small decorative items like bag or plushies in corner, warm indoor ambient lighting with soft window fill from side, gentle rim light on hair and shoulders, slight lens distortion from close-up phone selfie, photorealistic, ultra-detailed skin texture with natural pores and light freckles, realistic hair strands and flyaways, fluffy fur texture on cat ears, cinematic soft color grading with warm pinkish tones and subtle vignette, light film grain, kawaii meets seductive aesthetic, intimate playful bedroom vibe, shot on iPhone with front camera portrait mode or similar, shallow depth of field focus on face and upper body, dreamy cosplay energy",
-  "negative_prompt": "blurry, lowres, deformed hands, extra fingers, fused fingers, bad anatomy, poorly drawn face, bad proportions, extra limbs, mutated hands, ugly, disfigured, tiling, out of frame, jpeg artifacts, signature, watermark, text, error, cropped badly, worst quality, low quality, cartoon, anime style unless subtle, 3d render, plastic skin, doll-like, airbrushed skin, overexposed, underexposed, flat lighting, harsh flash, pale washed-out skin, no makeup, heavy filter, instagram face, duck lips, overly happy smile, elderly, child, male, group shot, outdoor background, bright daylight, cold blue tones, desaturated, cheap cosplay props, visible phone in frame, deformed peace sign hand, extra ears, animal fur on body, full body visible unless cropped naturally, cluttered messy room",
-  "style_tags": [
-    "photorealistic",
-    "catgirl cosplay",
-    "kawaii seductive selfie",
-    "low angle intimate portrait",
-    "bedroom candid vibe",
-    "soft pink aesthetic",
-    "playful yet sultry",
-    "phone selfie distortion subtle",
-    "film grain light",
-    "cosplay editorial",
-    "cozy indoor glow"
-  ],
-  "technical": {
-    "aspect_ratio": "3:4 or 9:16 (vertical selfie / phone portrait style)",
-    "lighting": "warm soft indoor ambient ~3200K from room lights, gentle side fill from window, subtle rim light on hair and cat ears, catchlights in eyes, minimal shadows on face f"
-  }
-}
-```
-
-## Image generation of Suu Mizumiya using Nano Banana Pro
-
-> Minimal karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Suu Mizumiya / mizumiya suu. Smiling Suu-chan.
-```
-
-## Candid Mirror Selfie with Messy Blowout and Y2K Fashion
-
-> Moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "demographics": {
-      "age": "early 20s",
-      "gender": "female",
-      "ethnicity": "caucasian with light skin tone"
-    },
-    "hair": {
-      "color": "blonde",
-      "style": "shoulder-length, wavy, voluminous, messy blowout",
-      "texture": "thick, natural curls"
-    },
-    "face": {
-      "shape": "oval",
-      "eyes": "light green, looking towards the phone screen",
-      "nose": "small, straight bridge",
-      "lips": "full, natural, slightly parted",
-      "skin_texture": "smooth tanned skin, visible pores, no airbrushing"
-    },
-    "body_proportions": {
-      "build": "curvy, athletic",
-      "torso": "toned midriff, prominent ribcage due to pose",
-      "skin_details": "nostril piercing, navel piercing"
-    },
-    "attire": {
-      "top": "cropped white button-up shirt, rolled sleeves",
-      "bottom": "black pleated miniskirt",
-      "accessory": "black and red plaid necktie",
-      "details": "black thong strap visible above skirt waistband"
-    }
-  },
-  "pose": {
-    "type": "mirror selfie sitting on bed",
-    "orientation": "body angled slightly right",
-    "arms": {
-      "right_arm": "raised, hand behind head, elbow out",
-      "left_arm": "holding smartphone to take the photo in the mirror"
-    },
-    "head_tilt": "tilted back and to the left, looking up at the phone",
-    "legs": "kneeling on the bed, partially obscured"
-  },
-  "setting": {
-    "location": "hotel bedroom",
-    "foreground": "rumpled white duvet and pillows",
-    "background": "large beige pleated curtains, wooden headboard, pinkish wall",
-    "props": "pink fur smartphone case with multiple camera lenses",
-    "clutter": "slight wrinkles on bedding"
-  },
-  "camera": {
-    "shot_type": "mirror selfie",
-    "angle": "eye-level reflection",
-    "framing": "medium shot (waist up)",
-    "focal_length": "smartphone wide lens",
-    "perspective": "first-person via mirror",
-    "aspect_ratio": "3:4"
-  },
-  "lighting": {
-    "source": "warm indoor ambient light mixed with purple/blue mood lighting",
-    "quality": "soft, diffused, colored cast",
-    "highlights": "reflection on phone screen and camera lens",
-    "shadows": "soft shadows under arms and chin",
-    "color_temperature": "warm, purpleish tone"
-  },
-  "mood_and_expression": {
-    "emotion": "relaxed, confident, casual",
-    "gaze": "focused on phone screen",
-    "atmosphere": "intimate, evening, candid"
-  },
-  "style_and_realism": {
-    "aesthetic": "raw photo, candid snap, unfiltered, social media style",
-    "realism_level": "high, natural film grain, unprocessed look",
-    "imperfections": "slight lens flare from phone flash reflection, natural skin texture"
-  },
-  "technical_details": {
-    "sharpness": "focus on subject in mirror reflection",
-    "noise": "moderate ISO grain due to low light",
-    "texture_quality": "high fidelity for fabric and skin"
-  }
-}
-```
-
-## Cosmic Galaxy Watercolor Portrait (Identity Preservation)
-
-> Sinematik, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded reference image to **preserve 100% of the facial features, identity, age, skin tone, and expression** of the person. Do not alter facial structure or proportions. Create a **cosmic galaxy watercolor portrait** where the face remains soft and realistic but is gently merged with nebula textures. Hair follows the exact reference style, with subtle stardust highlights woven through the strands. Clothing: simple dark or neutral attire that fades into swirling galaxy patterns. Background: deep space filled with vibrant nebulas, glowing stars, floating light particles, and watercolor galaxies in shades of indigo, teal, violet, and cosmic blue. Soft ethereal rim light outlines the silhouette. Fine pencil sketch lines mixed with watercolor bleeds, smooth gradients, dreamy depth, cinematic and artistic masterpiece quality.",
-  "negative_prompt": "blurry, low quality, deformed, extra limbs, bad anatomy, watermark, text overlay, anime, cartoon, overexposed, underexposed, ugly face, bad hands, face altered, identity changed, harsh lighting, plastic skin, flat colors",
-  "parameters": {
-    "steps": 50,
-    "cfg_scale": 7.2,
-    "sampler": "Euler a or DPM++ 2M Karras",
-    "strength": 0.53,
-    "noise": 0.28,
-    "width": 832,
-    "height": 1216,
-    "aspect_ratio": "2:3"
-  },
-  "usage_instructions": "Upload your image in img2img or reference mode. Keep strength around 0.5–0.55 to keep the face **100% matching**, while blending the portrait into a cosmic watercolor universe."
-}
-```
-
-## Editorial Mirror Selfie with Detailed Identity Lock
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"ar": "9:16",
-  "intent": "rooftop golden hour, city skyline background, editorial feel",
-  "subject": {
-    "type": "young woman",
-    "age": "mid-20s",
-    "identity_lock": "young athletic woman in her mid-20s with long platinum-blonde hair, fair skin with a light tan, soft feminine facial features (defined jawline, high cheekbones, natural lips), fit gym-trained body (toned shoulders, visible abs, strong legs and glutes)",
-    "face_lock": {
-      "face_shape": "oval face with soft features",
-      "eyes": "almond-shaped light hazel/green eyes, sharp catchlights, slightly lifted outer corners, natural lashes",
-      "brows": "full natural brows with a clean arch",
-      "nose": "small button nose",
-      "lips": "slightly pouty lips",
-      "skin": "real skin texture with visible pores and faint freckles (no smoothing)"
-    },
-    "hair": {
-      "style": "medium-length curls",
-      "finish": "perfectly styled with no flyaways"
-    },
-    "makeup": "minimal: tinted moisturizer, mascara, tinted lip balm",
-    "expression": "playful side-glance + soft smirk, relaxed jaw"
-  },
-  "outfit": {
-    "top": {
-      "type": "fitted tank top",
-      "cut": "off-shoulder",
-      "structure": "cropped at waist",
-      "fabric": "soft cotton jersey"
-    },
-    "bottom": {
-      "type": "tailored trousers",
-      "fit": "A-line silhouette"
-    }
-  },
-  "accessories": {
-    "earrings": "statement chandelier earrings",
-    "bracelets": "none",
-    "rings": "none",
-    "other": "dainty pendant necklace"
-  },
-  "action_pose": {
-    "type": "mirror selfie",
-    "body_position": "walking mid-stride",
-    "upper_body": "arms crossed casually",
-    "phone_hand": "phone extended at arm's length",
-    "glass_action": "mid-sip with the rim touching lips, white wine visible inside",
-    "framing": "full body from head to feet visible; subject centered"
-  },
-  "scene": {
-    "location": "modern bedroom (hotel-like)",
-    "table": [
-      "bread basket",
-      "water glass",
-      "silverware set on the right edge of frame"
-    ],
-    "background": [
-      "rows of tables with white tablecloths",
-      "glass/window wall on the right with reflections",
-      "ceiling with angled panels/awnings",
-      "palm trees visible outside through the large windows"
-    ],
-    "bed": {
-      "bedding": "plush velvet comforter",
-      "throw_blanket": "none"
-    },
-    "background_details": {
-      "vanity_setup": [
-        "makeup vanity/desk with lots of items scattered naturally (brush cup, palettes, bottles, perfume silhouettes)",
-        "jewelry box with items spilling out"
-      ],
-      "mirror_lights": "Hollywood-style bulb lights around mirror",
-      "ring_light": "ring light behind the vanity with tripod legs visible (off or dim)",
-      "extra_room_details": [
-        "a water glass or bottle on a side table edge",
-        "small scented candle on the vanity (soft glow)",
-        "laptop slightly open on the desk edge or chair (screen dim, no "
-  }
-```
-
-## Ultra-Photorealistic Mirror Selfie in Italy Prompt
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "generation_parameters": {
-    "aspect_ratio": "9:16",
-    "quality_preset": "Ultra-Photorealistic / Cinematographic",
-    "model_version": "Nano Banana Pro",
-    "chaos": "low",
-    "stylize": "medium-high"
-  },
-  "prompt_core": {
-    "subject_details": {
-      "demographics": "Young woman, early 20s, olive complexion, highly photogenic.",
-      "facial_features": "Defined facial structure, high cheekbones, sharp jawline, dark almond-shaped eyes looking directly at camera reflection, full lips with mauve gloss.",
-      "hair_and_grooming": "Dark hair styled into a sleek, tight, high ponytail. Two thin, face-framing tendrils pulled loose in front. Immaculate 'clean girl' aesthetic makeup, sharp winged eyeliner, perfectly groomed eyebrows."
-    },
-    "attire_and_texture": {
-      "main_outfit": "A white two-piece set (or cut-out dress) made from a highly textured, shimmering lurex or fine glitter fabric that catches the light. Strapless bandeau top. High-waisted skirt with a significant asymmetrical cut-out at the midriff and a draped, folded front panel.",
-      "footwear": "Black patent leather pointed-toe stiletto pumps, showing glossy reflections.",
-      "accessories": "Layered delicate turquoise chain necklaces. Small diamond hoop earrings. A beaded gold bracelet on the left wrist."
-    },
-    "pose_and_action": {
-      "body_position": "Deep squat posture balanced on the balls of the feet on a rug, knees spread wide. Torso upright, slightly turned.",
-      "hands_and_objects": "Holding a bright magenta/pink Apple iPhone (approx. 17 Pro mqx orange model) with visible camera lenses, positioned in front of the face to take a mirror selfie. A white pop-socket grip is visible on the back of the phone."
-    },
-    "environment_dense_description": {
-      "setting": "Bright, modern, minimalist outdoor terrace exterior. Mediterranean aesthetic.",
-      "foreground_elements": "Perched on steep cliffs, the terrace feature hand-painted ceramic details in azure and coral tones, blending rustic elegance with luxurious comfort. Furnished with sun loungers, shaded pergolas, and al fresco dining sets, they serve as private sanctuaries for savoring morning espresso or golden-hour aperitivos.",
-      "background_elements": "The view typically unfolds across cascading pastel houses, the shimmering Tyrrhenian Sea, and the dome of Santa Maria Assunta, creating a living postcard of coastal beauty."
-    },
-    "lighting_and_atmosphere": {
-      "light_source": "Soft, diffused natural daylight. No harsh shadows.",
-      "mood": "Confident, casual influencer 'fit check', contemporary, clean, high-end vibe.",
-      "photographic_style": "Mirror selfie taken with a high-quality smartphone camera, slightly wide angle. Sharp focus on the subject and the phone. Realistic color grading, high dynamic range."
-    }
-  },
-  "negative_prompt_strict": "cartoon, painting, 3d render, CGI, anime, low resolution, blurry, grain"
-```
-
-## Ultra-Wide Candid Mirror Documentation Portrait Prompt
-
-> Minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-(Vertical 9:16 smartphone aspect ratio). A raw, high-contrast [Candid Mirror Documentation] captured with an iPhone 17 Pro using the 0.5x ultra-wide-angle optic. NO ARTIFICIAL BOKEH. Everything remains SHARP and in focus from the subject's skin to the distant urban masonry.
-Subject & Identity Locking:
-•Identity: Strictly preserve the exact facial structure and unique features of the woman in Image 1 (Selfie).
-•Appearance: Short dark auburn-red hair styled in a sleek, chin-length architectural bob.
-•Bio-Fidelity: Render high-fidelity "TrueLens" biological physics: visible micro-pores, a natural "satin-finish" skin hydration glow, and fine vellus hair catching the light ONLY along the jawline. Her skin features a healthy, uniform tone.
-•Silhouette Calibration (MAXIMUM UFF-FACTOR): Prioritize a dominant structural upper-torso volume and substantial, thick-toned anatomical depth in the lower extremities. Emphasize an aggressive architectural tapering at the midsection to maximize the S-curve geometry.
-Outfit & Textural Interaction:
-•Clothing: A high-density ribbed light-pink textile bodice featuring delicate ivory-colored architectural lace trim. Paired with high-tension minimalist elasticated lower apparel.
-•Tension: The technical fabric exhibits extreme mechanical tension and a vacuum-tight fit, creating realistic textural expansion, skin-to-textile indentations, and "compression lines" where the material contours to her fit silhouette.
-•Action: The subject is captured performing a manual upward adjustment of the bodice hem, creating realistic fabric-stress vectors and highlighting the fit anatomical depth of the midriff.
-Pose & Composition:
-•Pose: A straight-on frontal composition within a large circular reflective frame. She is standing with a bilateral hip-pop to accentuate the symmetrical volume and fit proportions of her physique.
-•Action: Her RIGHT HAND holds a white smartphone with a clear protective casing, capturing the full-body "fit-check" reflection.
-Environment & Social Realism:
-•Lighting: Naturalistic indoor daylight streaming from a side-view window, creating high-contrast specular highlights and deep, defining shadows that amplify her 3D form.
-•Background (SHARP): A detailed domestic interior showing uncurated realism. A bed with textured grey compressed linens, a digital musical synthesizer, and a dark suitcase are all perfectly IN FOCUS. Visible through the glass is a sharp, red-brick urban structure. No artificial blur.
-Quality: Raw unedited social-media dump aesthetic, high dynamic range, visible digital grain in the deep shadows, 8k resolution. Everything is sharp, detailed, and physically real.
-```
-
-## High-Contrast Mirror Selfie with Nightlife Glamour
-
-> Lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "description": "Young woman with an elegant, high-fashion aesthetic",
-    "features": {
-      "hair": "Voluminous, long wavy dark brunette hair, side-parted with soft curls",
-      "eyes": "Sharp winged eyeliner, hazel/light green contact lenses, defined lashes",
-      "face": "Full matte lips in a mauve-rose shade, contoured cheekbones, soft glam makeup",
-      "nails": "Long almond-shaped nails with vibrant glossy red polish"
-    },
-    "expression": "Sultry, confident, direct gaze into the mirror"
-  },
-  "fashion": {
-    "clothing": [
-      {
-        "item": "One-shoulder bodycon dress",
-        "material": "Metallic bronze or shimmering chocolate brown fabric with ruched detailing"
-      },
-      {
-        "item": "Oversized faux fur coat",
-        "color": "Tonal brown and tan",
-        "style": "Draped off the shoulders"
-      }
-    ],
-    "accessories": "Large chunky gold twisted hoop earrings"
-  },
-  "composition": {
-    "shot_type": "Mirror selfie, waist-up framing",
-    "camera": "Modern smartphone held in right hand, lens flare from the flash",
-    "background": "Luxury dark-themed interior, black tiled walls, polished dark wood door frames",
-    "lighting": {
-      "primary": "Bright, direct white camera flash creating a starburst effect in the mirror",
-      "secondary": "Soft warm ambient glow highlighting the texture of the fur and metallic dress"
-    }
-  },
-  "technical_style": {
-    "vibe": "Nightlife glamour, influencer aesthetic, high-contrast, 'Old Money' meets modern luxury",
-    "color_palette": ["Deep Bronze", "Chocolate Brown", "Gold", "Black", "Crimson Red"]
-  }
-}
-```
-
-## LA Rooftop Poolside Selfie Prompt (Female Subject)
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"title": "LA Rooftop Poolside Selfie",
-    "style_attributes": [
-      "Ultra-realistic cinematic lifestyle photography",
-      "8K resolution",
-      "Hyper-detailed",
-      "Photorealistic",
-      "iPhone-style casual shot",
-      "Cinematic photographic quality"
-    ],
-    "subject": {
-      "demographics": "Female, 20 years old, Slavic appearance",
-      "facial_features": {
-        "structure": "Naturally beautiful, well-balanced face, realistic proportions",
-        "eyes": "Large expressive green-hazel, calm confident gaze",
-        "lips": "Naturally full, soft, unexaggerated",
-        "makeup": "Light natural daytime, not heavy"
-      },
-      "skin_texture": {
-        "quality": "Sun-kissed, highly realistic, visible pores, subtle micro-imperfections",
-        "effects": "Wet skin, water and oil droplets catching sunlight, no plastic texture"
-      },
-      "hair": "Long, wet, slightly messy, strands sticking naturally to cheek and forehead",
-      "body": {
-        "pose": "Lying on stomach, legs gently bent at knees and lifted, feet together, arm extended for selfie",
-        "physique": "Slim waist, natural back line, realistic anatomy without exaggeration"
-      },
-      "clothing": "Small classic black bikini top with thin straps and deep plunge"
-    },
-    "props": [
-      "Fresh coconut with straw and subtle ADORE logo",
-      "Bright blue-and-white striped beach towel",
-      "Smartphone (partial visibility)"
-    ],
-    "environment": {
-      "location": "Luxurious rooftop pool, high-rise building, Los Angeles",
-      "background": "Modern downtown LA skyscrapers, slight atmospheric haze, white sun loungers and umbrellas",
-      "elements": "Turquoise pool water, lush tropical greenery (banana palms, monstera plants)",
-      "weather": "Bright sunny day, clear blue sky, no clouds"
-    },
-    "technical_specs": {
-      "lighting": "Harsh midday sunlight, strong contrast, deep natural shadows, bright specular highlights",
-      "camera_settings": "50–85mm lens look, shallow depth of field, high dynamic range (HDR)",
-      "color_grading": "Realistic, true-to-life skin tones"
-    },
-    "full_prompt_string": "Ultra-realistic cinematic lifestyle photography, 8K, hyper-detailed, photorealistic, An attractive woman aged 20, Slavic appearance. A naturally beautiful, well-balanced face with realistic proportions, no artificial perfection. Large expressive green-hazel eyes, calm confident gaze toward the camera. Naturally full lips, soft and unexaggerated. Light, natural daytime makeup emphasizing her features without looking heavy. Her skin is sun-kissed and wet, highly realistic with visible pores, subtle micro-imperfections, fine highlights, and water and oil droplets catching the sunlight. No plastic or overly smooth texture. Long wet hair, slightly messy after swimming, with a few strands sticking naturally to her cheek and forehead. She is lying on her stomach on a bright blue-and-white striped beac"
-```
-
-## High-Contrast Mirror Selfie of Ana de Armas in Nightclub
-
-> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_request": {
-    "framing_and_composition": {
-      "shot_type": "Medium shot",
-      "orientation": "Vertical",
-      "composition": "Mirror selfie, subject centered",
-      "camera_in_shot": "Smartphone visible in reflection, held at chest height",
-      "perspective": "Candid night out"
-    },
-    "subject_identity": {
-      "reference_name": "Ana de Armas (young)",
-      "skin_tone": "Pale, porcelain",
-      "facial_structure": {
-        "jawline": "Sharp",
-        "cheekbones": "High",
-        "eyes": "Large, almond-shaped, green-hazel",
-        "nose": "Refined, slim"
-      },
-      "identity_fidelity": "100% face preservation, zero alterations to unique features"
-    },
-    "expression_and_pose": {
-      "expression": "Sultry, neutral, composed",
-      "gaze": "Directly into the reflected camera lens",
-      "head_pose": "Slightly tilted",
-      "body_language": "Confident, heavy coat draped loosely to reveal shoulder",
-      "hand_detail": "Right hand holding phone, index finger extended, red manicure"
-    },
-    "styling_details": {
-      "makeup": {
-        "eyes": "Sharp black winged eyeliner, smoked-out lower lash line, heavy volume mascara",
-        "eyebrows": "Well-defined, natural dark",
-        "lips": "Soft matte rose-toned, slightly overlined",
-        "contour": "Subtle, cheekbone-focused"
-      },
-      "hair": {
-        "color": "Dark espresso",
-        "style": "Long, thick, wavy, voluminous",
-        "texture": "Messy-chic, healthy sheen",
-        "parting": "Slightly off-center"
-      },
-      "outfit": {
-        "base_layer": "{argument name="dress color" default="Chocolate-brown"} metallic one-shoulder bodycon dress with ruching",
-        "outerwear": "Heavy, brown faux-fur mink-style coat, worn off-shoulder"
-      },
-      "accessories": {
-        "jewelry": "Large, chunky vintage-style gold earrings",
-        "nails": "Long, pointed acrylics, glossy cherry red",
-        "phone_case": "Modern smartphone in a dark case"
-      }
-    },
-    "physical_attributes": {
-      "silhouette": "Slim, toned hourglass",
-      "details": "Defined collarbones, slender shoulder, narrow waist, feminine curves"
-    },
-    "environment_and_lighting": {
-      "setting": "Dark minimalist luxury interior (high-end club/lounge)",
-      "background_elements": "Horizontal black tiled walls or polished dark wood panels",
-      "lighting_type": "Hard mirror flash",
-      "lighting_effects": "Central starburst flare, high-contrast highlights, deep shadows",
-      "film_texture": "Subtle film grain, low-light mobile photography look"
-    },
-    "technical_specifications": {
-      "aesthetic": "Shot on iPhone, ultra-realistic",
-      "resolution": "8k, high-resolution textures, raw photo quality",
-      "artifacts": "Slight motion blur, natural digital noise",
-      "focus": "Sharp focus on facial features despite flash flare"
-    },
-    "mood_and_style": {
-      "theme": "It-girl nightlife, edgy, glamorous, expensive",
- "
-```
-
-## Professional Business Portrait Generation Prompt
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra realistic professional business portrait based on the attached image. Keep the subject’s facial structure, skin tone, hairstyle, and expression accurate. Dress the subject in clean, modern professional attire suitable for executives. Use a soft, minimal, premium gradient background with smooth lighting transitions
-```
-
-## Ultra-realistic Starbucks Selfie at Golden Hour
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Ultra-realistic selfie of a stunning young woman in her early 20s, western beauty with perfect symmetrical facial features, flawless glowing skin, sharp defined jawline, high cheekbones, large expressive almond-shaped blue eyes with dramatic long thick eyelashes and perfect winged eyeliner, perfectly shaped arched eyebrows, full glossy nude-pink lips, subtle rosy natural blush, long straight blonde hair styled in a sleek high ponytail, wearing large shiny gold hoop earrings, delicate diamond/bling rings and bracelet, white crisp button-up shirt slightly oversized with rolled sleeves, casually sipping a thick pink strawberry smoothie/frappuccino from a tall transparent Starbucks cup with pink straw, whipped cream and pink berry chunks visible on top, cup has classic green Starbucks logo, sunny day outdoor European/London-style street cafe terrace background with wooden tables, people sitting in the distance, classic brick and glass buildings, red awnings, warm golden hour sunlight, soft natural bokeh, selfie angle from slightly above eye level with arm extended, confident and chic vibe, luxurious casual fashion, photorealistic, 8k, highly detailed skin texture and pores, sharp focus, cinematic lighting, natural shadows",
-  "negative_prompt": "blurry, low quality, deformed face, extra limbs, bad anatomy, cartoon, anime, illustration, plastic skin, overexposed, underexposed, text, watermark, ugly, distorted proportions, closed eyes, male, elderly, child, heavy makeup overload, neon colors, dark lighting, indoor, messy hair, no earrings, different drink, winter clothing",
-  "aspect_ratio": "9:16",
-  "style": "photorealistic",
-  "lighting": "natural daylight, golden hour, soft shadows",
-  "camera": "smartphone selfie, iPhone 15 Pro style, slight wide angle",
-  "sampling_steps": 35,
-  "cfg_scale": 7.5,
-  "seed": -1
-}
-```
-
-## Bohemian-Indian Fusion Mirror Selfie Prompt
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "description": "Young woman with light skin tone and long, wavy dark brown hair.",
-    "pose": "Standing mirror selfie, left hand on hip, right hand holding a white smartphone up to capture the reflection.",
-    "expression": "Soft smile, looking into the phone screen.",
-    "features": "Dark nail polish, soft glam makeup with defined brows and pink lips."
-  },
-  "apparel": {
-    "style": "Bohemian-Indian fusion, festive Navratri or tribal chic aesthetic.",
-    "top": "Dark black sleeveless crop top (choli) featuring intricate geometric embroidery in silver and orange threads. The hem is lined with hanging cowrie shells and colorful beads.",
-    "bottom": "Matching Dark black skirt (lehenga) with similar geometric patterns. The waistband is embellished with a row of cowrie shells and tassels.",
-    "color_palette": "{argument name="color palette" default="Teal blue, silver, orange, and white accents"}."
-  },
-  "accessories": {
-    "headwear": "Silver maang tikka with a turquoise stone centered on the forehead.",
-    "face_details": "Three small decorative bindi dots painted at the outer corner of the right eye, small nose ring.",
-    "wristwear": "Thick, ethnic-style bangles wrapped in red and black fabric, adorned with clusters of cowrie shells.",
-    "device": "White iPhone Pro model with triple-lens camera."
-  },
-  "environment": {
-    "location": "Indoor bedroom or dressing area.",
-    "background": "Blurred domestic interior, neutral colored walls, a door visible in the background, soft ambient indoor lighting."
-  },
-  "technical_style": {
-    "medium": "Photograph, mirror selfie.",
-    "lighting": "Soft, diffuse room lighting.",
-    "vibe": "Candid, stylish, social media influencer aesthetic."
-  }
-}
-```
-
-## Hyper-Curvy Lingerie Mirror Selfie
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "demographics": {
-      "age": "early 20s",
-      "gender": "female",
-      "ethnicity": "fair complexion, pale skin"
-    },
-    "hair": {
-      "color": "platinum blonde",
-      "style": "long, pin straight, center-parted, messy yet glamorous",
-      "texture": "natural shine, slight frizz"
-    },
-    "face": {
-      "shape": "oval-shaped, defined jawline",
-      "eyes": "light brown, focused on phone screen",
-      "lips": "full, natural rose tone, relaxed pout",
-      "skin": "radiant, natural skin texture, visible pores, subtle sheen"
-    },
-    "body_proportions": {
-          "body_proportions": {
-      "build": "hyper-curvy athletic, extreme hourglass silhouette",
-      "bust": "voluminous, heavy, naturally weighted with clear gravity effect, projecting outward, creating tension on the thin bikini straps",
-      "waist": "extraordinarily narrow, cinched, high-definition abdominal tone, visible vertical 'Ab crack' line",
-      "bust": "naturally weighted, soft volume, visible cleavage in bra",
-      "hips": "wide, flared, significantly wider than the ribcage and shoulders",
-      "legs": "thick, muscular thighs with toned definition, wide stance",
-      "skin_details": "smooth even tan, realistic skin folds at the hip-waist junction"
-    },
-    "attire": {
-      "set": "vibrant {argument name="lingerie color" default="baby pink"} lace lingerie",
-      "bra": "underwire cups, scalloped lace edges, thin straps",
-      "panty": "matching baby pink lace, high-cut leg, ruffled trim",
-      "layer": "oversized chunky fur white cardigan, worn open, draped off the shoulders"
-    }
-  },
-  "pose": {
-    "type": "reclining mirror selfie on floor",
-    "orientation": "subject's back toward the camera in foreground, front view visible in mirror reflection",
-    "posture": "lying on side on carpet, propped up on elbows",
-    "action": "holding a smartphone with one hand to capture reflection"
-  },
-  "setting": {
-    "location": "lavish dressing room",
-    "floor": "dark wooden flooring with wood patterns",
-    "mirror": "massive elegant and minimalist mirror wall",
-    "background_reflection": "white sheer curtains, bright window light, cream-colored wood-paneled walls",
-    "clutter": "scattered lingerie sets and dresses, abstract painting on a wall"
-  },
-  "lighting_and_technical": {
-    "source": "soft ambient indoor lighting mixed with diffused window light",
-    "aesthetic": "raw photo, candid smartphone capture, unfiltered social media post",
-    "lens": "24mm wide-angle smartphone lens equivalent",
-    "ar": "4:3",
-    "depth_of_field": "shallow; subject in foreground slightly out of focus, mirror reflection in sharp focus",
-    "effects": "slight lens flare from the mirror surface, natural film grain, realistic color temperature (warm)",
-    "realism": "handheld imperfection, non-linear distortion at edges, smart HDR highlights"
-  }
-}
-```
-
-## High-Fidelity Tropical Bikini Portrait with Harsh Lighting
-
-> Fotogerçekçi portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-"subject": {
-"description": "Young female subject with tanned, bronzed skin featuring a glistening, wet or oiled texture. Dark brown hair styled in a messy, high updo with loose wet strands framing the face and neck. She is wearing a {argument name="bikini pattern" default="leopard print"} string bikini consisting of a triangle top and side-tie bottoms. Accessories include a thin silver necklace with a blue and white 'evil eye' pendant and small silver hoop earrings. Anatomy features a toned physique with visible abdominal definition (linea alba), a defined waist, and a full, prominent bust with natural gravity and forward projection, strictly adhering to the volumetric proportions of the reference.",
-"features": {
-"skin_texture": "Highly detailed, pores visible, glistening with sweat or oil, distinct tan lines, realistic imperfections",
-"body_type": "Fit, toned, curvaceous, preserving exact chest-to-waist ratio",
-"hair_style": "Messy bun, wet look, loose tendrils",
-"clothing": "Leopard print triangle bikini top, leopard print side-tie bikini bottoms"
-}
-},
-"pose": {
-"orientation": "Front-facing, standing upright",
-"arms": "Both arms raised, elbows bent outward, hands resting behind the head/neck area",
-"head": "Facing directly forward, chin level",
-"body_language": "Confident, open posture, chest expanded due to raised arms",
-"gaze": "Direct eye contact with the lens, neutral to slightly sultry expression"
-},
-"environment": {
-"setting": "Tropical overwater resort location ({argument name="resort style" default="Maldives"} style)",
-"background_elements": [
-"Turquoise clear ocean water",
-"Wooden post fence or railing immediately behind the subject",
-"Thatched-roof overwater bungalows in the mid-distance",
-"Bright blue sky"
-],
-"depth_layering": "Subject in sharp foreground, wooden fence in immediate mid-ground, blurred bungalows and horizon in background"
-},
-"camera": {
-"shot_type": "Medium shot (thigh-up framing)",
-"angle": "Eye-level",
-"perspective": "Neutral focal length (approx 50mm-85mm) to avoid wide-angle distortion",
-"focus": "Sharp focus on subject's face and torso, shallow depth of field softening the background",
-"framing": "Centered subject, strictly preserving the 3:4 vertical aspect ratio"
-},
-"lighting": {
-"type": "Harsh, direct tropical sunlight (mid-day)",
-"direction": "Overhead and slightly frontal",
-"highlights": "Strong specular highlights on the forehead, chest, shoulders, and clavicles due to wet/oily skin",
-"shadows": "Hard, defined shadows under the chin, nose, and breasts, indicating a high sun position"
-},
-"mood_and_expression": {
-"mood": "Relaxed, luxurious, sultry, confident",
-"expression": "Soft, parted lips, intense gaze, composed"
-},
-"style_and_realism": {
-"style": "High-fidelity photorealism, raw photography",
-"quality": "8k resolution, raw sensor data style, uncompressed texture",
-"rendering": "Physically based rendering attributes, accurate subsurface scattering on skin"
-},
-"colors_and_tone": {
-"palette": [
-"Bronzed skin tones"
-}
-```
-
-## Photorealistic Editorial Portrait with Reference Lock
-
-> Fotogerçekçi portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "reference_usage": {
-    "use_reference_for": [
-      "face_identity",
-      "facial_structure",
-      "pose",
-      "framing",
-      "camera_angle",
-      "lighting_style",
-      "overall_composition"
-    ],
-    "do_not_copy": [
-      "exact_outfit",
-      "formal_corporate_styling",
-      "celebrity_association"
-    ]
-  },
-  "scene": {
-    "type": "studio",
-    "background": "soft_muted_gradient_with_subtle_texture",
-    "lighting": "natural_soft_studio_lighting_with_gentle_falloff"
-  },
-  "subject": {
-    "identity": "same_person_as_reference",
-    "age_range": "late_20s_to_mid_30s",
-    "pose": "relaxed_upright_head_and_shoulders_pose",
-    "expression": "calm_confident_approachable_smile",
-    "gaze": "direct_eye_contact_with_camera",
-    "hair": {
-      "style": "short_naturally_styled",
-      "color": "dark_brown_or_black"
-    },
-    "facial_features": "match_reference_face_with_natural_variation"
-  },
-  "outfit": {
-    "type": "smart_casual",
-    "top": "solid_color_crewneck_or_lightweight_knit",
-    "layer": "casual_blazer_or_unstructured_jacket",
-    "colors": "{argument name="outfit colors" default="earthy_or_neutral_tones_beige_olive_charcoal"}",
-    "styling": "effortless_and_modern_not_formal"
-  },
-  "camera": {
-    "framing": "tight_head_and_upper_torso",
-    "angle": "straight_on_or_slightly_above_eye_level",
-    "lens": "85mm_portrait",
-    "aperture": "f2.8",
-    "depth_of_field": "shallow",
-    "focus": "sharp_on_eyes_and_face"
-  },
-  "style": {
-    "look": "photorealistic_editorial_casual_portrait",
-    "skin_texture": "natural_detailed_realistic",
-    "contrast": "soft_clean_with_warm_tones",
-    "detail_level": "high"
-  },
-  "negative_prompt": [
-    "formal_suit_and_tie",
-    "corporate_headshot_style",
-    "celebrity",
-    "lookalike",
-    "different_face_from_reference",
-    "cartoon",
-    "illustration",
-    "overprocessed_skin",
-    "blur",
-    "low_resolution"
-  ]
-}
-```
-
-## Ultra-Realistic LA Rooftop Poolside Selfie Prompt (Duplicate)
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"title": "LA Rooftop Poolside Selfie",
-    "style_attributes": [
-      "Ultra-realistic cinematic lifestyle photography",
-      "8K resolution",
-      "Hyper-detailed",
-      "Photorealistic",
-      "iPhone-style casual shot",
-      "Cinematic photographic quality"
-    ],
-    "subject": {
-      "demographics": "Female, 20 years old, {argument name="appearance" default="Slavic appearance"}",
-      "facial_features": {
-        "structure": "Naturally beautiful, well-balanced face, realistic proportions",
-        "eyes": "Large expressive green-hazel, calm confident gaze",
-        "lips": "Naturally full, soft, unexaggerated",
-        "makeup": "Light natural daytime, not heavy"
-      },
-      "skin_texture": {
-        "quality": "Sun-kissed, highly realistic, visible pores, subtle micro-imperfections",
-        "effects": "Wet skin, water and oil droplets catching sunlight, no plastic texture"
-      },
-      "hair": "Long, wet, slightly messy, strands sticking naturally to cheek and forehead",
-      "body": {
-        "pose": "Lying on stomach, legs gently bent at knees and lifted, feet together, arm extended for selfie",
-        "physique": "Slim waist, natural back line, realistic anatomy without exaggeration"
-      },
-      "clothing": "Small classic black bikini top with thin straps and deep plunge"
-    },
-    "props": [
-      "Fresh coconut with straw and subtle ADORE logo",
-      "Bright blue-and-white striped beach towel",
-      "Smartphone (partial visibility)"
-    ],
-    "environment": {
-      "location": "Luxurious rooftop pool, high-rise building, {argument name="location city" default="Los Angeles"}",
-      "background": "Modern downtown LA skyscrapers, slight atmospheric haze, white sun loungers and umbrellas",
-      "elements": "Turquoise pool water, lush tropical greenery (banana palms, monstera plants)",
-      "weather": "Bright sunny day, clear blue sky, no clouds"
-    },
-    "technical_specs": {
-      "lighting": "Harsh midday sunlight, strong contrast, deep natural shadows, bright specular highlights",
-      "camera_settings": "50–85mm lens look, shallow depth of field, high dynamic range (HDR)",
-      "color_grading": "Realistic, true-to-life skin tones"
-    },
-    "full_prompt_string": "Ultra-realistic cinematic lifestyle photography, 8K, hyper-detailed, photorealistic, An attractive woman aged 20, Slavic appearance. A naturally beautiful, well-balanced face with realistic proportions, no artificial perfection. Large expressive green-hazel eyes, calm confident gaze toward the camera. Naturally full lips, soft and unexaggerated. Light, natural daytime makeup emphasizing her features without looking heavy. Her skin is sun-kissed and wet, highly realistic with visible pores, subtle micro-imperfections, fine highlights, and water and oil droplets catching the sunlight. No plastic or overly smooth texture. Long wet hair, slightly messy after swimming, with a few strands sticking naturally to her cheek and forehead. She is lying on her stomach on a bright blue-and-white s
-```
-
-## Candid Bedroom Portrait with Feet Up
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-"subject": {
-"description": "Young woman with tanned skin and long, wavy blonde-highlighted hair with dark roots, lying on her stomach on a bed.",
-"face": {
-"expression": "Neutral, relaxed, slightly bored or waiting, direct eye contact with the camera.",
-"details": "Chin resting in palms of hands, cheeks slightly squished by hands, minimal makeup, natural skin texture with visible pores and slight imperfections.",
-"hair": "Loose waves, balayage style with blonde highlights and darker roots, falling over shoulders."
-},
-"body": {
-"posture": "Prone position, upper body propped up on elbows.",
-"attire": "{argument name="shirt color" default="Navy blue"} fitted short-sleeve t-shirt, white pajama shorts with a small blue floral pattern and textured fabric.",
-"limbs": "Elbows resting on the mattress, hands cupping the face. Legs bent at the knees rising into the air, ankles crossed.",
-"feet": "Bare feet visible in the background, soles facing the camera, relaxed toes, silver chain anklet on the left ankle."
-}
-},
-"pose": {
-"type": "Lying prone on bed, facing camera.",
-"details": "Upper body elevated by elbows, creating a triangular composition with the arms. Legs are kicked up behind, crossing at the ankles. Weight distributed naturally on elbows and stomach.",
-"orientation": "Front-facing relative to the upper body, feet visible in perspective behind."
-},
-"environment": {
-"setting": "Bedroom interior.",
-"foreground": "White bed sheets and duvet, rumpled and textured.",
-"background": "Grey upholstered headboard on the left. Wooden nightstand in the background holding a tissue box, a tall pink pump bottle (lotion), and a beige/brown monogrammed handbag. Plain white walls.",
-"details": "Natural, lived-in clutter on the nightstand."
-},
-"camera": {
-"shot_type": "Medium shot, capturing the subject from head to raised feet.",
-"angle": "Slightly elevated or eye-level relative to the bed surface.",
-"focus": "Sharp focus on the subject's face and eyes, with natural depth of field slightly softening the feet and background.",
-"lens": "Standard focal length, approx 35mm-50mm."
-},
-"lighting": {
-"source": "Natural daylight entering from a window on the right.",
-"quality": "Soft, diffused, directional.",
-"shadows": "Soft shadows cast on the left side of the face and bed sheets, highlighting the contours of the face and legs."
-},
-"mood_and_expression": {
-"tone": "Casual, cozy, intimate, relaxed.",
-"atmosphere": "Lazy morning or afternoon vibe."
-},
-"style_and_realism": {
-"style": "Photorealistic, candid snapshot aesthetic.",
-"fidelity": "High textural fidelity on skin, fabric, and bedding. No airbrushing or plastic smoothing.",
-"texture": "Visible weave on the t-shirt and shorts, wrinkles in the bed sheets."
-},
-"colors_and_tone": {
-"palette": "Cool whites (bedding), navy blue (shirt), warm tan (skin), touches of pink (lotion bottle) and beige (bag).",
-"contrast": "Natural contrast, preserving the brightness of the white sheets against the"
-}
-}
-```
-
-## Intimate Mirror Selfie in a Sunlit Bedroom
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene_type": "Indoor lifestyle portrait",
-  "environment": {
-    "location": "Sunlit bedroom filled with soft natural daylight",
-    "background": {
-      "bed": "White metal-frame bed dressed with delicate floral-patterned bedding",
-      "decor": "Minimal, airy decor accented with small potted plants and subtle floral details",
-      "windows": "Large window with sheer white curtains diffusing the incoming sunlight",
-      "color_palette": "Light whites, creams, and neutral tones with gentle floral accents"
-    },
-    "atmosphere": "Peaceful, intimate, cozy, and airy"
-  },
-  "subject": {
-    "gender_presentation": "Feminine",
-    "approximate_age_group": "Young adult",
-    "skin_tone": "Fair complexion with natural skin texture",
-    "hair": {
-      "color": "Platinum blonde",
-      "style": "Long, straight hair parted down the center"
-    },
-    "facial_features": {
-      "expression": "Gentle, thoughtful, and relaxed",
-      "makeup": "Very light, natural makeup"
-    },
-    "body_details": {
-      "build": "Slim to average physique",
-      "visible_tattoos": [
-        "Illustrative floral tattoos along the arms",
-        "Small tattoo visible on the thigh"
-      ]
-    }
-  },
-  "pose": {
-    "position": "Sitting on the bed",
-    "legs": "Bent and pulled in close to the body",
-    "hands": "One hand holding a phone in front of the face, the other softly touching the lips",
-    "orientation": "Facing a mirror to create a selfie-style composition"
-  },
-  "clothing": {
-    "outfit_type": "Lightweight sleepwear or lounge-style dress",
-    "color": "White",
-    "material": "Soft, slightly sheer fabric",
-    "details": "Thin shoulder straps with delicate lace trim"
-  },
-  "styling": {
-    "accessories": [
-      "Minimal necklace",
-      "Small hoop earrings"
-    ],
-    "nails": "Natural or subtly manicured",
-    "overall_style": "Soft, feminine, and intimate aesthetic"
-  },
-  "lighting": {
-    "type": "Natural daylight",
-    "source": "Side window illumination",
-    "quality": "Soft, diffused, evenly spread light",
-    "shadows": "Very gentle, minimal shadows enhancing natural contours"
-  },
-  "mood": {
-    "emotional_tone": "Calm, introspective, and warm",
-    "visual_feel": "Quiet, intimate, and visually soft"
-  },
-  "camera_details": {
-    "camera_type": "Smartphone camera",
-    "lens_equivalent": "Wide-angle perspective (approximately 24–28mm)",
-    "perspective": "Mirror selfie viewpoint",
-    "focus": "Crisp focus on the subject with natural depth",
-    "aperture_simulation": "f/1.8–f/2.2 style depth",
-    "iso_simulation": "Low ISO for a clean, noise-free image",
-    "shutter_speed_simulation": "Fast enough to prevent motion blur",
-    "white_balance": "Neutral daylight balance"
-  },
-  "rendering_style": {
-    "realism_level": "Ultra-photorealistic",
-    "detail_level": "High skin-detail fidelity, realistic light falloff, natural fabric behavior",
-    "post_processing": "Soft contrast, gentle highlights, nat"
-  }
-}
-```
-
-## Ultra-Realistic LA Rooftop Poolside Selfie Prompt
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"title": "LA Rooftop Poolside Selfie",
-    "style_attributes": [
-      "Ultra-realistic cinematic lifestyle photography",
-      "8K resolution",
-      "Hyper-detailed",
-      "Photorealistic",
-      "iPhone-style casual shot",
-      "Cinematic photographic quality"
-    ],
-    "subject": {
-      "demographics": "Female, 20 years old, {argument name="appearance" default="Slavic appearance"}",
-      "facial_features": {
-        "structure": "Naturally beautiful, well-balanced face, realistic proportions",
-        "eyes": "Large expressive green-hazel, calm confident gaze",
-        "lips": "Naturally full, soft, unexaggerated",
-        "makeup": "Light natural daytime, not heavy"
-      },
-      "skin_texture": {
-        "quality": "Sun-kissed, highly realistic, visible pores, subtle micro-imperfections",
-        "effects": "Wet skin, water and oil droplets catching sunlight, no plastic texture"
-      },
-      "hair": "Long, wet, slightly messy, strands sticking naturally to cheek and forehead",
-      "body": {
-        "pose": "Lying on stomach, legs gently bent at knees and lifted, feet together, arm extended for selfie",
-        "physique": "Slim waist, natural back line, realistic anatomy without exaggeration"
-      },
-      "clothing": "Small classic black bikini top with thin straps and deep plunge"
-    },
-    "props": [
-      "Fresh coconut with straw and subtle ADORE logo",
-      "Bright blue-and-white striped beach towel",
-      "Smartphone (partial visibility)"
-    ],
-    "environment": {
-      "location": "Luxurious rooftop pool, high-rise building, {argument name="location city" default="Los Angeles"}",
-      "background": "Modern downtown LA skyscrapers, slight atmospheric haze, white sun loungers and umbrellas",
-      "elements": "Turquoise pool water, lush tropical greenery (banana palms, monstera plants)",
-      "weather": "Bright sunny day, clear blue sky, no clouds"
-    },
-    "technical_specs": {
-      "lighting": "Harsh midday sunlight, strong contrast, deep natural shadows, bright specular highlights",
-      "camera_settings": "50–85mm lens look, shallow depth of field, high dynamic range (HDR)",
-      "color_grading": "Realistic, true-to-life skin tones"
-    },
-    "full_prompt_string": "Ultra-realistic cinematic lifestyle photography, 8K, hyper-detailed, photorealistic, An attractive woman aged 20, Slavic appearance. A naturally beautiful, well-balanced face with realistic proportions, no artificial perfection. Large expressive green-hazel eyes, calm confident gaze toward the camera. Naturally full lips, soft and unexaggerated. Light, natural daytime makeup emphasizing her features without looking heavy. Her skin is sun-kissed and wet, highly realistic with visible pores, subtle micro-imperfections, fine highlights, and water and oil droplets catching the sunlight. No plastic or overly smooth texture. Long wet hair, slightly messy after swimming, with a few strands sticking naturally to her cheek and forehead. She is lying on her stomach on a bright blue-and-white striped b
-```
-
-## Hyper-Realistic Elevator Mirror Selfie
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ 
-  "subject": { 
-    "description": "A young woman with tanned, glowing skin and long, dark, wavy hair parted in the middle.", 
-    "physique": { 
-      "body_type": "Fit and hourglass figure with highly defined abdominal muscles and a toned midsection.", 
-      "bust": "Voluminous and full bust with significant forward projection and weight, appearing heavy and natural, fitting tightly in the bikini top.", 
-      "skin_texture": "Highly detailed skin with a distinct oily or sweaty sheen, visible pores, and realistic texture, particularly highlighting the clavicle and chest area." 
-    }, 
-    "attire": { 
-      "top": "A metallic {argument name="bikini color" default="beige or gold"} triangle bikini top with a central ring detail, strings tied around the neck.", 
-      "bottom": "A matching beige bikini bottom, mostly covered by a wrap.", 
-      "wrap": "A bright {argument name="wrap color" default="cyan blue"} textured cotton sarong or pareo tied in a knot at the right hip, draping down the thigh." 
-    } 
-  }, 
-  "pose": { 
-    "type": "Standing mirror selfie.", 
-    "details": "The subject stands facing the mirror, body slightly angled. Her head is tilted slightly to her right. Her right hand holds a smartphone (iPhone Pro model) up to capture the reflection. Her left arm hangs naturally by her side. Weight is distributed to accentuate the hip curve.", 
-    "head_and_gaze": "Looking directly at the phone screen in the mirror, lips naturally full and slightly parted in a neutral, sultry expression." 
-  }, 
-  "environment": { 
-    "setting": "Inside a modern elevator.", 
-    "elements": [ 
-      "Brushed stainless steel wall panels.", 
-      "Elevator control panel on the right with circular buttons and a blue digital floor indicator display.", 
-      "A paper notice taped to the wall near the buttons.", 
-      "Reflection of the subject's back and side visible on the left metallic wall.", 
-      "Metal handrail visible on the right." 
-    ] 
-  }, 
-  "camera": { 
-    "perspective": "Mirror reflection perspective (first-person selfie view)."}
-```
-
-## Ultra-Realistic Mirror Selfie Portrait in a Messy Kitchen
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_type": "descriptive_portrait",
-  "subject_details": {
-    "demographics": "Young female, sun-kissed skin, fit and athletic build, strictly matching the reference photo.",
-    "facial_features": {
-      "expression": "Laughing with mouth open, a smudge of white flour on her nose and cheek, playful and messy yet attractive, facial expression matching the reference photo.",
-      "eyes": "Bright green eyes, aligned with the reference photo angle.",
-      "hair": "Slightly messy short-to-medium hair, casually styled, exactly following the reference photo hairstyle."
-    },
-    "apparel": {
-      "dress": "Plain black t-shirt fitting exactly like the reference photo pose, paired with tiny pajama shorts.",
-      "accessories": "None.",
-      "footwear": "Barefoot."
-    }
-  },
-  "pose_and_action": {
-    "body_position": "Leaning over the kitchen island counter, elbows resting on the surface, body position strictly following the reference photo.",
-    "hands": "Hands lightly dusted with flour. One hand holds the phone, the other is near her face, matching the reference photo hand positions exactly.",
-    "camera_angle": "Eye-level mirror selfie captured in a reflective kitchen cabinet or window, camera angle matching the reference photo precisely."
-  },
-  "background_environment": {
-    "location": "Messy kitchen.",
-    "lighting_source": "Bright overhead kitchen lights.",
-    "objects": {
-      "details": "Bowl of dough, scattered flour on the counter, cracked eggshells."
-    }
-  },
-  "technical_specs": {
-    "style": "Playful, domestic, ultra-realistic, high detail on natural skin texture and flour dust, strict adherence to the reference photo for realism.",
-    "aspect_ratio": "4:5"
-  },
-  "constraints": [
-    "Preserve facial identity exactly as in the reference image",
-    "No facial reshaping or beautification",
-    "No artificial filters or stylization",
-    "Maintain natural proportions and lighting"
-  ],
-  "output_goal": "Create a playful, ultra-realistic mirror selfie portrait of a young woman in a messy kitchen, laughing naturally with flour on her face, perfectly matching the reference photo in pose, expression, and identity."
-}
-```
-
-## Hyper-Realistic Wet Skin Texture Prompt for Nano Banana Pro
-
-> Fotogerçekçi, minimal görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "request_metadata": {
-    "version": "2.0",
-    "priority_focus": "Hyper-realistic skin textures and identity fidelity",
-    "aspect_ratio": "3:4"
-  },
-  "subject_configuration": {
-    "identity": {
-      "reference_mode": "strict_identity_matching",
-      "source_reference": "uploaded_files",
-      "preservation_weight": 1.0,
-      "angle": "Extreme profile view"
-    },
-    "facial_attributes": {
-      "eyes": {
-        "primary_color": "Natural Green",
-        "secondary_color": "Hazel",
-        "reflection_type": "Realistic catchlights",
-        "aesthetic_constraint": "Avoid synthetic gloss or excessive shine"
-      },
-      "lips": {
-        "state": "Parted / Moist",
-        "surface_texture": "Soft natural ridges",
-        "finish": "Glossy sheen without distortion"
-      },
-      "hair": {
-        "color": "Dark Brunette",
-        "state": "Saturated / Wet",
-        "styling": "Clumping in natural strands, adhered to temples and neck"
-      }
-    }
-  },
-  "environmental_rendering": {
-    "moisture_fx": {
-      "sweat_layer": "Fine glistening mist across the bridge of nose and forehead",
-      "water_droplets": "Micro-droplets scattered on cheekbones and jawline",
-      "surface_tension": "Realistic liquid adhesion to skin"
-    },
-    "lighting_and_color": {
-      "lighting_style": "Soft-box diffusion",
-      "temperature": "Cool tones",
-      "color_palette": ["Steel Blue", "Soft Cyan", "Natural Skin Tones"],
-      "background": {
-        "description": "Minimalist bokeh",
-        "colors": ["Light Grey", "Pure White"],
-        "depth_of_field": "Shallow"
-      }
-    }
-  },
-  "technical_execution": {
-    "rendering_engine": "CGI Photorealistic",
-    "focal_length": "85mm macro",
-    "texture_detail": "Pore-level resolution",
-    "post_processing": "Raw photography style, no airbrushing"
-  }
-}
-```
-
-## Photorealistic Deadpool Cosplay Mirror Selfie
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-"subject": {
-"description": "Young woman with long, dark, wavy hair parted in the center, wearing a high-fidelity Deadpool cosplay tactical suit.",
-"features": {
-"face": "Oval face shape, defined eyebrows, almond-shaped eyes with dark makeup, high cheekbones, and full, matte-finished lips in a neutral mauve tone. Skin texture is smooth but realistic with natural pores.",
-"hair": "Dark brunette to black, voluminous, loose waves draping over shoulders and chest.",
-"body": "Fit and curvy physique. The suit fits tightly, accentuating natural curves. Chest volume is prominent and natural within the structure of the tactical suit.",
-"apparel": "Red and black textured tactical bodysuit resembling the Deadpool movie costume. Features realistic leather-like grain, heavy stitching, and weathering. A brown utility belt with multiple pouches and a red/black circular Deadpool logo buckle sits at the waist/hips. Black tactical gloves with silver armored plates on the knuckles. Two black katana handles wrapped in diamond-pattern cord are visible rising behind her shoulders."
-}
-},
-"pose": {
-"type": "Standing mirror selfie.",
-"body_orientation": "Front-facing toward the mirror.",
-"hands": "Right hand (viewer's left) is raised, fingers curled, thumb and pinky extended in a 'shaka' or 'hang loose' gesture. Left hand (viewer's right) holds a smartphone (iPhone style with triple camera array) vertically in front of the chest/shoulder area to capture the reflection.",
-"head": "Slightly tilted, gaze directed at the phone screen or lens in the mirror reflection.",
-"stance": "Relaxed standing posture."
-},
-"environment": {
-"setting": "Indoor domestic space, likely a bathroom or walk-in closet.",
-"background_elements": [
-"White paneled interior door with silver lever handle and hinges.",
-"White door frame.",
-"Neutral colored wall.",
-"Bright, clean interior finish."
-],
-"context": "The reflection implies a large vanity mirror."
-},
-"camera": {
-"shot_type": "Mirror selfie.",
-"angle": "Eye-level relative to the reflection.",
-"framing": "Medium shot, capturing the subject from the mid-thighs up to the top of the head.",
-"focal_length": "26mm equivalent (smartphone main camera).",
-"depth_of_field": "Deep, keeping both the subject and the immediate background door in relatively sharp focus."
-},
-"lighting": {
-"type": "Indoor artificial vanity lighting.",
-"quality": "Soft, frontal, and diffuse.",
-"direction": "Front-lit from the mirror side.",
-"shadows": "Minimal hard shadows, soft contouring on the face and clavicles. Subtle sheen on the leather texture of the suit.",
-"tone": "Neutral to slightly cool white."
-},
-"mood_and_expression": {
-"emotion": "Confident, cool, and slightly playful.",
-"expression": "Neutral to pouty lips, relaxed facial muscles, conveying a 'ready for action' or casual cosplay vibe.",
-"atmosphere": "Casual, behind-the-scenes, social media aesthetic."
-},
-"style_and_realism": {
-"style": "Photorealist
-```
-
-## Mysterious Butterfly Portrait Prompt
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "type": "Woman",
-    "age": "Young adult",
-    "appearance": {
-      "hair": {
-        "color": "{argument name="hair color" default="Dark brown"}",
-        "style": "Medium length, with messy bangs",
-        "texture": "Wavy"
-      },
-      "eyes": {
-        "color": "Hazel",
-        "gaze": "Directly at camera"
-      },
-      "skin": {
-        "texture": "Natural, with freckles and a warm glow",
-        "makeup": "Minimal, dewy finish"
-      },
-      "features": "Full lips, prominent cheekbones"
-    },
-    "pose": "Portrait, close-up, neutral expression, head slightly tilted"
-  },
-  "styling": {
-    "clothing": {
-      "type": "Top",
-      "material": "Velvet",
-      "color": "{argument name="clothing color" default="Dark burgundy/maroon"}"
-    },
-    "accessories": {
-      "type": "Butterflies",
-      "color": "Dark red with black veining",
-      "placement": [
-        "One covering the mouth",
-        "Two in the hair on the right side",
-        "One on the left collarbone"
-      ]
-    }
-  },
-  "environment": {
-    "type": "Studio",
-    "background": "Dark, blurred, muted brown tones",
-    "setting": "Indoors, low-key"
-  },
-  "lighting": {
-    "type": "Soft, warm, directional",
-    "source": "From the front-left",
-    "effect": "Creates gentle shadows, highlights skin texture and butterfly wings"
-  },
-  "mood": {
-    "atmosphere": "Mysterious, serene, slightly melancholic, intimate"
-  },
-  "photography": {
-    "style": "Photorealistic portrait",
-    "shot_type": "Close-up",
-    "depth_of_field": "Shallow, sharp focus on eyes and butterflies",
-    "camera": {
-      "type": "DSLR",
-      "lens": "85mm portrait lens",
-      "aperture": "{argument name="aperture setting" default="f/1.8"}"
-    }
-  }
-}
-```
-
-## Selfie Portrait with Cold/Warm Lighting Contrast
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[Theme] A young woman with dark brown/black hair styled in a bun, with a few wispy bangs falling on her forehead; looking directly at the camera, with a calm and slightly languid expression. Right hand supporting her cheek, left hand holding a phone in a selfie pose.
-
-[Makeup and Skin Texture] Natural, clear makeup, clean eye makeup, distinct eyelashes, moist lips; extremely delicate skin, the overall complexion shows a blue-purple sheen under the cold light.
-
-[Clothing] White thin-strap low-cut top (simple, fitted style).
-
-[Accessories] Layered transparent pink beaded bracelet and a thin gold chain bracelet (with small flower/clover pendant) on the wrist; nails painted with light nude nail polish.
-
-[Props] A bright yellow phone/phone case is very eye-catching (located in the lower left corner of the frame), enhancing the realism of a “casual social selfie.”
-
-[Scene] Dim restaurant/bar atmosphere, with thick black curtains as the background; white round table with wine glasses and small objects, multiple warm yellow table lamps creating a cozy ambient light.
-
-[Light and Color] The subject is illuminated by cold blue-purple fill light (such as screen light/LED fill light), while the background emits warm yellow tungsten light, forming a sharp cold/warm contrast; the background is slightly blurred to highlight the portrait.
-
-[Photography Language] Vertical composition, close-up half-body shot (above the chest), slightly high-angle/eye-level perspective, with the texture of a phone portrait mode, medium-shallow depth of field, and the image texture is “clear yet soft.”
-```
-
-## Night Luxe Flash Photography Mirror Selfie
-
-> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "specification_metadata": {
-    "version": "16.1_night_mode_variant",
-    "rendering_engine": "8K Photorealistic Hyper-Definition",
-    "aspect_ratio": "9:16",
-    "style_intent": "Flash Photography / Night Luxe Aesthetic"
-  },
-  "subject_schema": {
-    "biometrics": {
-      "identity": "Young Western woman",
-      "physique": "Athletic / Toned build",
-      "facial_profile": {
-        "complexion": "Clear / Flawless",
-        "features": "Refined / Sharp",
-        "skin_shader": "Dewy / High-specular reflection (Flash reactive)"
-      }
-    },
-    "capillary_logic": {
-      "color": "Platinum Blonde",
-      "style": "Voluminous loose waves",
-      "fringe_logic": "Curtain bangs framing the face",
-      "physics": "Soft bounce / High volume"
-    },
-    "performance_kinematics": {
-      "pose_archetype": "Standing hip-pop mirror selfie",
-      "spatial_orientation": "Three-quarter profile reflection",
-      "gesture": "One hand in hair, one hand holding device"
-    }
-  },
-  "wardrobe_schema": {
-    "apparel_system": {
-      "type": "Evening Cocktail Attire",
-      "fabric_logic": {
-        "texture": "Plush / Light-absorbing / Soft",
-        "material": "Deep pile velvet with lace trim"
-      },
-      "chroma_profile": {
-        "primary": "Deep Emerald Green",
-        "accent": "Jet Black"
-      },
-      "garment_architecture": {
-        "upper": "Corset bodice / Sweetheart neckline / Boning structure",
-        "lower": "Mini skirt / Scalloped lace hem / High-waisted fit"
-      }
-    },
-    "accessory_system": {
-      "material": "Yellow Gold",
-      "items": [
-        { "type": "Necklace", "detail": "Chunky gold chain choker" },
-        { "type": "Earrings", "detail": "Gold hoops" },
-        { "type": "Rings", "detail": "Statement cocktail rings" }
-      ]
-    }
-  },
-  "hardware_node": {
-    "device_spec": {
-      "model": "iPhone 16 Pro Max",
-      "finish": "Black Titanium",
-      "peripheral": "Black leather case"
-    }
-  },
-  "environmental_rig": {
-    "scenography": {
-      "interior_style": "Dark Luxury / Hotel Chic",
-      "surfaces": {
-        "floor": "Dark grey marble tile",
-        "rug": "N/A (Reflective floor visibility)",
-        "walls": "Charcoal slate / Dark textured wallpaper"
-      },
-      "props": {
-        "mirror": "Backlit LED vanity mirror"
-      }
-    },
-    "illumination_architecture": {
-      "source_type": "Direct Smartphone Flash + Dim Ambient",
-      "distribution": "Center-weighted / Vignetted edges",
-      "shadow_logic": "Hard shadows behind subject / High contrast"
-    }
-  },
-  "technical_logic_node": {
-    "optical_parameters": {
-      "shot_type": "Vertical mirror selfie",
-      "perspective": "Eye-level",
-      "focus_mapping": "Sharp focus on eyes and phone case"
-    },
-    "color_theory": {
-      "base_palette": ["Dark Greens", "Charcoal", "Gold"],
-      "contrast_element": "Bright flash reflection on skin/hair"
-    },
-    "post_processing_directives": {
-      "resolutio
-```
-
-## High-Contrast 90s Disposable Camera Portrait
-
-> Retro portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-High-contrast black and white photo taken with a 1990s (use my face from the uploaded selfie)disposable camera at a dark house party. A handsome young man with dark, curly hair and a sharp jawline is staring directly into the lens Focus on the eyes: intense, light-colored irises with a piercing, predatory gaze, slightly heavy-lidded (siren eyes), reflecting the harsh camera flash. He is wearing a black button-down shirt. The image is grainy, lo-fi, with a "dark academia" bad boy aesthetic.
-```
-
-## Atmospheric Indoor Mirror Selfie with 'Pure and Desire' Aesthetic
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Overview: This photo captures a highly atmospheric indoor Mirror Selfie. It freezes a moment of a young Asian woman in a relaxed state, featuring a strong "Pure and Desire" style (Innocent yet alluring) and an authentic social media lifestyle vibe.  Subject Features: Female, with fair complexion (cool porcelain skin). Her long black hair is tied back (into a low ponytail or bun), with air bangs framing her forehead and face. The makeup is exquisite yet natural, emphasizing reddish lips and a clear, translucent foundation.  Expression & Mood: Her eyes are either dreamy or focused on the phone screen, with her head tilted slightly, conveying a sense of nonchalant elegance. Her mouth is closed, and her expression is calm with a hint of sultriness.  Pose: Seated. She sits on a black leather chair, leaning back. Her right hand rests lazily behind her head/neck area, while her left hand holds the phone (silver iPhone) to take the mirror selfie. This pose naturally showcases her neck and shoulder lines.  Outfit Details: The core visual point is the "slouchy / effortlessly disheveled" style. She wears a white deep V-neck long-sleeved top (the material looks soft, like modal or fine knit). The neckline slips off, revealing her collarbones, a large area of skin on her chest, and visible black thin bra straps, creating a classic "black and white contrast" and a hint of sexiness. She wears black trousers on the bottom.  Environment & Lighting: The background is very simple, featuring beige/grey wallpaper and wooden door frames or mirror frames on the sides. The lighting is soft and even, resembling indoor natural light or softbox lighting, giving the skin a delicate texture. There is a black hair tie on her wrist (adding a touch of realistic detail).  Vibe: Intimate, casual, the refined daily life of an urban woman, and a sense of relaxation.
-```
-
-## Extreme Close-Up Cinematic Portrait with Tattoos and Red Eye
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "type": "image_generation_prompt",
-  "style": "ultra-realistic cinematic portrait with digital artistry",
-  "aspect_ratio": "1:1",
-  "identity_preservation": {
-    "use_reference_image": true,
-    "strict_identity_lock": true,
-    "alter_face": false,
-    "notes": "Preserve 100% of the woman’s facial structure, skin texture, eye shape, freckles, and natural features from the reference image. No beautification or facial alteration."
-  },
-  "subject": {
-    "gender": "female",
-    "ethnicity": "white",
-    "framing": "extreme close-up facial crop",
-    "composition_focus": [
-      "one eye",
-      "facial tattoos",
-      "braided hair section"
-    ],
-    "hair": {
-      "style": "intricate braid",
-      "details": [
-        "woven {argument name="braid color 1" default="turquoise-blue"} strands",
-        "woven pink strands",
-        "subtle gold decorative elements"
-      ],
-      "position": "left side of the frame dominating the composition"
-    },
-    "face_details": {
-      "eye": {
-        "color": "intense vivid red",
-        "appearance": "highly detailed iris with reflective highlights"
-      },
-      "skin": {
-        "texture": "natural, highly detailed",
-        "features": [
-          "freckles",
-          "minor imperfections for realism"
-        ]
-      },
-      "tattoos": {
-        "colors": ["red", "black"],
-        "style": "complex, fine-line designs with detailed shading",
-        "placement": [
-          "around the eye socket",
-          "extending across the cheek"
-        ],
-        "symbol": {
-          "color": "red",
-          "description": "distinct red symbol or character on the cheek, clearly visible and contrasting with surrounding tattoos"
-        }
-      }
-    },
-    "expression": "neutral, intense, mysterious gaze"
-  },
-  "lighting": {
-    "style": "dramatic and cinematic",
-    "characteristics": [
-      "soft shadows",
-      "directional light emphasizing skin texture and tattoos",
-      "high contrast around the eye"
-    ]
-  },
-  "depth_of_field": {
-    "type": "shallow",
-    "focus_point": "eye and surrounding tattoos",
-    "background": "softly blurred with no distinct environment"
-  },
-  "color_palette": {
-    "dominant_colors": [
-      "vibrant red",
-      "turquoise blue",
-      "pink",
-      "natural skin tones",
-      "dark tattoo blacks"
-    ],
-    "contrast": "high, visually striking"
-  },
-  "environment": {
-    "context": "implied, non-specific",
-    "description": "no clear background elements, allowing full focus on the subject’s face and details"
-  },
-  "quality": {
-    "realism": "maximum photorealism",
-    "detail_level": "extreme detail in skin, hair, tattoos, and eye texture",
-    "execution": "high-end photography combined with subtle digital enhancement"
-  },
-  "constraints": [
-    "No facial distortion",
-    "No over-smoothing of skin",
-    "No artificial filters",
-    "No text or watermarks",
-    "No background distractions"
-  ],
-  "output_goal": "Create an ultra-realistic, dra"
-```
-
-## Cinematic Mirror Selfie in Dark Modern Bathroom
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a hyper-realistic mirror selfie of me (use my face from the uploaded selfie) wearing the same black Ferrari racing jacket with red and yellow patches, black t-shirt underneath, silver rings, and chain.
-I'm holding a phone with a beige
-MagSafe case, posing in a dimly lit
-modern bathroom with dark marble
-walls. The lighting is soft and moody
-capturing the same hairstyle, pose,
-and reflection angle as in the
-reference image - stylish, confident
-cinematic vibe. Add a moody filter.
-```
-
-## High-End Influencer Mirror Selfie
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "style": "High-End Influencer Lifestyle, 9:16 Aspect Ratio",
-  "subject": {
-    "look": "Young Western woman, athletic toned build, flawless skin, glossy makeup",
-    "hair": "Long sleek blonde, straight, messy bangs",
-    "pose": "Crouching low mirror selfie, holding phone with both hands"
-  },
-  "wardrobe": {
-    "outfit": "Hot Pink and Yellow metallic two-piece set. Strapless bandeau with cutout. High-waisted maxi skirt with deep thigh slit. Shimmery texture.",
-    "accessories": "Layered silver chain necklace, chandelier earrings, stack of silver bangles",
-    "details": "Baby pink coffin nails"
-  },
-  "environment": {
-    "device": "iPhone 16 Pro Max, Hot Pink case",
-    "room": "Modern minimalist. White walls, light wood floor, grey shag rug",
-    "mirror": "Large floor-length mirror with ornate gold frame",
-    "lighting": "Soft natural indoor daylight, even and bright"
-  },
-  "tech": {
-    "shot": "Wide-angle reflection, sharp focus on subject",
-    "quality": "8K photorealistic, clear, high detail"
-  }
-}
-```
-
-## Realistic Izakaya Selfie with Intentional Imperfection
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Izakaya Selfie
-・{argument name="lighting color" default="Warm color"} lighting + purple lens flare
-・Blushing cheeks (specified with skin_texture)
-・Wide-angle distortion from smartphone front camera
-・Low-light noise
-```
-
-## Ultra-Photorealistic Viral Mirror Selfie Prompt
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "content_goal": "viral mirror pose image with strong personal branding",
-  "image_type": "ultra-photorealistic mirror portrait photography",
-  "visual_style": {
-    "aesthetic": "editorial, lifestyle, cinematic realism",
-    "vibe": "confident, intimate, modern",
-    "realism": "high-end smartphone realism"
-  },
-  "composition": {
-    "framing": "mid-to-full body reflection",
-    "camera_angle": "mirror selfie perspective",
-    "subject_position": "centered in mirror reflection",
-    "perspective": "natural mirror depth with realistic reflections"
-  },
-  "subject": {
-    "description": "confident individual captured via mirror reflection",
-    "pose": "relaxed mirror pose, slight body angle for shape definition",
-    "body_language": "casual confidence, natural posture",
-    "expression": "soft, calm, subtly self-assured",
-    "hands": "one hand holding phone, other relaxed or touching hair",
-    "gaze": "looking at phone screen or mirror reflection"
-  },
-  "facial_details": {
-    "emotion": "composed, self-aware",
-    "micro_details": "natural skin texture, realistic facial symmetry"
-  },
-  "wardrobe": {
-    "clothing": "stylish minimal outfit or fitted athletic wear",
-    "textures": "soft fabric with natural folds",
-    "color_tones": "neutral, monochrome, or muted tones"
-  },
-  "lighting": {
-    "type": "natural or soft indoor lighting",
-    "quality": "diffused, flattering",
-    "direction": "side or front ambient light",
-    "reflection_control": "clean mirror reflection without glare",
-    "shadow_style": "soft, realistic shadows"
-  },
-  "color_palette": {
-    "primary": [
-      "warm neutrals",
-      "soft skin tones",
-      "clean highlights"
-    ],
-    "mood": "cozy, modern, intimate"
-  },
-  "environment": {
-    "location": "bedroom, gym mirror, or minimalist indoor space",
-    "background": "clean, uncluttered interior",
-    "atmosphere": "personal, calm, aesthetic"
-  },
-  "camera_details": {
-    "camera_type": "smartphone camera simulation",
-    "lens": "wide or standard mobile lens",
-    "focus": "sharp subject with natural depth",
-    "depth_of_field": "slight background blur",
-    "resolution": "social-media premium clarity"
-  },
-  "quality_control": {
-    "mirror_accuracy": "correct reflection physics",
-    "skin_realism": "no over-smoothing",
-    "anatomy_accuracy": "correct proportions",
-    "ai_artifacts": "none"
-  },
-  "overall_mood": "confident, stylish, authentic",
-  "intended_use": {
-    "primary": "viral post on X",
-    "secondary": "personal branding, lifestyle, fitness content"
-  }
-}
-```
-
-## Monochrome Candid Portrait Prompt
-
-> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject_details": {
-      "demographics": "Young woman, caucasian, estimated early 20s",
-      "hair": "Textured {argument name="hair color" default="blonde"} curly hair styled in a messy updo/bun, loose wispy tendrils and stray hairs framing the face, backlit flyaways",
-      "face": "Natural skin texture with visible freckles across nose and cheeks, high cheekbones, strong brushed-up eyebrows, full lips, defined jawline, light natural makeup",
-      "gaze": "Direct eye contact, soft and alluring expression, slightly parted lips, calm demeanor"
-    },
-    "apparel_and_styling": {
-      "clothing": "Black spaghetti strap camisole top, V-neck, minimalist style",
-      "accessories": "None visible",
-      "styling": "Effortless, 'woke up like this' aesthetic, casual chic"
-    },
-    "pose_and_composition": {
-      "type": "Close-up portrait, selfie angle",
-      "framing": "Head and shoulders, center composition",
-      "posture": "Shoulders slightly angled, neck elongated, visible collarbones, head tilted very slightly"
-    },
-    "environment_and_background": {
-      "setting": "Indoor, domestic setting near a window",
-      "backdrop": "Sheer textured curtains with vertical folds, soft fabric detail",
-      "depth": "Shallow depth of field, background slightly out of focus to emphasize subject"
-    },
-    "lighting_and_atmosphere": {
-      "type": "Soft natural window lighting (diffused)",
-      "direction": "Front-lit with slight side bias",
-      "highlights": "Soft specular highlights on forehead, nose tip, and cheekbones",
-      "shadows": "Gentle, non-intrusive shadows under the chin and defining the neck",
-      "mood": "Intimate, raw, candid, serene, sentimental"
-    },
-    "technical_specs": {
-      "medium": "Black and white photography, monochrome",
-      "camera_emulation": "iPhone front camera or 35mm film camera equivalent",
-      "lens": "35mm focal length (portrait appropriate but slightly wide for selfie feel)",
-      "aperture": "f/2.8",
-      "film_grain": "Fine film grain texture added for realism",
-      "quality_tags": [
-        "Photorealistic",
-        "8k resolution",
-        "highly detailed skin pores",
-        "sharp focus on eyes",
-        "high contrast monochrome",
-        "raw photo style"
-      ]
-    }
-  }
-}
-```
-
-## Pilates Selfie Prompt
-
-> Stüdyo ışıklı selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Tatum is attempting the 'perfectly imperfect' post-reformer selfie, ten minutes after her Pilates class ended. She’s sweaty and annoyed because the direct, overhead studio lighting keeps washing out her contour, so she resorted to the harsh iPhone flash in the dark corner by the water cooler. She’s trying to capture the subtle muscle definition in her abs and back, but the tight angle makes her look intensely focused on the screen, not the viewer. She is balancing the phone precariously on the water bottle refill station to get the high-angle shot.
-```
-
-## Sydney Sweeney Beach Selfie Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject": {
-      "description": "Close-up selfie of a young woman with long, messy, wind-blown dirty blonde hair.",
-      "facial_features": "Blue-green eyes, fair complexion, soft natural makeup, slightly parted lips, looking directly at the camera with a slight head tilt.",
-      "pose": "Selfie angle, high-angle shot, standing on a beach."
-    },
-    "apparel": {
-      "garment": "Black triangle bikini top.",
-      "details": "Delicate scalloped lace trim along the edges of the cups, thin spaghetti straps.",
-      "visible_bottoms": "Partial view of a black bikini strap on the hip."
-    },
-    "accessories": {
-      "necklaces": "Layered gold necklaces.",
-      "layer_1": "Thick gold curb chain with a central 'CD' logo charm.",
-      "layer_2": "Thin, delicate gold chain.",
-      "layer_3": "Longer gold chain with a jeweled cross pendant."
-    },
-    "environment": {
-      "location": "Sandy beach shoreline.",
-      "water": "Ocean waves crashing with white sea foam near the shore.",
-      "background_elements": "A long wooden pier stretching horizontally across the background with vertical pilings.",
-      "details": "Distant, indistinct figures of people walking on the sand and on the pier."
-    },
-    "technical_specs": {
-      "style": "Photorealistic, smartphone photography, candid selfie.",
-      "lighting": "Natural daytime lighting, soft diffuse sun, outdoor beach atmosphere.",
-      "focus": "Sharp focus on the face and jewelry, slightly softer focus on the background waves.",
-      "quality": "High definition, 8k resolution, detailed skin texture, detailed hair strands."
-    }
-  }
-}
-```
-
-## Professional Corporate Headshot
-
-> Fotogerçekçi, lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A realistic studio portrait of a handsome adult man/woman with short, neatly styled dark hair and well-defined facial features, wearing a tailored dark gray suit, crisp white dress shirt, and a navy blue tie. He has a confident, friendly smile and a professional, polished appearance. Soft, even studio lighting, neutral gradient background, sharp focus, natural skin texture, high-end corporate headshot style, photorealistic, 85mm lens look, shallow depth of field.
-```
-
-## Beach Selfie Image Prompt for Nano Banana Pro
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ "image_prompt": { “Subject”: { Description: Young woman, fair skin, long light brown straight hair, a few strands of hair blowing in the wind. “Pose”: “Selfie angle, head slightly tilted, playfully sticking out tongue, looking slightly off-camera.” "visible_body": "Shoulders, chest, and part of the upper body are visible." }, Attire: { “Top”: “{argument name="top color" default="black"} bikini top, decorated with lace trim on the edges, with thin straps.” “Jewelry”: [ “Gold layered necklace.” “Gold cross pendant inlaid with small crystals.” “Chain inlaid with a gold ‘CD’ logo pendant (Dior style).” ] }, “Environment”: { Location: Beach setting. “Background”: { “Ocean”: Choppy waves, white foam, blue-gray seawater. Sky: Cloudy day, occasionally bright clouds, white and gray clouds interspersed. "distant_details": "Outlines of distant piers or buildings and small figures in the water." } }, “lighting_and_atmosphere”: { “Type”: “Natural daylight, slightly backlit, creating soft shadows on the face.” “Atmosphere”: “Relaxed, casual, summery vibe, beach day out.” "color_palette": "Natural tones, cool ocean blue, warm skin tones, bright sky." }, “technical_specs”: { “Quality”: “4K, high definition, hyper-realistic, high resolution.” Style: Realistic selfie, snapshot. “Focus”: “Face clearly in focus, background depth of field slightly softened.” } } }
-```
-
-## E-Girl Y2K Grunge Selfie Portrait and Motion Control Prompt
-
-> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-     "image_generation_prompt": {     "subject": {       "demographics": "Young woman, fair skin, slim build",       "hair": {         "color": "Silver grey",         "style": "High pigtails, straight texture",         "details": "Bangs framing the forehead and sides of the face"       },       "face_and_makeup": {         "eyes": "Green/hazel eyes, heavy winged eyeliner, long lashes",         "expression": "Sultry gaze, slightly parted lips",         "action": "Right index finger touching lower lip or corner of mouth"       }     },     "attire": {       "clothing": "Sleeveless corset-style top with deep scoop neckline and visible hook-and-eye closures, partially visible skirt or shorts",       "accessories": "Silver cross pendant necklace on a thin chain"     },     "pose": {       "type": "High-angle selfie",       "body_position": "Arm extended toward camera, body angled slightly"     },     "setting": {       "location": "Bedroom interior",
-       "background_elements": [         "Large white textured pillows (tufted or knit)",         "White sheets",         "Dark wall"       ],       "ambient_lighting": "Purple LED strip light running horizontally behind the headboard",       "atmosphere": "Dimly lit room with colored accent lighting"     },     "style_and_technical": {       "aesthetic": [         "E-girl",         "Y2K grunge",         "2000s digital aesthetic"       ],       "lighting_technique": "Direct on-camera flash, harsh high-contrast lighting on subject against darker background",       "camera_settings": {         "angle": "High-angle wide selfie",         "distortion": "Slight wide-angle distortion",         "color_profile": "Full color, natural color rendering with vibrant neon purple accent"       },       "aspect_ratio": "3:4"      }    }  }
-
-Motion control prompt:
-Generate a realistic video using the attached reference image as the identity anchor. Preserve the subject’s overall appearance exactly as shown in the reference image, including face structure, skin tone, hair color and texture, body proportions, and general silhouette. Maintain strong identity consistency across all frames while allowing natural motion, subtle expression changes, and realistic body movement. Do not alter the subject’s physical traits; only introduce smooth, lifelike animation and camera motion. Ensure lighting, realism, and visual fidelity remain consistent with the reference image throughout the video.
-```
-
-## 3x3 Cinematic Profile Grid with Identity Lock
-
-> Sinematik moda çekimi üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a 3×3 grid of cinematic portraits using the uploaded image as the exact face reference (same identity, same facial features, no changes).
-
-Busy downtown Chicago street background, real urban life, traffic bokeh, pedestrians, depth and motion.
-
-Wardrobe: hip-hop streetwear — torn denim jeans, crop tops / hoodies, baseball cap, layered chains, hoop earrings, boots. Outfit variations but same vibe.
-
-Each image uses a different camera angle & pose:
-• Front-facing portrait
-• Low-angle power shot
-• Side profile
-• Over-the-shoulder
-• Full-body walking shot
-• Crouched street pose
-• High-angle candid
-• Three-quarter portrait
-• Back view with head turn
-Style: cinematic realism, shallow depth of field, natural city lighting, subtle film grain, fashion-editorial look, consistent face across all 9 images.
-❌ NEGATIVE PROMPT
-Different faces, face distortion, AI drift, cartoon, CGI, plastic skin, text, watermark
-🧠 Pro tip:
-Upload your face first → enable face reference / identity lock → generate in square format for a perfect profile grid.
-```
-
-## Black and White Candid Portrait with Film Grain
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject_details": {
-      "demographics": "Young woman, caucasian, estimated early 20s",
-      "hair": "Textured blonde curly hair styled in a messy updo/bun, loose wispy tendrils and stray hairs framing the face, backlit flyaways",
-      "face": "Natural skin texture with visible freckles across nose and cheeks, high cheekbones, strong brushed-up eyebrows, full lips, defined jawline, light natural makeup",
-      "gaze": "Direct eye contact, soft and alluring expression, slightly parted lips, calm demeanor"
-    },
-    "apparel_and_styling": {
-      "clothing": "Black spaghetti strap camisole top, V-neck, minimalist style",
-      "accessories": "None visible",
-      "styling": "Effortless, 'woke up like this' aesthetic, casual chic"
-    },
-    "pose_and_composition": {
-      "type": "Close-up portrait, selfie angle",
-      "framing": "Head and shoulders, center composition",
-      "posture": "Shoulders slightly angled, neck elongated, visible collarbones, head tilted very slightly"
-    },
-    "environment_and_background": {
-      "setting": "Indoor, domestic setting near a window",
-      "backdrop": "Sheer textured curtains with vertical folds, soft fabric detail",
-      "depth": "Shallow depth of field, background slightly out of focus to emphasize subject"
-    },
-    "lighting_and_atmosphere": {
-      "type": "Soft natural window lighting (diffused)",
-      "direction": "Front-lit with slight side bias",
-      "highlights": "Soft specular highlights on forehead, nose tip, and cheekbones",
-      "shadows": "Gentle, non-intrusive shadows under the chin and defining the neck",
-      "mood": "Intimate, raw, candid, serene, sentimental"
-    },
-    "technical_specs": {
-      "medium": "Black and white photography, monochrome",
-      "camera_emulation": "iPhone front camera or 35mm film camera equivalent",
-      "lens": "35mm focal length (portrait appropriate but slightly wide for selfie feel)",
-      "aperture": "f/2.8",
-      "film_grain": "Fine film grain texture added for realism",
-      "quality_tags": [
-        "Photorealistic",
-        "8k resolution",
-        "highly detailed skin pores",
-        "sharp focus on eyes",
-        "high contrast monochrome",
-        "raw photo style"
-      ]
-    }
-  }
-}
-```
-
-## Sparkling Eyes Emoji Prompt
-
-> Minimal profil görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Eyes sparkling ɞ̴̶̷༝ʚ̴̶̷̥̀
-```
-
-## Playful Selfie Portrait with Multiple Poses
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "extremely beautiful young western woman 18-20 years old, delicate soft facial features, big expressive blue eyes, long thick blonde  braids, natural blush cheeks, glossy full lips, subtle freckles, playful and flirty expressions, wearing light blue bandana headscarf with small white patterns, turquoise tight cropped ribbed tank top showing cleavage, vintage light blue denim overalls shorts, white shell necklace choker, delicate tiny tattoo on collarbone, silver ring on finger, blue ring on another finger, selfie pose in bedroom, tropical houseplant background, monstera leaves, natural daylight, soft warm indoor lighting, mirror selfie style, four different cute poses: {argument name="pose 1" default="peace sign wink"} {argument name="pose 2" default="kissy lips"}, big happy smile, blowing kiss with hands around face, eyes closed smiling blissfully, highly detailed skin texture, realistic makeup, dewy skin, cinematic color grading, pastel turquoise aesthetic, photorealistic, 8k",
-  "negative_prompt": "blurry, low quality, deformed face, bad anatomy, extra limbs, mutated hands, poorly drawn face, bad proportions, watermark, text, logo, overexposed, underexposed, plastic skin, heavy makeup, too much contour, uncanny valley, cartoon, 3d render, anime",
-  "aspect_ratio": "3:4",
-  "style": "photorealistic",
-  "lighting": "soft natural daylight + warm indoor bounce light",
-  "quality_tags": "masterpiece, best quality, ultra detailed, sharp focus, 8k uhd",
-  "camera": "smartphone selfie, slight wide angle, natural vignetting",
-  "color_palette": "turquoise, soft blue, pastel tones, white shells, warm beige skin tones",
-  "mood": "playful, flirty, youthful, summery, dreamy, happy"
-}
-```
-
-## Playful Beach Selfie with Designer Jewelry
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_prompt": {
-    "subject": {
-      "description": "Young woman , Fair skin tone, long straight light brown hair with some strands blowing in the wind.",
-      "pose": "Selfie angle, slightly tilted head, sticking tongue out playfully, looking off-camera to the side.",
-      "visible_body": "Shoulders, chest, and partial upper torso visible."
-    },
-    "attire": {
-      "top": "Black bikini top with lace trim detailing on the edges and thin straps.",
-      "jewelry": [
-        "Gold layered necklace.",
-        "Gold cross pendant with small embedded crystals.",
-        "Gold 'CD' logo charms integrated into the chain (Dior style)."
-      ]
-    },
-    "environment": {
-      "location": "Beach setting.",
-      "background": {
-        "ocean": "Choppy ocean waves with white foam, blue-grey water.",
-        "sky": "Overcast sky with bright patches, white and grey clouds.",
-        "distant_details": "Silhouette of a distant pier or structure and small figures in the water."
-      }
-    },
-    "lighting_and_atmosphere": {
-      "type": "Natural daylight, slightly backlit causing soft shadows on the face.",
-      "mood": "Playful, casual, summer vibe, beach day.",
-      "color_palette": "Natural tones, cool ocean blues, warm skin tones, bright sky."
-    },
-    "technical_specs": {
-      "quality": "4k, HD, Ultra-realistic, high resolution.",
-      "style": "Photorealistic selfie, candid shot.",
-      "focus": "Sharp focus on the face, slightly softer background depth of field."
-    }
-  }
-}
-```
-
-## Y2K Mirror Selfie Prompt
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "demographics": "Young female",
-    "physique": "Slim, toned, tan skin",
-    "pose": "Standing mirror selfie, holding phone with right hand, facing forward"
-  },
-  "appearance": {
-    "hair": {
-      "color": "{argument name="hair color" default="Platinum blonde"} with visible dark roots",
-      "style": "Long, straight, sleek, center part, draped over shoulders"
-    },
-    "face": {
-      "makeup": "Full glam, sharp winged eyeliner, sculpted contour, nude glossy lips, defined eyebrows",
-      "eyes": "Light colored (blue/green)"
-    },
-    "nails": "Long, almond-shaped, nude beige polish"
-  },
-  "outfit": {
-    "top": {
-      "type": "Strapless scarf top (handkerchief style)",
-      "pattern": "{argument name="top pattern" default="Dior Oblique motif (navy blue and beige logo print)"}",
-      "fit": "Fitted, cropped, showing midriff"
-    },
-    "bottoms": {
-      "type": "Blue denim jeans",
-      "style": "Low-rise, visible waistband"
-    }
-  },
-  "accessories": {
-    "jewelry": [
-      "Small gold necklace with a horseshoe pendant",
-      "Gold bangle bracelets on both wrists (stacked)",
-      "Gold ring on right ring finger",
-      "Silver belly button stud piercing"
-    ],
-    "bag": {
-      "type": "Shoulder bag with gold chain",
-      "material": "{argument name="bag material" default="Louis Vuitton Monogram canvas (brown)"}",
-      "position": "Slung over right shoulder"
-    },
-    "tech": {
-      "item": "iPhone Pro (triple camera lens)",
-      "case_color": "Grey/Greenish solid color"
-    }
-  },
-  "environment": {
-    "setting": "Indoor, likely a bathroom or bedroom",
-    "background": "Clean white walls, white door frame, minimalist aesthetic",
-    "lighting": "Bright, cool-toned natural light, even illumination"
-  }
-}
-```
-
-## Candid Night Car Selfie with Flash
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Scene: Nighttime inside a car (driver’s seat, on the left side of the frame). The instrument cluster and center console glow with crisp cool white/blue backlighting. Outside the window is a dim roadway with streetlight bokeh, adding a slight sense of motion and an urban night atmosphere.  Subject & emotion: A young adult woman sits on the left side of the image and turns her head to the right to look back at the camera. She makes direct eye contact with a playful, subtly flirty “caught candid” vibe. She holds her left hand horizontally across the lower half of her face, revealing only her eyes and brow area—an instantly memorable gesture.  Hair & texture: Long, straight hair with a slightly center part; light blonde with even lighter highlighted streaks. The strands look smooth and glossy, catching reflections from the flash.  Outfit: A black spaghetti-strap bra-style top paired with low-rise jeans, giving an authentic “night out / getting into the car after a party” social-media feel.  Detail boosters: Nude/pale pink manicure; a delicate chain bracelet on the wrist. Warm fair skin tone. The direct flash creates high contrast and soft shadows that sculpt the body and add dimension.  Photography language: Clear smartphone on-camera flash in a dark environment. Vertical close medium framing, shot from the passenger side/back-seat angle, capturing her upper body along with the steering wheel, door trim, and dashboard—very Instagram/social-media candid.
-```
-
-## Ultra-Photorealistic Candid Smartphone Selfie Prompt
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Ultra-photorealistic smartphone selfie photo (front camera), portrait 4:5. A young adult woman seated at a kitchen table, centered framing from mid-torso to top of head. She has shoulder-length dark brown hair with soft layers, curtain bangs, and two small black hair clips on both sides. Expression is calm and slightly pouty, natural skin texture, minimal makeup. She raises her hand close to her face making a peace/V sign, with the fingers framing one eye. She wears a white ribbed camisole with delicate lace trim.
-Lighting is strong direct morning sunlight coming from a large window on the left, creating hard shadows and bright highlights across her face, chest, and the table.
-Environment: a bright modern kitchen with white walls and cabinets; a refrigerator in the background covered with small colorful magnets/souvenir magnets.
-Foreground on the table: a white pump lotion bottle, a blue plastic water bottle, an amber pill/vitamin bottle, a pack of wet wipes, and some snack packaging including a red rectangular box, all slightly cluttered and casually placed.
-Style: realistic color, natural contrast, sharp focus, high detail, authentic candid selfie look, HDR-like dynamic range, subtle film grain, no retouching, no beauty filter.
-Negative Prompt (use this)
-Blurry, low-res, over-smoothed skin, heavy makeup, glam retouching, unrealistic doll face, warped hands, extra fingers, missing fingers, deformed peace sign, crossed eyes, bad anatomy, distorted background, duplicated objects, text, watermark, logo, posterized lighting.
-Suggested Settings
-Aspect ratio: 4:5
-Lens look: smartphone wide (24–28mm equivalent)
-Quality: high / ultra detail
-Style strength: low–medium (keep it natural)
-also make watermark "doctorwasif" at bottom right corner
-```
-
-## Ultra-Close Photorealistic Couple Selfie with Heart Cheek Paint
-
-> Fotogerçekçi, retro selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "generation_request": {
-    "meta_data": {
-      "tool": "NanoBanana Pro",
-      "task_type": "photorealistic_close_couple_selfie",
-      "version": "v1.0_SOFT_HEART_CHEEK_SELFIE_MAXLOCK",
-      "priority": "high"
-    },
-    "references": {
-      "female_reference_image": "UPLOAD_FEMALE_REFERENCE (REQUIRED)",
-      "male_reference_image": "UPLOAD_MALE_REFERENCE (REQUIRED)",
-      "reference_rules": {
-        "exactly_two_references_only": true,
-        "preserve_identity_female": true,
-        "preserve_identity_male": true,
-        "identity_lock_strength_female": 0.995,
-        "identity_lock_strength_male": 0.995,
-        "strict_face_match": true,
-        "no_identity_drift": true,
-        "no_face_morphing": true,
-        "no_beautification": true
-      }
-    },
-    "output_settings": {
-      "aspect_ratio": "1:1",
-      "resolution_target": "ultra_high_res",
-      "render_style": "photorealistic_soft_film_selfie",
-      "sharpness": "natural",
-      "film_grain": "subtle_analog",
-      "dynamic_range": "natural_not_hdr"
-    },
-    "hard_constraints": [
-      "Exactly two people only.",
-      "Faces must match the uploaded references exactly.",
-      "Very close-up framing (faces filling the frame).",
-      "No text, no logos, no watermark.",
-      "Natural skin texture (no plastic look)."
-    ],
-    "creative_prompt": {
-      "scene_summary": "Ultra-close photorealistic couple selfie. The couple presses their cheeks together, filling the frame. Each has half of a red hand-drawn heart painted on their cheek, forming a complete heart when their faces touch. Soft, intimate, youthful vibe with a nostalgic film aesthetic.",
-      "composition": {
-        "framing": "extreme close-up, faces cropped at forehead and chin",
-        "pose": "cheek-to-cheek, relaxed and affectionate",
-        "expression": "soft smiles, calm eyes, natural candid emotion"
-      },
-      "details": {
-        "face_paint": "simple {argument name="heart color" default="red"} heart painted by hand, slightly imperfect, matte texture",
-        "skin": "natural pores, light blush on cheeks",
-        "lips": "soft coral / peach tone, natural finish",
-        "eyes": "natural lashes, minimal makeup"
-      },
-      "lighting": {
-        "type": "soft indoor ambient light",
-        "quality": "even, gentle, no harsh shadows",
-        "tone": "warm-neutral"
-      },
-      "style": {
-        "look": "90s / Y2K casual selfie",
-        "texture": "light film grain, slightly muted colors",
-        "retouching": "minimal, authentic"
-      }
-    },
-    "negative_prompt": [
-      "identity drift",
-      "face swap artifacts",
-      "over-smoothed skin",
-      "plastic skin",
-      "heavy makeup",
-      "beauty filter",
-      "blurred eyes",
-      "deformed facial features",
-      "extra people",
-      "text",
-      "logo",
-      "watermark",
-      "cartoon",
-      "anime",
-      "cgi render"
-    ]
-  }
-}
-```
-
-## High-Contrast Cinematic Portrait of a Rugged Man
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Extreme close-up black and white portrait of an incredibly handsome rugged man, wild messy windswept hair, thick textured rough beard accentuating a strong angular jaw and sculpted cheekbones, piercing eyes cast downward in thoughtful melancholy. Dramatic single ray of light cuts across his perfectly proportioned face, highlighting flawless bone structure and subtle stubble detail, deep shadows enveloping the rest, conveying raw intensity, brooding solitude and undeniable charisma, high contrast cinematic style, photorealistic masterpiece.
-```
-
-## Playful Beach Selfie with Layered Jewelry
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_prompt": {
-    "subject": {
-      "description": "Young woman , Fair skin tone, long straight light brown hair with some strands blowing in the wind.",
-      "pose": "Selfie angle, slightly tilted head, sticking tongue out playfully, looking off-camera to the side.",
-      "visible_body": "Shoulders, chest, and partial upper torso visible."
-    },
-    "attire": {
-      "top": "Black bikini top with lace trim detailing on the edges and thin straps.",
-      "jewelry": [
-        "Gold layered necklace.",
-        "Gold cross pendant with small embedded crystals.",
-        "Gold 'CD' logo charms integrated into the chain (Dior style)."
-      ]
-    },
-    "environment": {
-      "location": "Beach setting.",
-      "background": {
-        "ocean": "Choppy ocean waves with white foam, blue-grey water.",
-        "sky": "Overcast sky with bright patches, white and grey clouds.",
-        "distant_details": "Silhouette of a distant pier or structure and small figures in the water."
-      }
-    },
-    "lighting_and_atmosphere": {
-      "type": "Natural daylight, slightly backlit causing soft shadows on the face.",
-      "mood": "Playful, casual, summer vibe, beach day.",
-      "color_palette": "Natural tones, cool ocean blues, warm skin tones, bright sky."
-    },
-    "technical_specs": {
-      "quality": "4k, HD, Ultra-realistic, high resolution.",
-      "style": "Photorealistic selfie, candid shot.",
-      "focus": "Sharp focus on the face, slightly softer background depth of field."
-    }
-  }
-}
-```
-
-## 4-Panel Collage Portrait with Identity Lock Prompt
-
-> Kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_request": {
-    "format": "4-panel collage",
-    "style": "Realistic portrait",
-    "perspective": "High-angle shot, close to face",
-    "constraints": "Face must be 100% identical across all panels",
-    "subject": {
-      "appearance": "Beautiful young woman with fair, smooth, flawless skin that looks healthy and naturally glowing. Shiny brown hair styled in a loose bun (messy bun). Soft, gentle makeup with flushed pink lips.",
-      "accessories": [
-        "Thick, large, transparent clear-frame glasses with a pink tone (clear frame 1.2)",
-        "Small silver butterfly necklace"
-      ],
-      "clothing": "Pink T-shirt",
-      "gaze": "Directly at the camera"
-    },
-    "lighting_and_tone": {
-      "lighting_type": "Direct flash with a soft, diffused glow effect",
-      "lighting_characteristics": "Flash light spreads evenly, highlights slightly overexposed, soft reflective highlights on skin",
-      "color_palette": "Creamy white / creamy mauve",
-      "skin_glow": "Slightly pinkish glow"
-    },
-    "panels": {
-      "panel_1": "Sweet laughing pose",
-      "panel_2": "Peace sign pose",
-      "panel_3": "Metal hand sign pose",
-      "panel_4": "Cute pose"
-    },
-    "full_prompt_text": "Create a realistic portrait image in a 4-panel collage with a high-angle shot perspective (the face must be 100% identical — do not change or modify it). Depict a beautiful young woman with fair, smooth, flawless skin that looks healthy and naturally glowing. She has shiny brown hair styled in a loose bun (messy bun). Her makeup uses soft, gentle tones, with flushed pink lips. The camera angle is close to the face. She is wearing thick, large, transparent clear-frame glasses with a pink tone (clear frame 1.2). She wears a pink T-shirt and a small silver butterfly necklace. Flash lighting illuminates the face and skin, creating soft reflective highlights and giving the skin a slightly pinkish glow. The overall color tone of the image is creamy white / creamy mauve. She looks directly at the camera. Use direct flash with a soft, diffused glow effect, where the flash light spreads evenly and the highlights are slightly overexposed. Panel 1: Sweet laughing pose. Panel 2: Peace sign pose. Panel 3: Metal hand sign pose. Panel 4: Cute pose."
-  }
-}
-```
-
-## Full-Body Mirror Selfie with Tattoos in Modern Gym
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "canvas": {
-    "aspect_ratio": "3:4",
-    "resolution_target": "Ultra-HD",
-    "color_palette": ["Black", "Cool White", "Platinum", "Wood Tones"]
-  },
-  "subject": {
-    "identity": {
-      "name": "{argument name="subject name" default="Sydney Sweeney"}",
-      "reference_fidelity": 1.0
-    },
-    "physical_attributes": {
-      "hair": {
-        "color": "Platinum blonde",
-        "roots": "Visible dark/natural",
-        "style": "Falling over shoulders"
-      },
-      "expression": "Neutral, confident",
-      "body_art": {
-        "style": "Black and grey realism",
-        "motifs": ["Floral patterns", "Portraits"],
-        "placement": ["Arms", "Chest", "Stomach", "Legs"]
-      }
-    },
-    "wardrobe": {
-      "top": "Black sports bra, keyhole cutout detail",
-      "bottom": "Tight black gym shorts",
-      "footwear": "Chunky black and white sneakers",
-      "hosiery": "Black crew socks, white heavy metal graphics"
-    },
-    "interaction": {
-      "primary_hand": "Holding silver iPhone 16 Pro Max",
-      "secondary_hand": "Holding black reusable water bottle",
-      "pose": "Full-body mirror selfie, standing orientation"
-    }
-  },
-  "environment": {
-    "location": "Modern gym interior",
-    "surfaces": {
-      "floor": "Light wood laminate",
-      "walls": "Large-scale floor-to-ceiling mirror"
-    },
-    "background_assets": [
-      "Rows of cardio equipment",
-      "Reflections of the gym interior",
-      "Geometric gym architecture"
-    ],
-    "lighting": {
-      "source": "Overhead recessed LED",
-      "temperature": "Cool-toned",
-      "distribution": "Even, bright, minimal shadows"
-    }
-  },
-  "technical_directives": {
-    "photography_style": "Candid smartphone selfie",
-    "lens_simulation": "Wide-angle mobile lens",
-    "post_processing": "Cinematic HDR, sharp focus, low grain",
-    "framing": "Full-body"
-  }
-}
-```
-
-## Hyper-realistic Selfie Portrait with Strict Identity Control
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "reference_priority": {
-    "character_face": "STRICT_REFER_TO_IMAGE",
-    "outfit_details": "EXACT_REPLICA_FROM_REFERENCE",
-    "consistency_weight": "High"
-  },
-  "subject": {
-    "type": "woman_identity_perfectly_matched_to_reference_image",
-    "framing": "close-up_high-angle_selfie_portrait_indoors",
-    "identity_lock": "maintaining_identical_facial_features_and_bone_structure_from_reference",
-    "features": {
-      "eyes": "sultry_half-lidded_bedroom_eyes_as_per_reference_with_intense_hazel-grey_contact_lenses",
-      "hair": "hair_style_and_color_exactly_matching_reference_image",
-      "expression": "alluring_and_seductive_expression_with_tongue_slightly_stuck_out_playfully_paired_with_a_heavy-lidded_come-hither_gaze"
-    },
-    "skin_texture": {
-      "description": "dewy_and_radiant_skin_with_a_prominent_vibrant_pink_blush_on_cheeks",
-      "details": [
-        "smooth_poreless_finish_with_a_moist_glow",
-        "intense_pinkish_blush_blended_across_cheeks_and_nose_bridge",
-        "soft_warm_skin_undertones_under_dim_lighting"
-      ],
-      "makeup": "glamorous_night-out_makeup_with_glossy_pink_lips_and_defined_sharp_winged_eyeliner"
-    },
-    "pose_structural_lock": {
-      "overall": "casual_selfie_pose_tilted_head_looking_directly_up_at_the_camera",
-      "arms": "right_arm_partially_visible_holding_the_camera_at_a_high_angle",
-      "hands": "left_hand_resting_near_the_neck_adding_to_the_intimate_pose",
-      "shoulders": "slightly_hunched_forward_creating_a_dynamic_and_intimate_perspective"
-    }
-  },
-  "apparel_specification": {
-    "outfit_main_piece": {
-      "description": "exact_clothing_replica_from_reference_image",
-      "material": "matching_material_and_texture_as_shown_in_reference",
-      "silhouette": "same_fit_and_design_as_reference_image",
-      "details": "replicate_all_stitching_and_cut-outs_from_reference"
-    },
-    "accessories": {
-      "necklace": "matching_necklace_from_reference"
-    }
-  },
-  "environment": {
-    "setting": "Atmospheric_Japanese_Izakaya_or_traditional_restaurant_at_night",
-    "lighting": "dim_moody_indoor_lighting_with_warm_amber_hues_and_cool_purple_lens_flare_on_the_face",
-    "background": "blurred_wooden_walls_adorned_with_traditional_Japanese_calligraphy_menu_plaques_and_distant_diners",
-    "atmosphere": "lively_intimate_nightlife_vibe_with_a_sense_of_casual_fun"
-  },
-  "realism_and_rendering": {
-    "style": "candid_social_media_snapshot_photography",
-    "camera": "High-end_smartphone_front_camera_with_slight_wide-angle_distortion_and_shallow_depth_of_field",
-    "image_quality": "hyper-realistic_skin_tex"
-```
-
-## Boho Intimate Lounge Portrait with Peace Sign
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Relaxed tropical indoor portrait of a young woman lounging on large woven rattan armchair in boho-style room, playful and confident vibe, fair-to-light tan skin with natural glow and subtle texture, long straight dark brown-black hair tied in high messy bun with loose strands framing face, large sparkling dark brown eyes with soft winged liner looking directly at camera, full glossy nude-pink lips in subtle smile, wearing sheer white textured strapless mini dress with intricate lace details and ruffled hem, high-cut design revealing thighs, black lace garter belt with small blue-white patterned pouch visible at waist, barefoot with natural feet and toes visible propped up on chair arm, making double peace sign (V fingers) gesture with both hands raised near face, sitting with legs extended forward and slightly apart, cozy bohemian bedroom setting with bamboo walls, dark wooden floor, brown and orange throw pillows, hanging plants and soft warm ambient lighting from side lamps creating golden glow and gentle shadows, shallow depth of field, strong cinematic bokeh on background decor, photorealistic boho intimate fashion photography, high detail lace transparency hair strands skin pores foot texture and fabric sheen, ultra detailed, 8k resolution",
-  "negative_prompt": "cartoon, anime, illustration, painting, deformed, blurry, lowres, plastic skin, doll-like, heavy makeup overload, thick eyeliner, false lashes, filters, beauty filter, airbrushed skin, extra limbs, distorted proportions, asymmetrical face, harsh flash, cold lighting, day time overexposure, formal clothing, shoes, standing pose, crowded room, text watermark, logo, ugly, bad anatomy, eyes closed, serious expression, no peace sign",
-  "reference_image": {
-    "enabled": true,
-    "strength": 0.90,
-    "description": "Extremely strong reference for exact pose and composition: young woman lounging in wicker rattan chair, legs extended forward barefoot, high messy bun with long dark hair, white sheer lace strapless mini dress with garter belt and pouch, double peace sign with both hands near face, direct eye contact playful smile, warm boho room with bamboo walls and pillows, soft golden ambient light"
-  },
-  "style": "photorealistic boho intimate lounge portrait, playful relaxed aesthetic, warm tropical indoor lighting",
-  "aspect_ratio": "3:4",
-  "lighting": "soft warm golden lamp light from side, gentle highlights on hair skin lace and rattan texture, subtle cozy shadows on chair and floor, ambient glow",
-  "camera": "Sony A7R IV or Canon R5, 50mm f/1.8 prime lens, natural indoor warm light, slight vignette for intimacy",
-  "additional_details": [
-    "hair: dark brown-black, long straight, tied in high messy bun with loose flyaways framing face",
-    "outfit: sheer white textured strapless mini dress (lace details, ruffled hem, high-cut), black lace garter belt with small blue-white patterned pouch attached",
-    "pose: sitting lounged in chair, legs "
-  ]
-}
-```
-
-## Hyper-detailed mirror selfie of a young woman in luxury bathroom
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A stunningly beautiful young adult woman taking a mirror selfie in a luxury modern bathroom. She has long, wavy {argument name="hair color" default="golden-blonde"} hair with natural volume and shine. Her skin is flawless and glowing with realistic texture, visible pores, and faint freckles. She wears soft natural makeup with subtle lip gloss and has a seductive, playful smile. She is wearing a cropped {argument name="clothing item" default="burgundy velvet sweatshirt"} that reveals a toned midriff and a delicate navel piercing, paired with high-waisted light blue ripped mom jeans featuring realistic denim texture. A chunky silver bracelet is on her wrist, and a black leather jacket is casually draped over one arm. The background is a sleek dark tiled bathroom with minimalist luxury design and metallic accents. Lighting is a mix of soft ring light and warm ambient glow, creating a cinematic mood. Professional smartphone mirror selfie, sharp focus on the woman, soft background blur, hyper-detailed, fashion editorial style, 8K resolution.
-```
-
-## Descriptive Portrait Prompt for Messy Kitchen Selfie
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_type": "descriptive_portrait",
-  "subject_details": {
-    "demographics": "Young female, sun-kissed skin, curvy and soft build with ample cleavage.",
-    "facial_features": {
-      "expression": "Laughing with mouth open, a smudge of white flour on her nose and cheek, looking messy but hot.",
-      "eyes": "Bright {argument name="eye color" default="green"} eyes.",
-      "hair": "Messy platinum blonde bun with loose strands falling around the face."
-    },
-    "apparel": {
-      "dress": "A tight, low-cut grey ribbed tank top that clings to her curves. Tiny pajama shorts.",
-      "accessories": "None.",
-      "footwear": "Barefoot."
-    }
-  },
-  "pose_and_action": {
-    "body_position": "Leaning over the kitchen island counter, elbows resting on the surface, emphasizing cleavage.",
-    "hands": "Hands are dusted with flour. One hand holds the phone, the other is near her face.",
-    "camera_angle": "Eye-level mirror selfie captured in a reflective kitchen cabinet or window."
-  },
-  "background_environment": {
-    "location": "Messy kitchen.",
-    "lighting_source": "Bright overhead kitchen lights.",
-    "objects": {
-      "details": "Bowl of dough, scattered flour on the counter, eggshells."
-    }
-  },
-  "technical_specs": {
-    "style": "Playful, domestic, high detail on skin texture and flour dust.",
-    "aspect_ratio": "4:5"
-  }
-}
-```
-
-## Hyper-Detailed Prone Selfie with Anatomical Realism
-
-> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-(Vertical 9:16 smartphone aspect ratio). A raw, high-contrast [Mirror Capture] taken with an iPhone 17 Pro. NO ARTIFICIAL BOKEH. All planes of the image are SHARP and in focus from the subject's feet to the background window blinds.
-Subject & Identity Locking:
-•Identity: Strictly preserve the exact face and unique features of the woman in Image 1 (Selfie).
-•Bio-Fidelity: Render high-fidelity "TrueLens" skin physics: visible micro-pores, natural "satin-finish" night hydration glow, and fine peach fuzz catching the light ONLY along the jawline.
-•Expression: Looking into the mirror reflection with a magnetic, "cheeky" gaze, performing a subtle labial compression (lip bite). Her hair falls naturally over her shoulder.
-•Silhouette Calibration (MAXIMUM UFF-FACTOR): Replicate the high-impact prone proportions. Focus on the structural lower-torso volume and substantial, thick-toned anatomical depth. Emphasize the aggressive architectural tapering at the midsection and the deep S-curve of the lower back.
-Outfit & Material Realism:
-•Clothing: A high-tension light-{argument name="top color" default="yellow"} cropped jersey-knit top and ultra-fitted {argument name="shorts color" default="white"} high-elasticity micro-shorts with a wide waistband.
-•Tension: The technical fabric shows extreme mechanical tension and a vacuum-tight fit, creating realistic physical interaction and "tension lines" where the material contours to her fit silhouette.
-•Matter Physics: Realistic skin-to-surface compression (squish) is visible where her torso and thighs interact with the high-texture grey bedding. Her raised feet show detailed anatomical sole textures.
-Pose & Composition:
-•Pose: A prone horizontal alignment (lying on her stomach) with an axial rotation of the torso toward the mirror. Her lower limbs are elevated at the knees.
-•Action: Her RIGHT HAND holds a pink smartphone at a natural angle, capturing the full-body "fit-check" reflection.
-Environment & Social Realism:
-•Lighting: Naturalistic, low-light indoor setting. The scene is side-lit, creating high-contrast specular highlights on her skin and the {argument name="top color" default="yellow"} fabric, casting sharp, pitch-black shadows that define her 3D volume.
-•Background (SHARP): A detailed domestic bedroom. A window with horizontal blinds, dark heavy curtains, and a grey textured faux-fur duvet are all perfectly IN FOCUS. No artificial depth-of-field.
-Quality: Raw unedited social-media dump aesthetic, high dynamic range, visible digital grain in the deep shadows (ISO 1600 style), 8k resolution. Single frame.
-```
-
-## Ultra Photorealistic Beach Selfie Prompt (Golden Hour)
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_type": "Ultra Photorealistic Beach Selfie",
-  "subject": {
-    "demographics": "Young woman",
-    "appearance": {
-      "skin": "Sun-kissed complexion, realistic skin texture with visible pores and light freckles, glowing warm undertone",
-      "hair": "Long, voluminous {argument name="hair color" default="reddish-brown/auburn"} hair, swept to the left side, slightly messy beach texture, sunglasses resting on top of the head",
-      "face": "Bright happy expression, wide smile showing teeth, green eyes with winged eyeliner, sharp eyebrows",
-      "details": "Golden starfish-shaped dangling earring visible on the left ear"
-    }
-  },
-  "fashion": {
-    "swimwear": {
-      "item": "Black bikini set",
-      "top": "Wrap-style halter top with thin straps and crossover front detail",
-      "bottom": "Matching black bikini bottoms with side ties (strings visible at hip)"
-    },
-    "accessories": [
-      "Black plastic 'tattoo' style choker necklace",
-      "Black sunglasses (perched on head)",
-      "Golden dangling earring"
-    ]
-  },
-  "pose": {
-    "type": "High-angle selfie",
-    "perspective": "Point-of-view (POV) shot looking down",
-    "body_position": "Kneeling on a beach towel, body angled slightly, one arm extended holding the camera/phone",
-    "gaze": "Direct eye contact with the lens"
-  },
-  "environment": {
-    "location": "Sandy beach",
-    "ground": "Textured sand with visible footprints and uneven surface",
-    "props": "Striped beach towel (pattern of thin blue, white, and peach/orange stripes) spread beneath the subject",
-    "background": "Soft focus beach sand extending back, hints of green coastal vegetation/dunes in the upper left, distant leg of a bystander visible in the far background"
-  },
-  "lighting": {
-    "type": "Golden Hour / Natural Sunlight",
-    "quality": "Warm, direct sunlight creating high contrast",
-    "shadows": "Hard shadow of the subject's arm and phone cast across her chest and torso, long shadows on the sand",
-    "highlights": "Bright sun highlights on the left shoulder, forehead, and cheek"
-  },
-  "technical_specifications": {
-    "resolution": "4k HD",
-    "quality_tags": [
-      "8k resolution",
-      "Raw photo",
-      "Photorealistic",
-      "Hyper-detailed skin texture",
-      "Sharp focus on face",
-      "Smartphone photography aesthetic",
-      "High dynamic range (HDR)",
-      "Realistic lighting"
-    ]
-  }
-}
-```
-
-## Ana de Armas Mirror Selfie Prompt for Nano Banana Pro
-
-> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_request": {
-    "framing_and_composition": {
-      "shot_type": "Medium shot",
-      "orientation": "Vertical",
-      "composition": "Mirror selfie, subject centered",
-      "camera_in_shot": "Smartphone visible in reflection, held at chest height",
-      "perspective": "Candid night out"
-    },
-    "subject_identity": {
-      "reference_name": "{argument name="subject name" default="Ana de Armas (young)"}",
-      "skin_tone": "Pale, porcelain",
-      "facial_structure": {
-        "jawline": "Sharp",
-        "cheekbones": "High",
-        "eyes": "Large, almond-shaped, green-hazel",
-        "nose": "Refined, slim"
-      },
-      "identity_fidelity": "100% face preservation, zero alterations to unique features"
-    },
-    "expression_and_pose": {
-      "expression": "Sultry, neutral, composed",
-      "gaze": "Directly into the reflected camera lens",
-      "head_pose": "Slightly tilted",
-      "body_language": "Confident, heavy coat draped loosely to reveal shoulder",
-      "hand_detail": "Right hand holding phone, index finger extended, red manicure"
-    },
-    "styling_details": {
-      "makeup": {
-        "eyes": "Sharp black winged eyeliner, smoked-out lower lash line, heavy volume mascara",
-        "eyebrows": "Well-defined, natural dark",
-        "lips": "Soft matte rose-toned, slightly overlined",
-        "contour": "Subtle, cheekbone-focused"
-      },
-      "hair": {
-        "color": "Dark espresso",
-        "style": "Long, thick, wavy, voluminous",
-        "texture": "Messy-chic, healthy sheen",
-        "parting": "Slightly off-center"
-      },
-      "outfit": {
-        "base_layer": "Chocolate-brown metallic one-shoulder bodycon dress with ruching",
-        "outerwear": "Heavy, brown faux-fur mink-style coat, worn off-shoulder"
-      },
-      "accessories": {
-        "jewelry": "Large, chunky vintage-style gold earrings",
-        "nails": "Long, pointed acrylics, glossy cherry red",
-        "phone_case": "Modern smartphone in a dark case"
-      }
-    },
-    "physical_attributes": {
-      "silhouette": "Slim, toned hourglass",
-      "details": "Defined collarbones, slender shoulder, narrow waist, feminine curves"
-    },
-    "environment_and_lighting": {
-      "setting": "Dark minimalist luxury interior (high-end club/lounge)",
-      "background_elements": "Horizontal black tiled walls or polished dark wood panels",
-      "lighting_type": "Hard mirror flash",
-      "lighting_effects": "Central starburst flare, high-contrast highlights, deep shadows",
-      "film_texture": "Subtle film grain, low-light mobile photography look"
-    },
-    "technical_specifications": {
-      "aesthetic": "Shot on iPhone, ultra-realistic",
-      "resolution": "8k, high-resolution textures, raw photo quality",
-      "artifacts": "Slight motion blur, natural digital noise",
-      "focus": "Sharp focus on facial features despite flash flare"
-    },
-    "mood_and_style": {
-      "theme": "It-girl nightlife, edgy, glamorous, expensive",
- "}
-```
-
-## Tipsy Vibe Selfie Portrait Prompt (Character Lock)
-
-> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "reference_priority": {
-    "character_face": "STRICT_REFER_TO_IMAGE",
-    "outfit_details": "EXACT_REPLICA_FROM_REFERENCE",
-    "consistency_weight": "High"
-  },
-  "subject": {
-    "type": "woman_identity_perfectly_matched_to_reference_image",
-    "framing": "close-up_high-angle_selfie_portrait_indoors",
-    "identity_lock": "maintaining_identical_facial_features_and_bone_structure_from_reference",
-    "features": {
-      "eyes": "sultry_half-lidded_bedroom_eyes_as_per_reference_with_intense_hazel-grey_contact_lenses",
-      "hair": "hair_style_and_color_exactly_matching_reference_image",
-      "expression": "alluring_and_seductive_expression_with_tongue_slightly_stuck_out_playfully_paired_with_a_heavy-lidded_come-hither_gaze"
-    },
-    "skin_texture": {
-      "description": "dewy_and_radiant_skin_with_a_prominent_vibrant_pink_blush_on_cheeks",
-      "details": [
-        "smooth_poreless_finish_with_a_moist_glow",
-        "intense_pinkish_blush_blended_across_cheeks_and_nose_bridge",
-        "soft_warm_skin_undertones_under_dim_lighting"
-      ],
-      "makeup": "glamorous_night-out_makeup_with_glossy_pink_lips_and_defined_sharp_winged_eyeliner"
-    },
-    "pose_structural_lock": {
-      "overall": "casual_selfie_pose_tilted_head_looking_directly_up_at_the_camera",
-      "arms": "right_arm_partially_visible_holding_the_camera_at_a_high_angle",
-      "hands": "left_hand_resting_near_the_neck_with_a_watch_visible_on_the_wrist",
-      "shoulders": "slightly_hunched_forward_creating_a_dynamic_and_intimate_perspective"
-    }
-  },
-  "apparel_specification": {
-    "outfit_main_piece": {
-      "description": "exact_clothing_replica_from_reference_image",
-      "material": "matching_material_and_texture_as_shown_in_reference",
-      "silhouette": "same_fit_and_design_as_reference_image",
-      "details": "replicate_all_stitching_and_cut-outs_from_reference"
-    },
-    "accessories": {
-      "necklace": "matching_necklace_from_reference",
-      "watch": "classic_wristwatch_with_a_slim_brown_leather_strap_and_rose_gold_round_dial"
-    }
-  },
-  "environment": {
-    "setting": "Atmospheric_Japanese_Izakaya_or_traditional_restaurant_at_night",
-    "lighting": "dim_moody_indoor_lighting_with_warm_amber_hues_and_cool_purple_lens_flare_on_the_face",
-    "background": "blurred_wooden_wa
-```
-
-## Moody Cinematic Studio Portrait Prompt
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Scene studio = true
-studio background color = "{argument name="background color" default="deep_midnight_blue"}"
-studio lighting = "soft_directional_spotlight_low_key"
-focus subject = "male_same_as_reference"
-focus style = "crisp_subject_priority"
-depth background = "cinematic_smooth_bokeh"
-
-subject pose = "relaxed_confident_stance"
-subject expression = "calm_confident_with_edge"
-subject outfit type = "cool_modern_streetwear"
-subject outfit details = {
-    top: "structured_leather_or_bomber_jacket",
-    inner_layer: "dark_fitted_tshirt",
-    bottom: "tailored_slim_trousers",
-    accessories: "minimal_watch_or_chain",
-    overall_vibe: "effortless_cool_high_fashion"
-}
-
-camera lens = "85mm_prime_portrait"
-camera framing = "mid_torso_shot"
-camera mood = "moody_studio_cinematic"
-render quality = "ultra_hd_hyper_realistic"
-```
-
-## Realistic Image Generation with Identity Reference Prompt
-
-> Minimal görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Use your image for identity reference
-```
-
-## Flash Selfie in Snow at Alpine Chalet Prompt
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "demographics": "Young woman with a fair, pale complexion and a natural, fresh-faced appearance.",
-    "hair": {
-      "color": "{argument name="hair color" default="Vibrant copper red"}.",
-      "style": "Long, loose, messy waves cascading down shoulders.",
-      "texture": "Slightly damp or windswept, detailed individual strands, snowflakes caught in the hair.",
-      "details": "Flyaways illuminated by the flash."
-    },
-    "face": {
-      "expression": "Calm, direct gaze at the camera, slight soft smile, relaxed confidence.",
-      "eyes": "Clear blue-green eyes, sharp and bright.",
-      "skin_texture": "High-fidelity skin details: visible pores on nose and cheeks, natural flush/redness on cheeks and nose from the cold air, realistic texture without airbrushing.",
-      "makeup": "Minimal to no makeup, natural look."
-    },
-    "pose": {
-      "type": "Selfie perspective.",
-      "arm": "Right arm extended towards the camera lens (foreshortened) holding the camera.",
-      "angle": "Eye-level, close-up portrait."
-    }
-  },
-  "clothing": {
-    "item": "White bathrobe.",
-    "fabric": "Plush terry cloth or soft fleece texture.",
-    "details": "Thick collar, soft folds, detailed fabric pile visible under the light.",
-    "fit": "Loose and comfortable, wrapped around the body."
-  },
-  "environment": {
-    "location": "Outdoors at a ski resort or alpine village at night.",
-    "weather": "Snowing; visible white snowflakes falling (some as streaks, some distinct flakes) against the dark background.",
-    "background": {
-      "structure": "Traditional wooden alpine chalet/cabin.",
-      "details": "Dark wood timber construction, snow-capped roof with thick overhangs.",
-      "illumination": "Warm yellow light glowing from the chalet windows in the background, contrasting with the cold exterior."
-    },
-    "ground": "Deep snow banks visible in the mid-ground."
-  },
-  "lighting": {
-    "type": "Direct on-camera flash or bright selfie-light.",
-    "quality": "Hard, frontal lighting on the subject that illuminates the face and hair clearly.",
-    "ambiance": "Dark nighttime environment with mixed lighting (cool ambient night air vs. warm window glow vs. bright white flash).",
-    "shadows": "Minimal shadows on the face due to direct flash; background falls into deep shadow."
-  },
-  "camera_gear": {
-    "camera_model": "iPhone 15 Pro Max or high-end mirrorless in selfie mode.",
-    "lens": "24mm wide-angle lens (simulating smartphone main camera).",
-    "settings": {
-      "aperture": "f/2.8",
-      "shutter_speed": "1/60s",
-      "iso": "800"
-    }
-  },
-  "technical_specs": [
-    "8K Ultra HD",
-    "RAW photograph",
-    "Uncompressed",
-    "Flash photography aesthetic",
-    "Hyper-realistic skin texture",
-    "Sharp focus on eyes",
-    "Detailed fabric texture",
-    "Particle effects (snow)",
-    "Cold atmosphere"
-  ],
-  "negative_prompt": [
-    "blur",
-    "bokeh",
-    "haze",
-    "filter",
-    "airbrushed",
-    "smooth skin",
-    "
-```
-
-## Nightlife Glamour Mirror Selfie with Flash
-
-> Lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "description": "Young woman with an elegant, high-fashion aesthetic",
-    "features": {
-      "hair": "Voluminous, long wavy dark brunette hair, side-parted with soft curls",
-      "eyes": "Sharp winged eyeliner, hazel/light green contact lenses, defined lashes",
-      "face": "Full matte lips in a mauve-rose shade, contoured cheekbones, soft glam makeup",
-      "nails": "Long almond-shaped nails with vibrant glossy red polish"
-    },
-    "expression": "Sultry, confident, direct gaze into the mirror"
-  },
-  "fashion": {
-    "clothing": [
-      {
-        "item": "One-shoulder bodycon dress",
-        "material": "Metallic bronze or shimmering chocolate brown fabric with ruched detailing"
-      },
-      {
-        "item": "Oversized faux fur coat",
-        "color": "Tonal brown and tan",
-        "style": "Draped off the shoulders"
-      }
-    ],
-    "accessories": "Large chunky gold twisted hoop earrings"
-  },
-  "composition": {
-    "shot_type": "Mirror selfie, waist-up framing",
-    "camera": "Modern smartphone held in right hand, lens flare from the flash",
-    "background": "Luxury dark-themed interior, black tiled walls, polished dark wood door frames",
-    "lighting": {
-      "primary": "Bright, direct white camera flash creating a starburst effect in the mirror",
-      "secondary": "Soft warm ambient glow highlighting the texture of the fur and metallic dress"
-    }
-  },
-  "technical_style": {
-    "vibe": "Nightlife glamour, influencer aesthetic, high-contrast, 'Old Money' meets modern luxury",
-    "color_palette": ["Deep Bronze", "Chocolate Brown", "Gold", "Black", "Crimson Red"]
-  }
-}
-```
-
-## Close-Up Selfie Portrait with Soft Indoor Lighting
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Subject: A young woman with light-colored skin and dark blonde/light brown hair casually tied in a low or mid messy bun, with a few loose strands framing her cheeks. Expression & Mood: Slight head tilt with a soft, playful smile; gentle eye contact directly toward the camera; casual, relaxed “social media snapshot” vibe. Makeup: Very natural light makeup — noticeable lashes, subtle blush, and naturally rosy glossy lips. Outfit: {argument name="top garment" default="White thin-strap tank top"} with a low or rounded neckline; waistband of gray sweatpants/lounge pants visible. Accessories: Short pearl necklace layered with a thinner metal chain. Pose & Composition: Close-up half-body to waist selfie; torso turned slightly with a slight lean forward; shoulders forming a diagonal line; the subject occupies most of the frame; background slightly blurred. Environment: Indoor setting with a light-colored wall; minimal shelving on the left with small décor items (picture frame / plant / small object); a black chair nearby. Warm indoor lighting with soft shadows, authentic phone-camera texture.
-```
-
-## Lo-Fi Gym Mirror Selfie with Sydney Sweeney Likeness
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A mirror selfie taken inside a commercial gym, photographed with a smartphone front camera. The subject is an attractive, athletic woman with a curvy, feminine build, strong thighs and hips, toned legs, and a confident stance. She is wearing a black tank top with a deep neckline and {argument name="shorts color" default="olive-green"} high-waisted workout shorts, white socks, and white trainers.
-
-She stands inside a squat rack, one knee slightly bent, hips angled forward, leaning casually against the barbell. The gym environment is clearly visible: metal racks, weight machines, rubber flooring, high industrial ceiling with exposed beams, warm overhead lights, and other gym-goers blurred in the background.
-
-Her face is fully visible and resembles {argument name="subject likeness" default="Sydney Sweeney"} — soft facial features, expressive eyes, blonde hair styled naturally, minimal makeup, realistic skin texture — captured casually as if mid-workout. Expression is relaxed and confident, not posed.
-
-The photo has a raw smartphone aesthetic:
-
-noticeable film grain and digital noise
-
-low resolution
-
-mild blur and compression artifacts
-
-imperfect focus
-
-uneven indoor lighting
-
-slightly warm color cast
-
-The image feels candid and unpolished, like a real gym mirror selfie posted online.
-Photorealistic, casual realism, modern lo-fi aesthetic, natural body proportions.
-
-Camera & Style Cues
-
-Smartphone front camera
-
-Mirror selfie
-
-Slight wide-angle distortion
-
-Indoor gym lighting
-
-No studio polish
-
-Negative Prompt;
-
-ultra-high resolution, professional photoshoot, cinematic lighting, flawless skin, exaggerated curves, plastic look, studio background, cartoon style, text, watermark
-```
-
-## Cozy Bedroom Selfie with Specific Pose and Attire
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene": {
-    "type": "bedroom_interior",
-    "lighting": "natural_daylight",
-    "atmosphere": "casual, cozy, domestic"
-  },
-  "subject": {
-    "pose": {
-      "position": "lying_prone_on_bed",
-      "orientation": "facing_camera",
-      "legs": "knees_bent_upwards, ankles_crossed",
-      "arms": "left_arm_extended_for_selfie",
-      "head": "resting_on_pillow"
-    },
-    "appearance": {
-      "hair": "long, straight, dark_brown",
-      "expression": "gentle_smile",
-      "complexion": "fair, rosy_cheeks"
-    },
-    "attire": {
-      "top": {
-        "item": "tank_top",
-        "color": "light_pink",
-        "texture": "ribbed",
-        "style": "spaghetti_straps"
-      },
-      "bottom": {
-        "item": "lounge_shorts",
-        "color": "light_pink",
-        "details": "ruffled_hem, scrunched_texture"
-      },
-      "accessories": {
-        "feet": "white_crew_socks"
-      }
-    }
-  },
-  "environment": {
-    "bedding": {
-      "sheets": "white, rumpled",
-      "pillows": "white_with_floral_pattern",
-      "duvet": "white, puffy"
-    },
-    "background_elements": {
-      "windows": {
-        "quantity": 2,
-        "features": "white_frames, horizontal_blinds"
-      },
-      "furniture": {
-        "side_table": {
-          "location": "left_side",
-          "visible_items": [
-            "skincare_products",
-            "pink_mug",
-            "small_potted_plant",
-            "tissues"
-          ]
-        }
-      }
-    }
-  },
-  "composition": {
-    "angle": "high_angle_selfie",
-    "framing": "medium_shot",
-    "focus": "sharp_subject, soft_background"
-  }
-}
-```
-
-## Candid Gen Z Fit Check Mirror Selfie Narrative
-
-> Retro selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Sloane is ten minutes late and just realized the vintage micro-mini dress she bought needs an industrial zipper pull. Panicked, she’s contorting herself in the full-length mirror, using her iPhone to get a full-body fit check before she tries to wrestle the zip the rest of the way up. She knows the lighting in her cramped, cluttered closet corner is terrible, but the photo is just for her group chat to confirm the look is 'giving.' The intensity in her eyes is pure adrenaline, not posing.
-```
-
-## Lazy Bedroom Selfie Prompt (Lying Prone)
-
-> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene": {
-    "type": "bedroom_interior",
-    "lighting": "natural_daylight",
-    "atmosphere": "casual, cozy, domestic"
-  },
-  "subject": {
-    "pose": {
-      "position": "lying_prone_on_bed",
-      "orientation": "facing_camera",
-      "legs": "knees_bent_upwards, ankles_crossed",
-      "arms": "left_arm_extended_for_selfie",
-      "head": "resting_on_pillow"
-    },
-    "appearance": {Use the face without any change.
-      "hair": "long, wave ,black",
-      "expression": "gentle_smile, direct_eye_contact",
-      "complexion": "fair, rosy_cheeks"
-    },
-    "attire": {
-      "top": {
-        "item": "tank_top",
-        "color": "light_pink",
-        "texture": "ribbed",
-        "style": "spaghetti_straps"
-      },
-      "bottom": {
-        "item": "lounge_shorts",
-        "color": "light_pink",
-        "details": "ruffled_hem, scrunched_texture"
-      },
-      "accessories": {
-        "feet": "white_crew_socks"
-      }
-    }
-  },
-  "environment": {
-    "bedding": {
-      "sheets": "white, rumpled",
-      "pillows": "white_with_floral_pattern",
-      "duvet": "white, puffy"
-    },
-    "background_elements": {
-      "windows": {
-        "quantity": 2,
-        "features": "white_frames, horizontal_blinds"
-      },
-      "furniture": {
-        "side_table": {
-          "location": "left_side",
-          "visible_items": [
-            "skincare_products",
-            "pink_mug",
-            "small_potted_plant",
-            "tissues"
-          ]
-        }
-      }
-    }
-  },
-  "composition": {
-    "angle": "high_angle_selfie",
-    "framing": "medium_shot",
-    "focus": "sharp_subject, soft_background"
-  }
-}
-```
-
-## Alt-Fitness Mirror Selfie with Extensive Tattoos
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "description": "Fit young woman taking a full-body mirror selfie in a gym",
-    "pose": "Standing facing the mirror with legs slightly apart. One hand is raised holding a smartphone to take the photo, while the other hand hangs by her side holding a black water bottle.",
-    "physique": "Curvy, athletic build, fair skin",
-    "body_art": "Extensive black and grey tattoos covering both arms (full sleeves), the chest/sternum, stomach, and legs (thighs and shins). Designs include floral patterns, portraits, and intricate shading.",
-    "hair": {
-      "color": "Platinum blonde with visible dark roots",
-      "style": "Long, straight, falling over the shoulders"
-    },
-    "face": {
-      "expression": "Neutral, confident, looking at the phone screen"
-    }
-  },
-  "clothing": {
-    "outfit": "Matching all-black gym set",
-    "top": "Black sports bra with a keyhole cut-out detail at the center of the chest",
-    "bottom": "Black tight-fitting gym shorts",
-    "footwear": "Black and white chunky sneakers",
-    "accessories": {
-      "socks": "Black crew socks featuring white heavy metal style font or graphic symbols",
-      "jewelry": "Silver pendant necklaces and rings"
-    }
-  },
-  "props": {
-    "item": "Black reusable water bottle held in the left hand",
-    "phone": "Smartphone with a black case held in the right hand"
-  },
-  "environment": {
-    "location": "Modern gym interior",
-    "flooring": "Light wood laminate flooring",
-    "background_details": [
-      "Rows of cardio equipment (stationary bikes, treadmills) visible in the background",
-      "Mirrors on the far wall reflecting the gym space",
-      "Bright overhead recessed lighting"
-    ]
-  },
-  "lighting": {
-    "source": "Artificial gym lighting",
-    "quality": "Bright, cool-toned, and even, illuminating the subject and the tattoos clearly",
-    "mood": "Energetic, focused, edgy"
-  },
-  "camera": {
-    "type": "Smartphone camera (Mirror Selfie)",
-    "angle": "Eye-level full shot",
-    "focus": "Sharp focus on the subject"
-  },
-  "meta_tokens_for_photorealism": [
-    "gym mirror selfie",
-    "tattoo model",
-    "inked girl",
-    "fitness aesthetic",
-    "black activewear",
-    "blonde hair",
-    "gym interior",
-    "lifestyle photography",
-    "heavy metal style",
-    "high quality"
-  ],
-  "style": {
-    "aesthetic": "Alt-Fitness, Grunge, Streetwear, Social Media",
-    "vibe": "Badass, confident, strong"
-  }
-}
-```
-
-## Prone Bed Selfie in Pink Lounge Wear (Duplicate)
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene": {
-    "type": "bedroom_interior",
-    "lighting": "natural_daylight",
-    "atmosphere": "casual, cozy, domestic"
-  },
-  "subject": {
-    "pose": {
-      "position": "lying_prone_on_bed",
-      "orientation": "facing_camera",
-      "legs": "knees_bent_upwards, ankles_crossed",
-      "arms": "left_arm_extended_for_selfie",
-      "head": "resting_on_pillow"
-    },
-    "appearance": {
-      "hair": "long, straight, dark_brown",
-      "expression": "gentle_smile, direct_eye_contact",
-      "complexion": "fair, rosy_cheeks"
-    },
-    "attire": {
-      "top": {
-        "item": "tank_top",
-        "color": "light_pink",
-        "texture": "ribbed",
-        "style": "spaghetti_straps"
-      },
-      "bottom": {
-        "item": "lounge_shorts",
-        "color": "light_pink",
-        "details": "ruffled_hem, scrunched_texture"
-      },
-      "accessories": {
-        "feet": "white_crew_socks"
-      }
-    }
-  },
-  "environment": {
-    "bedding": {
-      "sheets": "white, rumpled",
-      "pillows": "white_with_floral_pattern",
-      "duvet": "white, puffy"
-    },
-    "background_elements": {
-      "windows": {
-        "quantity": 2,
-        "features": "white_frames, horizontal_blinds"
-      },
-      "furniture": {
-        "side_table": {
-          "location": "left_side",
-          "visible_items": [
-            "skincare_products",
-            "pink_mug",
-            "small_potted_plant",
-            "tissues"
-          ]
-        }
-      }
-    }
-  },
-  "composition": {
-    "angle": "high_angle_selfie",
-    "framing": "medium_shot",
-    "focus": "sharp_subject, soft_background"
-  }
-}
-```
-
-## Prone Bed Selfie in Pink Lounge Wear
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene": {
-    "type": "bedroom_interior",
-    "lighting": "natural_daylight",
-    "atmosphere": "casual, cozy, domestic"
-  },
-  "subject": {
-    "pose": {
-      "position": "lying_prone_on_bed",
-      "orientation": "facing_camera",
-      "legs": "knees_bent_upwards, ankles_crossed",
-      "arms": "left_arm_extended_for_selfie",
-      "head": "resting_on_pillow"
-    },
-    "appearance": {
-      "hair": "long, straight, dark_brown",
-      "expression": "gentle_smile, direct_eye_contact",
-      "complexion": "fair, rosy_cheeks"
-    },
-    "attire": {
-      "top": {
-        "item": "tank_top",
-        "color": "{argument name="top color" default="light_pink"}",
-        "texture": "ribbed",
-        "style": "spaghetti_straps"
-      },
-      "bottom": {
-        "item": "lounge_shorts",
-        "color": "{argument name="bottom color" default="light_pink"}",
-        "details": "ruffled_hem, scrunched_texture"
-      },
-      "accessories": {
-        "feet": "white_crew_socks"
-      }
-    }
-  },
-  "environment": {
-    "bedding": {
-      "sheets": "white, rumpled",
-      "pillows": "white_with_floral_pattern",
-      "duvet": "white, puffy"
-    },
-    "background_elements": {
-      "windows": {
-        "quantity": 2,
-        "features": "white_frames, horizontal_blinds"
-      }
-    },
-    "furniture": {
-      "side_table": {
-        "location": "left_side",
-        "visible_items": [
-          "skincare_products",
-          "pink_mug",
-          "small_potted_plant",
-          "tissues"
-        ]
-      }
-    }
-  },
-  "composition": {
-    "angle": "high_angle_selfie",
-    "framing": "medium_shot",
-    "focus": "sharp_subject, soft_background"
-  }
-}
-```
-
-## Prone Bed Selfie in Purple Lounge Wear
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene": {
-    "type": "bedroom_interior",
-    "lighting": "natural_daylight",
-    "atmosphere": "casual, cozy, domestic"
-  },
-  "subject": {
-    "pose": {
-      "position": "lying_prone_on_bed",
-      "orientation": "facing_camera",
-      "legs": "knees_bent_upwards, ankles_crossed",
-      "arms": "left_arm_extended_for_selfie",
-      "head": "resting_on_pillow"
-    },
-    "appearance": {
-      "hair": "long, straight, dark_brown",
-      "expression": "gentle_smile, direct_eye_contact",
-      "complexion": "fair, rosy_cheeks"
-    },
-    "attire": {
-      "top": {
-        "item": "tank_top",
-        "color": "{argument name="top color" default="light_Purple"}",
-        "texture": "ribbed",
-        "style": "spaghetti_straps"
-      },
-      "bottom": {
-        "item": "lounge_shorts",
-        "color": "{argument name="bottom color" default="light_purple"}",
-        "details": "ruffled_hem, scrunched_texture"
-      },
-      "accessories": {
-        "feet": "white_crew_socks"
-      }
-    }
-  },
-  "environment": {
-    "bedding": {
-      "sheets": "white, rumpled",
-      "pillows": "white_with_floral_pattern",
-      "duvet": "white, puffy"
-    },
-    "background_elements": {
-      "windows": {
-        "quantity": 2,
-        "features": "white_frames, horizontal_blinds"
-      },
-      "aspect_ratio":"5:6",
-      "furniture": {
-        "side_table": {
-          "location": "left_side",
-          "visible_items": [
-            "skincare_products",
-            "pink_mug",
-            "small_potted_plant",
-            "tissues"
-          ]
-        }
-      }
-    }
-  },
-  "composition": {
-    "angle": "high_angle_selfie",
-    "framing": "medium_shot",
-    "focus": "sharp_subject",
-    "soft_background"
-  }
-}
-```
-
-## Cozy Morning Pure Desire Portrait Prompt (JSON Structure)
-
-> Lüks portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "type": "stunning_East_Asian_woman_with_a_captivating_pure_desire_aesthetic",
-    "framing": "top-down_high-angle_selfie_portrait_lying_on_bed",
-    "age_vibe": "youthful_early_20s_with_a_mix_of_innocence_and_sultry_allure",
-    "features": {
-      "face_structure": "delicate_heart-shaped_face_with_soft_contours_and_dainty_chin",
-      "eyes": "large_misty_dark_brown_eyes_with_a_dreamy_heavy-lidded_gaze_looking_directly_at_camera, subtly_defined_by_very_thin_hidden_eyeliner_and_naturally_curled_lashes",
-      "nose": "slim_and_elegant_nose_bridge_with_a_refined_tip",
-      "hair": "voluminous_and_lazy_messy_ebony_black_hair_spread_out_on_the_pillow_with_wispy_strands_framing_the_face",
-      "expression": "pure_desire_expression_combining_innocent_vulnerability_with_a_sultry_come-hither_gaze_and_softly_parted_glossy_rosy_lips"
-    },
-    "skin_texture": {
-      "description": "flawless_and_clear_porcelain_skin_with_a_pure_and_even_complexion",
-      "details": [
-        "smooth_and_radiant_complexion_with_delicate_skin_pores",
-        "dramatic_vertical_beam_of_sunlight_bisecting_the_face_and_chest",
-        "perfectly_even_skin_tone_with_no_redness_or_visible_blush_on_cheeks",
-        "dewy_and_translucent_skin_glow_under_bright_light",
-        "softly_groomed_natural_brows_adding_definition_to_the_face"
-      ],
-      "makeup": "ultra-faint_'barely_there'_natural_makeup_look_enhancing_features_without_visible_color, incredibly_subtle_cool-toned_contour_for_dimension, sheer_hydrated_lip_balm_giving_a_healthy_'my_lips_but_better'_sheen, very_light_shimmer_on_tearducts"
-    },
-    "pose_structural_lock": {
-      "overall": "lying_flat_on_back_on_soft_white_pillows_looking_up_at_the_lens",
-      "arms": "arms_relaxed_and_slightly_bent_near_the_head_for_a_vulnerable_look",
-      "hands": "not_visible_out_of_frame",
-      "shoulders": "relaxed_shoulders_resting_on_the_bed_emphasizing_elegant_collarbones"
-    }
-  },
-  "apparel_specification": {
-    "outfit_main_piece": {
-      "description": "Delicate_white_lace_camisole_nightgown",
-      "material": "lightly_sheer_soft_silk_with_intricate_floral_lace_trimming",
-      "silhouette": "feminine_and_dainty_with_ultra-thin_spaghetti_straps_gently_hugging_a_softly_rounded_bust_shape",
-      "details": "detailed_lace_patterns_along_the_deep_v-neckline"
-    },
-    "accessories": {
-      "earrings": "none",
-      "jewelry": "none"
-    }
-  },
-  "environment": {
-    "setting": "Bright_airy_bedroom_on_a_sunny_morning",
-    "lighting": "striking_high-contrast_natural_lighting_with_soft_diffused_edges_and_sharp_sunlight",
-    "background": "soft_white_pillows_and_rumple
-```
-
-## Winter Watercolor Portrait with Identity Lock Prompt
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded reference image to **preserve 100% of the facial features, identity, age, skin tone, and expression** of the person. Create a **moody low-light winter watercolor portrait**, blending semi-realistic 3D form with delicate watercolor textures, pigment diffusion, and soft painterly washes. Hair may have subtle snowflakes or frost highlights. Clothing: thick winter garments (coat, scarf, shawl, or blanket) with layered watercolor textures and subtle 3D depth. Pose: natural, slightly introspective or relaxed. Background: foggy winter environment, soft-focus snowy landscape or village, bare trees, snow-covered ground, gentle atmospheric mist, watercolor gradients, soft bokeh. Low-key diffuse lighting with gentle highlights and blended shadows. Highly detailed face and upper body, serene, cinematic, wintery mood, masterpiece quality.",
-  "negative_prompt": "blurry, low quality, deformed, extra limbs, bad anatomy, watermark, text overlay, cartoon, anime, overexposed, underexposed, ugly face, bad hands, face altered, identity changed, harsh lighting, plastic skin, flat textures, modern clothing, photorealistic rendering",
-  "parameters": {
-    "steps": 50,
-    "cfg_scale": 7.5,
-    "sampler": "Euler a or DPM++ 2M Karras",
-    "strength": 0.55,
-    "noise": 0.3,
-    "width": 832,
-    "height": 1216,
-    "aspect_ratio": "2:3"
-  },
-  "usage_instructions": "Upload your reference image in img2img mode. The AI will **keep the face exactly as in the reference**, while applying moody winter watercolor style, clothing textures, and foggy environment. Strength 0.5-0.6 ensures 100% face match; slightly higher strength allows minor pose or background variations."
-}
-```
-
-## iPhone ProRAW Mirror Selfie with Guy Fawkes Mask
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "meta_data": {
-    "style": "iPhone Pro Max Photography",
-    "aspect_ratio": "9:16"
-  },
-  "prompt_components": {
-    "subject": "Mid-20s English athletic woman, standing in a bold, full-length mirror selfie pose. She wears a vibrant {argument name="bikini color" default="orange"} micro bikini and V-thong. A stark white Guy Fawkes (Anonymous) mask completely covers her face. She is holding the iPhone 16 Pro Max in her right hand, while her left hand is raised, making a crisp peace sign (V-sign).",
-    "environment": "High-end, minimalist hotel bathroom, concrete walls, large backlit vanity mirror, subtle reflection of a glass shower enclosure in the background. 'Plandid' Influencer Aesthetic.",
-    "lighting": "Bright, high-contrast LED vanity strip lighting (simulating direct bathroom lighting), resulting in strong shadows and highlights, pushed dynamic range (Smart HDR).",
-    "camera_gear": "iPhone 16 Pro Max, Main Camera 24mm f/1.78, portrait mode depth map active.",
-    "processing": "Apple ProRAW color science, Deep Fusion sharpness, high saturation, Shot on iPhone realism.",
-    "imperfections": "Authentic, high-resolution skin texture, visible screen reflection on the mirror surface, subtle digital noise in the dark concrete areas, slight lens flare from the overhead light source."
-  },
-  "full_prompt_string": "Ultra-realistic iPhone 16 Pro Max mirror selfie, mid-20s athletic English woman, vibrant orange micro bikini and V-thong, full-face white Guy Fawkes mask, making a peace sign, high-end hotel bathroom, bright LED vanity lighting, Smart HDR, Apple ProRAW, authentic skin texture, visible screen reflection, 24mm focal length, sharp focus, 9:16 vertical ratio.",
-  "negative_prompt": "professional camera, studio lighting, deep depth of field, anamorphic lens flares, DSLR, film grain, vintage filter, cartoon, unrealistic skin, bokeh balls, excessive blur, low quality"
-}
-```
-
-## Photorealistic Side-Angle Mirror Selfie with Backlighting
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{ 
-"prompt_type": "photorealistic mirror selfie", "main_composition": "close-up side-angle mirror selfie of a single young woman posing playfully in front of a bright window with white shutters, arching her back deeply with one leg raised and foot resting on the windowsill, hand gripping thigh for emphasis on curves, subtle pout with bright red lipstick while looking at phone camera, sunglasses perched on head, natural daylight streaming in from behind", "subject": { "description": "beautiful young woman in her early 20s, attractive feminine features with glamorous makeup (bold red matte lipstick, defined eyeliner, long lashes), long dark brown or black hair with full blunt bangs and loose waves falling down back, fair to medium skin with smooth glow, curvy athletic hourglass figure", "clothing": "fitted black long-sleeve high-neck bodysuit or turtleneck top tucked in, sheer white fishnet-style tights or leggings with intricate spiderweb lace pattern throughout, form-fitting and semi-transparent emphasizing skin underneath", "details": "black sunglasses resting on top of head, holding rose gold or pink-cased smartphone in right hand for selfie, left hand gripping raised thigh, playful teasing pose with strong back arch and hip thrust, bright red lipstick standout feature, hair slightly tousled" }, "environment": { "foreground": "white window ledge/windowsill where foot is resting, partial view of indoor floor", "midground": "woman dominant in mirror reflection with dynamic arched pose", "background": "bright indoor room with large window featuring white horizontal shutters partially open revealing blurred green foliage outside, natural daylight flooding scene, clean modern minimalist interior with white frames" }, "lighting_and_atmosphere": "bright natural daylight from large window behind subject, strong backlighting creating soft glow and subtle rim highlights on hair and body contours, high contrast between dark clothing and bright background, playful sensual vibe with summery indoor feel, photorealistic detail", "technical_quality": "highly detailed, sharp focus on lace pattern textures, skin details, hair strands, and lipstick sheen, 8k resolution, realistic fabric translucency in fishnets and phone case reflections, professional mirror selfie style with slight wide-angle lens effect and natural motion blur on hair", "negative_prompt_suggestions": "blurry, deformed, extra limbs, phone screen visible, mirror distortion, overexposed window light, underexposed shadows, low quality, cartoon, anime, text watermark, extra people, harsh artificial lighting"
-}
-```
-
-## Iowa Hawkeyes Stadium Selfie Portrait
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-"A photorealistic selfie-style portrait of a beautiful young woman with light skin, brown hair pulled back into a neat low bun with some loose strands, subtle makeup, flushed cheeks, and a big genuine happy smile showing teeth, small hoop earrings and delicate gold necklace with pendant. She is taking a selfie in a packed college football stadium on a cloudy day, wearing a fitted women's Iowa Hawkeyes t-shirt in black with bright yellow raglan sleeves, yellow trim around the neck, distressed yellow 'IOWA' text across the chest and a large yellow star graphic below it. In the background, a huge crowd of fans mostly wearing yellow and black, many in yellow shirts and hats, blurred stadium seats filled with spectators, some people visible behind her including a man in a black Iowa cap, overcast gray sky, natural daylight lighting with soft shadows, excited game day atmosphere, high detail, ultra-realistic skin texture hair fabric crowd, sharp focus on the woman, shallow depth of field blurring background slightly, professional smartphone selfie photography style, 8k resolution, masterpiece"Photorealistic selfie portrait beautiful young woman light skin brown hair low bun loose strands flushed cheeks big happy smile teeth small hoop earrings gold necklace, wearing black yellow Iowa Hawkeyes women's t-shirt yellow raglan sleeves yellow neck trim distressed yellow IOWA text large yellow star, packed stadium background crowd fans in yellow black clothing yellow hats, man in Iowa cap behind, cloudy overcast sky natural daylight soft shadows excited atmosphere high detail ultra-realistic textures sharp focus shallow DOF smartphone selfie style 8k masterpiece --ar 9:16 --stylize 600 --v 6
-```
-
-## Candid Nighttime Photo with Cat Prompt
-
-> Retro hayvan görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A raw, candid smartphone-style photo taken at night with a soft bright, direct camera flash, use my face on this image, featuring a man with middle-parted dark hair and a soft, gentle expression looking affectionately at a large, fluffy {argument name="cat color" default="white"} cat that he is holding in his arms. The man is wearing a plain {argument name="clothing item" default="black hoodie"}, and the cat is looking back at him, creating a heartwarming moment. The background consists of a metal chain-link fence with some dark green leafy plants visible behind it, all set against a pitch-black night sky. The lighting has a nostalgic, slightly grainy 2010s digital camera aesthetic with high contrast, sharp shadows, and a natural, unpolished vibe.
-```
-
-## Rustic Cabin Selfie with Messy Ponytail and Phone Case
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene_type": "rustic cabin bedroom, lying on bed selfie, platinum blonde messy ponytail, feet up lazy afternoon",
-  "camera_perspective": {
-    "pov": "selfie - phone held out in front of her face",
-    "angle": "slightly above, looking down at her lying on bed",
-    "framing": "4:5 vertical, face fills center, feet visible in background",
-    "device": "iPhone Pro held in left hand, extended toward camera"
-  },
-  "subject": {
-    "action": "lying on stomach on bed, taking selfie, one hand on face, feet kicked up behind her",
-    "pose": {
-      "overall_position": "lying PRONE on white bedding, propped up on pillow/elbows",
-      "upper_body": {
-        "posture": "casual, relaxed, lazy-day energy"
-      },
-      "arms_and_hands": {
-        "left_hand": "gripping iPhone, fingers wrapped around device",
-        "right_hand": "resting on CHEEK/FACE, fingers along cheekbone, palm on jaw"
-      },
-      "legs_and_feet": {
-        "position": "bent at knees, feet UP IN AIR behind her",
-        "feet": "BARE, soles partially visible, crossed or close together",
-        "visibility": "feet visible in background, soft focus"
-      }
-    },
-    "physical": {
-      "face": {
-        "makeup": "NO MAKEUP or very minimal - natural, fresh"
-      },
-      "hair": {
-        "color": "PLATINUM BLONDE - very light, white-blonde, icy",
-        "style": "HIGH MESSY PONYTAIL/half-up bun"
-      }
-    },
-    "outfit": {
-      "top": {
-        "type": "thin strap CAMISOLE/SLIP top",
-        "color": "WHITE or very light PINK/BLUSH"
-      }
-    },
-    "phone": {
-      "case": {
-        "color": "GOLD/CHAMPAGNE base",
-        "design": "RELIGIOUS IMAGE - Sacred Heart of Jesus / Jesus Christ portrait"
-      }
-    }
-  },
-  "environment": {
-    "setting": "RUSTIC CABIN/CHALET BEDROOM - attic or loft space",
-    "ceiling": {
-      "type": "EXPOSED WOODEN BEAM ceiling",
-      "material": "warm wood planks, natural wood tone"
-    },
-    "bed": {
-      "bedding": "WHITE sheets and pillows"
-    },
-    "lighting": {
-      "type": "WARM NATURAL LIGHT - golden hour or warm interior"
-    }
-  }
-}
-```
-
-## Candid Smartphone Selfie on Pink Velvet Sofa
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "structured_image_prompt": {
-    "output_specification": {
-      "format_constraints": {
-        "aspect_ratio_numerical": "4:5",
-        "aspect_ratio_orientation": "portrait"
-      },
-      "aesthetic_target": {
-        "primary_style": "photorealistic",
-        "sub_genre": "candid smartphone selfie",
-        "realism_fidelity": "high, unpolished, naturalistic"
-      }
-    },
-    "photographic_parameters": {
-      "camera_mechanics": {
-        "viewpoint_angle": "high-angle looking down",
-        "point_of_view": "subject's own hand holding camera (selfie)",
-        "lens_character": "smartphone wide-angle"
-      },
-      "lighting_scenario": {
-        "quality": "soft, diffuse, ambient",
-        "sources": "mixed indoor domestic light (non-flash)",
-        "atmosphere_created": "casual, cozy, relaxed"
-      },
-      "optical_focus": {
-        "focal_plane": "sharp on subject's face and eyes",
-        "background_blur": "shallow depth of field (soft bokeh)"
-      },
-      "color_grading": {
-        "palette_tones": "warm indoor, muted pinks, berry, grey",
-        "saturation_level": "natural"
-      }
-    },
-    "subject_definition": {
-      "identity_lock_constraint": {
-        "target_person": "the person I uploaded",
-        "facial_accuracy_requirement": "absolute 100% likeness match to the picture I uploaded"
-      },
-      "physical_state": {
-        "pose_body": "lying back supine on surface",
-        "pose_head": "angled upwards towards lens",
-        "gaze_direction": "direct eye contact with camera",
-        "expression_type": "neutral, natural, calm"
-      },
-      "hair_attributes": {
-        "color_base": "dark black",
-        "length_category": "long",
-        "texture_condition": "slightly messy, tousled",
-        "spatial_arrangement": "fanned out loosely around head on sofa surface"
-      }
-    },
-    "attire_and_accessories_inventory": {
-      "clothing_upper_body": {
-        "garment_type": "crop top",
-        "textile_fabric": "ribbed knit",
-        "color_value": "{argument name="top color" default="berry"}",
-        "graphic_print_details": {
-          "text_content": "JOCKEY",
-          "text_color": "white",
-          "text_position": "centered chest"
-        }
-      },
-      "clothing_lower_body": {
-        "garment_type": "sweatpants",
-        "color_value": "grey",
-        "textile_fabric": "fleece/cotton"
-      },
-      "worn_accessories": {
-        "item_type": "over-ear headphones",
-        "color_value": "pastel pink",
-        "size_descriptor": "large",
-        "placement_state": "resting inactive around neck"
-      }
-    },
-    "environmental_context": {
-      "immediate_surface_interaction": {
-        "object_type": "sofa",
-        "upholstery_material": "plush velvet",
-        "upholstery_color": "pink",
-        "construction_detail": "tufted buttons"
-      },
-      "background_environment": {
-        "location_type": "indoor living room",
-        "visual_clarity": "indistinct/blurred",
-        "vibe_descriptors": ["domesti"
-      }
-    }
-  }
-}
-```
-
-## Hyper-Realistic High-Contrast Mirror Selfie Prompt
-
-> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-(Vertical 9:16 smartphone aspect ratio). A raw, high-contrast side-profile mirror selfie captured with an iPhone 17 Pro using the 0.5x ultra-wide-angle lens. NO ARTIFICIAL BOKEH. Everything is SHARP and in focus from the subject's eyelashes to the power strip on the floor.
-Subject & Identity Locking:
-•Identity: Strictly preserve the exact face and unique features of the woman in Image 1 (Selfie).
-•Bio-Fidelity: Render high-fidelity "TrueLens" skin physics: visible micro-pores, natural "satin-finish" night hydration glow, and fine peach fuzz catching the light ONLY along the jawline.
-•Expression: Looking into the mirror reflection with a confident, neutral, and magnetic gaze.
-•Silhouette Calibration (MAXIMUM UFF-FACTOR): Replicate high-impact side-profile proportions. Focus on a dominant structural bust volume and substantial, thick-toned gluteal and thigh volume. Emphasize the aggressive hourglass structural tapering at the waist.
-Outfit & Physicality:
-•Clothing: A skin-tight, {argument name="dress color" default="Deep Emerald Green"} Velvet Mini Dress.
-•Tension: The reflective velvet fabric shows extreme elastic tension and a vacuum-tight fit, creating realistic micro-folds and highlight-sheen that defines her fit silhouette. The material reacts to the side-lighting, showcasing the anatomical depth of her form.
-•Matter Physics: Realistic skin-to-surface compression (thigh squish) is visible as she leans slightly toward the mirror.
-Pose & Composition:
-•Pose: Standing in a 3/4 side-profile twist. She is popping her hip toward the mirror and arching her back to create an extreme S-curve silhouette.
-•Action: Her RIGHT HAND holds a black iPhone 17 Pro (with a circular PopSocket grip), capturing the full-body reflection in an arched floor mirror.
-Environment & Social Realism:
-•Lighting: Direct natural window light from the side, creating high-contrast highlights and deep, sharp shadows that define the 3D volume of her physique.
-•Background (SHARP): A detailed, cluttered "lived-in" bedroom. An unmade bed with grey linens, scattered pillows, a power strip with messy black cables on the wooden floor, and a plush toy on the bed are all perfectly IN FOCUS. No artificial depth-of-field; the room feels authentic and uncurated.
-Quality: Raw unedited social-media "fit-check" aesthetic, high dynamic range, visible digital grain in the deep shadows (ISO 800 style), 8k resolution.
-```
-
-## Top-Down Cozy Morning Bed Selfie
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "ar": "9:16",
-  "intent": "top-down candid bed selfie cozy morning photoreal iPhone",
-  "subject": {
-    "type": "{argument name="subject type" default="mid-20s athletic woman long platinum blonde hair fair light-tan skin soft feminine features toned fit body visible abs strong glutes"}",
-    "face": "soft-oval defined jaw high cheekbones natural pores faint freckles subtle flush almond hazel eyes full nude-pink lips playful soft smile",
-    "framing": "partial half-face corner close eye/skin detail"
-  },
-  "outfit": "snug pink ribbed camisole knit texture tiny wrinkles white lace-trim panties small colorful bead necklace",
-  "pose": "lying diagonally relaxed lounge top-down selfie one leg bent feet visible one hand holding {argument name="object held" default="yogurt cup spoon"}",
-  "scene": "bright bedroom yellow wrinkled sheets compressed pillows grey throw bunched paperback book ceramic tray lip balm hair tie coiled charging cable partial water glass faint blind shadows",
-  "lighting": "soft window daylight gentle highlights soft shadows neutral-warm mixed temp",
-  "camera": "iPhone 17 Pro unretouched low HDR handheld tilt mild wide no distortion sharp eye cheek skin fabric subtle grain realistic colors"
-}
-```
-
-## Formal Suit Mirror Selfie with Face Reference Prompt
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Use my uploaded photo as the face reference.
-Create a full-body mirror selfie of a well-dressed man in a classic black formal suit.
-Outfit details: black blazer, white formal shirt, black tie, black formal trousers, polished black formal shoes.
-Shirt neatly tucked in, tie slightly relaxed but clean.
-One hand in the trouser pocket, the other holding a phone in front of the mirror.
-Face partially covered by the phone, natural confident expression.
-Grooming: neat hairstyle, well-maintained beard, natural look.
-Indoor modern setting with minimal grey tiled background.
-Warm natural light coming from one side, creating soft shadows on the wall.
-Clean floor reflection, realistic lighting and fabric texture.
-Keep body proportions natural and realistic (no height or body exaggeration).
-Ultra-realistic, sharp details, professional fashion photography.
-Looks like a real high-quality mirror selfie, not AI-generated.
-```
-
-## Golden Hour Selfie with Massive Rose Bouquet
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "scene": {
-    "type": "Spontaneous smartphone selfie at home",
-    "vibe": "Playful, grateful 'spoiled girlfriend' energy; golden hour happiness",
-    "narrative": "Just received an absurdly large bouquet, caught in a genuine, cheeky moment of gratitude"
-  },
-  "photography": {
-    "perspective": "Phone held low, shooting upward below chin level",
-    "framing": "Vertical (9:16), intimate crop filling frame with face and flowers",
-    "lighting": "Warm interior light mixing with golden hour window light from side/above; soft and flattering",
-    "focus": "Sharp on subject and flowers, blurred background"
-  },
-  "subject": {
-    "physical": "Early 20s. Prominent natural sun-kissed freckles with real skin texture visible (no filter). Light blue-green eyes catching light. Warm honey blonde hair tied back loosely with soft wispies and baby hairs.",
-    "expression": "Looking up and away with dreamy/grateful gaze. Tongue playfully touching upper lip in a cheeky 'silly-cute' gesture.",
-    "apparel": "Preppy-casual cream polo shirt with navy stripes. Black crossbody bag strap visible across chest. Tiny hoop earrings.",
-    "details": "Delicate fine-line inner arm tattoo visible."
-  },
-  "key_elements": {
-    "the_bouquet": {
-      "description": "MASSIVE, overwhelming bunch of 50+ {argument name="flower color" default="pink, blush, and dusty rose"} spray roses.",
-      "presentation": "Wrapped in pale pink tissue, held high beside face, dominating the frame.",
-      "significance": "Clearly an impressive, expensive romantic gesture."
-    },
-    "setting": "Home entryway or living area with warm wood parquet flooring (blurred)."
-  },
-  "aesthetics": {
-    "color_palette": "Romantic soft pinks, cream, navy, warm blonde, honey wood tones.",
-    "textures": "Real freckled skin, knit polo fabric, distinct flower petals, fine hair strands."
-  }
-}
-```
-
-## Scandinavian Minimalist Mirror Selfie Prompt (Ana de Armas)
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "system_instruction": "Generate a hyper-realistic image following the hierarchical structure below. Priority: subject identity consistency and material texture fidelity.",
-  "metadata": {
-    "version": "2.0",
-    "target_ratio": "3:4",
-    "aesthetic_framework": "Scandinavian Minimalist / Quiet Luxury",
-    "image_style": "Candid Lifestyle Photography"
-  },
-  "subject_layer": {
-    "identity": {
-      "name": "{argument name="subject name" default="Ana de Armas"}",
-      "consistency_rules": [
-        "Preserve exact facial bone structure and eye shape",
-        "Maintain natural skin texture with visible pores and slight imperfections",
-        "Zero beauty-filter effect"
-      ]
-    },
-    "grooming_details": {
-      "hair": {
-        "style": "Towel Turban",
-        "material": "Soft yellow terry cloth",
-        "coverage": "100% hair coverage"
-      },
-      "skincare": {
-        "treatment": "Single gold hydrogel eye patch",
-        "placement": "Under left eye only",
-        "finish": "Semi-circular, reflective gold sheen"
-      },
-      "makeup": {
-        "style": "Fresh, post-shower bare skin",
-        "details": "Natural hydration glow, slight under-eye shadows, natural lip gloss"
-      }
-    },
-    "wardrobe": {
-      "base_layer": "Thin white cotton spaghetti-strap tank top",
-      "accessories": "Small 14k gold hoop earrings"
-    },
-    "posture_and_mood": {
-      "pose": "Mirror selfie, right hand holding phone, slightly tilted head",
-      "expression": "Peaceful, calm, trace of morning fatigue",
-      "eye_contact": "Directed at phone screen reflection (downward gaze)"
-    }
-  },
-  "environment_layer": {
-    "primary_setting": "Modern Loft/Scandinavian Bathroom",
-    "background_elements": {
-      "wall_texture": "Red marble concrete with subtle grit",
-      "window_location": "Left frame, providing directional soft light"
-    },
-    "foreground_tabletop": {
-      "surface": "Neutral matte surface",
-      "mirror_object": {
-        "shape": "Perfectly round",
-        "frame": "Polished chrome metal",
-        "features": "Slim metal stand, realistic silvering reflection"
-      },
-      "decor_props": [
-        {
-          "id": "diffuser",
-          "label": "ASOMA",
-          "material": "Clear glass, wooden sticks",
-          "position": "Left foreground"
-        },
-        {
-          "id": "candle",
-          "material": "Red glass jar",
-          "state": "Partially burned, visible wax residue",
-          "position": "Right foreground"
-        }
-      ]
-    }
-  },
-  "lighting_and_optics": {
-    "lighting_profile": {
-      "source": "Natural diffused daylight",
-      "direction": "Side-lit from left",
-      "color_temperature": "5500K (Slightly cool morning light)",
-      "shadow_quality": "Soft, feathered edges"
-    },
-    "camera_simulation": {
-      "device": "{argument name="camera device" default="iPhone 17 Pro Max (Orange)"}",
-      "lens_focal_length": "50mm (Natural human perspective)",
-      "aperture": "f/1.8 (Shallow dep"
-    }
-  }
-}
-```
-
-## Four-Panel Flash Portrait Collage Prompt
-
-> Kolaj üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Create a realistic portrait image in a 4-panel collage with a high-angle shot perspective (the face must be 100% identical — do not change or modify it).
-
-Depict a beautiful young woman with fair, smooth, flawless skin that looks healthy and naturally glowing. She has shiny brown hair styled in a loose bun (messy bun). Her makeup uses soft, gentle tones, with flushed pink lips. The camera angle is close to the face.
-
-She is wearing thick, large, transparent clear-frame glasses with a pink tone (clear frame 1.2). She wears a pink T-shirt and a small silver butterfly necklace. Flash lighting illuminates the face and skin, creating soft reflective highlights and giving the skin a slightly pinkish glow. The overall color tone of the image is creamy white / creamy mauve.
-
-She looks directly at the camera with a sexy gaze. Use direct flash with a soft, diffused glow effect, where the flash light spreads evenly and the highlights are slightly overexposed.
-
-Panel details:
-
-Panel 1: {argument name="panel 1 pose" default="Sweet laughing pose"}
-
-Panel 2: {argument name="panel 2 pose" default="Peace sign pose"}
-
-Panel 3: {argument name="panel 3 pose" default="Metal hand sign pose"}
-
-Panel 4: {argument name="panel 4 pose" default="Cute pose"}
-```
-
-## 3D Watercolor Portrait with Identity Preservation
-
-> Sinematik, elle çizilmiş 3B sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Use the uploaded reference image to **preserve 100% of the facial features, identity, age, skin tone, and expression** of the person. Create a **3D watercolor-style portrait**, blending a softly sculpted semi-realistic form with delicate watercolor textures, pigment diffusion, and soft painterly washes. The person retains exact hair, skin, and expression from the reference. Clothing: casual or neutral outfit ({argument name="outfit type" default="shirt, coat, or reference-inspired"}), rendered with layered watercolor textures and subtle 3D depth. Pose: natural and relaxed, sitting, standing, or casual hand placement. Background: soft watercolor environment, outdoor or indoor, abstract or lightly detailed, with gentle gradients, flowing textures, and subtle atmospheric depth. Soft lighting with gentle highlights and blended shadows. Highly detailed face and upper body, masterpiece quality, cinematic painterly composition.
-```
-
-## 3D Anime Watercolor Style Transfer
-
-> Sinematik, elle çizilmiş 3B sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Use the uploaded reference image to **preserve 100% of the facial features, identity, age, skin tone, and expression** of the person. Apply a **3D anime watercolor style** while keeping the face identical. The person has long wavy dark brown hair (or adapted from reference), fair skin, big expressive eyes, flushed cheeks, playful or gentle expression. Clothing: loose casual top ({argument name="top color" default="pink t-shirt"} or reference-inspired), high-waisted pants, shoes optional. Pose: sitting or standing naturally, one hand holding an object ({argument name="held object" default="lollipop, drink, or personal prop"}), other hand relaxed. Background: outdoor urban or soft abstract watercolor environment, soft atmospheric lighting, warm or pastel tones, painterly texture with subtle bokeh. Highly detailed, cinematic, vibrant colors, soft depth of field, masterpiece quality.",
-  "negative_prompt": "blurry, low quality, deformed, extra limbs, bad anatomy, watermark, text overlay, realistic photo, 3d render, cartoonish (non-anime), overexposed, underexposed, ugly face, bad hands, face altered, identity changed",
-  "parameters": {
-    "steps": 50,
-    "cfg_scale": 7.5,
-    "sampler": "Euler a or DPM++ 2M Karras",
-    "strength": 0.55,
-    "noise": 0.3,
-    "width": 832,
-    "height": 1216,
-    "aspect_ratio": "2:3"
-  },
-  "usage_instructions": "Upload your reference image in img2img mode. The AI will **keep the face exactly as in the reference**, while applying the anime 3D watercolor style, clothing, and environment. Keep strength around 0.5-0.6 for perfect face match with stylization. Increase slightly for minor pose or background variations."
-}
-```
-
-## Selfie with Night King on Game of Thrones Set
-
-> Minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I’m taking a selfie with {argument name="character" default="Night King"} on the set of {argument name="setting" default="Game of Thrones"}.
-.
-Keep the person exactly as shown in the reference image with 100% identical facial features, bone structure, skin tone, facial expression, pose, and appearance. 1:1 aspect ratio, 4K detail."
-```
-
-## Photorealistic Female Pilot Selfie Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": {
-    "subject": {
-      "identity": "Female airline pilot taking a selfie",
-      "demographics": "Young woman, approximately 20-25 years old",
-      "appearance": {
-        "hair": {
-          "color": "Dark brown",
-          "style": "Long, straight, sleek, falling over shoulders",
-          "texture": "Silky and smooth"
-        },
-        "face": {
-          "skin": "Flawless, light complexion, soft texture",
-          "makeup": "Polished professional look, winged eyeliner, groomed eyebrows, mauve-pink matte lipstick",
-          "expression": "Confident, slight soft smile, direct eye contact with camera"
-        }
-      },
-      "pose": {
-        "type": "Selfie angle",
-        "action": "Standing, one arm extended holding camera, other hand resting on hip",
-        "details": "Slight torso twist to show uniform details"
-      }
-    },
-    "attire": {
-      "type": "Commercial pilot uniform",
-      "shirt": "Crisp white short-sleeve button-down aviator shirt with two front pockets",
-      "accessories": {
-        "tie": "Solid black necktie",
-        "epaulets": "Black shoulder boards with {argument name="epaulet stripes" default="three or four"} gold stripes",
-        "watch": "Silver metallic wristwatch on left wrist",
-        "logos": "Orange text logo reading '{argument name="airline logo" default="GOL"}' embroidered above the left pocket"
-      }
-    },
-    "environment": {
-      "location": "Airport observation deck or tarmac balcony",
-      "background": {
-        "immediate": "Glass safety railing with metal fittings",
-        "midground": "Airport tarmac/apron concrete",
-        "distant": "Parked commercial airplanes with red tail fins (resembling Swiss Air or similar), airport infrastructure"
-      },
-      "sky": "Sunset sky with dramatic clouds",
-      "colors": "Golden hour gradient, orange, yellow, and soft blue hues"
-    },
-    "lighting": {
-      "source": "Natural golden hour sunlight from behind",
-      "effect": "Backlit glow on hair, soft flattering frontal illumination on face, warm atmospheric tone",
-      "shadows": "Soft and diffuse"
-    },
-    "technical_specs": {
-      "style": "Photorealistic smartphone selfie",
-      "resolution": "8k ultra hd",
-      "aspect_ratio": "9:16 (long vertical format)",
-      "focus": "Sharp focus on subject, slight depth of field blur on background planes",
-      "quality_tags": [
-        "hyper-realistic",
-        "highly detailed",
-        "best quality",
-        "masterpiece",
-        "raw photo"
-      ]
-    }
-  }
-}
-```
-
-## Ethereal Waterfall Selfie Portrait with Natural Imperfections
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Close-up selfie portrait of a young woman, 18-22 years old, ethereal and delicate beauty, very pale porcelain skin with subtle natural freckles, striking icy blue eyes, intense direct gaze straight at camera, soft melancholic expression, full lips with natural pinkish tone slightly parted, long wavy platinum blonde hair with natural messy voluminous texture, strands falling over face and shoulders, golden hour soft diffused natural lighting, shallow depth of field, cinematic bokeh, detailed skin texture with tiny imperfections and pores, realistic photography style, shot on high-end mirrorless camera, 85mm lens, f/1.4, ultra detailed, 8k resolution",
-  "negative_prompt": "cartoon, anime, drawing, painting, illustration, deformed, blurry, low resolution, overexposed, underexposed, plastic skin, heavy makeup, eyeliner, mascara, lipstick, filters, beauty filter, smooth skin without pores, extra limbs, distorted face, asymmetrical eyes, ugly, bad anatomy, text, watermark, logo, crowded background",
-  "reference_image": {
-    "enabled": true,
-    "strength": 0.75,
-    "description": "Use the provided reference image as strong style and facial feature guide: young woman with long wavy blonde hair, blue eyes, natural look, outdoor nature waterfall background, black fuzzy jacket over white top with red checkered trim, selfie angle slightly from above"
-  },
-  "style": "photorealistic fashion portrait",
-  "aspect_ratio": "9:16",
-  "lighting": "soft natural daylight, gentle shadows, mossy green and rocky waterfall backdrop",
-  "camera": "shot with Sony A7R IV, 85mm prime lens at f/1.8, natural ambient light",
-  "additional_details": [
-    "wearing oversized dark charcoal black fleece jacket with visible texture",
-    "white cropped top underneath with small red-white gingham checkered frill trim visible at neckline",
-    "background: lush green moss-covered rocks, small waterfall cascading down, natural forest stream setting, ferns and greenery",
-    "hair: very long, voluminous, slightly wet-looking ends from environment humidity, natural waves and flyaways",
-    "expression: calm, slightly serious/introspective, subtle pout, direct eye contact",
-    "no heavy editing, keep realistic skin texture and minor imperfections"
-  ],
-  "seed": "random or fixed for consistency if needed",
-  "cfg_scale": 7.5,
-  "steps": 35
-}
-```
-
-## Moody Winter Close-Up Portrait Prompt
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt": "Extremely detailed close-up portrait selfie of a young European woman, 18-22 years old, Caucasian features with fair to light skin tone, delicate beautiful face, large expressive hazel or blue-grey eyes looking directly at camera with soft dreamy/intimate gaze, long dark brown wavy hair slightly tousled and windswept, strands falling over forehead and cheeks, snowflakes gently clinging to eyelashes, hair, cheeks, nose tip, and lips creating a magical winter effect, small straight nose with subtle snow accumulation, full natural pinkish lips slightly parted in relaxed expression, soft youthful cheeks with natural flush from cold, light freckles or subtle skin texture visible, wearing cozy oversized {argument name="coat color" default="beige or off-white"} winter coat or hoodie with fur-lined hood partially visible framing the face, snow-covered outdoor winter setting, dark moody background with blurred snowy trees or urban night, heavy snowfall atmosphere, soft diffused cold blue-grey lighting mixed with warm skin tones, cinematic moody vibe, snow particles in air and on skin, realistic frozen breath hints, photorealistic, ultra detailed snowflakes texture, realistic skin pores and cold-reddened cheeks/nose, hair strands with ice crystals, fabric fuzz on coat, 8k, sharp focus, intimate winter portrait style, high resolution smartphone camera quality with slight grain and natural low-light softness",
-  "negative_prompt": "blurry, lowres, deformed, bad anatomy, extra limbs, fused fingers, poorly drawn hands/face/eyes, bad proportions, watermark, text, logo, signature, cartoon, anime, 3d render, plastic skin, doll-like, overexposed, harsh flash, heavy makeup, thick eyeliner, contour, necklace overload, earrings, tattoos, piercing, multiple people, crowded scene, visible phone arm/hand in frame, bright daylight, warm sunny lighting, summer elements, big smile, duck lips, forced expression, beard, male, elderly, child, heavy filters, tropical background, no snow, indoor setting",
-  "parameters": {
-    "aspect_ratio": "3:4",
-    "style": "photorealistic, moody winter portrait",
-    "lighting": "cold diffused winter light, soft blue-grey tones with warm skin contrast",
-    "detail_level": "ultra detailed, 8k, realistic snowflakes skin hair fabric",
-    "skin_texture": "realistic pores, natural cold flush, subtle imperfections",
-    "sampler": "DPM++ 2M Karras or Euler a",
-    "steps": 40,
-    "cfg_scale": 7.5,
-    "seed": -1
-  }
-}
-```
-
-## Selfie Portrait in Recording Studio Prompt
-
-> Fotogerçekçi, stüdyo ışıklı selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "type": "human",
-    "description": "Young man in his early 30s standing outdoors at an elevated viewpoint"
-  },
-  "appearance": {
-    "skin_tone": "fair",
-    "facial_features": "rugged goatee, symmetrical features with natural complexion",
-    "eyes": "dark-colored eyes",
-    "hair": {
-      "color": "black",
-      "style": "straight, Caesar cut"
-    }
-  },
-  "pose": {
-    "body_position": "standing upright",
-    "head_position": "facing directly toward the camera",
-    "arms": "one arm extended forward holding the camera (selfie posture)"
-  },
-  "expression": {
-    "emotion": "calm, confident",
-    "details": "subtle closed-mouth smile, neutral brows, composed gaze"
-  },
-  "apparel": {
-    "headwear": "none",
-    "outerwear": "black leather duster jacket",
-    "scarf": "thick wool scarf in soft gradient tones of {argument name="scarf color 1" default="copper"} and {argument name="scarf color 2" default="black cherry"}"
-  },
-  "camera_angle": {
-    "angle": "eye-level",
-    "orientation": "front-facing",
-    "distance": "close-up to medium close-up (selfie distance)"
-  },
-  "framing": {
-    "composition": "centered portrait",
-    "crop": "head and upper torso visible",
-    "background_focus": "sharp foreground with slightly softened distant background"
-  },
-  "lighting": {
-    "type": "studio lighting",
-    "quality": "soft and even",
-    "direction": "frontal with slight side influence",
-    "conditions": "peaceful"
-  },
-  "style": {
-    "aesthetic": "natural lifestyle photography",
-    "color_tone": "black cherry and copper tones",
-    "processing": "minimal, realistic color grading"
-  },
-  "environment": {
-    "setting": "recording studio",
-    "season": "winter",
-    "background_elements": "musical instruments such as drums, electric guitar, and tenor saxophone"
-  },
-  "realism_level": {
-    "photorealism": "very high",
-    "retouching": "none to minimal, natural skin texture preserved"
-  }
-}
-```
-
-## Extreme Wet Close-up Portrait with Reference Image
-
-> Portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Extreme wet close-up portrait. Young woman's face in profile (use uploaded pictures for proper reference) Dark wet hair naturally glued to the skin. Fine droplets of water and thin sweat glistening realistically on her face. Focus on bright natural {argument name="eye color" default="green/hazel"} eyes with realistic reflection avoid excessive shine. Moist and shiny lips, soft natural texture. Soft lighting and cool shades with a light {argument name="background color" default="grey/white"} bokeh background colour. Keep same facial features.
-```
-
-## Fairy-Core Gown Mirror Selfie in a Floral Cafe
-
-> Lüks selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject": {
-      "reference_adherence": "Strictly match the provided reference photo face exactly",
-      "facial_features": [
-        "Preserve exact face shape",
-        "Match eye structure and eyebrow shape",
-        "Retain lip shape and natural color"
-      ],
-      "hair": "Blonde hair, exact hairstyle from reference, natural shine and soft texture",
-      "makeup": "Natural style as per reference",
-      "expression": "Soft, calm, looking at phone screen"
-    },
-
-    "apparel": {
-      "main_garment": "Elegant full-length pastel pink gown with a romantic fairy-core aesthetic. Fitted corset-style bodice that cinches the waist, off-shoulder neckline with delicate gathered fabric, and a flowing floor-length chiffon skirt with layered movement. Long, sheer, flared sleeves that drape gracefully with soft fabric transparency. Gown appears ethereal, feminine, and luxurious.",
-      "fabric_physics": "Lightweight chiffon and satin blend, airy movement, natural folds, soft wind-like flow",
-      "footwear": "Pastel blush pink satin high-heeled sandals with a square toe. Delicate thin straps adorned with embroidered 3D butterfly appliqués across the front and ankle straps. Slim feminine heel, elegant fairy-core aesthetic.",
-      "accessories": [
-        "Silver necklace",
-        "Silver bracelet",
-        "Silver rings"
-      ]
-    },
-
-    "pose_and_action": {
-      "type": "Full-body mirror selfie",
-      "stance": "Graceful standing pose with slight hip shift, gown flowing naturally",
-      "head_position": "Tilted slightly downward",
-      "hands": {
-        "right_hand": "Holding phone vertically in front of face",
-        "left_hand": "Resting gently along the side of the gown"
-      },
-      "props": "iPhone 16 Pro Max, silver color"
-    },
-
-    "environment": {
-      "location": "Charming floral cafe interior",
-      "background": "Romantic European-style floral cafe with stone-textured walls, hanging wicker baskets, dried flower arrangements, pastel floral bouquets, vintage wooden shelves, rustic beams, and soft decorative mirrors. Warm neutral stone tones mixed with soft pinks, greens, creams, and lavender florals. Cozy, aesthetic, feminine atmosphere.",
-      "flooring": "Vintage patterned tile floor with subtle reflections"
-    },
-
-    "lighting_and_atmosphere": {
-      "quality": "Soft, ambient cafe lighting with gentle highlights",
-      "mood": "Feminine, romantic, elegant, fairy-core, social media aesthetic"
-    },
-
-    "technical_specifications": {
-      "quality": "8K resolution, photorealistic, high fidelity",
-      "focus": "Sharp focus on face and gown details",
-      "perspective": "Eye-level mirror perspective",
-      "aspect_ratio": "4:5"
-    }
-  }
-```
-
-## Hyper-Realistic Vintage Sepia Portrait Prompt
-
-> Fotogerçekçi, retro portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A hyper-realistic portrait of a beautiful young woman with long, loose wavy hair, winking one eye playfully at the camera with a subtle smirk. She is wearing a fitted, beige ribbed sleeveless crop top with side drawstring ruching details. The lighting is soft and diffused studio lighting. The background is a blurred vertical wood grain texture. The image has a vintage {argument name="filter type" default="sepia tone"} filter, warm monochrome photography style, highly detailed skin texture, shot on 35mm film, 85mm lens, depth of field, sharp focus on eyes --ar 2:3 --stylize 250
-```
-
-## Consistent Identity Daily Routine Log Prompt (4-Quadrant)
-
-> Fotogerçekçi mimari görsel üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "system_architecture": {
-    "version": "22.0_terminal_logic_grid",
-    "project_id": "Consistent_Identity_Daily_Routine_Log",
-    "framework": {
-      "format": "2x2 Quadrant Grid",
-      "aspect_ratio": "3:4",
-      "engine_mode": "Hyper-Realistic Neural Synthesis",
-      "fidelity_tier": "8K RAW / Zero-Retouch / Authentic"
-    }
-  },
-  "biometric_anchor": {
-    "subject_id": "the woman I uploaded",
-    "identity_logic": {
-      "fidelity_index": 1.0,
-      "consistency_lock": "100% Geometry Match across all quadrants",
-      "surface_parameters": [
-        "Natural skin texture (pores, vellus hair)",
-        "Zero beauty-filter smoothing",
-        "Sub-surface scattering (SSS) enabled",
-        "Authentic facial contours and proportions"
-      ]
-    }
-  },
-  "quadrant_temporal_logic": {
-    "quadrant_01": {
-      "id": "MORNING_WAKEUP",
-      "perspective": "Mirror Reflection / Bathroom Selfie",
-      "state_logic": {
-        "facial": "Sleepy / Puffy eyelids / Subtle soft morning smile",
-        "hair": "Unstyled bedhead / Natural morning volume / Messy",
-        "apparel": "Loose-fit random cotton T-shirt"
-      },
-      "environmental_logic": {
-        "location": "Domestic Bathroom",
-        "lighting": "Standard cool-white overhead bulb",
-        "composition": "Imperfect framing / Phone visible in reflection"
-      }
-    },
-    "quadrant_02": {
-      "id": "MID_ACTION_RUN",
-      "perspective": "Arm-Extension / High-Motion Selfie",
-      "state_logic": {
-        "facial": "Focused intensity / Labored breathing / Flushed skin",
-        "apparel": {
-          "primary": "{argument name="running outfit color" default="Hot-pink"} shimmery athletic set",
-          "accessory": "White technical running cap"
-        }
-      },
-      "environmental_logic": {
-        "location": "Sidewalk / Running Path",
-        "lighting": "Natural morning sunlight / Sharp highlights",
-        "dynamics": "Motion energy / Hair tucked under cap"
-      }
-    },
-    "quadrant_03": {
-      "id": "COFFEE_REST",
-      "perspective": "Close-Proximity / Handheld Selfie",
-      "state_logic": {
-        "facial": "Thoughtful / Relaxed / Averted gaze",
-        "interaction": "Holding ceramic coffee cup mid-sip"
-      },
-      "environmental_logic": {
-        "location": "Indoor Cafe / Table Setting",
-        "lighting": "Soft window-diffused daylight",
-        "composition": "Deep focus / Minimal background separation"
-      }
-    },
-    "quadrant_04": {
-      "id": "OBSERVED_BREAKFAST",
-      "perspective": "Third-Person Candid / Non-Selfie",
-      "state_logic": {
-        "facial": "Off-guard / Natural / No camera awareness",
-        "interaction": "Using cutlery / Eating breakfast naturally"
-      },
-      "environmental_logic": {
-        "location": "Outdoor Breakfast Patio",
-        "lighting": "Bright overhead noon daylight",
-        "composition": "Off-center framing / Rea"
-      }
-    }
-  }
-```
-
-## K-Pop Idol Portrait Grid for Rapid Selection
-
-> Minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Apply to the face of this person only using the following prompt. Arrange in a 3x3 grid layout with 9 different angles, changing expressions like an actual model photoshoot. Display serial numbers starting from 1 in the top left of each image.
-{
-  "subject_details": {
-    "demographics": "Young Asian male, approx 20-25 years old, handsome K-pop idol aesthetic",
-    "hair": "Black hair, medium length, curtain bangs / comma hairstyle, soft and natural texture",
-    "face": "Looking directly at the camera (eye contact), calm and gentle expression, clear skin",
-    "accessories": "Small silver earring in left ear"
-  },
-  "fashion": {
-    "top": "Oversized black knitted crewneck sweater, visible ribbed texture",
-    "bottom": "Grey pleated dress trousers / slacks",
-    "waist": "Black leather belt with simple buckle"
-  },
-  "pose_and_action": {
-    "posture": "Sitting relaxed on a wooden park bench, body facing slightly forward",
-    "hand_action": "Right hand holding black thick-rimmed glasses (removed from face), held at chest level",
-    "gaze": "Direct intense eye contact with the viewer",
-    "other_hand": "Left hand resting on thigh"
-  },
-  "environment": {
-    "location": "Public park at night",
-    "season": "Late autumn / Fall",
-    "ground": "Covered with brown fallen dry leaves",
-    "background": "Dark trees, distant blurred city lights (bokeh), abstract sculpture silhouette",
-    "nearby_objects": "Black backpack resting on the bench next to the subject"
-  },
-  "technical_specs": {
-    "lighting": "Warm artificial street lighting from the side, creating soft shadows on face",
-    "aspect_ratio": "3:4 (vertical portrait)",
-    "camera_style": "Portrait photography, medium long shot, framing the subject from about 2-3 meters away, sharp focus on subject, shallow depth of field",
-    "mood": "Romantic, intimate, boyfriend material (Namchin-jal), night date vibe",
-    "color_palette": "Black, warm orange/brown, dark grey"
-  }
-}
-```
-
-## Dreamy iPhone Selfie Prompt with Identity Lock
-
-> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation": {
-    "face": {
-      "preserve_original": true,
-      "reference_match": true,
-      "description": "Keep the woman's facial features exactly the same as the reference picture without altering her identity, structure, or proportions."
-    },
-    "photo_style": {
-      "type": "casual, playful iPhone selfie",
-      "perspective": "exaggerated overhead wide-angle",
-      "ratio": "1080 x 1350",
-      "mood": "intimate, candid, dreamy, warm",
-      "lighting": "soft natural indoor sunlight with gentle shadows"
-    },
-    "subject": {
-      "pose": "reclining on softly textured white pillows, gazing directly into the camera, soft smile",
-      "expression": "relaxed and dreamy with long thick lashes and rosy cheeks",
-      "hair": {
-        "style": "messy bun",
-        "description": "loosely styled messy bun with natural, soft flyaway strands"
-      },
-      "clothing": {
-        "{
-  {
-  "top": {
-    "type": "fitted cropped t-shirt",
-    "color": "cream white",
-    "details": "features a centered Lil Miss Hollywood cartoon graphic with pink text accents and a playful kawaii illustration style"
-  }
-}
-  }
-}
-        },
-        "bottom": {
-          "type": "casual long",
-          "color": "light beige",
-          "details": "soft fabric with a relaxed, comfortable fit"
-        }
-      },
-      "hands": {
-        "position": "one arm curled naturally beside her head in a spontaneous, playful pose"
-      }
-    },
-    "environment": {
-      "setting": "soft white pillows providing a cozy, intimate backdrop",
-      "lighting_effects": [
-        "gentle indoor sunlight",
-        "soft shadows enhancing fabric and hair textures"
-      ]
-    },
-    "aesthetic": {
-      "style": "candid social media selfie",
-      "features": [
-        "slight wide-angle emphasis on facial features",
-        "warm personal tone",
-        "textural realism"
-      ]
-    }
-  }
-}
-```
-
-## Magical Cinematic Portrait with Bioluminescent Light
-
-> Sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A magical cinematic portrait of a young woman use image for reference with deep glowing under bioluminescent light, her face softly illuminated by shimmering stardust particles. Intricate braided hair woven into a regal crown, strands sparkling with cosmic dust and tiny glowing embers. Her expressive eyes reflect wonder and innocence, detailed skin texture with luminous freckles. Crystal drop earrings catching rainbow light.
-```
-
-## Hyper-Realistic Alpine Selfie Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_structure": {
-    "subject": {
-      "description": "Young woman taking a selfie",
-      "appearance": {
-        "hair": "{argument name="hair style and color" default="Long, straight, platinum silver/grey hair cascading over shoulders"}",
-        "skin": "Fair complexion with realistic texture, visible pores, freckles across nose and cheeks, natural rosy flush from cold weather",
-        "eyes": "Bright, light-colored eyes looking directly at camera",
-        "expression": "Soft, confident smile, relaxed demeanor"
-      },
-      "pose": "Selfie angle, arm extended, close-up portrait shot, head slightly tilted"
-    },
-    "apparel": {
-      "headwear": "Beige ribbed knit beanie, large black ski goggles resting on forehead (brand details visible)",
-      "outfit": "{argument name="outfit" default="White quilted puffer ski jacket with black inner collar lining, silver snap buttons, high-quality fabric texture visible"}"
-    },
-    "props": {
-      "equipment": "White 'HEAD' branded ski standing vertically to the subject's right, distinct branding text"
-    },
-    "environment": {
-      "location": "Alpine ski resort, snowy mountain peaks in distance",
-      "background_elements": "Ski lift gondolas hanging on cables, blurred snow-covered mountains, other skiers faintly visible in distance, clear blue sky with light wispy clouds",
-      "atmosphere": "Cold, crisp, winter vacation vibe"
-    },
-    "lighting": {
-      "type": "Natural daylight",
-      "quality": "Bright, high-key lighting, strong fill light from snow reflection, soft shadows, catchlights in eyes"
-    },
-    "camera_settings": {
-      "angle": "Front-facing selfie perspective",
-      "focal_length": "24mm (smartphone wide angle)",
-      "depth_of_field": "Slightly shallow, keeping subject sharp while gently blurring the mountain background",
-      "composition": "Rule of thirds, subject centered"
-    },
-    "technical_details": {
-      "quality": "Ultra Photorealistic, 8k resolution, RAW photo quality",
-      "rendering": "Unreal Engine 5 level detail, subsurface scattering on skin, realistic fabric textures (knit wool, nylon puffer), sharp focus, high dynamic range"
-    },
-    "mood": "Adventurous, happy, fresh, influencer travel aesthetic, winter luxury"
-  }
-}
-```
-
-## Hyper-Idealized Douyin-Style Night Portrait
-
-> Fotogerçekçi, minimal portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-"intent": "Generate a hyper-idealized, Douyin-style night portrait of the same girl attached in reference image using direct flash photography, creating a sharp, high-contrast glow.",
-"frame": {
-"aspect_ratio": "16:9",
-"composition": "Extreme close-up selfie framing focused tightly on eyes and lips, forehead slightly cropped, centered gaze.",
-"style_mode": "Flash photography, digital influencer aesthetic, soft-focus realism"
-},
-"subject": {
-"identity": "the same girl attached in reference image with soft youthful features and understated elegance.",
-"skin": " with smooth luminous finish reflecting the flash, creating a glassy glow with minimal texture.",
-"hair": " loose, naturally wavy catching specular highlights from the flash.",
-"wardrobe": "Minimal visibility of a simple, understated top suited for a city night."
-},
-"environment": {
-"location": "Nighttime indian city.",
-"weather": "Clear, calm night sky.",
-"background": "Dark urban backdrop with blurred bokeh lights from buildings."
-},
-"lighting": {
-"type": "Direct frontal phone flash or high-intensity screen light",
-"quality": "Hard, flat lighting eliminating deep shadows and creating a smooth two-dimensional glow",
-"contrast": "Strong separation between the illuminated face and the dark city background",
-"catchlight": "Small flash reflection in the center of pupils"
-},
-"camera": {
-"sensor_format": "Smartphone main camera simulation",
-"lens": "24mm wide-angle lens exaggerating eye size and softening facial proportions",
-"aperture_depth_of_field": "f/1.8–f/2.2, sharp on eyes and lips, instant blur on background and edges of hair",
-"focus": "Critical focus on iris texture and lashes"
-},
-"negative": {
-"content": "No wet hair, no snow, no rain, no masculine features, no visible pores, no contour-heavy makeup, no sunglasses, no hands in frame.",
-"style": "No dramatic shadows, no vintage tones, no painterly effects, no warm film look."
-}
-}
-```
-
-## Character Generation Based on Literary Description
-
-> Karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I had it create {argument name="character name" default="Asuka"}, who appears in the 'PhD dropout of Beef Bowl literature → Cram School Manager' chapter, and it looks exactly right.
-```
-
-## Van Gogh Museum Selfie Prompt
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Model-ready prompt (use your uploaded image as reference for the framed painting):
-A candid smartphone selfie photo taken inside a quiet art museum gallery. Vincent van Gogh stands in the foreground at arm’s length holding a modern phone toward the camera, smiling warmly with bright eyes. He is positioned so that, right beside him on the wall, there’s a framed display of his own famous self-portrait (match the look/colors/brushwork of the reference image), clearly visible and recognizable behind glass. The museum setting includes a clean white wall, subtle placard label near the frame, soft ambient gallery lighting, and gentle reflections on the frame’s protective glass.
- Composition: vertical selfie framing, slightly wide-angle, his face close to lens, the framed painting fully in shot over his shoulder; natural perspective distortion typical of phone selfies.
- Wardrobe/appearance: 19th-century attire (simple jacket/coat), short reddish beard, neatly combed hair; expression friendly and proud.
- Lighting: soft diffused museum track lights, even exposure, mild highlight on face, realistic shadow falloff.
- Style: photorealistic modern phone photo with film grain, slight halation, subtle color noise, gentle vignette; crisp but not overly sharp, authentic candid moment.
- Camera cues: iPhone-like wide lens (≈24–26mm equivalent), f/1.8 look, shallow-to-moderate depth of field, slight motion micro-blur, realistic skin texture, accurate museum reflections.
-Optional negative prompt:
-painting/illustration look, heavy stylization, cartoon, warped face, extra fingers, deformed hands, duplicated phone, text artifacts, unreadable signage, watermark, logo, over-sharpening, HDR haloing, extreme blur, low-res, uncanny eyes, incorrect museum context
-ar 3:4
-```
-
-## Mirror Selfie with E-Girl Makeup and Space Buns
-
-> Selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "prompt_type": "descriptive_portrait",
-  "subject_details": {
-    "demographics": "Young female, light Caucasian skin tone with warm peach undertones, slim and petite build.",
-    "facial_features": {
-      "expression": "Playful open-mouthed expression (pouty 'O' shape), upper teeth visible, tongue slightly visible behind teeth, gazing directly at the phone screen in the mirror.",
-      "eyes": "Light-colored eyes (appearing blue/grey), accented with sharp black winged eyeliner and defined lashes.",
-      "nose": "Small, button nose.",
-      "cheeks": "Prominent rosy pink blush applied across the cheeks and bridge of the nose (sun-kissed/e-girl makeup style).",
-      "lips": "Soft pink, natural texture, mouth open in a surprised/playful manner.",
-      "hair": "Dark blonde/light brown hair styled in two messy high 'space buns' on top of the head. Long, straight loose strands (tendrils) framing the face. She is holding a long strand of her hair out to the side with her left hand."
-    },
-    "apparel": {
-      "dress": "Tight-fitting, strapless mini tube dress in a soft {argument name="dress color" default="pastel pink"} color. The fabric features horizontal ruching and natural folds across the torso and waist.",
-      "accessories": "Chunky {argument name="necklace color" default="turquoise/teal"} beaded necklace (choker length).",
-      "footwear": "Visible high-top sneaker on one foot (raised behind her), featuring a white base with dark navy blue and grey panels."
-    }
-  },
-  "pose_and_action": {
-    "body_position": "Kneeling on the floor with knees apart, body facing forward towards a mirror. Slight arch in the lower back.",
-    "hands": "Right hand holding a smartphone up to take a mirror selfie. Left hand raised, grasping the end of a long ponytail strand.",
-    "camera_angle": "Eye-level mirror reflection shot."
-  },
-  "objects": {
-    "phone": "White smartphone (iPhone style) with a pearlescent or rainbow-gradient back case. The camera lenses are visible in the reflection."
-  },
-  "background_environment": {
-    "location": "Indoor domestic setting, likely a hallway or landing.",
-    "flooring": "Plush, light grey wall-to-wall carpeting.",
-    "walls": "Pale blue-grey painted walls with white baseboards.",
-    "architectural_elements": {
-      "door": "White interior door with a silver doorknob and paneled design in the background (left).",
-      "stairs": "A staircase with white banisters/trim and grey carpet steps visible on the right side.",
-      "fixtures": "A white light switch plate on the wall to the left."
-    }
-  },
-  "lighting_and_atmosphere": {
-    "lighting_source": "Soft, diffused indoor lighting, likely natural light coming from the front/right, creating soft shadows on the wall behind the subject.",
-    "mood": "Casual, playful, influencer-style, domestic.",
-    "color_palette": "Pastel pink, turquoise, cool greys, white, and soft skin tones."
-  },
-  "technical_specs": {
-    "aspect_ratio": "4:5 (vertical portrait)",
-    "focus": "Sharp focus on the subject, slightly"
-  }
-}
-```
-
-## Woven Wooden Twig Portrait with Identity Lock
-
-> Fotogerçekçi, stüdyo ışıklı portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Use the uploaded photo as the only facial reference. 100% track and lock identity, proportion and expression. Create a hyper-realistic portrait of a face made from woven small wooden twigs where the entire face and hair are made from small wooden twigs woven not too tightly. Visible braided strands, realistic dry bark texture, handmade artwork. Studio lighting, neutral background, very realistic details. It should clearly look like the same person.
-```
-
-## Hyper-realistic mirror selfie prompt with detailed material physics and identity locking
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-(Vertical 9:16 smartphone aspect ratio). A raw, high-contrast mirror selfie captured with an iPhone 17 Pro. NO ARTIFICIAL BOKEH. Everything is SHARP and in focus from the ornate mirror frame to the wooden textures in the background.
-
-Subject & Identity Locking:
-
-Identity: Strictly preserve the exact face and unique features of the woman in Image 1 (Selfie).
-Bio-Fidelity: Render high-fidelity "TrueLens" skin physics: visible micro-pores, a natural "satin-finish" glow, and fine peach fuzz catching the light ONLY along the jawline.
-Expression: Looking into the mirror with a confident, calm gaze and neutral, full lips.
-Silhouette Calibration: Prioritize a dominant structural bust volume and an aggressive hourglass structural tapering at the waist. Maintain a symmetrical and fit anatomical depth.
-Outfit & Material Realism:
-
-Clothing: A skin-tight, jet-black jersey-knit long-sleeved dress. The neckline is styled asymmetrical, sliding off her RIGHT shoulder to reveal her collarbone.
-Tension: The fabric shows extreme elastic tension and a vacuum-tight fit, creating realistic micro-folds and "tension lines" that highlight her fit silhouette and the physical interaction between the textile and her form.
-Accessories: A delicate silver chain necklace with interlocking double-circle pendants resting on her décolletage.
-Pose & Composition:
-
-Pose: A classic indoor mirror selfie. She is standing with a slight hip-pop to emphasize the S-curve of her physique.
-Action: Her LEFT HAND holds an iPhone 17 Pro (with a prominent circular grip/PopSocket on the back) at chest level, capturing the reflection.
-Environment & Social Realism:
-
-Mirror: Captured through an ornate octagonal gold-gilt framed mirror. Crucially, the glass features realistic imperfections: faint water spots, dust particles, and minor smudges that catch the light for a "raw evidence" look.
-Background (SHARP): A domestic bathroom setting. Behind her, a dark wood-grain door and a neutral-toned wall are perfectly IN FOCUS. The chrome handle of a sink faucet is visible at the bottom of the frame.
-Quality: Raw unedited social-media dump aesthetic, high dynamic range, visible digital grain in the deep shadows, 8k resolution.
-```
-
-## Chibi Character 'Tehepero' Pose Generation Prompt
-
-> Minimal karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-subject:
-    description: "The chibi character in the attached image is performing the 'Tehepero' pose"
-    character_style:
-      - "chibi character"
-
-  expression_and_pose:
-    facial_expression:
-      - "winking the right eye"
-      - "tongue slightly sticking out upwards from the corner of the mouth ('Tehepero')"
-    pose:
-      - "lightly tapping the high side of the head with the right fist"
-      - "left arm is stretched straight downwards"
-
-  body_orientation:
-    torso:
-      - "The front of the body is not completely facing the camera, but slightly angled (3/4 view)"
-
-  gaze:
-    direction: "looking at the camera"
-    quality:
-      - "soft frontal gaze"
-      - "gazing at the viewer"
-      - "gentle eye contact"
-
-  camera_and_composition:
-    angle:
-      - "high angle"
-      - "looking down from above, but the face is clearly visible"
-    perspective:
-      - "exaggerated perspective"
-      - "strong foreshortening (foreground appears large, background appears small)"
-    lens:
-      focal_length_equivalent: "24mm equivalent"
-      distance: "camera is close to the subject"
-    framing:
-      - "full body included"
-      - "centered"
-    background:
-      - "simple white background"
-```
-
-## Chibi Character Tehepero Pose Prompt for Nano Banana Pro
-
-> Minimal karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-The chibi character in the attached image is performing the Tehepero pose.
-She is making a fist with one hand and placing it on her temple.
-Her tongue is sticking out upwards from the corner of her mouth.
-She is winking with one eye.
-Gaze: soft direct gaze, looking at the viewer, gentle eye contact
-
-Camera angle: high angle (not overhead), looking down at the subject, face visible
-Perspective: exaggerated perspective, strong foreshortening
-Lens: wide-angle (24mm), close to camera
-Composition: full body, centered, simple white background
-Proportions: big head, small body (super-deformed)
-```
-
-## Raw Wide-Angle Glitter Dress Selfie
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-(Vertical 9:16 smartphone aspect ratio). A raw, high-contrast handheld 0.5x wide-angle selfie captured with an iPhone 17 Pro. NO ARTIFICIAL BOKEH. Everything is SHARP and in focus from her glossy lips to the fabric of the sofa.
-
-Subject & Identity Locking:
-
-Identity: Strictly preserve the exact face and unique features of the woman in Image 1 (Selfie).
-Bio-Fidelity: Render high-fidelity skin physics: visible micro-pores, natural "satin-finish" night hydration, and ultra-glossy, plump lips. Fine peach fuzz is visible along the jawline.
-Expression: A confident, heavy-lidded seductive gaze with a soft smirk directed at the lens.
-Silhouette Calibration: Prioritize a dominant structural bust volume and substantial, thick-toned leg presence. Focus on the aggressive hourglass structural tapering at the waist.
-Outfit & Physicality:
-
-Clothing: A skin-tight, {argument name="dress color" default="Champagne-Gold"} Glittery Strapless Mini Dress.
-Tension: The shimmery, reflective fabric shows extreme elastic tension and vacuum-tight fit, creating realistic micro-folds at the waist and highlighting her fit, symmetrical proportions.
-Accessories: A delicate gold chain necklace with a small blue and white "Evil Eye" (Nazar) pendant resting on her collarbone.
-Physics: Realistic skin-to-surface compression (thigh squish) is visible where her legs meet the sofa.
-Pose & Composition:
-
-Pose: She is reclining back into a sofa. High-angle downward POV (0.5x) looking at her torso and legs. Her body is slightly twisted to maximize the S-curve silhouette.
-Action: Her RIGHT ARM is visible in the frame, holding the phone high for the selfie.
-Environment & Lighting:
-
-Lighting: Direct, harsh indoor lighting (mimicking a smartphone flash). The light creates brilliant starburst reflections on the glittery dress and a high-key glow on her skin.
-Background (SHARP): A detailed domestic setting. A grey textured fabric cushion and the beige leather-grain of the sofa back are all perfectly IN FOCUS. No artificial blur.
-Quality: Raw unedited "fit-check" social-media dump aesthetic, high dynamic range, visible digital grain in the deep shadows, 8k resolution.
-```
-
-## Cinematic Portrait Prompt for Outdoor Expedition Vibe
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "goal": "Produce a cinematic, lifelike portrait with a bold outdoor expedition vibe",
-  "subject": {
-    "identity": "same person as the reference — identical face and proportions",
-    "gender": "{argument name="gender" default="male"}",
-    "age": "{argument name="age" default="late 20s"}",
-    "look": {
-      "hair": "messy, wind-blown texture",
-      "beard": "trimmed and short",
-      "features": "defined, angular structure",
-      "mood": "focused and intense"
-    },
-    "skin": "high-fidelity detail with natural color variation and realistic pores"
-  },
-  "clothing": {
-    "jacket": "{argument name="jacket style" default="distressed dark leather coat"}",
-    "notes": "visible wear, tactile rugged surface, reinforced stitching"
-  },
-  "scene": {
-    "setting": "remote mountain terrain",
-    "background": {
-      "peaks": "soft layers of fog across distant mountains",
-      "forest": "evergreens dissolving into haze",
-      "air": "thick, moody mist"
-    }
-  },
-  "lighting": {
-    "style": "cinematic and atmospheric",
-    "source": "diffused daylight from cloudy skies",
-    "shadows": "natural, dramatic shaping",
-    "palette": "cool, slightly desaturated colors"
-  },
-  "camera": {
-    "lens": "85mm portrait lens",
-    "aperture": "f/1.8",
-    "dof": "very shallow depth of field",
-    "focus": "precise on eyes and face, smooth background blur"
-  },
-  "aesthetic": {
-    "render_quality": "high-end professional photography",
-    "realism": "hyper-realistic",
-    "finish": "fine micro-textures, sharp clarity, cinematic tone curve"
-  }
-}
-```
-
-## Hyper-realistic Futuristic Noir Portrait Prompt
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "Objective": "Create a hyper-realistic cinematic close-up portrait with a futuristic noir aesthetic",
-  "PersonaDetails": {
-    "Subject": {
-      "Type": "{argument name="subject type" default="Young man"}",
-      "Pose": "Side profile close-up",
-      "FacialFeatures": {
-        "Jawline": "Sharp and well-defined",
-        "FacialHair": "Subtle stubble"
-      },
-      "Expression": "{argument name="expression" default="Intense, focused"}",
-      "Wardrobe": {
-        "Suit": "Black tailored suit",
-        "Shirt": "Crisp white shirt",
-        "Tie": "Classic tie"
-      }
-    }
-  },
-  "Composition": {
-    "Framing": "Tight close-up",
-    "Angle": "Side profile",
-    "DepthOfField": "Shallow depth of field",
-    "Focus": "Ultra-sharp focus on facial features"
-  },
-  "LightingDesign": {
-    "LightingStyle": "Dramatic dual-tone neon lighting",
-    "WarmSide": {
-      "Color": "Orange neon",
-      "Effect": "Light streaks cutting across the background",
-      "Contribution": "Warm highlights and glow"
-    },
-    "CoolSide": {
-      "Color": "Blue neon",
-      "Effect": "Edge and rim lighting on face",
-      "Contribution": "Cool contrast and sculpting"
-    }
-  },
-  "MoodAndAtmosphere": {
-    "Tone": "Moody, intense, cinematic",
-    "Aesthetic": "Futuristic noir",
-    "Environment": "Dark studio background with neon accents",
-    "Glow": "Subtle cyberpunk-inspired light bloom"
-  },
-  "ArtDirection": {
-    "Style": "Hyper-realistic photography",
-    "SkinRendering": "Soft, natural skin texture",
-    "DetailLevel": "Ultra-detailed facial features",
-    "ColorGrading": "Cinematic, high-contrast neon grading"
-  },
-  "PhotographyStyle": {
-    "Genre": "Professional studio portrait photography",
-    "LightingQuality": "Studio-grade, controlled highlights",
-    "Resolution": "8K ultra-high resolution",
-    "ImageClarity": "Extremely sharp, clean detail"
-  },
-  "NegativePrompt": [
-    "cartoon",
-    "anime",
-    "painterly",
-    "overexposed highlights",
-    "flat lighting",
-    "blurry focus",
-    "plastic skin",
-    "distorted face"
-  ],
-  "ResponseFormat": {
-    "Type": "Single image",
-    "Orientation": "Portrait",
-    "AspectRatio": "{argument name="aspect ratio" default="2:3"}"
-  }
-}
-```
-
-## Raw High-Definition Printed Portrait Aesthetic Prompt
-
-> Retro, lüks portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-(3:4). A raw, high-definition photograph of a physical printed portrait taken with an iPhone 17 Pro. NO ARTIFICIAL BOKEH. Everything is SHARP and in focus, capturing the physical textural reality of the paper grain and the ink-on-page in high resolution.
-
-Subject & Identity Locking:
-
-Identity: Strictly preserve the exact face and unique features of the woman in Image 1 (Selfie).
-Bio-Fidelity: Render high-fidelity "TrueLens" skin physics as captured through high-end printed ink: visible micro-pores, natural "satin-finish" glow muted by paper texture, and fine peach fuzz along the jawline.
-Expression: A perfectly aligned, symmetrical head-and-shoulders yearbook-style pose. Neutral but confident expression with a magnetic, "main character" gaze looking directly into the lens.
-Silhouette Calibration: Despite the formal school tailoring, amplify the dominant structural bust volume and the aggressive hourglass structural tapering at the waist. Ensure the fit of the uniform highlights a high-impact, fit physique.
-Outfit & Material Realism:
-
-Clothing: A dark navy blue structured blazer with white piping, a crisp white collared shirt, and a dark navy striped silk tie.
-Tension: The blazer and shirt show extreme material tension and a vacuum-tight fit, creating realistic physical interaction and "tension lines" that highlight her fit, symmetrical upper silhouette and anatomical depth.
-The Printed Aesthetic (Hardware Emulation):
-
-Surface Texture: The image features an authentic semi-gloss paper sheen with thin, realistic diagonal lamination glares reflecting off the ink surface across the cheeks and chest.
-Ink Physics: Visible ink-absorption softening at the edges (not digital blur), fine paper grain texture, and a gentle warm undertone typical of vintage magazine archives. It looks like a scanned physical object.
-Lighting & Composition:
-
-Lighting: Direct frontal harsh studio flash (ID style). Even exposure with bright, sharp eye catchlights and minimal shadows, creating a flat but clean professional portrait look.
-Background (SHARP): A flat, textured cool-blue studio backdrop, showing realistic ink-on-paper depth.
-Creative "Pinterest" Text Overlay:
-
-Center-aligned below the portrait in an ink-printed bold serif font: "{argument name="main text" default="MOST LIKELY TO..."}"
-Below in smaller, elegant italic subtext: "{argument name="subtext" default="“Be the reason you check your phone every 5 minutes.”"}"
-The text features slightly imperfect ink bleeding and natural letter-spacing, mimicking an authentic high-end physical printing process.
-Quality: Raw scan/photo-of-print aesthetic, high dynamic range, visible paper fiber and digital ISO noise in the shadows, 8k resolution, looks physically touchable.
-```
-
-## Ultra-Realistic Cinematic Night Street Selfie Prompt
-
-> Fotogerçekçi, sinematik selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Using my uploaded photo as the sole face reference, create an ultra-realistic cinematic night street selfie. Preserve the original facial identity 100% with no changes to facial structure, proportions, or unique features (face locked, identity preserved).
-
-A confident, stylish woman leaning out of a car window in a rainy city during a high-speed escape.
-Pose: arm extended toward the camera holding the phone, head slightly tilted back, tongue playfully liftedtoward the upper lip in a teasing, provocative gesture; fearless, playful attitude.
-
-Face & Skin: smooth, luminous skin with glossy streetlight highlights, softly sculpted cheekbones, glossy lips slightly parted, expressive eyes partially hidden behind narrow black rectangular sunglasses; realistic skin texture, pores, natural reflections.
-
-Hair: long, flowing hair with natural volume, wind-blown by speed and night air.
-
-Outfit & Details: bold {argument name="coat type" default="leopard-print faux-fur coat"} draped luxuriously overthe shoulders, glossy red manicure, minimal silver rings, elegant martini glass in hand with a clear cocktail and green olives catching sharp reflections.
-
-Environment: wet asphalt night city street, intense motion; police car chasing behind with flashing red and blue sirens; blurred headlights, aggressive light streaks, cinematic urban depth; golden street lamps creating large dramatic bokeh circles mixed with police light flares; reflections stretching across the road.
-
-Lighting: dynamic mixof warm sodium streetlights, cold blue police lights, and red siren flashes; high contrast; glossy reflections on skin, glass, car body, and rain-soaked street.
-
-Mood: rebellious, playful, glamorous chaos; adrenaline-fueled nightlife energy; fashion-editorial crime aesthetic.
-
-Camera & Style: wide-angle smartphone selfie perspective, shallow depth of field, strong background motion blur, light streaks, ultra-high detail, realistic film grain, cinematic color grading, modern luxury runaway vibe.
-```
-
-## Photorealistic Portrait of a Korean Young Woman in a Gamer Chair
-
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A high-quality, photorealistic portrait of a {argument name="subject" default="Korean young woman"} with overwhite skin, dewy look, blue eyes with long lashes, and nude gradient pink glossy lips. She's sitting comfortably with crossed legs on a gamer chair, with a laptop in front of her. She's wearing oversized thick black-framed glasses and a cozy {argument name="sweater color" default="pink"} fuzzy oversized sweater. Her hair is styled in a messy high bun. She's looking at the camera with sparkling eyes and making an 'L' sign with both hands. Warm indoor lighting, soft grey background with hexagonal patterned dolls, aesthetic 'clean girl' vibe, 8K resolution, cinematic lighting, aspect ratio 9:16. This is not a cartoon or painting. 100% copy of my face (no hijab).
-```
-
-## Golden Hour Portrait Collage Prompt
-
-> Minimal kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation": {
-    "face": {
-      "preserve_original": true,
-      "reference_match": true,
-      "description": "Maintain the same facial structure, skin tone, eye shape, and natural expressions across all frames, with consistent identity in each pose."
-    },
-    "photo_style": {
-      "type": "golden hour portrait collage",
-      "camera_angle": "varied close-up and medium portrait angles",
-      "lighting": "warm golden hour sunlight casting soft window shadows",
-      "mood": "soft, calm, intimate, aesthetic",
-      "texture": "natural skin texture, soft highlights, gentle contrast",
-      "focus": "sharp focus on face with smooth background falloff"
-    },
-    "subject": {
-      "gender": "{argument name="gender" default="male"}",
-      "age": "young adult",
-      "poses": [
-        "looking upward toward light",
-        "soft smile facing camera",
-        "side profile with downward gaze",
-        "over-the-shoulder glance",
-        "direct close-up with relaxed lips",
-        "hand in hair casual pose",
-        "head tilted back toward light",
-        "clean side profile portrait",
-        "thoughtful pose with hand near chin"
-      ],
-      "expression": "natural, minimal, relaxed, emotionally subtle",
-      "hair": {
-        "style": "long straight hair worn loose",
-        "color": "light to medium brown",
-        "details": "natural shine with soft light highlights"
-      },
-      "clothing": {
-        "type": "casual minimalist outfit",
-        "details": "simple dark t-shirt with no visible branding"
-      }
-    },
-    "composition": {
-      "layout": "3x3 grid collage",
-      "consistency": "uniform lighting and background across all frames",
-      "framing": "clean portrait framing with slight pose variation"
-    },
-    "environment": {
-      "setting": "indoor space near a window",
-      "background": "plain wall with warm sunlight and shadow patterns",
-      "atmosphere": "quiet, minimal, artistic indoor ambiance"
-    },
-    "aesthetic": {
-      "style": "Instagram aesthetic portrait set",
-      "features": [
-        "golden hour light",
-        "window shadow patterns",
-        "minimal makeup",
-        "natural expressions",
-        "clean editorial portrait look"
-      ]
-    }
-  }
-}
-```
-
-## Low-Resolution Motion-Blurred Selfie with Cat
-
-> Selfie fotoğrafı üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Use the uploaded reference photo. Low-resolution smartphone close-up selfie taken with a broken front camera screen. The image shows strong natural motion blur concentrated on the woman’s face, hair, and the cat, caused by weak autofocus, slow shutter speed, and slight hand movement while lying down. Blur appears uneven and organic, with soft smearing rather than smooth artificial blur. Facial features are partially obscured but still recognizable, with eyes, nose, and mouth visible as softened shapes. A young woman lies intimately on a cream-colored leather sofa. A light brown cat with bright green eyes is lying on the woman’s chest, pressing its body close and nuzzling its face against the woman’s cheek and jaw, partially covering her face. The cat’s head and the woman’s face overlap closely, creating intimate contact. Both the woman’s face and the cat’s face are noticeably blurred together, with softened edges and slight motion smear from small movements and breathing. The woman’s long brown hair is loose and slightly messy, falling over her forehead and partially blending into the cat’s fur due to blur. Hair strands appear heavily softened but still natural, not melted or warped. The cat’s fur texture is mostly lost, appearing as soft blurred patches consistent with low resolution and motion. Overall sharpness is low, with inconsistent focus across the frame — some tiny areas accidentally a bit clearer while most of the face and the cat remain out of focus. Flat, noisy skin texture with visible ISO noise, chroma noise, mild color banding, and muddy shadows typical of a cheap phone camera. The woman looks toward the lens with a soft, relaxed, intimate expression, though details are softened by blur. She wears simple, light-colored casual clothing, with fabric texture mostly lost. Lighting comes only from indoor room lights at night, slightly too bright, with mild overexposed highlights that do not completely blow out facial structure. Perspective distortion from the front camera wide-angle lens creates subtle stretching near the edges. The composition is very tight, awkward, and unintentional, filling the frame with the woman’s face and the cat’s body and head. The image feels like a raw, accidental selfie straight from the phone gallery — imperfect, intimate, noisy, naturally blurred, completely unedited, with no beautification and no AI enhancement.  NEGATIVE WARNINGS (important): high resolution, sharp focus, DSLR, cinematic lighting, studio lighting, ultra-detail, clean skin texture, beauty filter, HDR, professional photo, sharp edges, smooth look, AI enhancement, overprocessing, perfect blur, depth-of-field bokeh. ar 9:16
-```
-
-## Vintage Film Korean Idol Mirror Selfie Collage
-
-> Retro selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "global_style_injection": "Heavy film grain, soft focus, dreamy Pro-Mist diffusion filter, motion blur from camera panning, vintage color grading, flash photography",
-  "subject": {
-    "description": "A 2x2 mirror-selfie collage of a charming Korean female idol in her bedroom. The image features a distinct 'shutter drag' effect where the subject is illuminated by flash but slightly blurred due to movement, creating a dreamy, hazy aesthetic.",
-    "vibes": "Sexy yet innocent, intimate, slightly intoxicated mood (drunk on atmosphere), atmospheric, lo-fi aesthetic.",
-    "looks": {
-      "face": "Soft features, glowing skin due to diffusion filter, 'water-color' like makeup texture",
-      "eyes": "Dreamy gaze, slightly out of focus in one panel, looking directly into the lens with a soft smile in another",
-      "hair": "Long black hair, moving with the motion blur, creating silky trails"
-    }
-  },
-  "clothing": {
-    "style": "Pure and sexy loungewear",
-    "item": "A white silk slip dress or a translucent oversized white t-shirt falling off one shoulder",
-    "texture": "Silk or soft cotton that glows under the flash and diffusion filter",
-    "details": "Hint of collarbone, casual disarray"
-  },
-  "pose": {
-    "action": "Playful and dynamic movement. Not static.",
-    "panels": [
-      "Panel 1: Laughing while turning head, hair in motion blur",
-      "Panel 2: Close-up wink with heavy Pro-Mist bloom on the face",
-      "Panel 3: Sitting on floor, camera tilted, slight double-exposure effect from movement",
-      "Panel 4: Covering mouth with hand, shy but flirting"
-    ]
-  },
-  "background": {
-    "setting": "Personal bedroom, slightly messy but cozy",
-    "lighting_elements": "Warm bedside lamp, fairy lights, or neon sign reflection that creates light trails (bokeh streaks) due to the camera panning motion",
-    "ambiance": "Dark room illuminated by the harsh but diffused flash"
-  },
-  "photography": {
-    "technique": "Slow shutter sync flash (Drag Shutter)",
-    "filter": "{argument name="diffusion filter" default="Black Pro-Mist 1/4 filter"} (creates halation around highlights)",
-    "focus": "Soft focus, slightly missed focus for artistic effect",
-    "color_grading": "Vintage film stock ({argument name="film stock" default="Kodak Portra 800 or Cinestill 800T"}), greenish shadows, warm glowing highlights",
-    "texture": "Heavy film grain, noise, imperfection, analog feel"
-  },
-  "constraints": {
-    "layout": "2x2 grid collage",
-    "composition": "The camera panning effect should make the background lights streak horizontally or rotationally, while the flash freezes the face relatively clearly."
-  }
-}
-```
-
-## Cinematic Winter Forest Portrait Prompt
-
-> Fotogerçekçi, sinematik manzara üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "Objective": "Generate a cinematic, photorealistic portrait inspired by a winter forest atmosphere",
-  "PersonaDetails": {
-    "Subject": "{argument name="subject" default="Young woman"}",
-    "Appearance": {
-      "Hair": "Long, wavy dark brown hair, slightly windblown",
-      "Eyes": "Light blue",
-      "Skin": "Fair with natural freckles",
-      "Expression": "Soft, introspective, slightly wistful"
-    },
-    "Clothing": {
-      "Outerwear": "Dark brown wool coat",
-      "Accessories": "Knitted scarf in neutral tones"
-    }
-  },
-  "SceneDescription": {
-    "Environment": "{argument name="environment" default="Snowy forest with soft-focus evergreen trees"}",
-    "Weather": "Gentle snowfall",
-    "Season": "Winter",
-    "Mood": "Quiet, cinematic, melancholic, ethereal"
-  },
-  "PhotographyStyle": {
-    "Type": "Cinematic portrait photography",
-    "Lighting": "Soft natural light, overcast winter lighting",
-    "DepthOfField": "Shallow depth of field with creamy bokeh",
-    "CameraAngle": "Three-quarter profile, subject looking back over shoulder",
-    "Resolution": "Ultra high resolution, sharp facial details"
-  },
-  "ArtDirection": {
-    "ColorPalette": "Muted earth tones, cool greens and soft whites",
-    "Texture": "Natural skin texture, visible snow particles",
-    "RealismLevel": "Highly photorealistic"
-  },
-  "NegativePrompt": [
-    "cartoon",
-    "anime",
-    "overly smooth skin",
-    "harsh lighting",
-    "blurry face",
-    "distorted anatomy",
-    "oversaturated colors"
-  ],
-  "ResponseFormat": {
-    "Type": "Single image",
-    "Orientation": "Portrait",
-    "AspectRatio": "2:3"
-  }
-}
-```
-
-## Pixar 3D Character Portrait with Fennec Fox
-
-> Sinematik, minimal 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-1. A cute 3D Pixar-style character portrait of a little girl with big expressive eyes and round glasses, soft smooth skin, and slightly rosy cheeks. She has dark hair styled into two messy space buns tied with red scrunchies. She is wearing a cozy red knitted sweater with white winter patterns and blue denim overalls with small fabric details and light wear. Her arms are crossed casually. A small adorable fennec fox with huge ears and sleepy eyes is resting on her shoulder, leaning against her neck affectionately.
-
-2. A cute 3D Pixar-style character portrait of a young girl with big round glasses and twin messy hair buns tied with red bands, wearing a red knit sweater under light blue denim overalls with small patches and worn details. She is standing with her arms crossed, smiling gently. A tiny sleepy fennec fox is resting on her shoulder. The background is a clean solid {argument name="background color" default="coral-red"} color. Soft studio lighting, shallow depth of field, ultra-detailed, high quality render, smooth skin, warm color palette, cozy and wholesome mood, centered composition, 4k, cinematic lighting.
-```
-
-## Gothic Mirror Selfie in Messy Bedroom
-
-> Fotogerçekçi, lüks selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "subject": {
-    "demographics": "Young adult female, approx 21–24 years old, fictional, clearly adult (20+).",
-
-    "hair": {
-      "color": "natural copper red",
-      "style": "long, softly wavy, natural casual parting",
-      "texture": "soft realistic strands",
-      "movement": "falling gently over shoulders and upper back"
-    },
-
-    "face": {
-      "shape": "soft oval with gentle jawline",
-      "eyes": "almond-shaped, light blue-grey irises",
-      "nose": "soft straight bridge with delicate rounded tip",
-      "lips": "naturally full, muted rosy tone",
-      "expression": "neutral calm relaxed",
-      "skin_details": "very fair porcelain skin with light sparse freckles",
-      "micro_details": "natural pores, subtle blush"
-    },
-
-    "body_proportions": {
-      "build": "soft feminine build with natural curves",
-      "chest": "full bust with realistic proportions and natural gravity",
-      "waist_to_chest_ratio": "balanced gentle hourglass tendency",
-      "shoulders": "soft rounded slope",
-      "overall_impression": "natural elegant realism"
-    }
-  },
-
-  "pose_and_camera": {
-    "camera_relationship": "mirror selfie full body",
-    "pose": "she stands in front of a tall mirror taking a mirror selfie with a smartphone held in front of her face",
-    "framing": "full body visible in mirror reflection",
-    "posture": "standing straight but relaxed",
-    "mood": "casual candid everyday moment"
-  },
-
-  "wardrobe": {
-    "style": "dark gothic street fashion",
-    "outfit_description": "black gothic outfit with layered skirt, belts, straps, accessories, dark tights and black boots",
-    "aesthetic": "gothic alternative fashion",
-    "color_theme": "mainly black with metallic accessories"
-  },
-
-  "environment": {
-    "setting": "messy bedroom interior reflected in the mirror",
-    "mirror": "large wall mirror capturing full body reflection",
-
-    "room_details": {
-      "posters": "anime and alternative style wall posters on both sides of the mirror",
-      "window": "bright window with light curtains in the background",
-      "desk": "cluttered desk with food containers, drinks and small items",
-      "bookshelf": "bookshelf filled with manga and figures",
-      "floor": "messy carpet floor with shoes and random objects",
-      "chair": "office chair near the desk",
-      "cables": "some cables or wires around the room",
-      "general_state": "realistic slightly chaotic lived-in bedroom"
-    },
-
-    "background_focus": "sharp, clearly visible room details"
-  },
-
-  "lighting": {
-    "source": "natural daylight from window",
-    "tone": "neutral soft light",
-    "shadow_style": "natural indoor shadows"
-  },
-
-  "aesthetic": {
-    "style": "realistic mirror selfie photography",
-    "tone": "raw casual everyday realism",
-    "color_palette": "neutral indoor tones with dark clothing contrast"
-  },
-
-  "negative_prompt": {
-    "avoid": [
-      "blurred background",
-      "studio setup",
-      "cinema"
-    ]
-  }
-```
-
-## 2x2 Selfie Collage with Playful Poses
-
-> Minimal, stüdyo ışıklı selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A cute adult Japanese woman taking playful smartphone selfies, presented as a 2×2 grid collage in 4:5 aspect ratio. All images are casual, candid, and taken with a front-facing smartphone camera.
-
-She wears a {argument name="clothing item" default="white deep-neckline tank top"}, simple and natural, with a soft, flattering fit. Her appearance is charming and youthful: smooth skin, expressive eyes, natural makeup, slightly glossy lips, relaxed hair.
-
-Each frame shows a different silly pose:
-
-Crossing her eyes and sticking out her tongue playfully
-
-Smiling softly with eyes closed
-
-Winking at the camera with a cheerful grin
-
-Leaning in and kissing the smartphone, lips close to the lens
-
-All selfies feel spontaneous and fun, shot indoors with soft ambient light. Smartphone POV, arm’s-length framing, slight wide-angle distortion. Visible film grain, mild noise, imperfect focus, uneven exposure. Authentic social-media selfie vibe, not polished or professional.
-
-Overall mood: cute, goofy, lighthearted, intimate but wholesome.
-
-Style / Camera Cues
-
-Front-facing smartphone camera
-
-Handheld selfie perspective
-
-Casual indoor lighting
-
-Film grain, slight blur, low fidelity
-
-Social media collage look
-
-Optional Negative Prompt
-
-professional studio lighting, DSLR quality, ultra-sharp focus, sexualized posing, exaggerated anatomy, cartoon style, CGI look, heavy retouching, glossy editorial look
-
-Aspect Ratio / Layout
-
-4:5 canvas
-
-2×2 grid collage, equal frame sizes
-```
-
-## Goth-Glam Mirror Selfie with Flash Photography
-
-> Fotogerçekçi, minimal selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "image_generation_prompt": {
-    "subject": {
-      "demographics": "Young woman, pale porcelain skin tone, fit hourglass figure",
-      "hair": "Jet black, long, voluminous, tousled and messy texture, side-swept bangs falling over one eye",
-      "eyes": "Light colored (green/grey), striking contrast against dark makeup, seductive gaze",
-      "makeup": "Gothic aesthetic, matte black lipstick, sharp winged eyeliner, subtle faux freckles across nose and cheeks, defined eyebrows",
-      "hands": "Manicured fingernails with glossy black polish"
-    },
-    "attire": {
-      "clothing": "Tight-fitting black bodycon dress, off-the-shoulder neckline, long sleeves, smooth matte fabric",
-      "style": "Dark feminine, goth-glam, minimalist edgy"
-    },
-    "pose_and_action": {
-      "stance": "Standing profile view turned slightly toward the mirror, highlighting curves",
-      "action": "Taking a mirror selfie, holding smartphone with one hand, arm bent, other arm resting at side",
-      "composition": "Reflection in a large mirror, phone blocking part of the face/body interaction"
-    },
-    "environment": {
-      "setting": "Domestic interior, likely a bedroom or hallway",
-      "background_elements": "Gold-framed sliding mirrored closet doors, reflection showing a bed with dark bedding, beige ceramic tile flooring, white walls, doorway in background",
-      "details": "Clean but lived-in atmosphere"
-    },
-    "lighting": {
-      "type": "Direct smartphone flash photography",
-      "characteristics": "Harsh bright lens flare on the mirror surface, high contrast, strong specular highlights on the subject's face and chest, deep shadows in the background",
-      "tone": "Cool flash mixed with warm ambient room lighting"
-    },
-    "mood_and_atmosphere": {
-      "vibe": "Sultry, mysterious, vampy, confident, internet 'baddie' aesthetic",
-      "emotional_tone": "Intense, alluring, dark"
-    },
-    "technical_specs": {
-      "quality": "Ultra photorealistic, 8k resolution, raw photo style",
-      "camera_simulation": "Shot on iPhone 15 Pro Max main camera or similar high-end smartphone",
-      "lens_effects": "Optical flash flare, slight digital noise/grain for realism, sharp focus on subject, slight depth of field blurring the reflection background",
-      "color_grading": "Desaturated skin tones, deep blacks, high contrast"
-    }
-  }
-}
-```
-
-## Hyper-Realistic Vertical Mirror Selfie Prompt
-
-> Fotogerçekçi selfie fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-{
-  "project_metadata": {
-    "version": "2.0",
-    "style_preset": "Hyper-Realistic Photorealism",
-    "resolution_target": "8K UHD",
-    "aspect_ratio": "3:4",
-    "composition": {
-      "framing": "Vertical Mirror Selfie",
-      "shot_type": "Medium Full Shot",
-      "perspective": "Reflective Surface / First-Person POV"
-    }
-  },
-  "subject": {
-    "identity": {
-      "description": "Young woman",
-      "estimated_age": "Early 20s",
-      "ethnicity": "Unspecified / Mediterranean-leaning"
-    },
-    "physiognomy": {
-      "hair": {
-        "color": "Deep Brunette",
-        "style": "Long, voluminous waves",
-        "texture": "Silky, well-defined strands"
-      },
-      "face": {
-        "expression": "Playful, soft pout",
-        "makeup": {
-          "style": "Soft Glam",
-          "details": [
-            "Subtle winged eyeliner",
-            "Dewy skin finish",
-            "Neutral lip gloss",
-            "Lightly blushed cheeks"
-          ]
-        }
-      }
-    },
-    "pose_and_action": {
-      "primary_hand": "Right hand holding iPhone 16 Pro Max at chest level",
-      "secondary_hand": "Left hand fingertips lightly grazing the cowl neckline",
-      "body_language": "Relaxed, standing with a slight hip tilt"
-    }
-  },
-  "attire_and_props": {
-    "main_garment": {
-      "type": "Mini Dress",
-      "material": "High-sheen {argument name="dress color" default="Red Satin"}",
-      "color_profile": "Vibrant Scarlet / Crimson",
-      "design_elements": {
-        "top": "Thin spaghetti straps, elegant cowl neckline",
-        "body": "Intricate ruched detailing across the waist",
-        "skirt": "Fitted, gathered fabric folds"
-      }
-    },
-    "tech_prop": {
-      "device": "iPhone 16 Pro Max",
-      "finish": "Silver Gray Titanium",
-      "details": "Triple-lens camera array visible in the reflection"
-    }
-  },
-  "environment_architecture": {
-    "room_type": "Modern Master Bedroom",
-    "flooring": {
-      "material": "Light Oak Hardwood",
-      "overlay": "Plush beige rug with a subtle geometric pattern"
-    },
-    "background_elements": [
-      {
-        "element": "Floor-to-ceiling window",
-        "window_treatments": ["Translucent white sheer curtains", "Heavy charcoal-grey drapes"]
-      },
-      {
-        "element": "Bed",
-        "description": "White minimalist linens, partially visible in periphery"
-      }
-    ]
-  },
-  "lighting_and_optics": {
-    "primary_light": {
-      "source": "Natural Window Light",
-      "direction": "Side-lit / 45-degree angle",
-      "quality": "Soft, diffused, airy"
-    },
-    "optical_effects": [
-      "Specular highlights on satin fabric",
-      "Realistic mirror reflections",
-      "Subtle bokeh on the background elements",
-      "Micro-contrast on hair textures"
-    ],
-    "camera_simulation": {
-      "lens": "24mm wide angle (mobile simulation)",
-      "aperture": "f/1.8 for slight background depth",
-      "iso": 100
-    }
-  }
 }
 ```
 

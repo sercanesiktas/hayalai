@@ -4,6 +4,22 @@
 
 ---
 
+## Rainy Train Station Watercolor
+
+> Minimal, elle çizilmiş sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Watercolor: {argument name="scene" default="waiting at a rainy train station"}
+```
+
+## Enchanted Forest Fashion Portrait Strip
+
+> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+5-panel vertical cinematic portrait strip of a {argument name="subject" default="beautiful young East Asian woman (20–24)"}, warm wheatish skin, long silky dark hair flowing naturally, striking magenta-pink lips, subtle makeup, minimal accessories. She wears an {argument name="outfit" default="elegant white pearl-embroidered corset crop top paired with a flowing white maxi skirt"} with a graceful front slit, blending modern and ethnic-fusion fashion. Set inside a {argument name="background" default="lush enchanted forest"} with tall slender tree trunks, soft wild grass, moss-covered ground, delicate ferns, and layers of rich greenery. Gentle overcast daylight filters through the canopy, creating dreamy diffused lighting with a fresh green ambient glow. Each panel captures a different cinematic pose and expression, natural movement in the hair and skirt, shallow depth of field, ultra-realistic skin texture, vibrant colors, atmospheric perspective, editorial fashion photography, luxury magazine aesthetic, 4K HDR, masterpiece quality, highly detailed, vertical multi-frame strip composition. -- ar 4:5
+```
+
 ## Futuristic Space Pilot Cinematic Shot
 
 > Fotogerçekçi, sinematik portre üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
@@ -5443,8 +5459,7 @@ Storyboard:
       dialogue:
         - speaker: "{{ Speaker's Character ID }}"
           type: "{{ Type of line: speech(normal), thought(thought), whisper(whisper), shout(shout), monologue(monologue/narration) }}"
-          text: "{{ Specific content of the line. Use \
- if a line break is needed. }}"
+          text: "{{ Specific content of the line. Use \n if a line break is needed. }}"
         # Add list if there are multiple lines in the same panel
         # - speaker: "..."
         #   type: "..."
@@ -6798,32 +6813,5 @@ a short, punchy caption in quotes (e.g. "Potion Mishap", "Midnight Bounty Run")
 a richly detailed, high-energy scene tailored to that moment of their day.
 The overall backdrop, panel frames, textures, and visual UI elements must match the subject’s universe — e.g., {argument name="theme example" default="leather + studs for rockstars"}, arcane scrolls for wizards, chrome HUD for cyborgs, jungle vines for pirates, etc.
 Panels are arranged in a grid or storyboard, with rugged or themed dividers. Final panel (06:00 next day) shows collapse, rest, or post-chaos resolution.
-```
-
-## Daily Nano: Playing with Shadows 4-Panel Comic
-
-> Görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-[Today's Nano]
-
-Today's theme is {argument name="theme" default="Playing with Shadows"}
-
-I'd be happy if the last panel makes you chuckle a little 😊
-
-👉This 4-panel comic was also created with nano banana pro
-```
-
-## 16:9 Contact Sheet Generation from Reference Image
-
-> Kolaj üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-I want a stacked contact sheet of 16:9 aspect ratio images that respect the details of the character and setting details and well as the lighting of the original picture. 
-
-Top panel: Original uploaded image 
-Next panel: Medium close up of her
-Next panel: Medium close up of him
-Bottom panel: close up of the phone screen with a graphic showing it is recording audio
 ```
 

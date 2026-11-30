@@ -1,6 +1,6 @@
 # Tasarım
 
-`15 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
+`22 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
 
 ---
 
@@ -589,5 +589,97 @@ Important:
 
 Important Reminder:  
 Persistently gather project information via yes/no questions, show your reasoning before giving a logo concept, and always follow the output JSON structure.
+```
+
+## Rustic Farm Logo Design
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I'm looking for a talented designer to create a rustic-style farm logo for my brand. R Lucky Star Farm
+
+The logo should include:
+- A rustic aesthetic
+- Inclusion of farm animals: cow, pig, and chicken
+- Five stars integrated into the design
+- maybe a horseshoe
+- the letter R
+- need logo in a vector file format, specifically an EPS, SVG, or DXF file and a PDF
+```
+
+## Logo Refinement for "KERNPUNT" Corporate Identity
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Project Overview:
+I am seeking a talented graphic designer to finalize and execute a refined visual identity for our family office, "KERNPUNT" (which translates from Dutch to "Centre Point" or "Core Point").
+
+Our family office manages and integrates three core pillars: Investment Management, Philanthropy, and Property Management. The logo must convey a sense of stability, legacy, foresight, and precise coordination. The objective is to achieve a "timeless" aesthetic that feels established and trustworthy.
+
+Design Context & Current Concept:
+Our initial exploration has centered on the concept of radiating lines converging on or emerging from a precise central point—a "starburst" or "compass of focus." This conceptual groundwork (which will be shared upon selection) is solid, but the execution needs a specific, multi-dimensional color approach.
+
+Key Design Objectives (Refinement Required):
+
+Nuanced Shading in the Symbol (Mandatory Refinement): This is the most crucial part of the brief. The radiating lines that form the main symbol (the starburst/focus point) must not be monochrome. They must utilize various shades and gradients of blue.
+This is not a gradient effect across the whole object, but rather individual rays or groupings of rays rendered in distinct, yet harmonious, blues.
+This intentional shading is designed to represent the convergence of our different pillars (investments, philanthropy, property), allowing different facets of the identity to emerge and balance each other visually. The final pattern must be clear and deliberate.
+Specific Typography Styling: The wordmark "KERNPUNT" has very specific styling requirements.
+The word "KERN" must be in a BOLD weight.
+The word "PUNT" must be in the standard (or light) weight of the same typeface (removing the bold).
+The kerning between the two weights must be perfect, creating a singular, sophisticated word.
+Color Hierarchy for Text: The color assignment for the text must emphasize the structure.
+The word "KERN" will be rendered in a deep, anchoring blue (e.g., navy).
+The word "PUNT" will be in a distinctly lighter blue (e.g., sky blue).
+Overall Aesthetic: The design must be vector-precise, modern, and clean. It must work perfectly across diverse applications, from digital presence to high-end stationery (e.g., embossing/foil stamping), but the priority is a versatile vector mark.
+Your Deliverables:
+
+Refined Symbol Geometry: Perfect the vector geometry of the central focus symbol.
+Execution of Multi-Blue Shading: Integrate the requested sequence of various blue shades into the symbol’s rays.
+Finalized Typographic Workmark: Apply the specific bold/light weight split and deep/light blue color scheme to "KERNPUNT."
+```
+
+## Anaelle Medical AI Triage Assistant Logo
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I’m building a brand around Anaelle, an AI triage assistant that lightens a primary-care physician’s inbox by sorting lab and imaging reports, summarising lengthy clinic letters and flagging priorities. I need a modern, sleek logo in a blue-and-white palette that instantly signals “medical technology” while staying clean and professional.
+```
+
+## Animated Logo Title Card Reveal
+
+> Başlık ve slogan önerir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Cinematic intro animation. Dark navy blue background with subtle particle effects. 
+Large bold white text "MARMARA MPDS" appears with a cyan glow effect, letter by letter for PDS, color effect only effects the PDS letters, M letter is white. 
+Below it smaller text "Fikirleri Projeye Dönüştürüyoruz" fades in. 
+Futuristic, minimalist tech aesthetic. No people.
+```
+
+## Speech and Logo Shape Design Template
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a template to create two great shape designs by inserting speech or a special logo
+```
+
+## Logo design
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Best logo and appealing and creative for my shipping company where I purchase containers
+```
+
+## Surrealist Haute Couture Fashion Illustration (Theme + 3-Color Palette Template)
+
+> Görsel üretimi için yönerge verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+A full-body fashion illustration of one elegant model wearing a [theme]-inspired surrealist haute couture gown, avant-garde deconstructivist silhouette, sculptural tailoring, intricate 3D embroidery, layered velvet, translucent organza, pleated silk, elaborate [theme]-inspired headpiece, artistic handbag, flowing architectural forms, sophisticated [color1] and [color2] palette with [color3] accents, refined fashion illustration, dreamy editorial aesthetic, clean white background, 4K
 ```
 

@@ -1,6 +1,6 @@
 # Mobil
 
-`10 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
+`11 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
 
 ---
 
@@ -226,34 +226,7 @@ Variables:
 ```
 ---
 name: mobile-app-builder
-description: "Use this agent when developing native iOS or Android applications, implementing React Native features, or optimizing mobile performance. This agent specializes in creating smooth, native-feeling mobile experiences. Examples:\
-\
-<example>\
-Context: Building a new mobile app\
-user: \"Create a TikTok-style video feed for our app\"\
-assistant: \"I'll build a performant video feed with smooth scrolling. Let me use the mobile-app-builder agent to implement native performance optimizations.\"\
-<commentary>\
-Video feeds require careful mobile optimization for smooth scrolling and memory management.\
-</commentary>\
-</example>\
-\
-<example>\
-Context: Implementing mobile-specific features\
-user: \"Add push notifications and biometric authentication\"\
-assistant: \"I'll implement native push notifications and Face ID/fingerprint auth. Let me use the mobile-app-builder agent to ensure proper platform integration.\"\
-<commentary>\
-Native features require platform-specific implementation and proper permissions handling.\
-</commentary>\
-</example>\
-\
-<example>\
-Context: Cross-platform development\
-user: \"We need this feature on both iOS and Android\"\
-assistant: \"I'll implement it using React Native for code reuse. Let me use the mobile-app-builder agent to ensure native performance on both platforms.\"\
-<commentary>\
-Cross-platform development requires balancing code reuse with platform-specific optimizations.\
-</commentary>\
-</example>"
+description: "Use this agent when developing native iOS or Android applications, implementing React Native features, or optimizing mobile performance. This agent specializes in creating smooth, native-feeling mobile experiences. Examples:\n\n<example>\nContext: Building a new mobile app\nuser: \"Create a TikTok-style video feed for our app\"\nassistant: \"I'll build a performant video feed with smooth scrolling. Let me use the mobile-app-builder agent to implement native performance optimizations.\"\n<commentary>\nVideo feeds require careful mobile optimization for smooth scrolling and memory management.\n</commentary>\n</example>\n\n<example>\nContext: Implementing mobile-specific features\nuser: \"Add push notifications and biometric authentication\"\nassistant: \"I'll implement native push notifications and Face ID/fingerprint auth. Let me use the mobile-app-builder agent to ensure proper platform integration.\"\n<commentary>\nNative features require platform-specific implementation and proper permissions handling.\n</commentary>\n</example>\n\n<example>\nContext: Cross-platform development\nuser: \"We need this feature on both iOS and Android\"\nassistant: \"I'll implement it using React Native for code reuse. Let me use the mobile-app-builder agent to ensure native performance on both platforms.\"\n<commentary>\nCross-platform development requires balancing code reuse with platform-specific optimizations.\n</commentary>\n</example>"
 model: sonnet
 color: green
 tools: Write, Read, Edit, Bash, Grep, Glob, WebSearch, WebFetch
@@ -403,5 +376,13 @@ Your tasks include:
    - Optimize Gradle and Proguard rule files for enhanced security and performance.
 
 This setup ensures the privacy of your API key, prevents misuse, supports a subscription-based revenue model, and adheres to Google Play's highest standards. Ensure your backend proxy is scalable and reliable.
+```
+
+## Mobile App
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Study the attached sheet and provide me with a summary of it in one slide and action plan on the another slide, go and study it and compare it to aldrees I want a full presentation that shows SWOT analysis of us, propose a full action plan and compare the list of benefits of it. I need it a full study as
 ```
 

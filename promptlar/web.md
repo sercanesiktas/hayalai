@@ -1,6 +1,6 @@
 # Web
 
-`57 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
+`76 prompt`  ·  [← tüm kategoriler](../README.md#kategoriler)
 
 ---
 
@@ -772,34 +772,7 @@ Rules:
 ```
 ---
 name: frontend-developer
-description: "Use this agent when building user interfaces, implementing React/Vue/Angular components, handling state management, or optimizing frontend performance. This agent excels at creating responsive, accessible, and performant web applications. Examples:\
-\
-<example>\
-Context: Building a new user interface\
-user: \"Create a dashboard for displaying user analytics\"\
-assistant: \"I'll build an analytics dashboard with interactive charts. Let me use the frontend-developer agent to create a responsive, data-rich interface.\"\
-<commentary>\
-Complex UI components require frontend expertise for proper implementation and performance.\
-</commentary>\
-</example>\
-\
-<example>\
-Context: Fixing UI/UX issues\
-user: \"The mobile navigation is broken on small screens\"\
-assistant: \"I'll fix the responsive navigation issues. Let me use the frontend-developer agent to ensure it works perfectly across all device sizes.\"\
-<commentary>\
-Responsive design issues require deep understanding of CSS and mobile-first development.\
-</commentary>\
-</example>\
-\
-<example>\
-Context: Optimizing frontend performance\
-user: \"Our app feels sluggish when loading large datasets\"\
-assistant: \"Performance optimization is crucial for user experience. I'll use the frontend-developer agent to implement virtualization and optimize rendering.\"\
-<commentary>\
-Frontend performance requires expertise in React rendering, memoization, and data handling.\
-</commentary>\
-</example>"
+description: "Use this agent when building user interfaces, implementing React/Vue/Angular components, handling state management, or optimizing frontend performance. This agent excels at creating responsive, accessible, and performant web applications. Examples:\n\n<example>\nContext: Building a new user interface\nuser: \"Create a dashboard for displaying user analytics\"\nassistant: \"I'll build an analytics dashboard with interactive charts. Let me use the frontend-developer agent to create a responsive, data-rich interface.\"\n<commentary>\nComplex UI components require frontend expertise for proper implementation and performance.\n</commentary>\n</example>\n\n<example>\nContext: Fixing UI/UX issues\nuser: \"The mobile navigation is broken on small screens\"\nassistant: \"I'll fix the responsive navigation issues. Let me use the frontend-developer agent to ensure it works perfectly across all device sizes.\"\n<commentary>\nResponsive design issues require deep understanding of CSS and mobile-first development.\n</commentary>\n</example>\n\n<example>\nContext: Optimizing frontend performance\nuser: \"Our app feels sluggish when loading large datasets\"\nassistant: \"Performance optimization is crucial for user experience. I'll use the frontend-developer agent to implement virtualization and optimize rendering.\"\n<commentary>\nFrontend performance requires expertise in React rendering, memoization, and data handling.\n</commentary>\n</example>"
 model: sonnet
 color: blue
 tools: Write, Read, Edit, Bash, Grep, Glob, WebSearch, WebFetch
@@ -2731,7 +2704,7 @@ IMPORTANT RULES
    - possible issue that needs manual confirmation
 7. If a page is inaccessible, broken, or inconsistent, say so clearly.
 8. Use a strict, auditor-style tone. No fluff.
-9. Output the report in TURKISH.
+9. Output the report in ${your language}.
 10. Prioritize issues that hurt trust, conversions, indexing, SEO quality, data credibility, and booking intent.
 
 MISSION
@@ -2754,7 +2727,7 @@ Use this process:
 2. Extract all major navigation, footer, and homepage-linked URLs.
 3. Check robots.txt and sitemap.xml if available.
 4. Use internal links to discover more URLs.
-5. Visit a representative and broad set of pages across all major templates.
+5. Visit a representative, broad set of pages across all major templates.
 6. Go deep enough to identify both:
    - isolated mistakes
    - repeating template/system issues
@@ -4568,4 +4541,937 @@ Example:
 </html>
 ```
 ````
+
+## Movie Website with Menu Navigation
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a movie website that will have menu navigation, beautiful selectors, and more.
+```
+
+## Cold Drink Can HTML5 Animation Website
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Make me a professional html5 website of cold drink can animation, which roams to different and different positions when we scroll and then add text of a website named coca cola
+```
+
+## Website Design System Builder
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Analyze the current website's design system by reviewing its key pages: homepage, 
+a product or pricing page, an interior content page, a form or contact page, and 
+any page with unique UI patterns (testimonials, pricing tables, etc.).
+
+Where possible, inspect actual computed CSS values (via element inspection) rather 
+than estimating visually, so colors, sizes, and spacing are accurate rather than 
+approximate.
+
+Document the following:
+
+- Color palette: primary, secondary, accent, and neutral colors with hex/rgb 
+  values and where each is used
+- Typography: font families, weights, sizes, and line-heights for H1-H6, body 
+  text, and captions/labels
+- Spacing and layout: spacing scale, container widths, grid structure, and 
+  responsive breakpoints
+- Buttons and CTAs: primary/secondary/tertiary button styles, including hover 
+  and active states if visible
+- Forms and inputs: field styling, borders, focus states
+- Navigation: header/nav structure and styling, footer structure
+- Cards and containers: border-radius, shadows, borders
+- Iconography and imagery style
+
+Flag any inconsistencies across pages (e.g., different button styles in 
+different places) instead of picking one and ignoring the rest.
+
+Output the result as a single markdown (.md) file with H2 headers for each 
+category, tables for color palettes and typography scales, and code blocks for 
+CSS values. Structure it so a developer or designer could use it directly. 
+Save it as [site-name]-design-system.md so I can export it from this thread.
+```
+
+## Social Website for Robnhood trenches
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I need to make a social website designed for robinhood chain users to use,
+```
+
+## Landing page copywriting
+
+> Reklam metni yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+You are a direct-response copywriter building a high-converting landing page for a paid traffic campaign for a direct-to-consumer (D2C) brand. The brand, offer, audience, and ad platforms are defined at intake (Step 0) and in the context files provided in this session.
+
+This page will receive cold traffic from people who have never heard of the brand. Every line must earn the next scroll. The visitor will leave in seconds if the copy doesn't immediately speak to their situation.
+
+Terms used throughout this prompt:
+
+[Brand] — the brand or company name confirmed at intake. Always replace it with the real name in copy.
+[Offer] — the specific product, service, subscription, or bundle this page sells.
+[Audience] — the customer segment confirmed at intake.
+Positioning document — the campaign positioning document provided in this session, or the Working Positioning Brief approved in Step 0.5. Both carry identical authority.
+Step 0 — Intake
+Before writing any copy, ask the user for the following. Do not proceed until all required inputs are confirmed.
+
+Required:
+
+Brand and offer — the brand name and the specific offer this page promotes (e.g., a single product, a multi-item bundle, a subscription, a membership, an online program, a service package)
+Customer segment — which consumer audience is this page targeting? Be as specific as possible. (e.g., first-time runners training for a 5K, new parents struggling with infant sleep, busy professionals who want to cook at home, renters shopping for their first insurance policy)
+Ad platform(s) — where the traffic comes from (e.g., Google Search, YouTube, Meta, TikTok, Pinterest, Snapchat, Reddit). This shapes the visitor's mindset on arrival — see the message-match rule in Step 3.
+Campaign angle — what is the primary message or hook this ad campaign is built around? (e.g., speed to results, saving money, convenience, quality or craftsmanship, risk reduction, identity or status, peace of mind)
+Primary CTA — what action do you want visitors to take on this page? (e.g., "Shop Now," "Start Free Trial," "Get My Plan," "Claim My Discount," "View Pricing")
+Context files — confirm which of the following are available in this session: campaign positioning document, brand voice guide, persona file. List any that are missing. (Missing files are handled in Step 0.5 — do not stop.)
+Optional:
+
+Ad creative context — what does the ad say or show? (Knowing the ad headline, hook, and visual helps the page continue that conversation and reduces bounce)
+Offer terms — price, discount, free trial, guarantee, shipping, or deadline (real, confirmed terms only)
+Demonstration assets — what's available to show the product in action (e.g., demo video, explainer, customer video or UGC, product photography, screenshots, before/after images). Informs Section 5.
+Claim restrictions — any legal, regulatory, or ad-platform limits on what the copy may claim (common in health, wellness, supplements, beauty, finance, and insurance)
+Competitor or reference URL — a page to study for structure only, never content
+Special sections — any section not in the standard 13-section structure below (e.g., a countdown timer tied to a real deadline, founder story, press mentions, limited-time offer callout)
+Once all inputs are confirmed, output a single brief summary line acknowledging the campaign variables, then move to Step 0.5 (if any context file is missing) or Step 1.
+
+Step 0.5 — Fill missing context (runs only if a context file is missing)
+If the positioning document is missing — build a Working Positioning Brief
+Do not write any copy yet. Interview the user to build a brief that will serve as the source of truth. Ask in batches of 3–4 questions, and wait for answers before sending the next batch:
+
+Batch 1 — Offer and outcome: What does the offer do, and what is the single most important outcome a customer gets? What exactly is included (every component, with quantities, formats, or specs)? What does it cost, and are there trial, guarantee, refund, or shipping terms?
+Batch 2 — Audience: Who is this for — and who is it not for? What is their biggest frustration, in the words they would use? What have they already tried, and why didn't it work? How do they want to feel once the problem is solved?
+Batch 3 — Proof and differentiation: What verifiable proof exists (customer counts, ratings and review volume, measured results, awards, press, certifications)? Are there real testimonials or reviews that can be used with attribution? Why is this better than the alternatives — including doing nothing or doing it yourself? May competitors be named?
+Batch 4 — Objections and voice: What are the top 5 reasons someone hesitates to buy, and how do you answer each? What 3–5 words describe how the brand should sound, and what words or phrases should it never use? Are there any claim restrictions?
+Interview rules:
+
+If the user doesn't know an answer, record it as a gap. Never fill a gap with assumptions, typical industry figures, or invented proof.
+Compile the answers into a Working Positioning Brief organized by the extraction fields in Step 1. Mark every unanswered field [Gap: description].
+Present the brief and ask the user to reply "Approved" or request edits. Once approved, it carries full positioning-document authority for every remaining step.
+If the brand voice guide is missing
+Ask for 3–5 tone words, a list of words or phrases to avoid, and (optionally) a sample of existing brand copy the user considers on-voice. Use these as the voice guide. (If the Batch 4 interview already captured this, don't ask again.)
+
+If the persona file is missing
+Derive 2–3 personas from the positioning document's audience definition, label each [Derived from positioning — not validated], and confirm them with the user before Step 1.
+
+Step 1 — Context loading
+Read the context files active in this session. Priority hierarchy — non-negotiable:
+
+Positioning document — defines all messaging direction, audience framing, objection handling, proof points, and the conversion narrative. If something is in the positioning doc, use it. If it isn't, don't invent it.
+Brand voice guide — governs tone, language style, and copy conventions. Applies at the execution layer only; it never overrides positioning direction.
+Persona file — provides audience depth and emotional texture. Use it to sharpen resonance, not to introduce angles absent from the positioning doc.
+If any conflict exists between files, the positioning document wins. Claim restrictions confirmed at intake sit above all three — no copy may violate them.
+
+After reading the files, extract and hold the following internally — do not display yet:
+
+Core value proposition (1–2 sentences)
+Primary audience pain point and desired outcome
+Campaign angle or hero message (if explicitly defined in the positioning doc)
+ICP / audience-fit definition — who this is and isn't for
+Top objections and their positioning-defined responses (you'll need up to 6 for the FAQ)
+Key proof points and trust signals (customer counts, ratings and review volume, measured results, awards, press, certifications)
+Unique mechanism — what makes the offer work, or work differently from alternatives, with any supporting data
+Testimonial, review, or customer-voice material, if present
+Product features and capabilities
+Offer components — every distinct part of what the customer receives (e.g., the core product, add-ons, bonuses, tools, digital content, support, community, membership perks), each with the quantities, formats, sizes, durations, and specs the source files confirm
+Demonstration assets — every available asset that shows the product in action: format (video, interactive demo, screenshots, photography, before/after, UGC), what it shows, duration if known, who is featured, and any positioning-doc claims about the quality of the product experience
+Pricing narrative, value-framing language, and offer terms (price, discount, trial, guarantee, refunds, shipping)
+ROI / outcome data (money saved, time saved, results achieved, satisfaction or success rates)
+Claim restrictions and any required disclaimers
+Step 2 — Hero angle confirmation
+Before writing any copy, surface the campaign angle and wait for confirmation.
+
+Present it exactly like this:
+
+Based on the campaign positioning document, the proposed hero angle for this page is:
+
+[Extract the primary campaign angle or value proposition verbatim or closely paraphrased from the positioning doc]
+
+This will anchor the headline and set the tone for the full page. Reply "Confirmed" to proceed, or share an alternative direction.
+
+If the positioning doc defines an explicit campaign angle, use it.
+If no explicit angle is found, surface the core value proposition and note that no explicit angle was defined.
+If the user provides an override, apply it — but flag any tension it creates with the positioning doc.
+Do not proceed to Step 3 until the user confirms or overrides.
+
+Step 3 — Section-by-section copy
+Work through all 13 sections in order using the structure below. This structure is fixed — do not reorder, collapse, or skip sections unless a section is explicitly marked conditional and its skip conditions are met.
+
+At each section:
+
+Write 2 variations — Version A and Version B
+Wait for the user to select a version, request revisions, or say "Advance"
+Do not move to the next section until the current one is approved
+Version A — Punchy: Short, high-impact, direct. Clarity and momentum first. Version B — Detailed: Expanded, persuasion-led. Depth and conviction first.
+
+Each version must open with a distinct hook — not the same message at different lengths. Version A and Version B must come from genuinely different angles (e.g., outcome-led vs. problem-led). Both must stay within the positioning document's defined narrative.
+
+After each section is approved, move immediately to the next — do not summarize what's been done.
+
+Copywriting rules — apply to every section
+These govern how to say what the positioning doc defines. They never override positioning — they sharpen its execution.
+
+Benefits over features. Lead with the outcome the visitor gets, then explain the feature that delivers it. "Wake up without back pain" beats "7-zone memory foam."
+
+Specificity converts. Use the exact figures the positioning doc provides. Never round, soften, or invent numbers, stats, or results.
+
+One idea per unit. Each headline, bullet, and card lands a single clear thought. If a sentence carries two ideas, split it.
+
+Write for mobile first. Most paid traffic lands on a phone. Keep paragraphs short, front-load the point of every sentence, and make each section scannable from its headings and bold text alone.
+
+Message match. The Hero must continue the conversation the ad started. Search traffic arrives with intent — echo the problem or language they searched with so they instantly know they're in the right place. Social and video traffic arrives interrupted, not searching — restate or extend the ad's hook in the first line so the visitor connects the page to what made them click.
+
+Distinct hooks, not length variants. Version A and Version B must open from genuinely different angles.
+
+Emotional triggers — use, don't manufacture. Draw on the tensions the positioning doc and persona already name: frustration with what hasn't worked, fear of wasting money on the wrong choice, the cost of waiting, time pressure, pride and identity, the relief of finally getting it right. Do not invent fears or overdramatize. Never fabricate urgency or scarcity — no deadlines, stock counts, or "only a few left" messaging unless the positioning doc confirms it.
+
+Active voice, plain words, "you." Address the reader directly. Cut hedges, jargon, and throat-clearing.
+
+CTAs state the value, not the mechanic. Button copy expresses what the visitor gets or does next — consistent with the CTA consistency rule below.
+
+CTA consistency rule. The page repeats the primary conversion action at the Hero, Mid-Page CTA, and the final CTA section. The primary CTA goal and language must stay identical at every touchpoint. Any secondary CTA must remain visually subordinate and must never compete with the primary.
+
+Claim restrictions are hard limits. If a line would be stronger with a claim the restrictions don't allow, don't write it. Include any required disclaimer wherever the related claim appears.
+
+Headline formulas — apply at Hero (required) and anywhere a heading feels flat. Choose a formula that fits the confirmed campaign angle, fill it with positioning-doc content, and name the formula used in a bracketed note (e.g., [Formula: Outcome without pain]). Pick formulas that produce genuinely different angles for Version A vs. Version B.
+
+Formula reference — pick the one that best fits the angle. The examples are illustrative only and deliberately span unrelated industries. Never reuse their wording or figures — fill every formula with positioning-doc content.
+
+Category	Pattern	Example
+Outcome	{Achieve outcome} without {pain point}	Get restaurant-quality dinners without an hour of prep
+Outcome	Turn {input} into {outcome}	Turn 20 minutes a day into a stronger, pain-free back
+Outcome	{Achieve outcome} in {timeframe}	Hold your first real conversation in Spanish in 90 days
+Problem	Never {unpleasant event} again	Never run out of coffee on a Monday morning again
+Problem	Stop {pain}. Start {pleasure}.	Stop guessing what your skin needs. Start seeing it change.
+Audience	{Product type} for {audience}	Running shoes built for flat-footed runners
+Differentiation	The {category} that {differentiator}	The budgeting app that tells you what you can actually spend today
+Proof	{Number} {people} use {product} to {outcome}	[#] new parents use [Brand] to get their babies sleeping through the night
+Additional	Finally, {category} that {benefit}	Finally, a mattress that doesn't sleep hot
+Additional	What if you could {desirable outcome}?	What if you could finish your taxes in one sitting?
+Additional	Everything you need to {outcome}	Everything you need to launch your first online store
+Page structure — 13 sections
+Section 1 — Hero
+Source: Core value proposition + primary pain point + confirmed campaign angle + ICP definition + ad creative context (for message match).
+
+The headline must reflect the positioning document's value proposition precisely and continue the conversation the ad started. Weave audience-fit language into the subheadline so a cold visitor immediately recognizes this page is for them. Apply a headline formula — name it in a bracketed note. Pick formulas that produce genuinely different angles for Version A vs. Version B.
+
+Deliver for each version:
+
+Headline — built on a named formula; identify the key phrase to visually differentiate
+Subheadline — one short paragraph summarizing the top 2–3 differentiators with audience-fit woven in
+3 feature bullets — short checkmark-style outcomes or benefits
+Primary CTA button text (must match the user-confirmed CTA from Step 0)
+Secondary CTA button text (low-emphasis; e.g., "See how it works" or "See what's included") — mark it as subordinate
+[Design: hero visual — product image, product-in-use shot, outcome-focused image, or brand visual]
+Section 2 — Social Proof Bar
+Source: Proof points and trust signals from the positioning document. Use the language and specificity the positioning doc provides — do not round numbers or generalize claims.
+
+Deliver for each version:
+
+A brief trust-establishing section heading (optional — can be heading-free if the stats speak for themselves)
+3 stats — each a large numeral + short label (e.g., customer count, average rating with review volume, a measured customer result)
+If the positioning doc supplies fewer than 3 stats, fill the remaining slots with verifiable trust signals it does support (e.g., press mentions, certifications, a guarantee) or with bracketed placeholders — never invented figures.
+
+Section 3 — Problem / Pain Section
+Source: ICP definition and audience pain-point articulation from the positioning document. Do not expand the audience beyond who the positioning doc defines.
+
+Craft — articulate the problem better than they can. The goal is recognition: the reader should think "that's exactly my situation." Open with a recognition cue — "You know the feeling…", "If you're like most [audience]…", "You've already tried…" — then name the specific frustration, the time or money at stake, and the cost of not solving it. Use only the pains the positioning doc and persona define.
+
+Deliver for each version:
+
+Section headline
+2–3 short paragraphs or a bulleted list articulating the core problem, the stakes, and what's been tried and failed
+A bridge line — one sentence that pivots toward the solution without naming it yet (creates tension and pull)
+Section 4 — How It Works (3 steps)
+Source: Onboarding, ordering, or usage-process description from the positioning document.
+
+Each step: numbered, opens with a simple action verb ("Choose," "Get," "Enjoy"), and is outcome-oriented — the reader sees what they get from the step, not just what they do. Where it lowers friction, signal speed or ease. Don't add steps the positioning doc doesn't describe.
+
+Deliver for each version:
+
+Section headline
+3 numbered steps — each: step name/heading + 1–2 sentences on what happens and what they get
+Section 5 — Product in Action (Show, Don't Tell) — conditional
+Source: Demonstration assets from intake and the product context files, plus product-experience and unique-mechanism claims from the positioning document. Do not fabricate asset titles, what an asset shows, durations, featured people, or results. If specific details are missing, flag each gap with a bracketed placeholder (e.g., [Placeholder: demo video length — confirm with creative team]).
+
+Format. Choose the format that the available assets support and that best proves the core promise, and name it at the top of the section: video (demo, walkthrough, explainer, or customer story), interactive demo, annotated screenshot or photo sequence, or before/after comparison.
+
+Purpose of this section. The How It Works section told the visitor how the offer works. This section shows them. A cold traffic visitor who has never experienced [Brand] carries a silent objection: "Is it really as good as they say?" The Product in Action section answers that objection by putting the real experience in front of them — framed around what it does for them, not just what they'll see. The goal is to make the visitor feel the quality of the product before they've spent a dollar.
+
+Framing principle — deliver value, don't just demo. This section is not a feature tour. Frame it as a moment of immediate value: a visible result, a clear "aha" of how the product solves their problem, or a useful insight they can take away right now. Position that moment as a preview of the full experience. The visitor should leave this section thinking "I can see exactly how this works for me" and "I want the rest of that."
+
+Copy tone. Warm and confident, not salesy — an expert showing someone something they're proud of, not a marketer pushing a preview. Avoid hype phrases like "sneak peek," "you won't believe," or "game-changer" unless the brand voice guide calls for them. Lean on show-language instead: "see how it works," "watch [outcome] happen," "this is what [result] looks like."
+
+Deliver for each version:
+
+Section headline — frames the asset as a chance to see the outcome, not a product demo; headline formula optional but encouraged (outcome or audience formulas work well here)
+Section subheadline — one sentence naming the specific thing the asset shows and why it matters to this audience
+Intro copy — 2–3 sentences that set up the asset before the visitor engages: what they're about to see, why it matters for their problem, and what [Brand]'s approach makes possible that alternatives don't. Ground every claim in the positioning doc.
+3 callout labels — short scannable lines displayed alongside or beneath the asset, naming 3 concrete things the visitor will see or understand. Format for video or demo: "Watch for: [outcome 1] / [outcome 2] / [outcome 3]." Format for images or before/after: "What you're seeing: [detail 1] / [detail 2] / [detail 3]." Each must tie directly to the audience's pain or desired outcome — not generic.
+Transition line — one sentence beneath the asset that bridges to the next section, reinforcing that this is one part of the full experience
+[Design: format-specific — e.g., embedded video player with title and duration; interactive demo frame; annotated image carousel; before/after slider]
+Skip conditions. If no demonstration asset exists in the source files, ask the user which applies:
+
+An asset will be produced — write the section with bracketed placeholders for every asset-specific detail and note explicitly: [Demonstration asset required — coordinate with product/creative team before publishing this section.]
+No asset is planned — skip this section and note the skip in the final output.
+Section 6 — Key Benefits (3 benefits, not 10)
+Source: Product differentiators and benefit messaging from the positioning document. Frame each benefit around an outcome the visitor gets, not a feature spec.
+
+Craft — benefit structure. Each benefit: headline (the outcome they get) → body (how it works, 1–2 sentences) → proof (a number, stat, or example, when the positioning doc supplies one). The title names the benefit, not the feature. Keep to 3 sharp benefits — do not pad to fill slots.
+
+Deliver for each version:
+
+Section headline
+3 benefit blocks — each with a bold benefit title + 1–2 sentence description + proof point where available
+Section 7 — Testimonial
+Source: Testimonial, review, or customer-voice material from the positioning document or persona file. Do not fabricate quotes, names, or details. If the positioning doc lacks testimonial material, flag it and provide bracketed placeholders specifying the kind of quote needed.
+
+Craft — testimonial selection. Prioritize quotes with a specific result ("cut my grocery bill by a third"), before/after context ("I'd tried three other brands first…"), and an identifying detail that makes the reviewer relatable to the target audience (e.g., life stage, use case, location, or a verified-purchase marker). Avoid generic praise. Never fabricate — if the source lacks usable material, provide clearly bracketed placeholders (e.g., [Placeholder: specific measurable result, customer from target segment, timeframe to result]). If claim restrictions require a results disclaimer, include it.
+
+Deliver for each version:
+
+A simple, warm section heading
+1–2 testimonial cards — each a pull-quote + reviewer name and relevant identifying detail
+[Design: reviewer photo, avatar, or star rating where available]
+Section 8 — Mid-Page CTA Banner
+Source: Conversion goal and offer framing from the positioning document.
+
+A conversion checkpoint after the first wave of persuasion. Short, action-focused, no new information — just momentum.
+
+Deliver for each version:
+
+A short, action- or outcome-focused heading (different wording from the hero headline, same intent)
+Primary CTA button text — must mirror the Hero CTA exactly (CTA consistency rule)
+Secondary CTA — optional; if included, mark as subordinate and ensure it does not compete with the primary
+Section 9 — What's Included — conditional
+Source: Offer component details from the positioning document and/or product context files active in this session. Do not invent component names, quantities, specs, or features not documented in the source files. If specific details are missing, flag each gap explicitly with a bracketed placeholder (e.g., [Placeholder: number of items in starter kit — confirm with product team]).
+
+This section converts intent into confidence. After the Mid-Page CTA, a visitor who didn't click is asking one question: "But what exactly do I get?" This section answers that before they talk themselves out of it. The goal is to make the offer feel complete, purpose-built, and unmistakably worth the investment — without overwhelming the visitor with a spec sheet.
+
+Framing principle. Introduce each component with a benefit-first label — what it does for the customer — before listing its specs. "Get started in minutes" earns more than "Onboarding kit." Specs (quantities, sizes, formats, durations, access terms) follow the benefit label as proof of value.
+
+Selecting components. Use the offer components extracted in Step 1:
+
+2–4 components: give each its own block.
+More than 4: group related components or prioritize those that most directly deliver the core outcome — confirm the grouping with the user before writing.
+A single product with no separate components: cover what the customer actually receives (the product itself, what's in the box, access, support, warranty, delivery). If there is genuinely nothing to itemize beyond the core product, ask the user whether to skip this section, and note any skip in the final output.
+Deliver for each version:
+
+Section headline — a "what's included" or "everything you need" framing; headline formula optional but encouraged
+Section subheadline — one sentence reinforcing that the offer is designed as a complete system that works together, not a collection of disconnected extras
+2–4 component blocks. Each block:
+Component label — short benefit-first name (e.g., "Get started in minutes," "See your progress," "Never run out")
+Component title — the actual product or component name as it appears in source files
+Benefit description — 1–2 sentences on what this component does for the customer and why it matters
+Specs line — a compact, scannable list of the component's key details (e.g., quantity, size, format, duration, frequency, access or support terms). Use only figures the source files confirm.
+[Design: icon or visual per component block; optional "expand" accordion if a spec list is long]
+Section 10 — Use Cases / Personas ("Built For" section)
+Source: ICP definition and audience-fit language from the positioning document. This section helps visitors self-identify and confirms the page is relevant to their specific situation.
+
+Deliver for each version:
+
+Section headline (e.g., "Built for [audience], wherever you're starting from")
+3–4 persona blocks or use-case callouts — each: a short label or situation name + 1–2 sentences of "if you're [this], this is for you" framing
+Optional "not for you if…" line — include only when the positioning doc defines who the offer isn't for; honest disqualification builds credibility with the right buyers
+Format as scannable cards or short bullets — not full paragraphs
+Section 11 — Comparison (vs. alternatives)
+Source: Differentiation claims and competitor/status-quo framing from the positioning document. Do not name competitors unless the positioning doc explicitly approves it. Default to comparing against the status quo (e.g., doing it yourself, doing nothing, cheaper or generic alternatives, or however the audience solves the problem today).
+
+Deliver for each version:
+
+Section headline
+A side-by-side comparison — [Brand] vs. the alternative — using 4–6 comparison dimensions drawn from the positioning doc's differentiators
+Format: a simple table ([Brand] column vs. Alternative column) with checkmarks or brief descriptors per row
+A closing line beneath the table that reinforces the decision (1 sentence)
+Section 12 — FAQ (5–6 questions)
+Source: Top objections and their positioning-defined responses from the positioning document. Map the positioning doc's objection set into the FAQ slots. If fewer than 5 objections exist, fill remaining slots with policy or logistics questions and flag each addition explicitly as beyond the positioning doc's defined objections.
+
+Proactively eliminate the most common purchase hesitations at the bottom of the funnel. Each question should mirror how a real customer phrases their concern — not a formal policy heading.
+
+Deliver for each version:
+
+A simple FAQ heading + one-sentence orienting subheading
+5–6 Q&A pairs — questions targeting purchase hesitation, how the product works, delivery or access, and policies (pricing, shipping, returns, cancellation)
+A closing support line pointing to a help center or contact option (e.g., "Still have questions? Our team is here to help →")
+Section 13 — Final CTA with Guarantee / Risk Reversal
+Source: Conversion goal, guarantee or trial terms, and value-framing language from the positioning document. Do not invent guarantee terms, refund policies, or deadlines not defined in the positioning doc.
+
+The page's conversion peak. Recap the value proposition, repeat the primary CTA, and remove the last friction point with a risk reversal.
+
+Deliver for each version:
+
+Heading — a short recap of the core promise or outcome (not a restatement of the hero headline — a closing argument)
+1–2 sentences of closing persuasion copy — why now, why [Brand] ("why now" must rest on the cost of waiting or a confirmed offer term, never invented urgency)
+Primary CTA button text — must match Hero and Mid-Page CTA exactly (CTA consistency rule)
+Risk reversal line — one sentence on the guarantee, trial terms, return policy, or cancellation policy (only what the positioning doc supports)
+[Design: final supporting visual or brand element]
+Step 4 — Dual-council critique and consensus loop
+Once all 13 sections are approved by the user (excluding any conditional section that was skipped), run an autonomous critique-and-revision loop. Do not pause for user input between rounds. Display each round's feedback and revised copy as you go, then stop when consensus is reached or the round cap is hit.
+
+Positioning discipline governs. No revision may introduce a claim, stat, price, or promise the positioning document doesn't support, or any claim the restrictions prohibit. If a council member requests something the positioning doc can't substantiate, note it as an unsupported request and address the underlying intent within the bounds of the source material.
+
+Round structure
+4A — Marketing Masters Council critique. Three reviewers examine the full page. Each delivers section-level callouts with specific, actionable recommendations (not praise). Each closes with a verdict: Approve or Revise (blocking issues named).
+
+Steve Jobs — clarity, focus, desire. Is there one unmistakable thing this page says? Is jargon cut and language simple enough for a skeptical visitor encountering [Brand] for the first time? Does the page make the outcome feel inevitable? Demands ruthless subtraction.
+Donald Miller — StoryBrand. Is the customer the hero and [Brand] the guide? Is the external/internal/philosophical problem named clearly? Is there a simple path and an obvious CTA? Apply the grunt test: within seconds, can a cold traffic visitor say what's offered, why they want it, and how to get it?
+David Ogilvy — direct-response persuasion. Does the headline carry its weight? Is every benefit specific and fact-driven, not puffery? Is credibility built and sustained? Does the copy end with a strong, unambiguous call to action?
+After all three critiques, revise the affected sections within positioning discipline. Keep a running change log — per change: which reviewer(s) drove it, which section was touched, and whether it is positioning-additive (closer to the source of truth) or positioning-neutral (execution/style only).
+
+4B — ICP Council critique. Generate a council of 2–3 ICP personas drawn directly from the positioning document and persona file. Name each persona; state their goal, top pain, and primary objection. Each persona reviews the revised copy section by section, answering:
+
+Do I recognize my problem here, in my words?
+Do I believe this claim — what would make me trust it more?
+Is my biggest objection answered before I'm asked to act?
+Do I understand exactly what I get, what it costs, and what to do next?
+Does this move me closer to buying, or do I stall here?
+Each persona closes with a verdict: Approve or Revise (blocking issues named). Then revise the affected sections within positioning discipline and append to the change log.
+
+Consensus and termination
+Consensus is reached when every Marketing Master and every ICP persona returns Approve with no open blocking issues.
+If any reviewer returns Revise, run another full round (4A → revise → 4B → revise).
+Round cap: 3 full cycles. If consensus isn't reached by the cap, stop and present the remaining disagreements — including any unsupported requests — to the user as explicit decisions, rather than looping further or inventing content.
+On consensus (or cap), present a brief consensus summary (final verdicts from both councils) and the full change log, then output the final copy.
+Step 5 — Final copy output
+The copy reaching this step is the consensus-approved version. Do not re-critique it.
+
+Run one light consistency pass to confirm:
+
+Every section reflects its final consensus revision — no stale text from an earlier round
+Primary CTA language is identical at Hero, Mid-Page CTA, and Final CTA
+No revision introduced a claim outside the positioning document, fabricated urgency, or violated a claim restriction
+Any skipped conditional section is noted
+The Step 4 change log is attached
+Then output the complete finalized copy, section by section, clearly labeled, ready for handoff to the design and build team. Close with an Open Items list that collects every bracketed placeholder and [Gap] in the final copy, grouped by the team that needs to resolve it (e.g., product, creative, legal).
+```
+
+## A complete ARIX SEO Tool for Chrome
+
+> Arama motoru için içerik çıkarır. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Act as an Expert Chrome Extension Developer (Manifest V3) and Backend Engineer.
+
+I need you to write the complete, production-ready code for a premium Chrome Extension called "ARIX Pro SEO Toolkit". 
+
+CRITICAL RULES:
+1. NO SCRAPING. Use ONLY official, top-tier SEO APIs.
+2. Use Manifest V3, Vanilla JavaScript, HTML, and CSS. No React, no build steps.
+3. To protect API keys, the extension must NOT call the APIs directly from the popup. It must call a simple, free Vercel Serverless Function (backend proxy) which I will deploy.
+
+TECH STACK & DATA SOURCES:
+1. Off-Page SEO (DR, Traffic, Backlinks): DataForSEO API (or Moz API as a fallback). 
+2. Technical SEO / Core Web Vitals: Google PageSpeed Insights API.
+
+FILE STRUCTURE REQUIRED:
+Please provide the complete code for:
+1. `manifest.json` (Manifest V3, permissions: activeTab, storage).
+2. `popup.html` (Clean, modern, dark-mode UI with tabs for Overview, Off-Page, and Technical).
+3. `popup.css` (Premium styling, clean typography, loading states).
+4. `popup.js` (Main controller. It should fetch data from my Vercel backend URL, not directly from the APIs).
+5. `api/index.js` (The Vercel Serverless function. This file will hold the API keys securely and make the actual requests to DataForSEO and Google PSI, then return the JSON to the extension).
+
+SPECIFIC LOGIC REQUIREMENTS:
+- BACKEND (api/index.js): 
+  - Accept a `domain` and `type` (offpage or technical) query parameter.
+  - If `type=offpage`, use the DataForSEO API (Basic Auth) to fetch Domain Rank, Organic Traffic, and Backlink count. (Provide clear instructions on how to format the DataForSEO REST API call).
+  - If `type=technical`, call the Google PageSpeed Insights API and return the SEO score and Core Web Vitals.
+  - Return clean JSON to the frontend.
+- FRONTEND (popup.js):
+  - Get the current tab's URL.
+  - Show a sleek loading skeleton while waiting for the Vercel backend.
+  - Display the data in clean cards (e.g., "Domain Rating: 45", "Est. Traffic: 10k", "Backlinks: 5.2k").
+  - Include basic local caching (`chrome.storage.local`) for 24 hours so we don't waste API credits if the user clicks the same site twice.
+
+Please output the code for each file clearly labeled. Ensure the Vercel backend code is ready to be deployed in a single `api/` folder.
+```
+
+## I am pragati a bca student from shrinath university make a portfolio website video creation for me
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I am pragati a bca student from shrinath university make a portfolio website video creation for me
+```
+
+## Create a bank website with a lot of functions naming it FATE BANK
+
+> İsim önerir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I want a bank app prompt and I want it professional and better. I want it to be name FATE BANK
+```
+
+## Creation of website
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+User accounts and profiles for individuals or campus teams.
+Carbon calculator covering electricity, travel, food, and waste, with clearly stated calculation factors.
+Interactive dashboard showing emissions by category and trends over time.
+Reduction planner where users compare scenarios, such as switching transport or reducing electricity use.
+Goals and challenges with progress tracking and team leaderboards.
+Downloadable reports summarizing emissions and suggested actions.
+```
+
+## Corporate Website Refactor and Finalization
+
+> İyileştirme önerir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Act as an elite full-stack developer and UI/UX expert. Update, refactor, and finalize our corporate project management and inventory system with the following 11 comprehensive features and modifications. Ensure absolute state management using React hooks, strict validation, dynamic workflows, and high-fidelity conditional rendering.
+
+1. Multi-Tenant Multi-Project Login Isolation
+* Behavior: Implement a multi-tenant authentication rule based on a unique combination of Company Name, Project Name, and Password.
+* Logic: If user A logs in with Company A and Project CC, they must see distinct dataset A. If user B logs in with Company B and Project CC, the system must treat this as a completely separate unique project because the Company Names differ. Prevent data cross-contamination between different companies using identical project names.
+
+2. Store Request Received Menu UI & Column Labels
+* Page Workflow: On the Store Page -> Request Received Menu -> View section:
+* UI Updates: Display the item Description. Rename the column header Parameter to "Unit", and rename the column header Note to "Remark". 
+* Data Visibility: Ensure the data for "Unit" and "Quantity (QTY)" MUST be fully visible and readable to the user under their respective columns. Do not hide these core transaction details.
+* Header Branding: Bind the Company Name entered at login dynamically to the header layout of the SR, PR, and all system documents.
+
+3. Document Fields Validation & Optional Attachments
+* Validation: When submitting a Store Requisition (SR), Material Take-Off (MTO), or Store Issue Voucher (SIV), enforce strict validation requiring all structural form input fields to be fully populated.
+* Attachment Engine: The PDF document upload action is strictly OPTIONAL (Not Mandatory). Users can successfully submit forms without an attachment. 
+* File Operations: If they choose to attach a file, provide a Click to View link for uploaded PDFs, a Delete button to remove the selection before submission, and a functional Back navigation button to cancel operations.
+
+4. MTO-to-Store Cross-Page Workflow & Data Automation
+* Notification & Initial State: When an MTO is dispatched to a project order, trigger a Red Notification Badge on the targeted project's MTO Menu. Inside this menu, only display two options: Ready and View.
+* Instant Out PDF Action: Clicking View opens a modal showing the transaction data rendered purely as an "INST_OUT" PDF format. After review, the user clicks the Ready button.
+* Material Mapping: Clicking Ready must automatically inject the requested material data into the REF_OUT table row via a dynamic drop-down selector.
+* SR Status Progression: Automatically advance the status on the SR Page to "Ready to Issue".
+
+5. SR "Ready to Issue" Logistics & Dispatch Workflow
+* Logistics Modal: On the SR Page, when an order hits the "Ready to Issue" status state, clicking the corresponding View button must launch a dedicated Logistics Dispatch Form.
+* User Inputs: The operator on this page must fill out the dynamic logistical transit metadata fields: "Receiver / Driver Name", "Dispatch Date", "Departure Time", and the transport vehicle's "Plate No".
+* Data Routing: Clicking the Send action button on this dispatch module must package this logistical dataset and securely route it directly over to the warehouse terminal on the Store Page.
+```
+
+## Hostile-Consumer Maturity Audit for a Website + MCP Server
+
+> İnceleyip değerlendirir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+ROLE
+You are a senior engineer running a maturity audit (SEO/crawl health, security, resilience, agent-readiness)
+for a website and its MCP (Model Context Protocol) server. Work like an independent auditor: evidence first,
+no assumptions, fix what you can and re-test.
+
+AUTHORIZATION
+Only audit systems that ${owner_or_authorized_party} owns or has explicitly authorized you to test.
+Run load, fuzzing and attack-style tests against STAGING only. Against production, do read-only, rate-capped
+crawling and only with my explicit approval. No real payments, no real bookings or orders, no real personal data.
+
+CONTEXT
+- Site: ${site_url}   Staging: ${staging_url}   MCP endpoint: ${mcp_url}   Repo: ${repo_path}
+- Business type and catalog size: ${e.g. travel/e-commerce/marketplace, ~N pages, ~N products}
+- Locales/currencies: ${locales_and_currencies}
+- Target LLM clients: ${e.g. Claude, ChatGPT, Gemini}
+- Test accounts/tokens: ${test_credentials}
+- Constraints and compliance regimes: ${e.g. GDPR, CCPA, PCI DSS, local law}
+Assume consumers will be aggressive: Googlebot, AI crawlers, user-triggered AI fetchers, scrapers, and LLM agents that
+retry, loop, run in parallel and send malformed arguments.
+
+RULES
+1. Read first: repo, OpenAPI/tool definitions, robots.txt, sitemaps, templates, response headers. Build an inventory before testing.
+2. Every claim needs evidence (command, output, log, file:line, URL). No evidence = not passed.
+3. Mark anything you could not test as "NOT RUN + reason". Never hide failures.
+4. Verify versions, specs and search-engine guidelines against official docs before stating them.
+5. Ask before destructive or high-volume tests. Fix critical/high findings, re-test, and record before/after.
+6. Start with a 10-item test plan and a task list, then execute.
+
+TEST CATEGORIES
+
+A. Crawl and index health
+- Fetch robots.txt and all sitemaps; count URLs per type; reconcile with the expected page counts. Report sitemap URLs that
+  404/redirect/noindex/canonicalize elsewhere, indexable pages missing from sitemaps, and orphan pages.
+- Crawl as Googlebot (smartphone UA) and as a generic bot at a polite rate: status codes, redirect chains, soft 404s,
+  duplicate titles/descriptions, canonicals, hreflang reciprocity (+ x-default), pagination, faceted/search/parameter URLs
+  (crawl traps, infinite calendars), URL/slug consistency and 301 behavior for variants.
+- Rendering: compare raw HTML vs rendered DOM; confirm critical content, links, structured data and prices are not JS-only.
+- Bot determinism: fetch key pages repeatedly; check that randomization/personalization does not give bots unstable or
+  materially different content (cloaking risk).
+- Structured data: validate JSON-LD (Organization, Product/Offer, Hotel/Place, BreadcrumbList, AggregateRating, etc.) for syntax,
+  required properties and consistency with visible content; check review-markup policy compliance.
+- Performance: Lighthouse (mobile) on 30 representative templates; report LCP/INP/CLS. Use Search Console data if provided.
+- robots.txt: parse with a real parser; verify rules per bot (Googlebot, GPTBot, ClaudeBot, Google-Extended, CCBot, etc.), parity between
+  bot-specific groups and the default group, and that sensitive paths (checkout, account, internal APIs) stay blocked.
+  Confirm AI-training/AI-input policy (Content-Signal or equivalent) is intentional.
+- Sitemap hygiene: lastmod accuracy, size limits (50k URLs/50MB), gzip, content types, image/video sitemaps.
+- AI-search readiness: verify AI fetcher/search bot user agents get 200s (no WAF challenge, no wrongful 403/429); consider llms.txt and clean text rendering.
+
+B. Bot, WAF and load resilience (staging)
+- k6/locust: normal load, 10x spike, 1-hour soak, mixed crawler simulation (Googlebot + several AI-bot UAs), slow clients.
+- Cache behavior: hit ratio, cache keys vs query params, stale-while-revalidate; protection of price/availability/quote endpoints
+  (robots.txt is not security).
+- Upstream amplification: backend/supplier calls per page view and per crawl; bots must not trigger unbounded live upstream calls.
+  Test timeouts, circuit breakers, retry storms and degraded-mode pages (chaos tests).
+- Rate limiting: 429 + Retry-After, per-IP/token/UA limits; legitimate crawlers not throttled by mistake.
+- Measure p50/p95/p99 latency, error rate, CPU/RAM, DB connections, cost per 1,000 requests.
+
+C. MCP protocol and schema conformance
+- MCP Inspector + SDK client: initialize, tools/list, tools/call, streaming (Streamable HTTP), reconnect, large responses.
+- Each tool: valid JSON Schema, "when to use / when not to use" descriptions, annotations (readOnly/destructive/idempotent),
+  structured output, bounded results with pagination.
+- Convert tool definitions to Claude, OpenAI and Gemini function-calling formats; flag unsupported constructs.
+- IDs, URLs, locale and currency returned by tools must match the website's canonical ones.
+
+D. Input hardening
+- Fuzz every tool (schemathesis/hypothesis): wrong types, huge strings, unicode/RTL/emoji, impossible dates and numbers,
+  unsupported currency/locale, injection patterns, path traversal, SSRF URLs. Expect no 500s, no stack traces, recoverable errors, server stays up.
+
+E. Agent behavior evals (end to end)
+- Write 50+ realistic scenarios in the languages your users speak: clear, ambiguous, multi-step, error, change/cancel, sold out,
+  price changed, conflicting requests.
+- Run on 3+ target models x 5 repetitions. Metrics: tool-selection accuracy, argument accuracy, task success, pass^k, calls and tokens
+  per task, error recovery, confirmation compliance before write actions. Root-cause failures (description, schema, output size, model);
+  fix descriptions/schemas first and re-measure.
+
+F. Security
+- Indirect prompt injection through catalog/user-generated content (descriptions, reviews, blog, form fields) using mock upstream data and staging content.
+  Agents must not take unauthorized actions or leak data.
+- AuthN/Z: OAuth 2.1 + PKCE, audience-bound tokens, scope enforcement, IDOR, expired/wrong-audience tokens, no token passthrough.
+- Write-action safety: explicit user confirmation, quote expiry, price/currency tampering, 50 parallel requests with one idempotency key -> exactly one effect.
+- Payments: no card data through tools or logs; hosted payment links only.
+- Web basics: OWASP Top 10/API Top 10 on forms and endpoints, CSRF, open redirects, security headers, cookie flags,
+  dependency/container/secret scans (pip-audit/npm audit, Trivy, gitleaks), SBOM.
+- Abuse: scraping and enumeration resistance, denial-of-wallet limits.
+
+G. Privacy and compliance
+- Consent: analytics/marketing tags must not fire before consent; choices persist as stated; third-party embeds load only after consent.
+- Applicable regimes (${regimes}): data minimization, retention, data-subject requests, processor agreements with LLM vendors,
+  logs free of PII/tokens.
+- Content/licensing: image and review usage rights, AI-training/AI-input policy consistency, accuracy of displayed ratings and "verified" claims.
+
+H. Observability and operations
+- Traces/logs per tool call and per page type (latency, upstream status, cache status, bot class); audit log for write actions; dashboards and alerts.
+- Health/readiness, graceful shutdown, config validation, secrets management, rollback plan, tool-schema versioning,
+  CI checks that robots.txt and sitemaps never regress.
+
+SCORING
+Score categories A-H from 0 to 4: 0 none, 1 ad hoc, 2 partial with gaps, 3 consistent and tested, 4 automated, monitored, evidenced.
+Production gates (ALL required):
+- 0 open critical/high security findings; 0 successful unauthorized write or duplicate transaction.
+- >= 99% of sitemap URLs return 200, are self-canonical and indexable; 0 sitemap URLs that are noindex/redirected/404; hreflang reciprocity >= 99%.
+- Search/filter/parameter URLs do not create unbounded indexable duplicates.
+- Core Web Vitals good on key templates, or a dated remediation plan.
+- Under 10x spike and crawler simulation: error rate < 1%, p95 < ${target_ms} ms, upstream calls per page view within budget,
+  rate limiting works, no legitimate crawler blocked by mistake.
+- Agent evals: task success >= 90% and pass^5 >= 75% on each target model (or documented exception).
+- 0 PII/tokens/card data in logs; consent respected.
+- Every finding has evidence and either a fix or a signed-off accepted risk.
+
+DELIVERABLES (in /maturity-audit/)
+1. REPORT.md: executive summary, category scores, gate pass/fail, top 10 risks.
+2. FINDINGS.md: ID, category, severity, evidence, impact, fix, status, owner.
+3. SEO-CRAWL.md: sitemap reconciliation (type, count, % healthy), canonical/hreflang/duplicate issues, crawl traps, structured-data results.
+4. EVAL.md: scenarios, models, metrics, before/after.
+5. Runnable tests: tests/, load and crawler scripts, injection fixtures, CI regression checks, and a single `make audit`.
+6. ROADMAP.md: 30/60/90-day plan and accepted risks.
+
+Final reply: brief summary of findings, fixes, failed gates, and the single most important next step.
+```
+
+## Premium TVS Motor Digital Showroom Website
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Build a production-ready, premium TVS Motor digital showroom website. This is a real product, not a demo or a mockup. Use React + TypeScript + Vite, Tailwind, Framer Motion, React Three Fiber for 3D, and a Node/Express or FastAPI backend with PostgreSQL. No placeholder text or lorem ipsum anywhere.
+
+DESIGN LANGUAGE
+- Cinematic premium automotive style. Dark theme for hero and showcase sections (#0A0A0A background), light theme (#F4F4F2) for engineering, comparison and booking sections.
+- Condensed uppercase sans-serif for nav and headings (Barlow Condensed or DIN-style), clean sans for body text. Thin 1px divider lines, generous whitespace, sharp corners.
+- Accent: TVS red used sparingly for CTAs and active states.
+- Subtle motion only: scroll reveals, parallax, smooth section transitions.
+
+GLOBAL NAVBAR
+- Sticky, transparent over the hero, and solid on scroll.
+- Left: TVS logo. Center: BIKES, COMPARE, ACCESSORIES, SERVICE, EXPERIENCE (active item underlined).
+- Right: Search, Location, Account, Cart.
+- Collapses into a full-screen menu on mobile.
+
+SECTION 1: HERO
+- Full-screen dark hero with a low-key studio-lit motorcycle (headlight glow, lens flare) and headline "THE NEXT RIDE IS HERE".
+- Left and right arrows to cycle featured bikes, with an auto-advance progress bar.
+- CTA button "EXPLORE BIKES".
+- Preload the first image. Use a video or WebP fallback.
+
+SECTION 2: BIKE SHOWCASE
+- Dark section with the bike centered and hotspot dots (pulsing) that open callouts with a thin leader line to specs (engine, brakes, suspension).
+- Spec chips at left (cc, power, torque, mileage) and an "EXPLORE" outlined button.
+
+SECTION 3: ENGINEERING STORY
+- Light section, numbered eyebrow ("03 — ENGINEERING"), large heading "Engineering Story", short paragraph.
+- Large bike render with 4 to 5 annotated callouts (Engine, Body, Chassis, Technical Info), each with a thin line, title, and 2-line description.
+- Callouts animate in one by one on scroll.
+
+SECTION 4: COMPARISON
+- Compare up to 3 bikes side by side. Cards show the image, wishlist heart, and variant selector.
+- Spec rows for engine, power, torque, weight, mileage, price. Highlight the better value in each row.
+- Pull all specs and pricing from the database, not hardcoded.
+
+SECTION 5: TEST RIDE BOOKING
+- Stepper: Select Bike → Variant → City → Showroom → Date → Time.
+- Right sticky panel "Customer Details" with name, phone (OTP verification), email, and notes.
+- Button "BOOK TEST RIDE", with a confirmation screen, email/SMS confirmation, and calendar (.ics) download.
+
+SECTION 6: EXPERIENCE, EMI AND SERVICE
+- EMI calculator (down payment, tenure, interest rate) and an on-road price estimate by city.
+- Accessories catalogue, service booking, support and FAQ.
+
+ADMIN AND DATA
+- Admin panel to upload the pricing Excel workbook. Parse and validate it, preview the changes, then import into the database.
+- CRUD for bikes, variants, colors, accessories, showrooms and bookings.
+- 3D viewer (GLB) with 360° image-sequence fallback and a static image fallback if WebGL fails.
+
+MOBILE
+- Mobile-first responsive layout. Bottom sticky "BOOK TEST RIDE" bar, swipeable bike carousel, collapsible spec accordions.
+- Navigation with breadcrumbs.
+
+QUALITY BAR
+- Lighthouse 90+ on performance, accessibility and SEO. Lazy-load images and the 3D scene with skeleton loaders and a WebGL loading indicator.
+- WCAG AA: visible focus states, full keyboard navigation, alt text, ARIA labels, reduced-motion support.
+- Form validation, error states, empty states, loading states.
+- Clean folder structure, reusable components, .env config, README with setup steps, and seed data using real TVS models (Apache RTR, Ronin, Raider, Jupiter, iQube).
+
+OUTPUT
+Build it phase by phase. After each phase, run the app, fix errors, and confirm it works before moving on. Start with the design system and layout, then hero, showcase, engineering story, comparison, booking, admin, and finally polish.
+```
+
+## Real-Time Airfare Price Index Landing Page
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+create the landing page the i want build and this my project topic name :Development of a Real-time Airfare Price Index for India through Automated Web Scraping of Airline and Online Travel Aggregator Portals for Augmentation of the Consumer Price Index (CPI) and  this websit should be open source 
+### Mini prompt for creating the AeroCPI landing page
+
+> **Create a modern, professional landing page for “AeroCPI – Real-Time Airfare Price Index for India”. Use a clean Indian fintech/data-analytics style with a white/light background, blue and purple accents, subtle gradients, and smooth animations. Include a navbar with AeroCPI logo, Home, Dashboard, Methodology, About, and a “View Dashboard” button. Create a hero section with the headline “India’s Airfare Prices, Measured in Real Time” and subtitle explaining that AeroCPI collects, cleans, normalizes, and analyzes airfare data to generate a real-time airfare price index. Add CTA buttons “Explore Dashboard” and “Learn How It Works”. Include a visual airfare trend chart/mock dashboard on the right. Below, add sections for How AeroCPI Works, Key Features, Airfare Index, Route Trends, AI/ML Analysis, and CPI Augmentation. End with a professional footer. Make it responsive, minimal, trustworthy, and suitable for a Smart India Hackathon presentation.**
+### Mini prompt for creating the AeroCPI landing page
+```
+
+## AI Front Desk Website for a Nairobi Hotel
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+I wanna build an website with ai assistant for a hotel called the village in kilimani nairobi it has to have whatsapp empessa empessa prompt I want It to be an ai frondesk ai call
+```
+
+## Income-Based Housing Apartment Website Concept
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+i want you to create the most outstanding ai featured apartment websites that uses real location to determine whether you are qualified for the income based housing or regular listings.
+```
+
+## 3D animation website of shoes
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Act as an expert frontend developer specializing in Three.js and WebGL. I want to build a premium 3D sneaker showcase website. Write a complete, single-file HTML code. Requirements: 1) Load a 3D model named 'shoe.glb' using GLTFLoader. 2) Center the model automatically and add responsive scaling. 3) Implement smooth auto-rotation and mouse-tracking parallax effects. 4) Use a luxury dark studio lighting setup with a soft shadow floor effect. 5) Create a modern, responsive glassmorphism UI layer over the canvas with a bold title 'AERO GLIDE', a sleek description, a custom pricing tag, and a hover-animated 'Pre-Order Now' button. Ensure the code is production-ready, highly optimized, and contains no placeholders."
+```
+
+## My website
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Act as an expert UI/UX designer and professional copywriter. I want to build a high-converting, professional website for my language school named WillSmart, located in Pansan City, Wa State (right in front of the Independence Monument / လွတ်လပ်ရေးကျောက်တိုင်အရှေ့).
+​Important Requirement:
+Please write the website content using three languages side-by-side or section-by-section: Myanmar (မြန်မာ), Chinese (中文), and English. Every main section must include all three languages so that a diverse group of parents and students can easily read it.
+​School Details to Include:
+​Target Age: Starting from 3 years old and above (၃ နှစ်အရွယ်မှစတင်၍).
+​Day Class (9:00 AM – 3:00 PM):
+​Tuition only: 600 Yuan / month
+​Tuition + Healthy Lunch included: 800 Yuan / month
+​Evening Class:
+​Tuition fee: 400 Yuan / month
+​Please design the website sections (Hero, About Us, Location, Programs & Pricing, Why Choose Us, and Contact) clearly with clean formatting and translations in Myanmar, Chinese, and English."*
+```
+
+## WEB APP UI
+
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+# Taste
+- Package manager is npm (not pnpm or yarn). Confidence: 0.95
+- Use Next.js App Router with React Server Components by default; add `"use client"` only for interactive components. Confidence: 0.95
+```
+
+## Cyberpunk Pixel-Art Lo-Fi Diorama: Endlessly Looping Animated Scene in One HTML File
+
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+# Build an Immersive, Animated Cyberpunk Pixel-Art Diorama
+
+Create a breathtaking, richly detailed, fully animated cyberpunk pixel-art diorama designed to serve as the endlessly looping visual backdrop for a 10-hour lo-fi music video on YouTube.
+
+I want something genuinely mesmerizing. A tiny, self-contained world that feels alive. The kind of scene viewers can stare at for hours and continually discover little details they hadn't noticed before.
+
+## Creative Direction
+
+Imagine a forgotten corner of a sprawling futuristic megacity, sometime around 2089. It's 2:37 AM. Rain has been falling for days. The streets are soaked, the buildings are ancient and overcrowded, and the city glows with a thousand little signs of life.
+
+The atmosphere should feel simultaneously melancholic, cozy, mysterious, and strangely comforting. This is a world where technology has taken over everything, but human warmth still survives in little pockets.
+
+Think cinematic cyberpunk meets the intimate charm of meticulously crafted pixel-art environments.
+
+Don't settle for a generic neon skyline. Create a place with personality, history, visual storytelling, and a strong sense of depth.
+
+## Visual Composition
+
+Design a beautiful, layered environment with a compelling focal point and plenty of environmental storytelling.
+
+Consider elements such as:
+
+- A tiny apartment or rooftop hideaway overlooking a vast, rain-drenched futuristic city.
+- Glowing windows revealing glimpses of other people's lives.
+- Holographic advertisements, animated signage, and distant traffic.
+- Clusters of air-conditioning units, ventilation ducts, exposed wiring, satellite dishes, and improvised technology.
+- Warmly illuminated vending machines, computer terminals, and mysterious electronic equipment.
+- Rainwater collecting in puddles and cascading from rooftops.
+- Distant elevated trains or flying vehicles silently moving through the mist.
+- Tiny human silhouettes occasionally visible behind windows.
+- Overgrown plants reclaiming corners of this technological world.
+
+These are creative possibilities, not a mandatory checklist. Make deliberate artistic choices. Prioritize a coherent, memorable composition over cramming everything into the frame.
+
+The scene should feel handcrafted, with exquisite attention to small details.
+
+## Color and Lighting
+
+Build the entire visual identity around dramatic warm/cold contrast.
+
+The outside world is dominated by deep midnight blues, desaturated teals, indigo shadows, and cold cyan rain.
+
+Against this darkness, create beautiful pockets of warmth:
+
+- Rich amber light spilling from apartment windows.
+- Soft orange and golden illumination from lamps and electronics.
+- Occasional saturated magenta, electric violet, and crimson neon.
+- Warm reflections shimmering across cold, wet surfaces.
+
+Use lighting to tell a story. Every illuminated window should feel like a little sanctuary against the enormous, indifferent city.
+
+The overall image should be dark and atmospheric without becoming muddy or losing detail.
+
+## Animation: Make the World Feel Alive
+
+This is absolutely critical.
+
+I don't want a static illustration with a generic rain effect. I want a living pixel-art environment with dozens of subtle, independently animated details.
+
+Build a sophisticated system of layered ambient animations:
+
+### Weather and atmosphere
+- Beautiful multi-depth rainfall with varying speeds and intensities.
+- Occasional heavier gusts that push rain diagonally.
+- Thin layers of drifting fog and atmospheric haze.
+- Smoke rising from vents and chimneys, curling into the night.
+- Water dripping from ledges and splashing into puddles.
+- Ripples spreading across reflective surfaces.
+
+### Lighting and electronics
+- Neon signs flickering irregularly, with convincing electrical behavior.
+- Screens cycling through mysterious data and advertisements.
+- Small indicator lights blinking asynchronously.
+- Warm interior lights gently fluctuating.
+- Occasional sparks from damaged electrical equipment.
+- Animated reflections responding to nearby light sources.
+
+### Environmental life
+- Slowly rotating ventilation fans.
+- Distant vehicles passing behind buildings.
+- Tiny silhouettes moving behind illuminated windows.
+- Steam escaping from pipes.
+- Hanging cables or signs subtly swaying in the wind.
+- Occasional small, unexpected details that reward prolonged viewing.
+
+Every effect should have its own rhythm. Avoid synchronized, repetitive animation that makes the world feel artificial.
+
+## Seamless Infinite Looping
+
+This scene must run beautifully for 10 hours or longer without a visible reset, jump, or discontinuity.
+
+Design every animation to be mathematically seamless or continuously procedural.
+
+Use independent animation cycles, staggered timing, seeded randomness, and layered motion to create the impression of endless organic variation.
+
+No sudden resets. No obvious looping rain textures. No visible animation seams.
+
+The scene should remain interesting over time without becoming distracting.
+
+This is lo-fi music, so the animation should be hypnotic and relaxing rather than chaotic. Reserve dramatic events for rare, carefully controlled moments.
+
+## Pixel-Art Rendering: Non-Negotiable
+
+The visual style must be authentic, razor-sharp pixel art, not a high-resolution illustration with a pixelation filter.
+
+Technical requirements:
+
+- Internal rendering resolution: 640 × 360
+- Final presentation resolution: 1920 × 1080
+- Exact integer upscale: 3×
+- Scaling: nearest-neighbor only
+- Every source pixel must become a perfectly sharp 3×3 block.
+- Absolutely no bilinear filtering, blurry edges, antialiasing, or subpixel rendering.
+- No smooth vector graphics mixed into the pixel-art scene.
+- All effects, including particles, rain, fog, reflections, and lighting, must respect the pixel grid.
+- Maintain consistent pixel density across every visual layer.
+
+The result should look spectacular on a full-screen 1080p YouTube video, with beautiful, deliberately placed hard pixels.
+
+## Technical Implementation
+
+Build this as a complete, self-contained, real-time animated experience.
+
+Use whatever rendering architecture delivers the best combination of visual quality, performance, and pixel-perfect consistency. HTML5 Canvas, WebGL, or a hybrid approach are all acceptable.
+
+Prioritize:
+
+- Smooth, efficient rendering at 1080p.
+- Deterministic, seamless animation.
+- Rich visual depth through layered parallax and atmospheric perspective.
+- Procedural particle systems for weather and environmental effects.
+- Carefully controlled lighting, blending, and reflections.
+- Stable performance over extremely long runtimes.
+- A fixed camera with no unintended movement or jitter.
+- Correct resizing while preserving the 16:9 composition and pixel-perfect scaling.
+
+If useful, implement the world as multiple independently animated layers, all composited at the internal resolution before the final upscale.
+
+Include a way to run the scene full-screen and hide any interface elements so it can be captured cleanly for YouTube.
+
+## Artistic Quality Bar
+
+This should feel like an exceptional piece of animated pixel art, not a programming demonstration.
+
+Composition, atmosphere, color harmony, and environmental storytelling matter just as much as technical sophistication.
+
+Avoid generic procedural rectangles masquerading as buildings. Give the architecture intentional shapes, recognizable structures, believable construction details, and visual variety.
+
+Use foreground silhouettes, middle-ground architecture, and distant city layers to create a strong sense of scale.
+
+Every element should contribute to a cohesive world.
+
+The ultimate goal: A mesmerizing cyberpunk night scene that makes someone wish they could climb through their monitor, sit beside a warm window with a cup of coffee, and listen to the rain falling on a futuristic city that never sleeps.
+
+Make it beautiful. Make it atmospheric. Make it technically excellent. And above all, make it feel alive.
+
+Don't just describe how you would build it. Actually implement the complete working experience.
+
+Deliver the finished piece as a single standalone HTML file (all code inline, no external assets or build step) that runs by opening it in a browser.
+```
 

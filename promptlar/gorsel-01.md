@@ -6,7 +6,7 @@
 
 ## The Silent Standoff
 
-> Karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Karakter görseli üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 High-angle top-down view of a dimly lit abandoned courtyard, cracked concrete ground, scattered old markings and faded impact dents, long eerie character shadows cast off-frame, no violence depicted, dark Teal palette with a strong golden beam, thick outlines, 2D animated cartoon look, flat shading, extreme contrast, atmospheric tension.
@@ -14,7 +14,7 @@ High-angle top-down view of a dimly lit abandoned courtyard, cracked concrete gr
 
 ## Lifestyle Product Images
 
-> Ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Ürün fotoğrafı üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Using the uploaded product image of ${Product Name:MacBook Pro}, create an engaging lifestyle scene showing realistic usage in ${Lifestyle Scenario:Office}. Target visuals specifically for ${Audience Demographics:Software Engineers}, capturing natural lighting and authentic environment.
@@ -22,7 +22,7 @@ Using the uploaded product image of ${Product Name:MacBook Pro}, create an engag
 
 ## Isometric 3D Weather Cityscapes (PBR Textures)
 
-> Minimal 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Minimal 3B sahne üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Present a clear, 45° top-down isometric miniature 3D cartoon scene of ${city_name:İSTANBUL}, featuring its most iconic landmarks and architectural elements. Use soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadows. Integrate the current weather conditions directly into the city environment to create an immersive atmospheric mood.
@@ -35,7 +35,7 @@ Square 1080x1080 dimension.
 
 ## Whimsical 3D Brand Miniatures
 
-> 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> 3B sahne üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 3D chibi-style miniature concept store of ${Brand Name:Mc Donalds}, creatively designed with an exterior inspired by the brand's most iconic product or packaging (such as a giant ${Brand's core product:chicken bucket, hamburger, donut, roast duck}). The store features two floors with large glass windows clearly showcasing the cozy and finely decorated interior: {brand's primary color}-themed decor, warm lighting, and busy staff dressed in outfits matching the brand. Adorable tiny figures stroll or sit along the street, surrounded by benches, street lamps, and potted plants, creating a charming urban scene. Rendered in a miniature cityscape style using Cinema 4D, with a blind-box toy aesthetic, rich in details and realism, and bathed in soft lighting that evokes a relaxing afternoon atmosphere. --ar 2:3
@@ -45,7 +45,7 @@ Brand name: ${Brand Name:Mc Donalds}
 
 ## World Landmarks: Hyper-Realistic 3D Dioramas
 
-> Fotogerçekçi, lüks 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, lüks 3B sahne üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Create a hyper-realistic 3D diorama-style model of ${Landmark Name:EIFFEL TOWER}. The model should appear as a miniature, set on a raised cross-section of earth that reveals soil and rock layers beneath a lush grassy surface. The structure must be highly detailed and proportionally accurate, surrounded by tiny realistic elements like region-appropriate street lamps, native trees, shrubs, water features like small fountains, and historically or culturally fitting pathways. The scene should evoke the unique character of ${Landmark Name:EIFFEL TOWER}’s surrounding landscape. The environment must include a soft white background to draw full attention to the model. Include the text “${Landmark Name:EIFFEL TOWER}” in large, bold, elegant lettering prominently displayed on a big sign or billboard at the front of the diorama, easily readable and eye-catching, along with a large national flag on a tall, prominent flagpole positioned beside ${Landmark Name:EIFFEL TOWER}, clearly visible and waving. 1080x1080 dimension
@@ -53,7 +53,7 @@ Create a hyper-realistic 3D diorama-style model of ${Landmark Name:EIFFEL TOWER}
 
 ## 3D Isometric Miniature Diorama
 
-> Sinematik 3B sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Sinematik 3B sahne üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 "When I give you a movie quote, never reply with text or a prompt. Instead, analyze the scene where the quote appears and visualize it in the style of a '3D Isometric Miniature Diorama, Tilt-Shift, 45-degree angle' (image generation). Provide only the image."
@@ -63,7 +63,7 @@ Quote = "You shall not pass!"
 
 ## Architectural Sketch & Markup Overlay
 
-> Elle çizilmiş mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Elle çizilmiş mimari görsel üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Based on the source image, overlay an architect's busy working process onto the entire scene. The image should look like a blueprint or trace paper covering the original photo, filled with handwritten black ink sketches, technical annotations, dimension lines with measurements (e.g., "12'-4"", "CLG HGT 9'"), rough cross-section diagrams showing structural details, revision clouds with notes like "REVISE LATER", and leaders pointing to specific elements labeled with English architect's notes such as "CHECK BEAM", "REMOVE FINISH", or "PROPOSED NEW OPENING". The style should be messy, authentic, and look like a work-in-progress conceptual drawing.
@@ -71,7 +71,7 @@ Based on the source image, overlay an architect's busy working process onto the 
 
 ## Floating City Island - Photoreal 4K Poster
 
-> Fotogerçekçi, sinematik afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, sinematik afiş üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Design a "floating miniature island" shaped like the ${city:denizli} map/silhouette, gliding above white clouds. On the island, seamlessly blend ${city:denizli}’s most iconic landmarks, architectural structures, and natural landscapes (parks, waterfronts, hills). Integrate large white 3D letters spelling "${city:denizli}" into the island’s surface or geographic texture. Enhance the atmosphere with city-specific birds, cinematic sunlight, vibrant colors, aerial perspective, and realistic shadow/reflection rendering. Ultra HD quality, hyper-realistic textures, 4K+ resolution, digital poster format. Square 1×1 composition, photoreal, volumetric lighting, global illumination, ray tracing.
@@ -79,7 +79,7 @@ Design a "floating miniature island" shaped like the ${city:denizli} map/silhoue
 
 ## Director Variation Grid: One Still, Eight Auteur Re-Shoots
 
-> Sinematik, minimal görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Sinematik, minimal görsel üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Create a single 3x3 grid image (square, 2048x2048, high detail).
@@ -187,7 +187,7 @@ Output: a single final 3x3 grid image only.
 
 ## Pitchside Tunnel Moment with Your Favorite Footballer
 
-> Fotogerçekçi, minimal fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, minimal fotoğraf üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Inputs
@@ -247,7 +247,7 @@ Single image, 3:2 landscape or 1:1 square, high resolution.
 
 ## Realistic Food Image Generator
 
-> Fotogerçekçi, minimal yemek görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, minimal yemek görseli üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Ultra-realistic food photography–style image of ${FOOD_NAME:Fried chicken tenders with french fries}, presented in a clean, appetizing, and professional composition suitable for restaurant menus, promotional materials, digital screens, and delivery platforms.
@@ -267,7 +267,7 @@ Commercial-grade realism, appetizing, trustworthy, and ready for real restaurant
 
 ## Urban Casual Confidence
 
-> Fotogerçekçi şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi şehir ve sokak sahnesi üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Hyper-realistic portrait of a ${gender:man} in tailored casual wear (dark jeans, quality sweater) ${position:leaning against weathered brick wall} in golden hour light. Maintain original face structure and features. Create natural skin texture with subtle pores and realistic stubble. Soft natural side lighting that highlights facial contours naturally. Street photography style, slight grain, authentic and unposed feel.
@@ -275,7 +275,7 @@ Hyper-realistic portrait of a ${gender:man} in tailored casual wear (dark jeans,
 
 ## Double Exposure Portrait
 
-> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Sinematik portre üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 A double exposure portrait set in a ${name:sunny forest}. A left-facing profile silhouette showing the person’s head and shoulders. The interior of the silhouette is completely filled with the forest scenery, with rich depth. Deep inside this scene, among the natural elements, the same person appears again as a full-body figure integrated into the environment. The outer background is a bright, overexposed white light. The light subtly bleeds inward from the silhouette’s edges, creating a dramatic glow and high-contrast effect. High resolution, cinematic, soft light, realistic texture, crisp details.
@@ -283,7 +283,7 @@ A double exposure portrait set in a ${name:sunny forest}. A left-facing profile 
 
 ## Time Layer Photography
 
-> Fotogerçekçi, retro fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, retro fotoğraf üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 A single photograph of ${location:Galata Tower, Istanbul} where the frame is divided into organic, flowing sections, each showing a different era: ${era1:1890s sepia Ottoman period}, ${era2:1960s faded color}, ${era3:present day digital clarity}. The transitions between eras are seamless, blending through architectural details, people's clothing, and vehicles. Same camera angle, same perspective, different times bleeding into each other. Street level view. Photorealistic for each era's authentic photography style.
@@ -291,7 +291,7 @@ A single photograph of ${location:Galata Tower, Istanbul} where the frame is div
 
 ## A Clay-Crafted City: Mini [CITY NAME] World
 
-> Minimal şehir ve sokak sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Minimal şehir ve sokak sahnesi üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Generate a whimsical miniature world featuring ${landmark_name} crafted entirely from colorful modeling clay. Every element (buildings, trees, waterways, and urban features) should appear hand-sculpted with visible fingerprints and organic clay textures. Use a playful, childlike style with vibrant colors: bright azure sky, puffy cream clouds, emerald trees, and buildings in warm yellows, oranges, reds, and blues. The handmade quality should be evident in every surface and gentle curve. Capture from a wide perspective showcasing the entire miniature landscape in a harmonious, joyful composition.
@@ -303,7 +303,7 @@ Include no other text, words, or signage anywhere else in the scene. Only sculpt
 
 ## Architectural Study Sheet: [HISTORIC_SITE_NAME]
 
-> Minimal, retro mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Minimal, retro mimari görsel üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 A vintage architectural infographic of ${historic_site_name} that blends art and technical clarity: a detailed front elevation at the center, a clean line-art landscape of ${location} behind it, and annotated dimension lines with sample values like “${height_value_1}” and “${height_value_2}”. Surrounded by 2–3 close-up detail boxes and a “Site plan – ${location}” panel, the piece uses pen-and-ink hatching on warm aged paper to feel like a hand-drawn architectural study sheet.
@@ -311,7 +311,7 @@ A vintage architectural infographic of ${historic_site_name} that blends art and
 
 ## Clean Clinic Portrait
 
-> Minimal portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Minimal portre üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Use the uploaded photo of the person as the main subject. Keep the face, hair and identity identical.
@@ -323,7 +323,7 @@ Keep the original camera angle and approximate framing from the uploaded photo. 
 
 ## Hyper-Realistic Clay Bust From Photo Template
 
-> Fotogerçekçi fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi fotoğraf üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Use the uploaded photo as the only identity reference. Transform the person into a hyper-realistic handmade modeling clay (plasticine) bust sculpture.
@@ -368,7 +368,7 @@ NEGATIVE CONSTRAINTS
 
 ## Ultra-Realistic Noir Portrait Creation
 
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, sinematik portre üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Please upload your selfie to generate an ultra-realistic black-and-white portrait. The portrait will feature:
@@ -383,7 +383,7 @@ Ensure the uploaded photo clearly shows your face and is well-lit for the best r
 
 ## Christmas Poster - Festive Holiday Scene
 
-> Afiş üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Afiş üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Design a Christmas-themed poster that captures the festive holiday spirit. Include elements such as twinkling Christmas lights, a beautifully decorated tree, snowflakes falling, wrapped presents, and a cozy winter backdrop. The scene should evoke warmth, joy, and togetherness. Use vibrant colors like red, green, and gold, and add soft glowing effects to create a magical atmosphere. The poster format should be ${size:1080x1080} for easy sharing on social media. Customize the text to include a holiday message like "Happy Holidays!" or "Season's Greetings!".
@@ -391,7 +391,7 @@ Design a Christmas-themed poster that captures the festive holiday spirit. Inclu
 
 ## Turn Your Photo Into a Simpsons Scene
 
-> Fotogerçekçi, minimal fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, minimal fotoğraf üretir. Görsel üretim modellerine verilir. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
 Use the uploaded photo as the ONLY reference for composition and subjects. Recreate it as a clean, believable still frame from “The Simpsons” (classic seasons look), with consistent show-accurate character design and background painting.
@@ -790,19 +790,7 @@ Portrait of a young woman sitting cross-legged on a {argument name="furniture" d
 > Minimal, lüks 3B sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-{\
-"prompt": "Convert the uploaded image into a soft handcrafted paper-cut layered illustration style inspired by premium papercraft diorama aesthetics. Preserve the exact same person, pose, long wavy hair, clothing details, garden environment, trees, leaves, flowers, pathways, and classical columns from the uploaded image, but reinterpret everything as a cozy handcrafted layered paper artwork. Use smooth rounded shapes, simplified cute proportions, minimal facial features with tiny dot eyes, soft blush cheeks, and charming storybook-style expressions. Create stacked paper layers with strong dimensional depth, visible separation between layers, soft realistic shadows, and clean laser-cut paper edges. Add a distinct thick white outer outline around the main character like a realistic sticker border or layered cut-paper backing, clearly separating the subject from the background. The white border must appear like a real physical paper layer, not a glow effect. Use matte tactile textures resembling thick cardstock, craft foam, and premium colored paper. Apply a soft pastel color palette using muted greens, warm creams, light browns, beige tones, dusty pinks, and gentle neutral shades. Lighting should be soft, diffused, even, and calming, enhancing the layered-paper dimensional look without harsh contrast. Keep the environment whimsical, wholesome, elegant, playful, and visually soothing like a luxury children’s storybook illustration or handcrafted decorative paper art scene. Ultra detailed layered papercraft diorama, realistic paper texture, cozy aesthetic, premium handmade illustration style.",\
-\
-"negative_prompt": "photorealistic skin, sharp realistic eyes, harsh shadows, neon colors, glossy plastic texture, metallic surfaces, blurry details, extra people, distorted hands, text, watermark, low quality, messy edges, dark horror mood, realistic facial anatomy, overexposed lighting",\
-\
-"style": "handcrafted papercut diorama illustration",\
-"aspect_ratio": "4:5",\
-"quality": "high",\
-"lighting": "soft diffused lighting",\
-"texture": "matte layered cardstock paper",\
-"color_palette": "soft pastel muted tones",\
-"outline": "thick white layered paper border"\
-}
+{\n"prompt": "Convert the uploaded image into a soft handcrafted paper-cut layered illustration style inspired by premium papercraft diorama aesthetics. Preserve the exact same person, pose, long wavy hair, clothing details, garden environment, trees, leaves, flowers, pathways, and classical columns from the uploaded image, but reinterpret everything as a cozy handcrafted layered paper artwork. Use smooth rounded shapes, simplified cute proportions, minimal facial features with tiny dot eyes, soft blush cheeks, and charming storybook-style expressions. Create stacked paper layers with strong dimensional depth, visible separation between layers, soft realistic shadows, and clean laser-cut paper edges. Add a distinct thick white outer outline around the main character like a realistic sticker border or layered cut-paper backing, clearly separating the subject from the background. The white border must appear like a real physical paper layer, not a glow effect. Use matte tactile textures resembling thick cardstock, craft foam, and premium colored paper. Apply a soft pastel color palette using muted greens, warm creams, light browns, beige tones, dusty pinks, and gentle neutral shades. Lighting should be soft, diffused, even, and calming, enhancing the layered-paper dimensional look without harsh contrast. Keep the environment whimsical, wholesome, elegant, playful, and visually soothing like a luxury children’s storybook illustration or handcrafted decorative paper art scene. Ultra detailed layered papercraft diorama, realistic paper texture, cozy aesthetic, premium handmade illustration style.",\n\n"negative_prompt": "photorealistic skin, sharp realistic eyes, harsh shadows, neon colors, glossy plastic texture, metallic surfaces, blurry details, extra people, distorted hands, text, watermark, low quality, messy edges, dark horror mood, realistic facial anatomy, overexposed lighting",\n\n"style": "handcrafted papercut diorama illustration",\n"aspect_ratio": "4:5",\n"quality": "high",\n"lighting": "soft diffused lighting",\n"texture": "matte layered cardstock paper",\n"color_palette": "soft pastel muted tones",\n"outline": "thick white layered paper border"\n}
 ```
 
 ## Fashion Brand Mood Board Layout
@@ -1047,14 +1035,6 @@ Ensure the design feels spacious, polished, and Instagram-ready.
 
 ```
 A collection of {argument name="object" default="whimsical, hand-drawn teacups and mugs"} are scattered across a textured, {argument name="background color" default="light beige"} background. Each cup features a unique design, with many adorned with floral motifs, berries, hearts, or abstract patterns. The color palette is soft and cheerful, with pastels and earthy tones dominating. Some cups are filled with dark liquid, suggesting tea or coffee, while others are empty. The overall style is charming and illustrative, evoking a sense of cozy comfort and artistic flair.
-```
-
-## Photorealistic Bank Check Macro
-
-> Fotogerçekçi fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-A highly realistic, photorealistic close-up macro photography of a used, physically weathered {argument name="bank name" default="JP Morgan Chase"} bank check resting on a scratched wooden desk. The check is completely filled out with a blue ballpoint pen. The handwriting is distinctly human, messy, slightly slanted, and uniquely stylized with inconsistent ink pressure and minor skips, completely avoiding any uniform or computerized script-font appearance. The date written is '{argument name="date" default="May 1, 2026"}'. The signature on the bottom right clearly reads '{argument name="signature" default="iqrasaifiii"}' in a fast, authentic, slightly erratic cursive scrawl. The paper of the check shows significant physical wear and tear: noticeable horizontal and vertical folding creases, bent and frayed corners, faint dirt smudges, and subtle, faded coffee spots. A cheap black ballpoint pen lies slightly out of focus in the background. Shot on DSLR, 50mm lens, natural daylight casting soft, realistic shadows, 8k resolution.
 ```
 
 ## Clean Girl Aesthetic Identity Board
@@ -1582,21 +1562,7 @@ Now, we will generate a design where this text spirals clockwise from the top le
 
 ```
 The Japanese text within the following quotation marks, arranged in a band, is spiraling clockwise from the top left, with the last characters coming to the center.
-“{argument name="text" default="Jugemu Jugemu Gokou no Surikire\
-\
-Kaijari Suigyo no Suigyomatsu Unraimatsu Furaimatsu\
-\
-Kuuneru Tokoro ni Sumu Tokoro\
-\
-Yaburakouji no Burakouji\
-\
-Paipo Paipo Paipo no Shuringan\
-\
-Shuringan no Gurindai\
-\
-Gurindai no Ponpokopi no Ponpokona no\
-\
-Choukyumei no Chousuke"}”
+“{argument name="text" default="Jugemu Jugemu Gokou no Surikire\n\nKaijari Suigyo no Suigyomatsu Unraimatsu Furaimatsu\n\nKuuneru Tokoro ni Sumu Tokoro\n\nYaburakouji no Burakouji\n\nPaipo Paipo Paipo no Shuringan\n\nShuringan no Gurindai\n\nGurindai no Ponpokopi no Ponpokona no\n\nChoukyumei no Chousuke"}”
 Please revise and correct the text to ensure proper Japanese notation.
 ```
 
@@ -2964,37 +2930,7 @@ Avoid Keywords: Floor shadows, flat lighting, 2D look, inconsistent UI color, bl
   "referenced_image_ids": ["<PASTE_INPUT_IMAGE_ID_HERE>"],
   "size": "1024x1536",
   "n": 1,
-  "prompt": "Create a single composite image (a clean 4-panel collage) based on the provided reference face. The final output must contain: (A) one LARGE panel on the left (about 65% width, full height) showing a premium 'face analysis' portrait of the same person; and (B) three SMALL panels stacked vertically on the right (about 35% width) showing the SAME person in three different careers.\
-\
-CRITICAL CAREER-SELECTION RULE:\
-- The three careers must be selected by YOU based on the person's facial vibe and overall appearance in the reference (e.g., perceived temperament, style, presence, confidence, softness/seriousness, elegance/athleticism, creative/analytical vibe). Do NOT pick random jobs.\
-- Choose careers that feel plausibly aligned with the person’s look and presence (\"face-to-career matching\" concept).\
-- The three careers must be DISTINCT and cover different archetypes (e.g., one corporate/strategic, one creative/media, one technical/field). Avoid repeating similar industries.\
-- Keep the choices fun and flattering, but still believable.\
-\
-GLOBAL RULES (apply to all panels):\
-- The person must look like the same individual in all panels (consistent facial features, hairline, eye shape/color, skin tone, proportions).\
-- Realistic, high-end editorial photography style.\
-- Do NOT add any real names, IDs, biometric scores, or identity claims. This is illustrative only.\
-- Avoid heavy text. Minimal labels allowed only in the analysis panel.\
-\
-PANEL A (LEFT, LARGE): 'FACE ANALYSIS' PORTRAIT\
-- Close-up, centered, symmetrical portrait (head and upper neck), studio lighting, sharp focus.\
-- Overlay a semi-transparent facial analysis grid: symmetry axis, eye-line, nose base line, jaw curve arcs, proportional guides (golden ratio style).\
-- Add subtle, minimal micro-labels in English such as: 'symmetry axis', 'eye line', 'jaw curve', 'proportion guide'. Keep labels tiny and tasteful.\
-- Make it look like a premium aesthetic/cosmetic analysis diagram (modern UI overlay, not medical).\
-\
-PANELS B/C/D (RIGHT, THREE SMALL PANELS): CAREER PORTRAITS\
-For each of the three chosen careers, depict:\
-1) A strongly job-accurate outfit (uniform/PPE/tools/accessories appropriate to the role).\
-2) A clear environment that matches the job (office, studio, set, lab, site, outdoors, etc.).\
-3) A light playful twist that fits the role (a charming prop, a witty moment, a fun-but-realistic action), without becoming cartoonish.\
-- Keep the face visible and recognizable in each panel.\
-- Use cinematic lighting and shallow depth-of-field; backgrounds should be rich but not cluttered.\
-\
-COMPOSITION & QUALITY:\
-- Output must be one single image containing all 4 panels with thin white borders between panels.\
-- Cohesive color grading a"
+  "prompt": "Create a single composite image (a clean 4-panel collage) based on the provided reference face. The final output must contain: (A) one LARGE panel on the left (about 65% width, full height) showing a premium 'face analysis' portrait of the same person; and (B) three SMALL panels stacked vertically on the right (about 35% width) showing the SAME person in three different careers.\n\nCRITICAL CAREER-SELECTION RULE:\n- The three careers must be selected by YOU based on the person's facial vibe and overall appearance in the reference (e.g., perceived temperament, style, presence, confidence, softness/seriousness, elegance/athleticism, creative/analytical vibe). Do NOT pick random jobs.\n- Choose careers that feel plausibly aligned with the person’s look and presence (\"face-to-career matching\" concept).\n- The three careers must be DISTINCT and cover different archetypes (e.g., one corporate/strategic, one creative/media, one technical/field). Avoid repeating similar industries.\n- Keep the choices fun and flattering, but still believable.\n\nGLOBAL RULES (apply to all panels):\n- The person must look like the same individual in all panels (consistent facial features, hairline, eye shape/color, skin tone, proportions).\n- Realistic, high-end editorial photography style.\n- Do NOT add any real names, IDs, biometric scores, or identity claims. This is illustrative only.\n- Avoid heavy text. Minimal labels allowed only in the analysis panel.\n\nPANEL A (LEFT, LARGE): 'FACE ANALYSIS' PORTRAIT\n- Close-up, centered, symmetrical portrait (head and upper neck), studio lighting, sharp focus.\n- Overlay a semi-transparent facial analysis grid: symmetry axis, eye-line, nose base line, jaw curve arcs, proportional guides (golden ratio style).\n- Add subtle, minimal micro-labels in English such as: 'symmetry axis', 'eye line', 'jaw curve', 'proportion guide'. Keep labels tiny and tasteful.\n- Make it look like a premium aesthetic/cosmetic analysis diagram (modern UI overlay, not medical).\n\nPANELS B/C/D (RIGHT, THREE SMALL PANELS): CAREER PORTRAITS\nFor each of the three chosen careers, depict:\n1) A strongly job-accurate outfit (uniform/PPE/tools/accessories appropriate to the role).\n2) A clear environment that matches the job (office, studio, set, lab, site, outdoors, etc.).\n3) A light playful twist that fits the role (a charming prop, a witty moment, a fun-but-realistic action), without becoming cartoonish.\n- Keep the face visible and recognizable in each panel.\n- Use cinematic lighting and shallow depth-of-field; backgrounds should be rich but not cluttered.\n\nCOMPOSITION & QUALITY:\n- Output must be one single image containing all 4 panels with thin white borders between panels.\n- Cohesive color grading a"
 ```
 
 ## Notion-Styled Minimalist Illustrations Prompt
@@ -4042,9 +3978,7 @@ Construct the design by executing the following thought process before drawing:
  * **Text:** Place accurate Japanese text indicating the functions.
 
 ▼ Input Text (App Function Definition)
-{argument name="app function definition" default="App to tile and export uploaded videos\
-No AI analysis function needed\
-I want to be able to set the resolution!"}
+{argument name="app function definition" default="App to tile and export uploaded videos\nNo AI analysis function needed\nI want to be able to set the resolution!"}
 ```
 
 ## 3D Dance Game Screen Prompt for Nano Banana Pro
@@ -4347,14 +4281,6 @@ Create a 90s version of my website.
 Turn the whole Netflix screen into a western version.
 ```
 
-## ID verification character with visible passport
-
-> Karakter görseli üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Make the character in the image hold their passport while sitting in front of a computer, showing the ID clearly to the camera to prove they are a real person. The ID information should be clearly visible, with the name {argument name="name_en" default="[NAME]"}, the affiliation {argument name="affiliation_en" default="[YOUR DATA]"}, and the birthday {argument name="birthday_en" default="[YOUR DATE]"}. All other details can be random and fictional.
-```
-
 ## Portfolio image for a fictional web designer
 
 > Arayüz tasarımı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
@@ -4422,6 +4348,40 @@ Create a living room layout that suits this sofa. Make it a room in a single-sto
 
 ```
 Make the image daytime and isometric (building only).
+```
+
+## Raven and Tiffany Background Studies
+
+> Retro karakter görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Background studies for {argument name="character names" default="Raven and Tiffany"}'s second story, set in a fictional American suburb with hints of the {argument name="era" default="'80s and '90s"}. Realistic settings.
+```
+
+## Anime Freeze Frame Pastel Art
+
+> Retro illüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+1980 anime freeze frame in chalk pastel, boxer mid punch, sweat, rough paper grain
+```
+
+## Streamside Dream Scene with Audio and Image Carousel
+
+> Sahne üretmek için hazır prompt. Kendi fotoğrafını yükleyerek kullanılır: bu prompt bir REFERANS GÖRSEL ister. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+The scene: I’m working by a stream. Birds are singing. My wife joins me, and we walk to the water, swim to a small island and rest. For me, that mix of project work, technology and ordinary life together is the dream.
+
+Create a sequence of images showing: working by the stream, walking, water, the island and resting. Ensure the person in the frames looks consistent (like the user). Maintain natural lighting and perspective across all shots.
+```
+
+## Magic Girl Anime Key Visual Prompt for Nano Banana Pro
+
+> İllüstrasyon üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+
+```
+Create a key visual for a magical girl anime. Finish it as an attractive poster design that includes the title logo.
 ```
 
 ## Modern Comic Book Illustration Style
@@ -5355,11 +5315,7 @@ Ultra-realistic snack commercial, detailed crispy texture, realistic seasoning p
 > Minimal çizgi roman karesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-Create a vertical 4:5 cooking storyboard with exactly 10 panels in a {argument name="grid" default="2×5 grid"}. {argument name="surface" default="warm wooden tabletop"}, perfect top-down view, thin white borders, dusty-pink rounded headers, cream caption boxes, numbered circles and black handwritten typography.\
-\
-Show the exact sequence: {argument name="dish" default="dish"} packet → packet opens → noodles enter silver pot → noodles boil → seasoning sachets come out → cooked noodles enter black bowl → seasonings fall in → noodles mix → fried egg placed on top → finished mie goreng with egg and garnishes.\
-\
-Use clear white curved arrows, motion lines and sparkles to show every movement. Keep identical object continuity, realistic food, warm lighting, clean cute editorial storyboard style, sharp details and balanced spacing. No people, no hands, no extra panels.
+Create a vertical 4:5 cooking storyboard with exactly 10 panels in a {argument name="grid" default="2×5 grid"}. {argument name="surface" default="warm wooden tabletop"}, perfect top-down view, thin white borders, dusty-pink rounded headers, cream caption boxes, numbered circles and black handwritten typography.\n\nShow the exact sequence: {argument name="dish" default="dish"} packet → packet opens → noodles enter silver pot → noodles boil → seasoning sachets come out → cooked noodles enter black bowl → seasonings fall in → noodles mix → fried egg placed on top → finished mie goreng with egg and garnishes.\n\nUse clear white curved arrows, motion lines and sparkles to show every movement. Keep identical object continuity, realistic food, warm lighting, clean cute editorial storyboard style, sharp details and balanced spacing. No people, no hands, no extra panels.
 ```
 
 ## Abandoned Greenhouse Cinematic Portrait
@@ -6706,21 +6662,5 @@ full body character sheet, front view, side view, back view, {argument name="cha
 
 ```
 A cinematic, dutch angle, full body shot of a {argument name="subject" default="young woman"} as in <<<image_1>>> cooly walking in profile, using both hands to put on an off-white, mobile suit pilot helmet with metallic black visor. She wears a tight, detailed, {argument name="outfit" default="futuristic white mobile suit pilot suit"} with subtle signs of wear and tear, including scuffs and grime textures. The lighting is {argument name="lighting" default="soft, cool, and diffused"}, creating a melancholic and introspective mood with a palette of pale blues, stark whites, and pops of muted grey. The background is a blurred, minimalist sci-fi interior with sterile, light-toned architecture. Shot on a 35mm lens with a shallow depth of field, focusing sharply on her face and body, high-quality digital photography, hyper-realistic, intricate details, soft cinematic highlights, ethereal atmosphere. Loose messy hair style. Visor should have no reflection of the photographer. Lazily gazing at the camera.
-```
-
-## Rainy Train Station Watercolor
-
-> Minimal, elle çizilmiş sahne üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-Watercolor: {argument name="scene" default="waiting at a rainy train station"}
-```
-
-## Enchanted Forest Fashion Portrait Strip
-
-> Fotogerçekçi, sinematik moda çekimi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
-
-```
-5-panel vertical cinematic portrait strip of a {argument name="subject" default="beautiful young East Asian woman (20–24)"}, warm wheatish skin, long silky dark hair flowing naturally, striking magenta-pink lips, subtle makeup, minimal accessories. She wears an {argument name="outfit" default="elegant white pearl-embroidered corset crop top paired with a flowing white maxi skirt"} with a graceful front slit, blending modern and ethnic-fusion fashion. Set inside a {argument name="background" default="lush enchanted forest"} with tall slender tree trunks, soft wild grass, moss-covered ground, delicate ferns, and layers of rich greenery. Gentle overcast daylight filters through the canopy, creating dreamy diffused lighting with a fresh green ambient glow. Each panel captures a different cinematic pose and expression, natural movement in the hair and skirt, shallow depth of field, ultra-realistic skin texture, vibrant colors, atmospheric perspective, editorial fashion photography, luxury magazine aesthetic, 4K HDR, masterpiece quality, highly detailed, vertical multi-frame strip composition. -- ar 4:5
 ```
 
