@@ -13,7 +13,9 @@
 
 <p align="center">
   <a href="https://hayalai.app"><img src="https://img.shields.io/badge/Site-hayalai.app-8B7BFF?style=flat-square" alt="Site"></a>
+  <!-- sayilar:rozet:basla -->
   <img src="https://img.shields.io/badge/Prompt-17%2C086-E23D5A?style=flat-square" alt="Prompt sayısı">
+  <!-- sayilar:rozet:bitis -->
   <img src="https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e%20a%C3%A7%C4%B1klamal%C4%B1-2FBF71?style=flat-square" alt="Türkçe">
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-b9b4d0?style=flat-square" alt="Lisans"></a>
 </p>
@@ -37,12 +39,14 @@
 
 ## Bu ne?
 
+<!-- sayilar:giris:basla -->
 **17.086 prompt**, her birinin **Türkçe açıklamasıyla** — ne işe yaradığını
 anlamak için önce İngilizce metni okumana gerek yok.
 
 | Göz at | Veri olarak al |
 |---|---|
 | [Kategori kategori](#-kategoriler) | [`prompts.csv`](prompts.csv) — 17.086 satır |
+<!-- sayilar:giris:bitis -->
 | [Arama sayfası](https://sercanesiktas.github.io/hayalai/) — başlık ve açıklamada arar | `title, category, type, tool, description_tr, prompt` |
 | [hayalai.app](https://hayalai.app) — örnek çıktılarıyla | |
 
@@ -86,6 +90,7 @@ Use variables to customize your analysis:
 
 ## 📚 Kategoriler
 
+<!-- sayilar:tablo:basla -->
 | Kategori | Prompt | Dosyalar |
 |---|---:|---|
 | 🎨 **Görsel** | 14,947 | [1](promptlar/gorsel-01.md) · [2](promptlar/gorsel-02.md) · [3](promptlar/gorsel-03.md) · [4](promptlar/gorsel-04.md) · [5](promptlar/gorsel-05.md) · [6](promptlar/gorsel-06.md) · [7](promptlar/gorsel-07.md) · [8](promptlar/gorsel-08.md) · [9](promptlar/gorsel-09.md) · [10](promptlar/gorsel-10.md) … [38](promptlar/gorsel-38.md) |
@@ -105,6 +110,7 @@ Tablodaki sayılar kategoriye göre. `prompts.csv` içindeki `type` alanına gö
 ise 14.947 `image` ve 2.139 `text` var: kod, web, video, pazarlama, ses,
 tasarım ve mobil promptları metin türünde, yani sohbet asistanına
 yapıştırılıyor (1.813 + 159 + 57 + 33 + 31 + 21 + 15 + 10 = 2.139).
+<!-- sayilar:tablo:bitis -->
 
 ---
 
@@ -166,5 +172,7 @@ kataloğundan (MIT) geliyor. Lisans metinleri
 
 <p align="center">
   <a href="https://hayalai.app"><b>hayalai.app</b></a><br>
+  <!-- sayilar:altbilgi:basla -->
   <sub>17.086 prompt · her birinin Türkçe açıklamasıyla · MIT</sub>
+  <!-- sayilar:altbilgi:bitis -->
 </p>

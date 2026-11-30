@@ -1,5 +1,6 @@
 # Veri setinin sayıları
 
+<!-- sayilar:genel:basla -->
 `prompts.csv` üzerinde ölçüldü — 17.086 kayıt.
 
 ## Tür
@@ -22,6 +23,7 @@
 | Ses | 21 |
 | Tasarım | 15 |
 | Mobil | 10 |
+<!-- sayilar:genel:bitis -->
 
 Kategori promptun **başlığından** seçiliyor, gövdesinden değil. Gövdede
 aramak denendi ve felaketti: "Florist" promptunun metninde *design*
@@ -30,6 +32,7 @@ web'e düşüyordu. Başlık, promptun ne olduğunu söyleyen tek güvenilir ala
 
 ## Önerilen araç
 
+<!-- sayilar:arac:basla -->
 | Araç | Adet |
 |---|---:|
 | ChatGPT (görsel) | 10.444 |
@@ -38,12 +41,14 @@ web'e düşüyordu. Başlık, promptun ne olduğunu söyleyen tek güvenilir ala
 | Midjourney | 184 |
 | Firefly | 10 |
 | Stable Diffusion | 9 |
+<!-- sayilar:arac:bitis -->
 
 Hiçbir prompt "fark etmez" ile bırakılmadı — her birine uygun bir araç
 atandı, uygun bulunmayanlar ChatGPT'ye yönlendirildi.
 
 ## Prompt uzunluğu
 
+<!-- sayilar:uzunluk:basla -->
 | | Karakter |
 |---|---:|
 | En kısa | 17 |
@@ -61,15 +66,20 @@ sınırını aşıyor. Cloudflare `flux-1-schnell` `prompt` alanını 2.048
 karakterle sınırlıyor; Pollinations klasik promptu adresin içine koyduğu
 için uzun metinde HTTP 500 dönüyor. Yani promptların yaklaşık **%25'i**
 kırpılmadan gönderilemiyor.
+<!-- sayilar:uzunluk:bitis -->
 
 Bir de sessiz bir tuzak: MySQL'de `TEXT` 65.535 **bayt** ve katı olmayan
-kipte sessizce kırpıyor. Ölçüldü — 69.145 baytlık bir prompt 3.609 bayt
-olarak kaydedildi. Bu veri setiyle çalışacaksan `MEDIUMTEXT` kullan.
+kipte sessizce kırpıyor. İlk ölçümde (2026-11), 69.145 baytlık bir prompt
+3.609 bayt olarak kaydedilmişti — veri seti büyüdükçe en uzun prompt
+değişebilir, ama sınır aynı kalıyor. Bu veri setiyle çalışacaksan
+`MEDIUMTEXT` kullan.
 
 ## Difüzyonun beceremediği promptlar
 
+<!-- sayilar:yazi-ust:basla -->
 14.947 görsel promptun **2.989'u (%20)** okunabilir yazı istiyor:
 infografik, afiş, logo, arayüz ekranı, tablo, altyazı…
+<!-- sayilar:yazi-ust:bitis -->
 
 Difüzyon modelleri harf basamıyor; bu promptlarda çıktı her seferinde
 harfe benzeyen ama hiçbir şey demeyen şekillerle doluyor. Otomatik örnek
@@ -87,8 +97,10 @@ label · packaging · billboard · ui · ux · app screen · dashboard
 website · landing page · mockup
 ```
 
+<!-- sayilar:yazi-alt:basla -->
 Geriye kalan **11.958** prompt sahne, portre ve ürün işi — modellerin iyi
 olduğu alan.
+<!-- sayilar:yazi-alt:bitis -->
 
 ---
 
