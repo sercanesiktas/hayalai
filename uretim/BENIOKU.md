@@ -21,6 +21,8 @@ görsel katalog ───► 3-gorsel-cozumle.php ────┘               
 | `3-gorsel-cozumle.php` | Görsel prompt kataloğunu (MIT) satırlara çevirir, müstehcen olanları eler |
 | `gorsel-yardimcilar.php` | Araç seçimi, Türkçe açıklama, görev çıkarımı |
 | `4-yayinla.php` | İki kataloğu birleştirir, CSV'yi, markdown dosyalarını ve arama dizinini yazar |
+| `5-sayilar-guncelle.php` | README.md ve ISTATISTIK.md'deki sayıları `prompts.csv`'den yeniden hesaplar |
+| `guncelle.sh` | İki kaynağı yeniden çeker, dörtünü sırayla çalıştırır |
 | `gunun-promptu.php` | Günün promptunu seçer, README'yi ve `gunun-promptu/` arşivini günceller |
 
 ```
@@ -86,3 +88,26 @@ Metin promptları [prompts.chat](https://github.com/f/awesome-chatgpt-prompts)
 ---
 
 [← README](../README.md)
+
+
+## Otomatik güncelleme
+
+Kaynak kataloglar (özellikle prompts.chat) aktif olarak büyüyor. `guncelle.sh`
+her ikisini yeniden çekip veri setini ve sayıları yeniden üretir:
+
+```bash
+bash uretim/guncelle.sh
+git status   # ne değişti gör
+```
+
+`.github/workflows/veri-guncelle.yml` bunu haftalık çalıştırır, fark varsa
+otomatik commit'leyip ana dala gönderir. `5-sayilar-guncelle.php` README.md
+ve ISTATISTIK.md'deki sayı taşıyan tablo ve paragrafları
+`<!-- sayilar:AD:basla -->` / `<!-- sayilar:AD:bitis -->` işaretçilerinin
+arasında yeniden üretir; açıklama cümlelerine dokunmaz.
+
+**Bilinen oynaklık.** İki kaynak da bağımsız geliştiriciler tarafından
+güncelleniyor. Aynı başlıklı bir prompt her iki katalogda da varsa metin
+tarafı kazanır (bkz. `4-yayinla.php`); kaynaklardan biri güncellenince hangi
+tarafın kazandığı — ve dolayısıyla açıklama metni — değişebilir. Bu bir hata
+değil, canlı kaynaklardan otomatik çekmenin doğal sonucu.
