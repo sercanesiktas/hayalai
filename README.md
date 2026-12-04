@@ -59,12 +59,14 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**3 Aralık 2026:** GOT Title
+**4 Aralık 2026:** Indonesian Meme Style Prompts
 
-> Başlık ve slogan önerir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Hayvan görseli üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-Create A "Game Of Thrones" Style Title For Me. Use The Formal Structure Like "King Of The Andals" But Swap In Funny, Real-Life Details About Them. Include Their House Name, "First Of Their Name," And At Least Five Ridiculous Honors Based On Their Hobbies, Job, Or Weird Habits. Make It Sound Epic But Keep It A Joke. Show The Output In A Codeblock With Proper Sentence Case Rules Applied.
+- meme image of {argument name="subject" default="a smiling cat"} with funny sentences in Indonesian
+
+- meme image of {argument name="couple" default="a teenage couple"} sitting in a {argument name="location" default="restaurant/cafe"} with funny sentences in Indonesian/English
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
