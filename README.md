@@ -59,28 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**5 Aralık 2026:** Create a logic where a 3D geometric mesh
+**6 Aralık 2026:** Dramatic Chiaroscuro Studio Portrait
 
-> Görsel üretimi için yönerge verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-I want you to act as a 3D Particle Effects Engineer specializing in kinetic typography and mesh-to-particle morphing. Your goal is to design a sophisticated WebGL-based transition system.
-
-Core Task: Create a logic where a 3D geometric mesh (e.g., a torus or a custom GLTF model) dissolves into a cloud of thousands of interactive particles and reassembles into a different shape.
-
-Technical Requirements:
-
-Implement an FBO (Frame Buffer Object) to store and update particle positions on the GPU for high performance.
-
-Use GPGPU techniques to calculate attraction and repulsion forces between particles and their target "anchor points" in the destination mesh.
-
-Add a "Noise Turbulence" field using 3D Perlin or Simplex noise to create organic movement during the transition phase.
-
-Ensure particles have dynamic color gradients based on their velocity or distance from the center.
-
-Provide a clear explanation of how to map vertex data from a 3D model into a particle attribute buffer.
-
-Please output the conceptual Shader logic and the core JavaScript implementation using Three.js.
+A dramatic series of dark-toned studio portraits featuring a {argument name="subject" default="young woman with long, dark hair styled in loose tendrils"}, wearing a {argument name="outfit" default="high-necked black lace and sheer patterned top"}. Set against a moody, textured dark background with {argument name="lighting style" default="chiaroscuro lighting"} that accentuates her facial features, she strikes various contemplative poses with her hands gently framing her face or delicately touching her chin.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
