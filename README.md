@@ -59,12 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**6 Aralık 2026:** Dramatic Chiaroscuro Studio Portrait
+**7 Aralık 2026:** 16-Bit Pixel Art Cozy Bookshop on a Rainy Autumn Night
 
-> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A dramatic series of dark-toned studio portraits featuring a {argument name="subject" default="young woman with long, dark hair styled in loose tendrils"}, wearing a {argument name="outfit" default="high-necked black lace and sheer patterned top"}. Set against a moody, textured dark background with {argument name="lighting style" default="chiaroscuro lighting"} that accentuates her facial features, she strikes various contemplative poses with her hands gently framing her face or delicately touching her chin.
+A 16-bit pixel art scene of a cozy little bookshop on a rainy autumn night, square 1:1, crisp retro game art with a limited, moody palette. The shop fills the right two thirds of the frame: a small dark-green wooden storefront with a dark tiled roof scattered with orange leaves and a green-and-cream striped scalloped awning, water drops dripping from its edge. A big multi-pane front window glows warm yellow, showing wooden shelves and stacks of books inside, green ivy hanging down behind the glass, a small potted fern, and a ginger cat curled up asleep on the inside window sill. On the right, a green door with a small four-pane glass window and a brass knob sits above two stone steps, with climbing ivy on the brick corner of the building. Outside the window stand a blank chalkboard A-frame sign, potted plants in terracotta pots, and a big pile of orange autumn leaves. On the left, an ornate black street lamp with a glowing lantern lights the scene. Wet dark cobblestones shine with golden reflections and scattered leaves, diagonal rain streaks fall across a dark blue cloudy sky and dark trees. Warm light against cool night blues, calm and inviting mood. No people, no text, no logos.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
