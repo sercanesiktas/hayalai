@@ -59,12 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**7 Aralık 2026:** 16-Bit Pixel Art Cozy Bookshop on a Rainy Autumn Night
+**8 Aralık 2026:** Cinematic Mid-Air Shrimp Burger Photo Prompt
 
-> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A 16-bit pixel art scene of a cozy little bookshop on a rainy autumn night, square 1:1, crisp retro game art with a limited, moody palette. The shop fills the right two thirds of the frame: a small dark-green wooden storefront with a dark tiled roof scattered with orange leaves and a green-and-cream striped scalloped awning, water drops dripping from its edge. A big multi-pane front window glows warm yellow, showing wooden shelves and stacks of books inside, green ivy hanging down behind the glass, a small potted fern, and a ginger cat curled up asleep on the inside window sill. On the right, a green door with a small four-pane glass window and a brass knob sits above two stone steps, with climbing ivy on the brick corner of the building. Outside the window stand a blank chalkboard A-frame sign, potted plants in terracotta pots, and a big pile of orange autumn leaves. On the left, an ornate black street lamp with a glowing lantern lights the scene. Wet dark cobblestones shine with golden reflections and scattered leaves, diagonal rain streaks fall across a dark blue cloudy sky and dark trees. Warm light against cool night blues, calm and inviting mood. No people, no text, no logos.
+A cinematic hyperrealistic food product photograph of a shrimp burger captured in mid-air mid-build, with a golden crispy fried shrimp patty floating between two glossy toasted brioche bun halves, thick spicy orange aioli splashing upward from the top bun in dynamic arcs, bright chili-lime sauce droplets frozen in motion, thin lemon zest curls and sesame seeds scattered through the air, layered beneath the patty are vibrant purple cabbage slaw, crisp green lettuce, and neat fanned.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
