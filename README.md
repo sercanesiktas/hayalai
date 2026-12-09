@@ -59,12 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**8 Aralık 2026:** Cinematic Mid-Air Shrimp Burger Photo Prompt
+**9 Aralık 2026:** Business Plan on medium scale production of soaps, disinfectants,hair cream
 
-> Fotogerçekçi, sinematik fotoğraf üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Plan ve strateji çıkarır. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A cinematic hyperrealistic food product photograph of a shrimp burger captured in mid-air mid-build, with a golden crispy fried shrimp patty floating between two glossy toasted brioche bun halves, thick spicy orange aioli splashing upward from the top bun in dynamic arcs, bright chili-lime sauce droplets frozen in motion, thin lemon zest curls and sesame seeds scattered through the air, layered beneath the patty are vibrant purple cabbage slaw, crisp green lettuce, and neat fanned.
+Act as a business start up expert with 25 years experience of Sales,branding and marketing. Present a medium scale Business Plan for the start up and continued sustainable of the plan. Highlight necessary points for more understanding.Preseny your facts in paragraphs,use few graphical statistics. Be realistic, business minded and committed to profit.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
