@@ -59,12 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**9 Aralık 2026:** Business Plan on medium scale production of soaps, disinfectants,hair cream
+**10 Aralık 2026:** Golden Hour Sunflower Portrait
 
-> Plan ve strateji çıkarır. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-Act as a business start up expert with 25 years experience of Sales,branding and marketing. Present a medium scale Business Plan for the start up and continued sustainable of the plan. Highlight necessary points for more understanding.Preseny your facts in paragraphs,use few graphical statistics. Be realistic, business minded and committed to profit.
+Create a portrait capturing a woman with {argument name="hair style" default="long, wavy dark hair"}, wearing {argument name="clothing" default="a light-colored, casual linen-style top"}, standing in the middle of a {argument name="location" default="vibrant field of sunflowers"} during the golden hour. The subject should be looking directly at the camera with a warm, gentle smile, holding a sunflower near her face with a soft, natural expression. Complement this with an intimate, focused mood where the subject is shown with a softer gaze, looking down at a sunflower she is tenderly touching with her hands. The overall aesthetic should feature soft, warm, backlit lighting that highlights the texture of the sunflowers and creates a serene, cinematic atmosphere, maintaining a consistent style and character across both compositions.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
