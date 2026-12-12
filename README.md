@@ -59,12 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**11 Aralık 2026:** Give me text book to learn Spanish with Myanmar language
+**12 Aralık 2026:** Sci-Fi Book Automaton Macro Product Photography Prompt
 
-> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Minimal, fütüristik ürün fotoğrafı üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-Give me note book to learn Spanish with Myanmar translation
+2x2 grid; each panel is a whittled wooden tabletop automaton mounted on a book-shaped base, with characters and elements from {argument name="number of books" default="4"} random sci-fi books driven by a side crank with exposed cams and linkages. Style: Premium studio macro product photography, crisp micro-scratches on brass pins, clean wood joinery, neutral softbox lighting, medium shallow depth of field, 50mm perspective, seamless background in warm light gray.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
