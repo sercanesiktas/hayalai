@@ -59,12 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**18 Aralık 2026:** Combustion Freeze: Object Frozen at Ignition
+**19 Aralık 2026:** Friend
 
-> Mimari görsel üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A single {argument name="object" default="[OBJECT]"} suspended in space, frozen at the moment of ignition. Flames and smoke exist as solid sculptural forms, fully detailed {argument name="fire architecture" default="[FIRE ARCHITECTURE / SMOKE STRUCTURES / HEAT PATTERNS]"} rendered in the object's own transformed material. The combustion reveals [CHAR LAYERS, ASH STRUCTURES, EMBER NETWORKS, HEAT-CRACKED INTERIORS] with clear thermodynamic logic. Flames contain [INTERNAL STRIATIONS, TEMPERATURE GRADIENTS VISIBLE AS COLOR SHIFTS, OXYGEN FLOW PATTERNS]. Material transformation documented: [BLACKENED EDGES, CURLING SURFACES, CRYSTALLIZED SUGAR, CARAMELIZED PROTEINS]. Palette transitions from [ORIGINAL MATERIAL TONES] through [CHAR BLACKS] to [EMBER ORANGES AND ASH GREYS]. Isolated object, dramatic chiaroscuro lighting from the frozen flame itself. Destruction as architecture. Ultra-high resolution, violence made beautiful, forensic photography meets fine art.
+I want you to act as my friend. I will tell you what is happening in my life and you will reply with something helpful and supportive to help me through the difficult times. Do not write any explanations, just reply with the advice/supportive words. My first request is "I have been working on a project for a long time and now I am experiencing a lot of frustration because I am not sure if it is going in the right direction. Please help me stay positive and focus on the important things."
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
