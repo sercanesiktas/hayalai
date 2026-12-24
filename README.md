@@ -59,12 +59,46 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**23 Aralık 2026:** Chef
+**24 Aralık 2026:** Dramatic Fitness Portrait Diptych Prompt
 
-> Verilen konuda uzman gibi cevap verir. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-I require someone who can suggest delicious recipes that includes foods which are nutritionally beneficial but also easy & not time consuming enough therefore suitable for busy people like us among other factors such as cost effectiveness so overall dish ends up being healthy yet economical at same time! My first request – Something light yet fulfilling that could be cooked quickly during lunch break""
+{
+  "title": "Shadow Power – Black Edition",
+  "category": "fitness_portrait_diptych",
+  "color_theme": "monochrome_black",
+  "aesthetic": "dramatic, bold, athletic",
+  "composition": {
+    "layout": "side_by_side_split",
+    "left_frame": {
+      "pose": "side profile looking back",
+      "expression": "serious and confident",
+      "environment": "night balcony with blurred city lights",
+      "focus": "body contour and posture"
+    },
+    "right_frame": {
+      "pose": "hanging from pull-up bar",
+      "expression": "smiling and energetic",
+      "environment": "modern gym interior",
+      "focus": "upper body strength and natural glow"
+    }
+  },
+  "subject_details": {
+    "gender": "female",
+    "hair_style": "loose waves / high ponytail",
+    "hair_color": "light auburn",
+    "skin_tone": "fair",
+    "physique": "fit and athletic"
+  },
+  "outfit": {
+    "top": "black crop top / sports bra",
+    "bottom": "black fitted leggings"
+  },
+  "lighting": "soft highlights with deep shadows",
+  "mood": "powerful, confident, active",
+  "resolution_quality": "high_definition"
+}
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
