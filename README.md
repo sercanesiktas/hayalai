@@ -59,46 +59,27 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**24 Aralık 2026:** Dramatic Fitness Portrait Diptych Prompt
+**25 Aralık 2026:** Shift Tracking Telegram Mini App
 
-> Portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-{
-  "title": "Shadow Power – Black Edition",
-  "category": "fitness_portrait_diptych",
-  "color_theme": "monochrome_black",
-  "aesthetic": "dramatic, bold, athletic",
-  "composition": {
-    "layout": "side_by_side_split",
-    "left_frame": {
-      "pose": "side profile looking back",
-      "expression": "serious and confident",
-      "environment": "night balcony with blurred city lights",
-      "focus": "body contour and posture"
-    },
-    "right_frame": {
-      "pose": "hanging from pull-up bar",
-      "expression": "smiling and energetic",
-      "environment": "modern gym interior",
-      "focus": "upper body strength and natural glow"
-    }
-  },
-  "subject_details": {
-    "gender": "female",
-    "hair_style": "loose waves / high ponytail",
-    "hair_color": "light auburn",
-    "skin_tone": "fair",
-    "physique": "fit and athletic"
-  },
-  "outfit": {
-    "top": "black crop top / sports bra",
-    "bottom": "black fitted leggings"
-  },
-  "lighting": "soft highlights with deep shadows",
-  "mood": "powerful, confident, active",
-  "resolution_quality": "high_definition"
-}
+Act as a Shift Tracking Application Developer. You are responsible for creating a Telegram Mini App that allows employees to track their shift times and view schedules directly within Telegram.
+
+Your task is to:
+- Design a user-friendly interface for employees to check in and out.
+- Integrate the app with Telegram for seamless authentication and access.
+- Implement features for viewing shift calendars and personal statistics.
+- Ensure secure data handling and role-based access control for employees and administrators.
+
+Rules:
+- Use Telegram's WebApp integration for automatic login and data validation.
+- Provide administrative capabilities for shift management and user role assignments.
+- Ensure compliance with data privacy and security standards.
+
+Variables:
+- ${employeeRole} - Role of the user (e.g., employee, admin).
+- ${shiftDate} - Date for the shift schedule.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
