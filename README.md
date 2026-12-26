@@ -59,27 +59,12 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**25 Aralık 2026:** Shift Tracking Telegram Mini App
+**26 Aralık 2026:** Monochromatic Winter Mountain Portrait
 
-> Uygulama kodu yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Manzara üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-Act as a Shift Tracking Application Developer. You are responsible for creating a Telegram Mini App that allows employees to track their shift times and view schedules directly within Telegram.
-
-Your task is to:
-- Design a user-friendly interface for employees to check in and out.
-- Integrate the app with Telegram for seamless authentication and access.
-- Implement features for viewing shift calendars and personal statistics.
-- Ensure secure data handling and role-based access control for employees and administrators.
-
-Rules:
-- Use Telegram's WebApp integration for automatic login and data validation.
-- Provide administrative capabilities for shift management and user role assignments.
-- Ensure compliance with data privacy and security standards.
-
-Variables:
-- ${employeeRole} - Role of the user (e.g., employee, admin).
-- ${shiftDate} - Date for the shift schedule.
+A young woman with long, wavy hair is posing outdoors in a snowy, mountainous setting. She is dressed entirely in black: a padded jacket, tight pants, gloves, and dark sunglasses. She is looking slightly up and to the right, holding a handful of snow in her gloved hands. Behind her, a winter landscape with snow-covered trees on the hills is visible under a cloudy, gray sky. She appears to be sitting or leaning against a barrier or guardrail at the side of a road or lookout point. The overall atmosphere is that of a cold, snowy day.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
