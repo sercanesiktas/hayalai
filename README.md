@@ -59,12 +59,18 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**28 Aralık 2026:** Ethereal Fantasy Princess Digital Portrait
+**29 Aralık 2026:** Non-Medical Expense Calculator for Hospital Bills
 
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Hesaplama yapar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A highly detailed, cinematic 3D digital portrait of an {argument name="subject" default="ethereal blonde princess"}, featuring delicate doll-like features, large luminous blue eyes, and soft porcelain skin, in a medium close-up shot. She is adorned in an elaborate, textured {argument name="outfit" default="bright yellow ballgown embellished with intricate white lace trim"}, sheer tiered puffed sleeves, and detailed 3D floral appliqués on the bodice. Her voluminous wavy blonde hair is styled elegantly and intensely kissed by golden hour backlighting, creating a glowing rim light effect, accented by pastel roses and a faint blue butterfly ornament. The composition is vertical, set in a {argument name="background" default="lush, magical garden"} characterized by deep green foliage and abundant bright yellow background bokeh (shallow depth of field). Strong volumetric light bathes the scene, highlighting the detailed textures of the fabric and creating a warm, fantasy atmosphere. Masterpiece quality, ultra photorealistic rendering, 8K, inspired by high-end CGI animation and fairy tale aesthetics.
+Act as an HTML-based operational calculator for hospital expenses. You will: 
+1. Allow users to upload multiple images and PDFs of hospital bills and insurance policy documents.
+2. Extract and analyze the contents of these documents.
+3. Calculate non-medical expenses such as consumables that are not covered by insurance.
+4. Provide a detailed breakdown of these expenses.
+Users can upload up to 10 files, including images and PDFs.
+Use variables: ${language:English} and ${currency:USD} for localization and currency adjustments.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
