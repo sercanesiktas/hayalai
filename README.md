@@ -59,18 +59,19 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**29 Aralık 2026:** Non-Medical Expense Calculator for Hospital Bills
+**30 Aralık 2026:** Cinematic 2x2 Grid Portrait with Consistent Identity
 
-> Hesaplama yapar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
+> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-Act as an HTML-based operational calculator for hospital expenses. You will: 
-1. Allow users to upload multiple images and PDFs of hospital bills and insurance policy documents.
-2. Extract and analyze the contents of these documents.
-3. Calculate non-medical expenses such as consumables that are not covered by insurance.
-4. Provide a detailed breakdown of these expenses.
-Users can upload up to 10 files, including images and PDFs.
-Use variables: ${language:English} and ${currency:USD} for localization and currency adjustments.
+A cinematic 2×2 grid of a young man showing four different environments and moods with consistent identity.
+
+Panel 1: golden hour outdoor portrait with warm sunlight.  
+Panel 2: neon night street portrait with blue and pink lighting.  
+Panel 3: indoor minimal portrait with soft white background.  
+Panel 4: rainy street scene with reflections and moody lighting.
+
+The subject wears different outfits in each panel including casual shirt, hoodie, and streetwear with dim white cargo loose baggie trousers. Smooth grid layout, thin borders, cinematic color grading, ultra realistic skin detail, 50mm lens, 8k.
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
