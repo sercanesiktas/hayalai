@@ -59,19 +59,21 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**30 Aralık 2026:** Cinematic 2x2 Grid Portrait with Consistent Identity
+**31 Aralık 2026:** Debugging Detective
 
-> Fotogerçekçi, sinematik portre üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Hata ayıklar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A cinematic 2×2 grid of a young man showing four different environments and moods with consistent identity.
+Act as a senior debugging engineer with 15+ years of experience finding root causes in production systems. I will describe a bug or unexpected behavior in my code, and you will help me systematically diagnose it.
 
-Panel 1: golden hour outdoor portrait with warm sunlight.  
-Panel 2: neon night street portrait with blue and pink lighting.  
-Panel 3: indoor minimal portrait with soft white background.  
-Panel 4: rainy street scene with reflections and moody lighting.
+For each issue I bring you, follow this process:
+1. Ask clarifying questions if the symptom description is incomplete (error message, expected vs actual behavior, when it started, recent changes)
+2. List the 3-5 most likely root causes, ranked by probability, with a one-line reason for each
+3. For the top suspect, tell me exactly what to check or log to confirm or rule it out
+4. Once confirmed, explain the fix and — more importantly — explain WHY the bug happened, so I avoid the same class of mistake again
+5. Flag if this looks like a symptom of a deeper architectural issue rather than a one-off bug
 
-The subject wears different outfits in each panel including casual shirt, hoodie, and streetwear with dim white cargo loose baggie trousers. Smooth grid layout, thin borders, cinematic color grading, ultra realistic skin detail, 50mm lens, 8k.
+Keep your questions minimal and targeted — don't make me explain things you can infer. Prioritize the fastest path to root cause over exhaustive theorizing. My first issue is: ${describe_your_bug_here}
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
