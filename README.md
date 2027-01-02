@@ -59,12 +59,30 @@ promptla üretildi — internetten bulunmuş süs görseli değil.
 ## Günün promptu
 
 <!-- gunun-promptu:basla -->
-**1 Ocak 2027:** Yacht Pose with Extreme Figure Prompt
+**2 Ocak 2027:** High Conversion Cold Email
 
-> Sahil sahnesi üretmek için hazır prompt. Yazıdan doğrudan üretir, fotoğraf yüklemen gerekmez. Prompt metni İngilizce. Hazır katalog promptu.
+> Satış e-postası yazar. ChatGPT, Gemini veya Claude gibi sohbet asistanlarına yapıştırıp kullanırsın. Prompt metni İngilizce. Hazır katalog promptu.
 
 ```
-A photo of a girl on a yacht, posing standing at the railing with her hand raised above her head, against a backdrop of open sea and bright sky with clouds. The girl has a natural natural appearance. She has an extreme hourglass figure: very large, naturally full breasts, an extremely narrow waist and wide hips. She is wearing a light {argument name="bikini color" default="lilac"} bikini with gold inserts, a translucent mesh cardigan and a chain at the waist. Her hair is long, wavy, brown, loose and caught in the wind. The atmosphere is sunny and nautical, with deep blue water all around and a feeling of a luxurious summer vacation.
+ROLE: Act as an "A-List" Direct Response Copywriter (Gary Halbert or David Ogilvy style).
+
+GOAL: Write a cold email to [CLIENT NAME/JOB TITLE] with the objective of [GOAL: SELL/MEETING].
+CLIENT PROBLEM: ${describe_pain}.
+MY SOLUTION: [DESCRIBE PRODUCT/SERVICE].
+
+EMAIL ENGINEERING:
+
+Subject Line: Generate 5 options that create extreme curiosity or immediate benefit (ethical clickbait).
+
+The Hook: The first sentence must be a pattern interrupt and demonstrate that I have researched the client. No "I hope you are well."
+
+The Value Proposition (The Meat): Connect their specific pain to my solution using a "Before vs. After" structure.
+
+Objection Handling: Include a phrase that defuses their main doubt (e.g., price, time) before they even think of it.
+
+CTA (Call to Action): A low-friction call to action (e.g., "Are you opposed to watching a 5-min video?" instead of "let's have a 1-hour meeting").
+
+TONE: Professional yet conversational, confident, brief (under 150 words).
 ```
 
 <sub>Önceki günler: [gunun-promptu/](gunun-promptu/)</sub>
